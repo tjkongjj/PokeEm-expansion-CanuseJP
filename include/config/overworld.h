@@ -13,6 +13,8 @@
 #define OW_DEFOG_FIELD_MOVE             FALSE      // 有効にすると、DPPtのようにきりばらいをフィールドで使える。
 #define OW_ROCK_CLIMB_FIELD_MOVE        FALSE      // 有効にすると、DPPtのようにロッククライムをフィールドで使える。
 #define OW_CHOOSE_FROM_PC_AND_PARTY     TRUE       // 有効にすると、技教えや交換などのNPCで、手持ちだけでなくボックスからもポケモンを選べる。
+#define OW_ROCK_SMASH_ITEMS             GEN_3      // 第4世代以降では、いわくだきでアイテムが手に入ることがある。第6世代以降では新しい仕組みになる。ドロップ表は src/data/rock_smash_items.h で設定する。
+#define OW_ROCK_SMASH_ITEMS_USE_DEFAULT_CHANCE    10   // OW_ROCK_SMASH_ITEMS が GEN_4 のときのみ使用する。いわくだきのアイテム確率の既定値(0)の代わりにこの数値を使う。0にすると、確率が明示された岩からしかアイテムが出ない。
 
 // アイテム入手時の説明枠。
 #define OW_ITEM_DESCRIPTIONS_OFF        0   // 説明を表示しない。
