@@ -9359,6 +9359,16 @@
       "border_filepath": "data/layouts/PartyResortGate/border.bin",
       "blockdata_filepath": "data/layouts/PartyResortGate/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_TEST",
+      "name": "test_Layout",
+      "width": 20,
+      "height": 20,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_SeafoamIslands",
+      "border_filepath": "data/layouts/test/border.bin",
+      "blockdata_filepath": "data/layouts/test/map.bin"
     }
   ]
 }

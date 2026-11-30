@@ -627,7 +627,8 @@
     "NavelRock_Bottom",
     "TrainerHill_Elevator",
     "PartyResortGate",
-    "Party_eat_time"
+    "Party_eat_time",
+    "test"
   ],
   "gMapGroup_IndoorRoute104Prototype": [
     "Route104_Prototype",
