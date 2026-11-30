@@ -1254,6 +1254,19 @@ const struct Tileset gTileset_SeafoamIslands =
     .callback = NULL,
 };
 
+// Emerald-format conversion of gTileset_SeafoamIslands (FRLG): same tiles/metatiles/palettes,
+// metatile attributes converted from the FRLG 32-bit layout to the Emerald 16-bit layout.
+const struct Tileset gTileset_SeafoamIslandsEmerald =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SeafoamIslandsEmerald,
+    .palettes = gTilesetPalettes_SeafoamIslandsEmerald,
+    .metatiles = gMetatiles_SeafoamIslandsEmerald,
+    .metatileAttributes = gMetatileAttributes_SeafoamIslandsEmerald,
+    .callback = NULL,
+};
+
 const struct Tileset gTileset_UnusedGatehouse2 =
 {
     .isCompressed = TRUE,

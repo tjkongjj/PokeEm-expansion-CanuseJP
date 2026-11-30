@@ -9366,7 +9366,7 @@
       "width": 20,
       "height": 20,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_SeafoamIslands",
+      "secondary_tileset": "gTileset_SeafoamIslandsEmerald",
       "border_filepath": "data/layouts/test/border.bin",
       "blockdata_filepath": "data/layouts/test/map.bin"
     }
