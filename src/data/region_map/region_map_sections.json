@@ -1626,6 +1626,46 @@
       "y": 4,
       "width": 1,
       "height": 1
+    },
+    {
+      "id": "MAPSEC_JOHTO_AREA",
+      "name": "{JPN}ジョウト"
+    },
+    {
+      "id": "MAPSEC_SINNOH_AREA",
+      "name": "{JPN}シンオウ"
+    },
+    {
+      "id": "MAPSEC_UNOVA_AREA",
+      "name": "{JPN}イッシュ"
+    },
+    {
+      "id": "MAPSEC_KALOS_AREA",
+      "name": "{JPN}カロス"
+    },
+    {
+      "id": "MAPSEC_ALOLA_AREA",
+      "name": "{JPN}アローラ"
+    },
+    {
+      "id": "MAPSEC_GALAR_AREA",
+      "name": "{JPN}ガラル"
+    },
+    {
+      "id": "MAPSEC_HISUI_AREA",
+      "name": "{JPN}ヒスイ"
+    },
+    {
+      "id": "MAPSEC_PALDEA_AREA",
+      "name": "{JPN}パルデア"
+    },
+    {
+      "id": "MAPSEC_ROUTE_109_ALOLA",
+      "name": "{JPN}109ばん すいどう",
+      "x": 8,
+      "y": 12,
+      "width": 1,
+      "height": 3
     }
   ]
 }
