@@ -729,7 +729,7 @@ RustboroCity_DevonCorp_2F_Text_WantToCombineFossils:
 	.string "$"
 
 RustboroCity_DevonCorp_2F_Text_HandedFossilsToResearcher:
-	.string "わかりました!\nでは さっそく……\p{PLAYER}は デボンの けんきゅういんに\n{STR_VAR_1}と {STR_VAR_2}を\nあずけた!"
+	.string "わかりました!\nでは さっそく……\p{PLAYER}は デボンの けんきゅういんに\n{STR_VAR_1}と {STR_VAR_2}を あずけた!"
 	.string "$"
 
 RustboroCity_DevonCorp_2F_Text_FossilRegeneratorTakesTime:
