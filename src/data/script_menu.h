@@ -278,6 +278,7 @@ static const struct MenuAction MultichoiceList_GameCornerTMs[] =
     {COMPOUND_STRING("TM35{CLEAR_TO 72}4,000コイン")},
     {COMPOUND_STRING("TM24{CLEAR_TO 72}4,000コイン")},
     {COMPOUND_STRING("TM13{CLEAR_TO 72}4,000コイン")},
+    {COMPOUND_STRING("ポリゴン{CLEAR_TO 72}9,999コイン")},
     {gText_Exit},
 };
 
