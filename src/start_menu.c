@@ -40,6 +40,7 @@
 #include "save.h"
 #include "scanline_effect.h"
 #include "script.h"
+#include "soaring.h"
 #include "sound.h"
 #include "start_menu.h"
 #include "strings.h"
@@ -866,6 +867,10 @@ void Task_ShowStartMenu(u8 taskId)
 
 void ShowStartMenu(void)
 {
+    // ゆうらん飛行中はポーズメニューを開けない（飛行中セーブを作らないため）
+    if (Soaring_IsFlying() == TRUE)
+        return;
+
     if (!IsOverworldLinkActive())
     {
         FreezeObjectEvents();

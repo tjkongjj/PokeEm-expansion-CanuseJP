@@ -20,6 +20,7 @@
 #include "rotating_gate.h"
 #include "rtc.h"
 #include "script.h"
+#include "soaring.h"
 #include "sound.h"
 #include "sprite.h"
 #include "strings.h"
@@ -444,7 +445,9 @@ static void npc_clear_strange_bits(struct ObjectEvent *objEvent)
 
 static void MovePlayerAvatarUsingKeypadInput(enum Direction direction, u16 newKeys, u16 heldKeys)
 {
-    if (gPlayerAvatar.flags & (PLAYER_AVATAR_FLAG_MACH_BIKE | PLAYER_AVATAR_FLAG_ACRO_BIKE))
+    if (Soaring_IsFlying() == TRUE)
+        Soaring_HandleFlightInput(direction, newKeys, heldKeys);
+    else if (gPlayerAvatar.flags & (PLAYER_AVATAR_FLAG_MACH_BIKE | PLAYER_AVATAR_FLAG_ACRO_BIKE))
         MovePlayerOnBike(direction, newKeys, heldKeys);
     else
         MovePlayerNotOnBike(direction, heldKeys);

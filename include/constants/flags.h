@@ -780,6 +780,8 @@
 #define FLAG_EXPANSION_NO_TRAINER_SEE                 FLAG_UNUSED_0x279
 #define FLAG_EXPANSION_NO_COLLISION                   FLAG_UNUSED_0x27A
 #define FLAG_EXPANSION_POKE_RIDER                     FLAG_UNUSED_0x27B
+#define FLAG_EXPANSION_SOARING                        FLAG_UNUSED_0x27C
+#define FLAG_EXPANSION_NO_ENCOUNTER                   FLAG_UNUSED_0x27E
 
 // Compatibility aliases for the verification ROM/debug menu wording.
 #define FLAG_EXPANSION_DEXNAV_DISPLAY                 FLAG_EXPANSION_DEXNAV_GET

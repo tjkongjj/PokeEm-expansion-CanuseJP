@@ -1,0 +1,17 @@
+#ifndef GUARD_SOARING_H
+#define GUARD_SOARING_H
+
+#include "global.h"
+
+// ゆうらん（そらをとぶ自由飛行）の状態管理。
+// 飛行中は FLAG_EXPANSION_SOARING が立ち、当たり判定オフ／トレーナー視線オフ／
+// エンカウントオフの3トグルが離陸前の値を保存した上で強制的にオンになる。
+bool8 Soaring_IsFlying(void);
+// パーティメニューの「ゆうらん」選択後、フィールド復帰時に呼ばれる離陸処理。
+void Soaring_StartFlight(void);
+// 飛行中の入力処理。MovePlayerAvatarUsingKeypadInput から毎フレーム呼ばれる。
+void Soaring_HandleFlightInput(enum Direction direction, u16 newKeys, u16 heldKeys);
+// ロード時ガード。飛行フラグが立ったままのセーブを読み込んだ場合に飛行状態を解除する。
+void Soaring_NormalizeStateOnLoad(void);
+
+#endif // GUARD_SOARING_H

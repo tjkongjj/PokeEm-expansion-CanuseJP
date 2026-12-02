@@ -254,6 +254,7 @@ const u8 gText_PkmnHasNoEnergy[] = _("{JPN}{STR_VAR_1}は たたかうための\
 const u8 gText_CantSwitchWithAlly[] = _("{JPN}{STR_VAR_1}の ポケモンは じぶんの\nポケモンと いれかえることは できません!{PAUSE_UNTIL_PRESS}");
 const u8 gText_EggCantBattle[] = _("{JPN}タマゴを\nせんとうに だすことは できません!{PAUSE_UNTIL_PRESS}");
 const u8 gText_CantUseUntilNewBadge[] = _("{JPN}あたらしい バッジを てにするまで\nまだ つかえません{PAUSE_UNTIL_PRESS}");
+const u8 gText_Soaring[] = _("{JPN}ゆうらん");
 const u8 gText_NoMoreThanVar1Pkmn[] = _("{JPN}さんか できる ポケモンは\n{STR_VAR_1}ひき まで です!{PAUSE_UNTIL_PRESS}");
 const u8 gText_SendMailToPC[] = _("{JPN}とった メールを パソコンに\nてんそうしますか?");
 const u8 gText_MailSentToPC[] = _("{JPN}メールを パソコンに\nてんそうしました{PAUSE_UNTIL_PRESS}");

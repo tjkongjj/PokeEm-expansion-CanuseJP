@@ -190,4 +190,13 @@ const struct FieldMoveInfo gFieldMoveInfo[FIELD_MOVES_COUNT] =
         .partyMsgID = PARTY_MSG_CANT_USE_HERE,
         .hideIfLocked = TRUE,
     },
+    // ゆうらん: そらをとぶと同じ解放条件で、そらをとぶの項目と並んで表示される
+    [FIELD_MOVE_SOARING] =
+    {
+        .fieldMoveFunc = SetUpFieldMove_Soaring,
+        .unlockType = BADGE_UNLOCK,
+        .moveID = MOVE_FLY,
+        .partyMsgID = PARTY_MSG_CANT_USE_HERE,
+        .arg = IS_FRLG ? FLAG_TO_BADGE(FLAG_BADGE03_GET) : FLAG_TO_BADGE(FLAG_BADGE06_GET),
+    },
 };
