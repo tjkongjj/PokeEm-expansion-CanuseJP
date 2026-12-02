@@ -1,47 +1,44 @@
 MirageTower_4F_MapScripts::
 	.byte 0
 
-MirageTower_4F_EventScript_RootFossil::
+MirageTower_4F_EventScript_GimmighoulLeft::
 	lock
-	faceplayer
-	msgbox MirageTower_4F_Text_TakeRootFossil, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, MirageTower_4F_EventScript_LeaveRootFossil
-	giveitem ITEM_ROOT_FOSSIL
-	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	closemessage
-	setflag FLAG_HIDE_MIRAGE_TOWER_ROOT_FOSSIL
-	setflag FLAG_HIDE_MIRAGE_TOWER_CLAW_FOSSIL
-	removeobject LOCALID_MIRAGE_ROOT_FOSSIL
+	call MirageTower_4F_EventScript_GimmighoulGiveCoins
+	goto_if_eq VAR_0x8001, 0, Common_EventScript_ShowBagIsFull
+	setflag FLAG_MIRAGE_TOWER_COINS_1
+	removeobject LOCALID_MIRAGE_GIMMIGHOUL_LEFT
 	delay 30
-	setflag FLAG_CHOSE_ROOT_FOSSIL
-	goto MirageTower_4F_EventScript_CollapseMirageTower
-	end
-
-MirageTower_4F_EventScript_LeaveRootFossil::
-	msgbox MirageTower_4F_Text_LeftRootFossilAlone, MSGBOX_DEFAULT
+	goto_if_set FLAG_MIRAGE_TOWER_COINS_2, MirageTower_4F_EventScript_CollapseMirageTower
 	release
 	end
 
-MirageTower_4F_EventScript_ClawFossil::
+MirageTower_4F_EventScript_GimmighoulRight::
 	lock
-	faceplayer
-	msgbox MirageTower_4F_Text_TakeClawFossil, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, MirageTower_4F_EventScript_LeaveClawFossil
-	giveitem ITEM_CLAW_FOSSIL
-	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	closemessage
-	setflag FLAG_HIDE_MIRAGE_TOWER_CLAW_FOSSIL
-	setflag FLAG_HIDE_MIRAGE_TOWER_ROOT_FOSSIL
-	removeobject LOCALID_MIRAGE_CLAW_FOSSIL
+	call MirageTower_4F_EventScript_GimmighoulGiveCoins
+	goto_if_eq VAR_0x8001, 0, Common_EventScript_ShowBagIsFull
+	setflag FLAG_MIRAGE_TOWER_COINS_2
+	removeobject LOCALID_MIRAGE_GIMMIGHOUL_RIGHT
 	delay 30
-	setflag FLAG_CHOSE_CLAW_FOSSIL
-	goto MirageTower_4F_EventScript_CollapseMirageTower
-	end
-
-MirageTower_4F_EventScript_LeaveClawFossil::
-	msgbox MirageTower_4F_Text_LeaveClawFossilAlone, MSGBOX_DEFAULT
+	goto_if_set FLAG_MIRAGE_TOWER_COINS_1, MirageTower_4F_EventScript_CollapseMirageTower
 	release
 	end
+
+@ Gives 100-300 Gimmighoul Coins. Sets VAR_0x8001 to 1 on success, 0 if the bag has no space.
+MirageTower_4F_EventScript_GimmighoulGiveCoins::
+	setvar VAR_0x8001, 0
+	random 201
+	copyvar VAR_0x8000, VAR_RESULT
+	addvar VAR_0x8000, 100
+	checkitemspace ITEM_GIMMIGHOUL_COIN, VAR_0x8000
+	goto_if_eq VAR_RESULT, FALSE, MirageTower_4F_EventScript_GimmighoulNoSpace
+	additem ITEM_GIMMIGHOUL_COIN, VAR_0x8000
+	buffernumber STR_VAR_1, VAR_0x8000
+	msgbox MirageTower_4F_Text_GimmighoulFled, MSGBOX_DEFAULT
+	setvar VAR_0x8001, 1
+	return
+
+MirageTower_4F_EventScript_GimmighoulNoSpace::
+	return
 
 MirageTower_4F_EventScript_CollapseMirageTower::
 	setvar VAR_0x8004, 1   @ vertical pan
@@ -58,14 +55,5 @@ MirageTower_4F_EventScript_CollapseMirageTower::
 	release
 	end
 
-MirageTower_4F_Text_TakeRootFossil:
-	.string "ねっこのカセキを みつけた!\pこの カセキを とると\nあしもとが くずれて しまいそうだ……\pねっこのカセキを とりますか?$"
-
-MirageTower_4F_Text_LeftRootFossilAlone:
-	.string "{PLAYER}は ねっこのカセキを\nそのままに しておいた$"
-
-MirageTower_4F_Text_TakeClawFossil:
-	.string "ツメのカセキを みつけた!\pこの カセキを とると\nあしもとが くずれて しまいそうだ……\pツメのカセキを とりますか?$"
-
-MirageTower_4F_Text_LeaveClawFossilAlone:
-	.string "{PLAYER}は ツメのカセキを\nそのままに しておいた$"
+MirageTower_4F_Text_GimmighoulFled:
+	.string "コレクレーは コインを\nおとして あわてて にげた\pコレクレーのコインを {STR_VAR_1}まい\nてにいれた！$"

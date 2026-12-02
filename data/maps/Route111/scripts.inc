@@ -89,7 +89,9 @@ Route111_EventScript_SetLayoutNoMirageTower::
 	return
 
 Route111_EventScript_SetMirageTowerGone::
-	setvar VAR_MIRAGE_TOWER_STATE, 3
+	setvar VAR_MIRAGE_TOWER_STATE, 0
+	clearflag FLAG_MIRAGE_TOWER_COINS_1
+	clearflag FLAG_MIRAGE_TOWER_COINS_2
 	return
 
 Route111_OnWarp:
@@ -117,16 +119,7 @@ Route111_EventScript_MirageTowerDisappear::
 	turnobject LOCALID_PLAYER, DIR_NORTH
 	delay 16
 	special StartMirageTowerDisintegration
-	special StartMirageTowerFossilFallAndSink
 	setvar VAR_MIRAGE_TOWER_STATE, 2
-	clearflag FLAG_HIDE_DESERT_UNDERPASS_FOSSIL
-	goto_if_set FLAG_CHOSE_CLAW_FOSSIL, Route111_EventScript_RootFossilDisappeared
-	msgbox Route111_Text_ClawFossilDisappeared, MSGBOX_DEFAULT
-	releaseall
-	end
-
-Route111_EventScript_RootFossilDisappeared::
-	msgbox Route111_Text_RootFossilDisappeared, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -662,12 +655,6 @@ Route111_Text_ThatWasShockingSandRainedDown:
 
 Route111_Text_MirageTowerHasntBeenSeenSince:
 	.string "あれから\nすなのとう は みえなく なった\pやはり げんえいのとう だったのか……$"
-
-Route111_Text_ClawFossilDisappeared:
-	.string "ツメのかせきは\nすなに もぐって しまった……$"
-
-Route111_Text_RootFossilDisappeared:
-	.string "ねっこのかせきは\nすなに もぐって しまった……$"
 
 Route111_Text_MauvilleUncleToldMeToTakeRockSmash:
 	.string "しまった！\p"

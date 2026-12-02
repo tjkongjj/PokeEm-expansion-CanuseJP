@@ -52,8 +52,8 @@
 #else
 
 #define FLAG_MIRAGE_ISLAND_VISIBLE    0x20
-#define FLAG_UNUSED_0x021    0x21 // Unused Flag
-#define FLAG_UNUSED_0x022    0x22 // Unused Flag
+#define FLAG_MIRAGE_TOWER_COINS_1    0x21 // Mirage Tower Gimmighoul (left) coins taken
+#define FLAG_MIRAGE_TOWER_COINS_2    0x22 // Mirage Tower Gimmighoul (right) coins taken
 #define FLAG_UNUSED_0x023    0x23 // Unused Flag
 #define FLAG_UNUSED_0x024    0x24 // Unused Flag
 #define FLAG_UNUSED_0x025    0x25 // Unused Flag
