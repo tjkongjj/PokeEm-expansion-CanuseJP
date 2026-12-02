@@ -32,7 +32,7 @@ MirageTower_4F_EventScript_GimmighoulGiveCoins::
 	checkitemspace ITEM_GIMMIGHOUL_COIN, VAR_0x8000
 	goto_if_eq VAR_RESULT, FALSE, MirageTower_4F_EventScript_GimmighoulNoSpace
 	additem ITEM_GIMMIGHOUL_COIN, VAR_0x8000
-	buffernumber STR_VAR_1, VAR_0x8000
+	buffernumberstring STR_VAR_1, VAR_0x8000
 	msgbox MirageTower_4F_Text_GimmighoulFled, MSGBOX_DEFAULT
 	setvar VAR_0x8001, 1
 	return
