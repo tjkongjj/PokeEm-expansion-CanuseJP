@@ -441,33 +441,6 @@ static const struct SpriteFrameImage sPicTable_MaySurfing[] = {
     overworld_frame(gObjectEventPic_MaySurfing, 4, 4, 5),
 };
 
-// ゆうらん用ライダー絵（64x64）。スロット規約は標準9スロット:
-// 0=南・羽中, 1=北・羽中, 2=西・羽中, 3=南・羽上, 4=南・羽下,
-// 5=北・羽上, 6=北・羽下, 7=西・羽上, 8=西・羽下（シートのコマ順と一致）
-static const struct SpriteFrameImage sPicTable_BrendanFlying[] = {
-    overworld_frame(gObjectEventPic_BrendanFlying, 8, 8, 0),
-    overworld_frame(gObjectEventPic_BrendanFlying, 8, 8, 1),
-    overworld_frame(gObjectEventPic_BrendanFlying, 8, 8, 2),
-    overworld_frame(gObjectEventPic_BrendanFlying, 8, 8, 3),
-    overworld_frame(gObjectEventPic_BrendanFlying, 8, 8, 4),
-    overworld_frame(gObjectEventPic_BrendanFlying, 8, 8, 5),
-    overworld_frame(gObjectEventPic_BrendanFlying, 8, 8, 6),
-    overworld_frame(gObjectEventPic_BrendanFlying, 8, 8, 7),
-    overworld_frame(gObjectEventPic_BrendanFlying, 8, 8, 8),
-};
-
-static const struct SpriteFrameImage sPicTable_MayFlying[] = {
-    overworld_frame(gObjectEventPic_MayFlying, 8, 8, 0),
-    overworld_frame(gObjectEventPic_MayFlying, 8, 8, 1),
-    overworld_frame(gObjectEventPic_MayFlying, 8, 8, 2),
-    overworld_frame(gObjectEventPic_MayFlying, 8, 8, 3),
-    overworld_frame(gObjectEventPic_MayFlying, 8, 8, 4),
-    overworld_frame(gObjectEventPic_MayFlying, 8, 8, 5),
-    overworld_frame(gObjectEventPic_MayFlying, 8, 8, 6),
-    overworld_frame(gObjectEventPic_MayFlying, 8, 8, 7),
-    overworld_frame(gObjectEventPic_MayFlying, 8, 8, 8),
-};
-
 static const struct SpriteFrameImage sPicTable_MayUnderwater[] = {
     overworld_frame(gObjectEventPic_MayUnderwater, 4, 4, 0),
     overworld_frame(gObjectEventPic_MayUnderwater, 4, 4, 1),

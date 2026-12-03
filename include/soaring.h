@@ -8,7 +8,8 @@
 // エンカウントオフの3トグルが離陸前の値を保存した上で強制的にオンになる。
 bool8 Soaring_IsFlying(void);
 // 離陸処理。離陸アニメーション（FLDEFF_USE_SOARING）の「乗る」ステップから呼ばれる。
-void Soaring_StartFlight(void);
+// monIndex は ゆうらん に使ったポケモンの手持ち番号（乗りものの表示に使う）。
+void Soaring_StartFlight(u8 monIndex);
 // 飛行中の入力処理。MovePlayerAvatarUsingKeypadInput から毎フレーム呼ばれる。
 void Soaring_HandleFlightInput(enum Direction direction, u16 newKeys, u16 heldKeys);
 // ロード時ガード。飛行フラグが立ったままのセーブを読み込んだ場合に飛行状態を解除する。

@@ -585,8 +585,6 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPaletteEmotes,             OBJ_EVENT_PAL_TAG_EMOTES},
     {gObjectEventPaletteNeonLight,          OBJ_EVENT_PAL_TAG_NEON_LIGHT},
 #ifdef BUGFIX
-    {gObjectEventPal_BrendanFlying,         OBJ_EVENT_PAL_TAG_BRENDAN_FLYING},
-    {gObjectEventPal_MayFlying,             OBJ_EVENT_PAL_TAG_MAY_FLYING},
     {NULL,                                  OBJ_EVENT_PAL_TAG_NONE},
 #else
     {}, // BUG: FindObjectEventPaletteIndexByTag looks for OBJ_EVENT_PAL_TAG_NONE and not 0x0.

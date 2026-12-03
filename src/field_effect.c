@@ -3485,7 +3485,7 @@ static void SoaringTakeoffFieldEffect_Init(struct Task *task)
 {
     LockPlayerFieldControls();
     FreezeObjectEvents();
-    // 連れ歩きはエフェクトの間ボールに戻す（飛行中は Soaring_StartFlight 側で外す）
+    // 連れ歩きはエフェクトの間ボールに戻す（飛行中は乗りもの表示に転用される）
     HideFollowerForFieldEffect();
     gPlayerAvatar.preventStep = TRUE;
     task->tState++;
@@ -3521,7 +3521,7 @@ static void SoaringTakeoffFieldEffect_Mount(struct Task *task)
     if (!FieldEffectActiveListContains(FLDEFF_FIELD_MOVE_SHOW_MON))
     {
         objectEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
-        Soaring_StartFlight();
+        Soaring_StartFlight(task->tMonId);
         ObjectEventClearHeldMovementIfFinished(objectEvent);
         // 乗る勢いとしてその場で小さく跳ねる（羽ばたきアニメになる）
         ObjectEventSetHeldMovement(objectEvent, GetJumpInPlaceMovementAction(objectEvent->movementDirection));

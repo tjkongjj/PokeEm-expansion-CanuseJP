@@ -4,6 +4,7 @@
 #include "fieldmap.h"
 #include "field_player_avatar.h"
 #include "metatile_behavior.h"
+#include "pokemon.h"
 #include "sound.h"
 #include "soaring.h"
 #include "constants/event_objects.h"
@@ -19,11 +20,11 @@
 // 飛行中は ProcessPlayerFieldInput が丸ごと遮断されるため、ワープ・座標
 // イベント・Aボタン調べ・スタートメニュー・歩数効果（孵化／毒）は発火しない。
 //
-// 飛行中グラフィックは専用のライダー絵（男女×4方向、64x64）。
-// 素材は pm-start/fly-reload の鳥部分＋なみのり主人公の合成（クレジットは
-// graphics/object_events/pics/people/brendan/flying.png 等の登録箇所参照）。
-#define SOARING_GFX_MALE   PLAYER_AVATAR_GFX_MALE_FLYING
-#define SOARING_GFX_FEMALE PLAYER_AVATAR_GFX_FEMALE_FLYING
+// 飛行中の見た目: 主人公は なみのり状態の絵（乗るポーズ）に差し替え、
+// 選んだポケモンは連れ歩き用のオブジェクト枠を借りて種族グラフィックを
+// 主人公と同位置に表示し「乗りもの」にする。乗りものの移動はプレイヤーの
+// 移動アクションをそのまま複写して同期させる（自律移動は止める）。
+// 着地時は主人公を徒歩状態の絵に戻し、連れ歩き枠を通常の連れ歩きに戻す。
 
 // 離陸前の状態保存。セーブには残さない（ロード時ガードと整合させるため、
 // 復元はこの値ではなく Soaring_NormalizeStateOnLoad 側の決め打ちで行う）。
@@ -31,10 +32,14 @@
 static bool32 sSavedNoCollision;
 static bool32 sSavedNoTrainerSee;
 static bool32 sSavedNoEncounter;
-static u16 sSavedGraphicsId;
 static bool8 sLandingRequested;
+static bool8 sHasMount;
 
 static void Soaring_EndFlight(void);
+static void Soaring_SetupMount(u8 monIndex);
+static void Soaring_RestoreFollower(void);
+static void Soaring_MirrorMountMovement(u16 movementAction);
+static struct ObjectEvent *Soaring_GetMountObject(void);
 static bool8 Soaring_TryLand(void);
 static bool8 Soaring_IsMapEdgeBlocked(s16 x, s16 y);
 static bool8 Soaring_IsWarpOrCoordEventTile(s16 mapX, s16 mapY);
@@ -44,7 +49,7 @@ bool8 Soaring_IsFlying(void)
     return FlagGet(FLAG_EXPANSION_SOARING);
 }
 
-void Soaring_StartFlight(void)
+void Soaring_StartFlight(u8 monIndex)
 {
     struct ObjectEvent *playerObjEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
 
@@ -54,11 +59,6 @@ void Soaring_StartFlight(void)
     sSavedNoCollision = FlagGet(OW_FLAG_NO_COLLISION);
     sSavedNoTrainerSee = FlagGet(OW_FLAG_NO_TRAINER_SEE);
     sSavedNoEncounter = FlagGet(WE_FLAG_NO_ENCOUNTER);
-    // 復帰先は現在の graphicsId ではなく徒歩状態の絵にする。離陸アニメーションの
-    // ポーズ（SetPlayerAvatarFieldMove）が graphicsId を技ポーズ用に差し替えた
-    // 後でここが呼ばれるため、生の値を保存すると着地時にポーズ用の絵へ戻って
-    // アニメ番号が合わずプレイヤーが透明になってしまう。
-    sSavedGraphicsId = GetPlayerAvatarGraphicsIdByStateId(PLAYER_AVATAR_STATE_NORMAL);
     sLandingRequested = FALSE;
 
     FlagSet(OW_FLAG_NO_COLLISION);
@@ -66,11 +66,15 @@ void Soaring_StartFlight(void)
     FlagSet(WE_FLAG_NO_ENCOUNTER);
     FlagSet(FLAG_EXPANSION_SOARING);
 
+    // 主人公は なみのり状態の絵（乗るポーズ）に差し替える。復帰先は徒歩状態の
+    // 絵で決め打ちする（離陸アニメーションのポーズが graphicsId を技ポーズ用に
+    // 差し替えた後でここが呼ばれるため、生の値を保存すると着地時にポーズ用の
+    // 絵へ戻ってアニメ番号が合わずプレイヤーが透明になってしまう）。
     ObjectEventSetGraphicsId(playerObjEvent,
-        gSaveBlock2Ptr->playerGender == MALE ? SOARING_GFX_MALE : SOARING_GFX_FEMALE);
+        GetPlayerAvatarGraphicsIdByStateId(PLAYER_AVATAR_STATE_SURFING));
 
-    // 連れ歩きポケモンは飛行中はしまっておく（着地時に出し直す）。
-    RemoveFollowingPokemon();
+    // 選んだポケモンを乗りものとして表示する。
+    Soaring_SetupMount(monIndex);
 }
 
 static void Soaring_EndFlight(void)
@@ -95,10 +99,97 @@ static void Soaring_EndFlight(void)
     FlagClear(FLAG_EXPANSION_SOARING);
     sLandingRequested = FALSE;
 
-    ObjectEventSetGraphicsId(playerObjEvent, sSavedGraphicsId);
+    ObjectEventSetGraphicsId(playerObjEvent,
+        GetPlayerAvatarGraphicsIdByStateId(PLAYER_AVATAR_STATE_NORMAL));
 
-    // 着地したら連れ歩きポケモンを出し直す。
+    // 乗りものに借りていた連れ歩き枠を通常の連れ歩きに戻す。
+    Soaring_RestoreFollower();
+}
+
+// 乗りもの（連れ歩き枠のオブジェクト）を返す。乗りもの表示中でない場合は NULL。
+static struct ObjectEvent *Soaring_GetMountObject(void)
+{
+    if (sHasMount == FALSE)
+        return NULL;
+    return GetFollowerObject();
+}
+
+// 選んだポケモンを乗りものとして連れ歩き枠に表示する。
+// フィールドグラフィックのない種族では乗りものを出さず、連れ歩きも隠す。
+static void Soaring_SetupMount(u8 monIndex)
+{
+    struct ObjectEvent *playerObjEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
+    struct ObjectEvent *mountObjEvent;
+    struct Pokemon *mon = &gPlayerParty[monIndex];
+    enum Species species = GetMonData(mon, MON_DATA_SPECIES);
+    bool32 shiny = IsMonShiny(mon) ? OBJ_EVENT_MON_SHINY : 0;
+    bool32 female = GetMonGender(mon) == MON_FEMALE ? OBJ_EVENT_MON_FEMALE : 0;
+
+    sHasMount = FALSE;
+    if (SpeciesToGraphicsInfo(species, shiny, female) == NULL)
+    {
+        RemoveFollowingPokemon();
+        return;
+    }
+
+    mountObjEvent = GetFollowerObject();
+    if (mountObjEvent == NULL)
+    {
+        // 連れ歩きがいない場合は乗りもの用にスポーンさせる
+        struct ObjectEventTemplate template =
+        {
+            .localId = OBJ_EVENT_ID_FOLLOWER,
+            .graphicsId = GetGraphicsIdForMon(species, shiny, female),
+            .flagId = 0,
+            .x = gSaveBlock1Ptr->pos.x,
+            .y = gSaveBlock1Ptr->pos.y,
+            .elevation = playerObjEvent->currentElevation,
+            .movementType = MOVEMENT_TYPE_NONE,
+        };
+        if (SpawnSpecialObjectEvent(&template) >= OBJECT_EVENTS_COUNT)
+        {
+            RemoveFollowingPokemon();
+            return;
+        }
+        mountObjEvent = GetFollowerObject();
+        if (mountObjEvent == NULL)
+            return;
+    }
+    else
+    {
+        ObjectEventSetGraphicsId(mountObjEvent, GetGraphicsIdForMon(species, shiny, female));
+    }
+
+    // プレイヤーと同位置・同方向に固定し、自律移動を止める（移動は入力側で同期）
+    MoveObjectEventToMapCoords(mountObjEvent, playerObjEvent->currentCoords.x, playerObjEvent->currentCoords.y);
+    mountObjEvent->movementType = MOVEMENT_TYPE_NONE;
+    mountObjEvent->facingDirection = playerObjEvent->facingDirection;
+    mountObjEvent->invisible = FALSE;
+    StartSpriteAnim(&gSprites[mountObjEvent->spriteId], GetFaceDirectionAnimNum(mountObjEvent->facingDirection));
+    sHasMount = TRUE;
+}
+
+// 乗りものに借りていた連れ歩き枠を通常の連れ歩きに戻す。
+static void Soaring_RestoreFollower(void)
+{
+    struct ObjectEvent *followerObjEvent = GetFollowerObject();
+
+    if (followerObjEvent != NULL)
+        followerObjEvent->movementType = MOVEMENT_TYPE_FOLLOW_PLAYER;
+    sHasMount = FALSE;
+
+    // 絵・位置・出し直しはフォロワー側の更新に任せる
+    // （連れ歩きが不要な状況ではそちらで取り除かれる）。
     UpdateFollowingPokemon();
+}
+
+// プレイヤーの移動アクションを乗りものにも複写する（同位置から同時に歩かせる）。
+static void Soaring_MirrorMountMovement(u16 movementAction)
+{
+    struct ObjectEvent *mountObjEvent = Soaring_GetMountObject();
+
+    if (mountObjEvent != NULL)
+        ObjectEventSetHeldMovement(mountObjEvent, movementAction);
 }
 
 void Soaring_HandleFlightInput(enum Direction direction, u16 newKeys, u16 heldKeys)
@@ -127,7 +218,12 @@ void Soaring_HandleFlightInput(enum Direction direction, u16 newKeys, u16 heldKe
 
     if (direction == DIR_NONE)
     {
+        struct ObjectEvent *mountObjEvent = Soaring_GetMountObject();
+
         gPlayerAvatar.runningState = NOT_MOVING;
+        // 停止中は乗りものも向き方向の静止アニメに合わせる
+        if (mountObjEvent != NULL && ObjectEventIsMovementOverridden(mountObjEvent) == FALSE)
+            StartSpriteAnim(&gSprites[mountObjEvent->spriteId], GetFaceDirectionAnimNum(mountObjEvent->facingDirection));
         return;
     }
 
@@ -138,15 +234,22 @@ void Soaring_HandleFlightInput(enum Direction direction, u16 newKeys, u16 heldKe
     if (Soaring_IsMapEdgeBlocked(x, y) == TRUE)
     {
         PlayerSetAnimId(GetFaceDirectionMovementAction(direction), COPY_MOVE_FACE);
+        Soaring_MirrorMountMovement(GetFaceDirectionMovementAction(direction));
         gPlayerAvatar.runningState = NOT_MOVING;
         return;
     }
 
     // 通常はダッシュ相当、A長押しでマッハ自転車相当まで加速する
     if (heldKeys & A_BUTTON)
+    {
         PlayerSetAnimId(GetWalkFasterMovementAction(direction), COPY_MOVE_WALK);
+        Soaring_MirrorMountMovement(GetWalkFasterMovementAction(direction));
+    }
     else
+    {
         PlayerSetAnimId(GetWalkFastMovementAction(direction), COPY_MOVE_WALK);
+        Soaring_MirrorMountMovement(GetWalkFastMovementAction(direction));
+    }
     gPlayerAvatar.runningState = MOVING;
 }
 
