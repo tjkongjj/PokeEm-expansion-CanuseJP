@@ -213,12 +213,6 @@ static void SoaringTakeoffFieldEffect_ShowMon(struct Task *);
 static void SoaringTakeoffFieldEffect_Mount(struct Task *);
 static void SoaringTakeoffFieldEffect_End(struct Task *);
 
-static void Task_SoaringLandingFieldEffect(u8);
-static void SoaringLandingFieldEffect_Init(struct Task *);
-static void SoaringLandingFieldEffect_Dismount(struct Task *);
-static void SoaringLandingFieldEffect_ShowMon(struct Task *);
-static void SoaringLandingFieldEffect_End(struct Task *);
-
 static void SpriteCB_NPCFlyOut(struct Sprite *);
 
 static void Task_FlyOut(u8);
@@ -3461,9 +3455,9 @@ static void SurfFieldEffect_End(struct Task *task)
 #undef tDestY
 #undef tMonId
 
-// ゆうらんの離陸・着地アニメーション。なみのりのエフェクトと同じ作りで、
-// 「技のポーズ→ポケモンを呼び出す→乗る／降りる」を挟むことで、
-// 他のフィールド技と同じ流れにする。
+// ゆうらんの離陸アニメーション。なみのりのエフェクトと同じ作りで、
+// 「技のポーズ→ポケモンを呼び出す→乗る」を挟むことで、
+// 他のフィールド技と同じ流れにする（着地はアニメーションなし）。
 #define tState data[0]
 #define tMonId data[15]
 
@@ -3527,7 +3521,7 @@ static void SoaringTakeoffFieldEffect_Mount(struct Task *task)
     if (!FieldEffectActiveListContains(FLDEFF_FIELD_MOVE_SHOW_MON))
     {
         objectEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
-        Soaring_StartFlight(task->tMonId);
+        Soaring_StartFlight();
         ObjectEventClearHeldMovementIfFinished(objectEvent);
         // 乗る勢いとしてその場で小さく跳ねる（羽ばたきアニメになる）
         ObjectEventSetHeldMovement(objectEvent, GetJumpInPlaceMovementAction(objectEvent->movementDirection));
@@ -3546,71 +3540,6 @@ static void SoaringTakeoffFieldEffect_End(struct Task *task)
         UnlockPlayerFieldControls();
         FieldEffectActiveListRemove(FLDEFF_USE_SOARING);
         DestroyTask(FindTaskIdByFunc(Task_SoaringTakeoffFieldEffect));
-    }
-}
-
-u8 FldEff_LandSoaring(void)
-{
-    u8 taskId = CreateTask(Task_SoaringLandingFieldEffect, 0xff);
-    gTasks[taskId].tMonId = gFieldEffectArguments[0];
-    return FALSE;
-}
-
-static void (*const sSoaringLandingFieldEffectFuncs[])(struct Task *) = {
-    SoaringLandingFieldEffect_Init,
-    SoaringLandingFieldEffect_Dismount,
-    SoaringLandingFieldEffect_ShowMon,
-    SoaringLandingFieldEffect_End,
-};
-
-static void Task_SoaringLandingFieldEffect(u8 taskId)
-{
-    sSoaringLandingFieldEffectFuncs[gTasks[taskId].tState](&gTasks[taskId]);
-}
-
-static void SoaringLandingFieldEffect_Init(struct Task *task)
-{
-    LockPlayerFieldControls();
-    FreezeObjectEvents();
-    gPlayerAvatar.preventStep = TRUE;
-    task->tState++;
-}
-
-static void SoaringLandingFieldEffect_Dismount(struct Task *task)
-{
-    struct ObjectEvent *objectEvent;
-    objectEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
-    if (!ObjectEventIsMovementOverridden(objectEvent) || ObjectEventClearHeldMovementIfFinished(objectEvent))
-    {
-        // 降りる（飛行状態の解除と連れ歩きの出し直しはここで行う）
-        Soaring_EndFlight();
-        SetPlayerAvatarFieldMove();
-        ObjectEventSetHeldMovement(objectEvent, MOVEMENT_ACTION_START_ANIM_IN_DIRECTION);
-        task->tState++;
-    }
-}
-
-static void SoaringLandingFieldEffect_ShowMon(struct Task *task)
-{
-    struct ObjectEvent *objectEvent;
-    objectEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
-    if (ObjectEventCheckHeldMovementStatus(objectEvent))
-    {
-        gFieldEffectArguments[0] = task->tMonId | SHOW_MON_CRY_NO_DUCKING;
-        FieldEffectStart(FLDEFF_FIELD_MOVE_SHOW_MON_INIT);
-        task->tState++;
-    }
-}
-
-static void SoaringLandingFieldEffect_End(struct Task *task)
-{
-    if (!FieldEffectActiveListContains(FLDEFF_FIELD_MOVE_SHOW_MON))
-    {
-        gPlayerAvatar.preventStep = FALSE;
-        UnfreezeObjectEvents();
-        UnlockPlayerFieldControls();
-        FieldEffectActiveListRemove(FLDEFF_LAND_SOARING);
-        DestroyTask(FindTaskIdByFunc(Task_SoaringLandingFieldEffect));
     }
 }
 

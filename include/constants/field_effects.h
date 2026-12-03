@@ -85,7 +85,6 @@
 #define FLDEFF_PHOTO_FLASH               80
 #define FLDEFF_OW_ENCOUNTER_SPAWN_ANIM   81
 #define FLDEFF_USE_SOARING               82
-#define FLDEFF_LAND_SOARING              83
 
 #define FLDEFFOBJ_SHADOW_S              0
 #define FLDEFFOBJ_SHADOW_M              1
