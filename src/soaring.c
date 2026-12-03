@@ -8,6 +8,7 @@
 #include "sound.h"
 #include "soaring.h"
 #include "constants/event_objects.h"
+#include "constants/field_effects.h"
 #include "constants/songs.h"
 
 // ゆうらん（そらをとぶ自由飛行）。
