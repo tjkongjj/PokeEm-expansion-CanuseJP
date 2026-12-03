@@ -88,6 +88,8 @@ gFieldEffectScriptPointers::
 	.4byte gFieldEffectScript_HallOfFameRecordFrlg      @ FLDEFF_HALL_OF_FAME_RECORD_FRLG
 	.4byte gFldEffScript_PhotoFlash      		        @ FLDEFF_PHOTO_FLASH
 	.4byte gFieldEffectScript_OWE_SpawnAnim				@ FLDEFF_OW_ENCOUNTER_SPAWN_ANIM
+	.4byte gFieldEffectScript_UseSoaring				@ FLDEFF_USE_SOARING
+	.4byte gFieldEffectScript_LandSoaring				@ FLDEFF_LAND_SOARING
 
 gFieldEffectScript_ExclamationMarkIcon1::
 	field_eff_callnative FldEff_ExclamationMarkIcon
@@ -419,4 +421,12 @@ gFldEffScript_PhotoFlash::
 
 gFieldEffectScript_OWE_SpawnAnim::
 	field_eff_callnative FldEff_OWE_SpawnAnim
+	field_eff_end
+
+gFieldEffectScript_UseSoaring::
+	field_eff_callnative FldEff_UseSoaring
+	field_eff_end
+
+gFieldEffectScript_LandSoaring::
+	field_eff_callnative FldEff_LandSoaring
 	field_eff_end

@@ -26,6 +26,7 @@
 #include "pokemon.h"
 #include "pokemon_storage_system.h"
 #include "script.h"
+#include "soaring.h"
 #include "sound.h"
 #include "sprite.h"
 #include "task.h"
@@ -204,6 +205,19 @@ static void SurfFieldEffect_FieldMovePose(struct Task *);
 static void SurfFieldEffect_ShowMon(struct Task *);
 static void SurfFieldEffect_JumpOnSurfBlob(struct Task *);
 static void SurfFieldEffect_End(struct Task *);
+
+static void Task_SoaringTakeoffFieldEffect(u8);
+static void SoaringTakeoffFieldEffect_Init(struct Task *);
+static void SoaringTakeoffFieldEffect_FieldMovePose(struct Task *);
+static void SoaringTakeoffFieldEffect_ShowMon(struct Task *);
+static void SoaringTakeoffFieldEffect_Mount(struct Task *);
+static void SoaringTakeoffFieldEffect_End(struct Task *);
+
+static void Task_SoaringLandingFieldEffect(u8);
+static void SoaringLandingFieldEffect_Init(struct Task *);
+static void SoaringLandingFieldEffect_Dismount(struct Task *);
+static void SoaringLandingFieldEffect_ShowMon(struct Task *);
+static void SoaringLandingFieldEffect_End(struct Task *);
 
 static void SpriteCB_NPCFlyOut(struct Sprite *);
 
@@ -3445,6 +3459,162 @@ static void SurfFieldEffect_End(struct Task *task)
 #undef tState
 #undef tDestX
 #undef tDestY
+#undef tMonId
+
+// ゆうらんの離陸・着地アニメーション。なみのりのエフェクトと同じ作りで、
+// 「技のポーズ→ポケモンを呼び出す→乗る／降りる」を挟むことで、
+// 他のフィールド技と同じ流れにする。
+#define tState data[0]
+#define tMonId data[15]
+
+u8 FldEff_UseSoaring(void)
+{
+    u8 taskId = CreateTask(Task_SoaringTakeoffFieldEffect, 0xff);
+    gTasks[taskId].tMonId = gFieldEffectArguments[0];
+    return FALSE;
+}
+
+static void (*const sSoaringTakeoffFieldEffectFuncs[])(struct Task *) = {
+    SoaringTakeoffFieldEffect_Init,
+    SoaringTakeoffFieldEffect_FieldMovePose,
+    SoaringTakeoffFieldEffect_ShowMon,
+    SoaringTakeoffFieldEffect_Mount,
+    SoaringTakeoffFieldEffect_End,
+};
+
+static void Task_SoaringTakeoffFieldEffect(u8 taskId)
+{
+    sSoaringTakeoffFieldEffectFuncs[gTasks[taskId].tState](&gTasks[taskId]);
+}
+
+static void SoaringTakeoffFieldEffect_Init(struct Task *task)
+{
+    LockPlayerFieldControls();
+    FreezeObjectEvents();
+    // 連れ歩きはエフェクトの間ボールに戻す（飛行中は Soaring_StartFlight 側で外す）
+    HideFollowerForFieldEffect();
+    gPlayerAvatar.preventStep = TRUE;
+    task->tState++;
+}
+
+static void SoaringTakeoffFieldEffect_FieldMovePose(struct Task *task)
+{
+    struct ObjectEvent *objectEvent;
+    objectEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
+    if (!ObjectEventIsMovementOverridden(objectEvent) || ObjectEventClearHeldMovementIfFinished(objectEvent))
+    {
+        SetPlayerAvatarFieldMove();
+        ObjectEventSetHeldMovement(objectEvent, MOVEMENT_ACTION_START_ANIM_IN_DIRECTION);
+        task->tState++;
+    }
+}
+
+static void SoaringTakeoffFieldEffect_ShowMon(struct Task *task)
+{
+    struct ObjectEvent *objectEvent;
+    objectEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
+    if (ObjectEventCheckHeldMovementStatus(objectEvent))
+    {
+        gFieldEffectArguments[0] = task->tMonId | SHOW_MON_CRY_NO_DUCKING;
+        FieldEffectStart(FLDEFF_FIELD_MOVE_SHOW_MON_INIT);
+        task->tState++;
+    }
+}
+
+static void SoaringTakeoffFieldEffect_Mount(struct Task *task)
+{
+    struct ObjectEvent *objectEvent;
+    if (!FieldEffectActiveListContains(FLDEFF_FIELD_MOVE_SHOW_MON))
+    {
+        objectEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
+        Soaring_StartFlight(task->tMonId);
+        ObjectEventClearHeldMovementIfFinished(objectEvent);
+        // 乗る勢いとしてその場で小さく跳ねる（羽ばたきアニメになる）
+        ObjectEventSetHeldMovement(objectEvent, GetJumpInPlaceMovementAction(objectEvent->movementDirection));
+        task->tState++;
+    }
+}
+
+static void SoaringTakeoffFieldEffect_End(struct Task *task)
+{
+    struct ObjectEvent *objectEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
+    if (ObjectEventClearHeldMovementIfFinished(objectEvent))
+    {
+        gPlayerAvatar.preventStep = FALSE;
+        ObjectEventSetHeldMovement(objectEvent, GetFaceDirectionMovementAction(objectEvent->movementDirection));
+        UnfreezeObjectEvents();
+        UnlockPlayerFieldControls();
+        FieldEffectActiveListRemove(FLDEFF_USE_SOARING);
+        DestroyTask(FindTaskIdByFunc(Task_SoaringTakeoffFieldEffect));
+    }
+}
+
+u8 FldEff_LandSoaring(void)
+{
+    u8 taskId = CreateTask(Task_SoaringLandingFieldEffect, 0xff);
+    gTasks[taskId].tMonId = gFieldEffectArguments[0];
+    return FALSE;
+}
+
+static void (*const sSoaringLandingFieldEffectFuncs[])(struct Task *) = {
+    SoaringLandingFieldEffect_Init,
+    SoaringLandingFieldEffect_Dismount,
+    SoaringLandingFieldEffect_ShowMon,
+    SoaringLandingFieldEffect_End,
+};
+
+static void Task_SoaringLandingFieldEffect(u8 taskId)
+{
+    sSoaringLandingFieldEffectFuncs[gTasks[taskId].tState](&gTasks[taskId]);
+}
+
+static void SoaringLandingFieldEffect_Init(struct Task *task)
+{
+    LockPlayerFieldControls();
+    FreezeObjectEvents();
+    gPlayerAvatar.preventStep = TRUE;
+    task->tState++;
+}
+
+static void SoaringLandingFieldEffect_Dismount(struct Task *task)
+{
+    struct ObjectEvent *objectEvent;
+    objectEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
+    if (!ObjectEventIsMovementOverridden(objectEvent) || ObjectEventClearHeldMovementIfFinished(objectEvent))
+    {
+        // 降りる（飛行状態の解除と連れ歩きの出し直しはここで行う）
+        Soaring_EndFlight();
+        SetPlayerAvatarFieldMove();
+        ObjectEventSetHeldMovement(objectEvent, MOVEMENT_ACTION_START_ANIM_IN_DIRECTION);
+        task->tState++;
+    }
+}
+
+static void SoaringLandingFieldEffect_ShowMon(struct Task *task)
+{
+    struct ObjectEvent *objectEvent;
+    objectEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
+    if (ObjectEventCheckHeldMovementStatus(objectEvent))
+    {
+        gFieldEffectArguments[0] = task->tMonId | SHOW_MON_CRY_NO_DUCKING;
+        FieldEffectStart(FLDEFF_FIELD_MOVE_SHOW_MON_INIT);
+        task->tState++;
+    }
+}
+
+static void SoaringLandingFieldEffect_End(struct Task *task)
+{
+    if (!FieldEffectActiveListContains(FLDEFF_FIELD_MOVE_SHOW_MON))
+    {
+        gPlayerAvatar.preventStep = FALSE;
+        UnfreezeObjectEvents();
+        UnlockPlayerFieldControls();
+        FieldEffectActiveListRemove(FLDEFF_LAND_SOARING);
+        DestroyTask(FindTaskIdByFunc(Task_SoaringLandingFieldEffect));
+    }
+}
+
+#undef tState
 #undef tMonId
 
 u8 FldEff_RayquazaSpotlight(void)

@@ -4471,15 +4471,10 @@ void CB2_ReturnToPartyMenuFromFlyMap(void)
 
 static void FieldCallback_Soaring(void)
 {
-    // スタートメニューで凍結されたNPCと、PlayerFreeze が残した向き変更を片付ける。
-    // これが無いと TryInterruptObjectEventSpecialAnim が常に TRUE を返し、
-    // 飛行中の入力処理に一切到達しない（実機で確認された操作不能の原因）。
-    ScriptUnfreezeObjectEvents();
-    // スタートメニューがかけた操作ロックもここで解除する。他のフィールド技は
-    // フィールドエフェクトの終了時に解除しているが、ゆうらんはエフェクトを
-    // 挟まないため、この解除が無いと PlayerStep 自体が呼ばれず移動も着地もできない。
-    UnlockPlayerFieldControls();
-    Soaring_StartFlight();
+    // 離陸アニメーション（フィールドエフェクト）に引き継ぐ。凍結と操作ロックの
+    // 解除はエフェクトの終了ステップが行う（なみのりと同じ作り）。
+    gFieldEffectArguments[0] = GetCursorSelectionMonId();
+    FieldEffectStart(FLDEFF_USE_SOARING);
 }
 
 bool32 SetUpFieldMove_Soaring(void)

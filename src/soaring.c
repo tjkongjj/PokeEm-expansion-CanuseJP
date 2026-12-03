@@ -1,6 +1,7 @@
 #include "global.h"
 #include "event_data.h"
 #include "event_object_movement.h"
+#include "field_effect.h"
 #include "fieldmap.h"
 #include "field_player_avatar.h"
 #include "metatile_behavior.h"
@@ -33,8 +34,9 @@ static bool32 sSavedNoTrainerSee;
 static bool32 sSavedNoEncounter;
 static u16 sSavedGraphicsId;
 static bool8 sLandingRequested;
+static u8 sFlightMonIndex;
+static bool8 sLandingStarted;
 
-static void Soaring_EndFlight(void);
 static bool8 Soaring_TryLand(void);
 static bool8 Soaring_IsMapEdgeBlocked(s16 x, s16 y);
 static bool8 Soaring_IsWarpOrCoordEventTile(s16 mapX, s16 mapY);
@@ -44,13 +46,15 @@ bool8 Soaring_IsFlying(void)
     return FlagGet(FLAG_EXPANSION_SOARING);
 }
 
-void Soaring_StartFlight(void)
+void Soaring_StartFlight(u8 monIndex)
 {
     struct ObjectEvent *playerObjEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
 
     if (Soaring_IsFlying() == TRUE)
         return;
 
+    sFlightMonIndex = monIndex;
+    sLandingStarted = FALSE;
     sSavedNoCollision = FlagGet(OW_FLAG_NO_COLLISION);
     sSavedNoTrainerSee = FlagGet(OW_FLAG_NO_TRAINER_SEE);
     sSavedNoEncounter = FlagGet(WE_FLAG_NO_ENCOUNTER);
@@ -69,7 +73,7 @@ void Soaring_StartFlight(void)
     RemoveFollowingPokemon();
 }
 
-static void Soaring_EndFlight(void)
+void Soaring_EndFlight(void)
 {
     struct ObjectEvent *playerObjEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
 
@@ -90,6 +94,7 @@ static void Soaring_EndFlight(void)
 
     FlagClear(FLAG_EXPANSION_SOARING);
     sLandingRequested = FALSE;
+    sLandingStarted = FALSE;
 
     ObjectEventSetGraphicsId(playerObjEvent, sSavedGraphicsId);
 
@@ -101,6 +106,13 @@ void Soaring_HandleFlightInput(enum Direction direction, u16 newKeys, u16 heldKe
 {
     struct ObjectEvent *playerObjEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
     s16 x, y;
+
+    // 着地アニメーション中は入力を受け付けない（エフェクト側が操作をロックするまでの保険）
+    if (sLandingStarted == TRUE)
+    {
+        gPlayerAvatar.runningState = NOT_MOVING;
+        return;
+    }
 
     if (newKeys & B_BUTTON)
         sLandingRequested = TRUE;
@@ -178,7 +190,11 @@ static bool8 Soaring_TryLand(void)
     if (Soaring_IsWarpOrCoordEventTile(x - MAP_OFFSET, y - MAP_OFFSET) == TRUE)
         return FALSE;
 
-    Soaring_EndFlight();
+    // 着地アニメーション（フィールドエフェクト）に引き継ぐ。
+    // 飛行状態の解除はエフェクト側の「降りる」ステップで行う。
+    gFieldEffectArguments[0] = sFlightMonIndex;
+    FieldEffectStart(FLDEFF_LAND_SOARING);
+    sLandingStarted = TRUE;
     return TRUE;
 }
 
