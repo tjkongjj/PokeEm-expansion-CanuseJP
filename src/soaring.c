@@ -132,10 +132,15 @@ static void Soaring_SetupMount(u8 monIndex)
         return;
     }
 
+    // 既存の連れ歩きオブジェクトの絵だけ差し替えると、動的パレットの
+    // 読み込みが連れ歩き専用経路でしか行われず正しく表示されないことがある。
+    // そのため一度取り除き、乗りものとしてスポーンし直して、
+    // 絵とパレットの読み込みを通常のスポーン経路に任せる。
     mountObjEvent = GetFollowerObject();
-    if (mountObjEvent == NULL)
+    if (mountObjEvent != NULL)
+        RemoveObjectEvent(mountObjEvent);
+
     {
-        // 連れ歩きがいない場合は乗りもの用にスポーンさせる
         struct ObjectEventTemplate template =
         {
             .localId = OBJ_EVENT_ID_FOLLOWER,
@@ -151,22 +156,13 @@ static void Soaring_SetupMount(u8 monIndex)
             RemoveFollowingPokemon();
             return;
         }
-        mountObjEvent = GetFollowerObject();
-        if (mountObjEvent == NULL)
-            return;
     }
-    else
-    {
-        ObjectEventSetGraphicsId(mountObjEvent, GetGraphicsIdForMon(species, shiny, female));
-    }
+    mountObjEvent = GetFollowerObject();
+    if (mountObjEvent == NULL)
+        return;
 
-    // プレイヤーと同位置・同方向に固定し、自律移動を止める（移動は入力側で同期）
-    // 移動タイプはスプライトのコールバックごと切り替える必要があるため、必ず
-    // SetTrainerMovementType を使う（フィールドだけ書き換えても追従動作が残る）。
-    // あわせて、離陸演出が積んだボールに入る移動などを ClearObjectEventMovement で破棄する。
+    // プレイヤーと同位置・同方向に固定する（自律移動はせず、移動は入力側で同期）
     MoveObjectEventToMapCoords(mountObjEvent, playerObjEvent->currentCoords.x, playerObjEvent->currentCoords.y);
-    ClearObjectEventMovement(mountObjEvent, &gSprites[mountObjEvent->spriteId]);
-    SetTrainerMovementType(mountObjEvent, MOVEMENT_TYPE_NONE);
     mountObjEvent->facingDirection = playerObjEvent->facingDirection;
     mountObjEvent->invisible = FALSE;
     StartSpriteAnim(&gSprites[mountObjEvent->spriteId], GetFaceDirectionAnimNum(mountObjEvent->facingDirection));
@@ -174,16 +170,16 @@ static void Soaring_SetupMount(u8 monIndex)
 }
 
 // 乗りものに借りていた連れ歩き枠を通常の連れ歩きに戻す。
+// 乗りものオブジェクトは取り除き、連れ歩きの出し直しは
+// UpdateFollowingPokemon の通常経路に任せる。
 static void Soaring_RestoreFollower(void)
 {
-    struct ObjectEvent *followerObjEvent = GetFollowerObject();
+    struct ObjectEvent *mountObjEvent = GetFollowerObject();
 
-    if (followerObjEvent != NULL)
-        SetTrainerMovementType(followerObjEvent, MOVEMENT_TYPE_FOLLOW_PLAYER);
+    if (mountObjEvent != NULL)
+        RemoveObjectEvent(mountObjEvent);
     sHasMount = FALSE;
 
-    // 絵・位置・出し直しはフォロワー側の更新に任せる
-    // （連れ歩きが不要な状況ではそちらで取り除かれる）。
     UpdateFollowingPokemon();
 }
 
@@ -193,7 +189,10 @@ static void Soaring_MirrorMountMovement(u16 movementAction)
     struct ObjectEvent *mountObjEvent = Soaring_GetMountObject();
 
     if (mountObjEvent != NULL)
-        ObjectEventSetHeldMovement(mountObjEvent, movementAction);
+        // MOVEMENT_TYPE_NONE には終了した保持移動を片付ける者がいないため、
+        // 通常の SetHeldMovement だと1歩ぶんで詰まって以降の移動が捨てられる。
+        // ForceSet で前回の移動を破棄してから積む。
+        ObjectEventForceSetHeldMovement(mountObjEvent, movementAction);
 }
 
 void Soaring_HandleFlightInput(enum Direction direction, u16 newKeys, u16 heldKeys)
@@ -225,6 +224,9 @@ void Soaring_HandleFlightInput(enum Direction direction, u16 newKeys, u16 heldKe
         struct ObjectEvent *mountObjEvent = Soaring_GetMountObject();
 
         gPlayerAvatar.runningState = NOT_MOVING;
+        // 終了した保持移動が残っていると上書き状態が解けないので先に片付ける
+        if (mountObjEvent != NULL)
+            ObjectEventClearHeldMovementIfFinished(mountObjEvent);
         // 停止中は乗りものも向き方向の静止アニメに合わせる
         if (mountObjEvent != NULL && ObjectEventIsMovementOverridden(mountObjEvent) == FALSE)
             StartSpriteAnim(&gSprites[mountObjEvent->spriteId], GetFaceDirectionAnimNum(mountObjEvent->facingDirection));
