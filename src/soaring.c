@@ -161,8 +161,12 @@ static void Soaring_SetupMount(u8 monIndex)
     }
 
     // プレイヤーと同位置・同方向に固定し、自律移動を止める（移動は入力側で同期）
+    // 移動タイプはスプライトのコールバックごと切り替える必要があるため、必ず
+    // SetTrainerMovementType を使う（フィールドだけ書き換えても追従動作が残る）。
+    // あわせて、離陸演出が積んだボールに入る移動などを ClearObjectEventMovement で破棄する。
     MoveObjectEventToMapCoords(mountObjEvent, playerObjEvent->currentCoords.x, playerObjEvent->currentCoords.y);
-    mountObjEvent->movementType = MOVEMENT_TYPE_NONE;
+    ClearObjectEventMovement(mountObjEvent, &gSprites[mountObjEvent->spriteId]);
+    SetTrainerMovementType(mountObjEvent, MOVEMENT_TYPE_NONE);
     mountObjEvent->facingDirection = playerObjEvent->facingDirection;
     mountObjEvent->invisible = FALSE;
     StartSpriteAnim(&gSprites[mountObjEvent->spriteId], GetFaceDirectionAnimNum(mountObjEvent->facingDirection));
@@ -175,7 +179,7 @@ static void Soaring_RestoreFollower(void)
     struct ObjectEvent *followerObjEvent = GetFollowerObject();
 
     if (followerObjEvent != NULL)
-        followerObjEvent->movementType = MOVEMENT_TYPE_FOLLOW_PLAYER;
+        SetTrainerMovementType(followerObjEvent, MOVEMENT_TYPE_FOLLOW_PLAYER);
     sHasMount = FALSE;
 
     // 絵・位置・出し直しはフォロワー側の更新に任せる
