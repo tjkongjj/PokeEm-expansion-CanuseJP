@@ -99,6 +99,9 @@ static void Soaring_EndFlight(void)
     FlagClear(FLAG_EXPANSION_SOARING);
     sLandingRequested = FALSE;
 
+    // 飛行中の絵のずらしを戻す
+    gSprites[playerObjEvent->spriteId].y2 = 0;
+
     ObjectEventSetGraphicsId(playerObjEvent,
         GetPlayerAvatarGraphicsIdByStateId(PLAYER_AVATAR_STATE_NORMAL));
 
@@ -195,10 +198,28 @@ static void Soaring_MirrorMountMovement(u16 movementAction)
         ObjectEventForceSetHeldMovement(mountObjEvent, movementAction);
 }
 
+// 乗りものの絵と重なって見えるのを避けるため、飛行中はプレイヤーの絵を
+// 少し上へ、乗りものの絵を少し下へずらして「背に乗っている」ように見せる。
+#define SOARING_PLAYER_Y_OFFSET (-8)
+#define SOARING_MOUNT_Y_OFFSET  (8)
+
+static void Soaring_ApplySpriteOffsets(void)
+{
+    struct ObjectEvent *playerObjEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
+    struct ObjectEvent *mountObjEvent = Soaring_GetMountObject();
+
+    gSprites[playerObjEvent->spriteId].y2 = SOARING_PLAYER_Y_OFFSET;
+    if (mountObjEvent != NULL)
+        gSprites[mountObjEvent->spriteId].y2 = SOARING_MOUNT_Y_OFFSET;
+}
+
 void Soaring_HandleFlightInput(enum Direction direction, u16 newKeys, u16 heldKeys)
 {
     struct ObjectEvent *playerObjEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
     s16 x, y;
+
+    // ずらしは毎フレーム維持する（歩行アニメ側は y2 を触らないため）
+    Soaring_ApplySpriteOffsets();
 
     if (newKeys & B_BUTTON)
         sLandingRequested = TRUE;
@@ -268,8 +289,25 @@ static bool8 Soaring_TryLand(void)
 
     // ゲーム自身の立つ判定（飛行バイパスを経ない生の判定）。
     // 通行不可・範囲外・段差不一致・オブジェクト占有のいずれかがあれば不可。
-    if (GetCollisionFlagsAtCoords(playerObjEvent, x, y, playerObjEvent->facingDirection) != 0)
-        return FALSE;
+    // ただし乗りものはプレイヤーと同マスに重なっているのが正常なので、
+    // 判定の間だけ連れ歩き扱いにして、ゲーム自身の「連れ歩きはプレイヤーと
+    // ぶつからない」特例で数えないようにする。
+    {
+        struct ObjectEvent *mountObjEvent = Soaring_GetMountObject();
+        u8 savedMovementType = MOVEMENT_TYPE_NONE;
+        u8 collisionFlags;
+
+        if (mountObjEvent != NULL)
+        {
+            savedMovementType = mountObjEvent->movementType;
+            mountObjEvent->movementType = MOVEMENT_TYPE_FOLLOW_PLAYER;
+        }
+        collisionFlags = GetCollisionFlagsAtCoords(playerObjEvent, x, y, playerObjEvent->facingDirection);
+        if (mountObjEvent != NULL)
+            mountObjEvent->movementType = savedMovementType;
+        if (collisionFlags != 0)
+            return FALSE;
+    }
 
     // 水の上には着地できない（なみのり専用マスは衝突判定を通ってしまうため、
     // メタタイルの性質で別途はじく。滝も同様）
