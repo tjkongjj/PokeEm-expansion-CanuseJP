@@ -106,7 +106,7 @@ static bool8 Soaring_IsLargeMount(u8 monIndex)
     const struct ObjectEventGraphicsInfo *graphicsInfo = SpeciesToGraphicsInfo(
         GetMonData(mon, MON_DATA_SPECIES),
         GetMonData(mon, MON_DATA_IS_SHINY),
-        GetMonData(mon, MON_DATA_IS_FEMALE));
+        GetMonGender(mon) == MON_FEMALE);
 
     return graphicsInfo != NULL && graphicsInfo->width >= SOARING_LARGE_MOUNT_WIDTH;
 }
