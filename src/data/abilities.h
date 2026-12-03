@@ -2467,12 +2467,6 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .description = COMPOUND_STRING("とくせい なし"),
     },
 
-    [ABILITY_AURA_GUARD] =
-    {
-        .name = _("Aura Guard"),
-        .description = COMPOUND_STRING("Halves damage from contact."),
-    },
-
     [ABILITY_SPICY_SPRAY] =
     {
         .name = _("{JPN}とびだすハバネロ"),
@@ -2482,6 +2476,12 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_AURA_GUARD] =
     {
         .name = _("{JPN}オーラガード"),
-        .description = COMPOUND_STRING("まだ じっそうされていない"),
+        .description = COMPOUND_STRING("{JPN}接触技の ダメージを 半分にする"),
+    },
+
+    [ABILITY_SPECIAL_ORDER] =
+    {
+        .name = _("{JPN}とくべつしれい"),
+        .description = COMPOUND_STRING("{JPN}まだ 実装されていない"),
     },
 };
