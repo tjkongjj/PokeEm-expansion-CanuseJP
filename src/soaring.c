@@ -120,7 +120,7 @@ static void Soaring_SetupMount(u8 monIndex)
 {
     struct ObjectEvent *playerObjEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
     struct ObjectEvent *mountObjEvent;
-    struct Pokemon *mon = &gPlayerParty[monIndex];
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][monIndex];
     enum Species species = GetMonData(mon, MON_DATA_SPECIES);
     bool32 shiny = IsMonShiny(mon) ? OBJ_EVENT_MON_SHINY : 0;
     bool32 female = GetMonGender(mon) == MON_FEMALE ? OBJ_EVENT_MON_FEMALE : 0;
@@ -283,8 +283,10 @@ static bool8 Soaring_TryLand(void)
         return FALSE;
 
     // NPC・置物のいるマスには着地できない
+    // （乗りものはプレイヤーと同マスにいるのが正常なので数えない）
     objectEventId = GetObjectEventIdByPosition(x, y, playerObjEvent->currentElevation);
-    if (objectEventId != OBJECT_EVENTS_COUNT && objectEventId != gPlayerAvatar.objectEventId)
+    if (objectEventId != OBJECT_EVENTS_COUNT && objectEventId != gPlayerAvatar.objectEventId
+     && &gObjectEvents[objectEventId] != Soaring_GetMountObject())
         return FALSE;
 
     // ワープ・座標イベントのマスには着地できない（降りた瞬間の発火防止）
