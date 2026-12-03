@@ -158,6 +158,12 @@ static bool8 Soaring_TryLand(void)
     if (GetCollisionFlagsAtCoords(playerObjEvent, x, y, playerObjEvent->facingDirection) != 0)
         return FALSE;
 
+    // 水の上には着地できない（なみのり専用マスは衝突判定を通ってしまうため、
+    // メタタイルの性質で別途はじく。滝も同様）
+    if (MetatileBehavior_IsSurfableWaterOrUnderwater(MapGridGetMetatileBehaviorAt(x, y)) == TRUE
+     || MetatileBehavior_IsWaterfall(MapGridGetMetatileBehaviorAt(x, y)) == TRUE)
+        return FALSE;
+
     // 橋の真上には着地できない
     if (MapGridGetElevationAt(x, y) == ELEVATION_MULTI_LEVEL
      || MetatileBehavior_IsBridgeOverWater(MapGridGetMetatileBehaviorAt(x, y)) == TRUE)
