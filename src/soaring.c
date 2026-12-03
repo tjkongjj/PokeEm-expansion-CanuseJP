@@ -54,7 +54,11 @@ void Soaring_StartFlight(void)
     sSavedNoCollision = FlagGet(OW_FLAG_NO_COLLISION);
     sSavedNoTrainerSee = FlagGet(OW_FLAG_NO_TRAINER_SEE);
     sSavedNoEncounter = FlagGet(WE_FLAG_NO_ENCOUNTER);
-    sSavedGraphicsId = playerObjEvent->graphicsId;
+    // 復帰先は現在の graphicsId ではなく徒歩状態の絵にする。離陸アニメーションの
+    // ポーズ（SetPlayerAvatarFieldMove）が graphicsId を技ポーズ用に差し替えた
+    // 後でここが呼ばれるため、生の値を保存すると着地時にポーズ用の絵へ戻って
+    // アニメ番号が合わずプレイヤーが透明になってしまう。
+    sSavedGraphicsId = GetPlayerAvatarGraphicsIdByStateId(PLAYER_AVATAR_STATE_NORMAL);
     sLandingRequested = FALSE;
 
     FlagSet(OW_FLAG_NO_COLLISION);
