@@ -14,6 +14,7 @@
 #include "decompress.h"
 #include "easy_chat.h"
 #include "event_data.h"
+#include "event_object_lock.h"
 #include "event_object_movement.h"
 #include "evolution_scene.h"
 #include "field_control_avatar.h"
@@ -4470,6 +4471,10 @@ void CB2_ReturnToPartyMenuFromFlyMap(void)
 
 static void FieldCallback_Soaring(void)
 {
+    // スタートメニューで凍結されたNPCと、PlayerFreeze が残した向き変更を片付ける。
+    // これが無いと TryInterruptObjectEventSpecialAnim が常に TRUE を返し、
+    // 飛行中の入力処理に一切到達しない（実機で確認された操作不能の原因）。
+    ScriptUnfreezeObjectEvents();
     Soaring_StartFlight();
 }
 
