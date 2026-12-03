@@ -64,6 +64,9 @@ void Soaring_StartFlight(void)
 
     ObjectEventSetGraphicsId(playerObjEvent,
         gSaveBlock2Ptr->playerGender == MALE ? SOARING_GFX_MALE : SOARING_GFX_FEMALE);
+
+    // 連れ歩きポケモンは飛行中はしまっておく（着地時に出し直す）。
+    RemoveFollowingPokemon();
 }
 
 static void Soaring_EndFlight(void)
@@ -89,6 +92,9 @@ static void Soaring_EndFlight(void)
     sLandingRequested = FALSE;
 
     ObjectEventSetGraphicsId(playerObjEvent, sSavedGraphicsId);
+
+    // 着地したら連れ歩きポケモンを出し直す。
+    UpdateFollowingPokemon();
 }
 
 void Soaring_HandleFlightInput(enum Direction direction, u16 newKeys, u16 heldKeys)
