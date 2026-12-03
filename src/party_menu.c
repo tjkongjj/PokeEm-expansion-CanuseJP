@@ -4475,6 +4475,10 @@ static void FieldCallback_Soaring(void)
     // これが無いと TryInterruptObjectEventSpecialAnim が常に TRUE を返し、
     // 飛行中の入力処理に一切到達しない（実機で確認された操作不能の原因）。
     ScriptUnfreezeObjectEvents();
+    // スタートメニューがかけた操作ロックもここで解除する。他のフィールド技は
+    // フィールドエフェクトの終了時に解除しているが、ゆうらんはエフェクトを
+    // 挟まないため、この解除が無いと PlayerStep 自体が呼ばれず移動も着地もできない。
+    UnlockPlayerFieldControls();
     Soaring_StartFlight();
 }
 
