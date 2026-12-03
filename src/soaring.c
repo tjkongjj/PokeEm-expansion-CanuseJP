@@ -20,11 +20,22 @@
 // 飛行中は ProcessPlayerFieldInput が丸ごと遮断されるため、ワープ・座標
 // イベント・Aボタン調べ・スタートメニュー・歩数効果（孵化／毒）は発火しない。
 //
-// 飛行中の見た目: 主人公は なみのり状態の絵（乗るポーズ）に差し替え、
-// 選んだポケモンは連れ歩き用のオブジェクト枠を借りて種族グラフィックを
-// 主人公と同位置に表示し「乗りもの」にする。乗りものの移動はプレイヤーの
-// 移動アクションをそのまま複写して同期させる（自律移動は止める）。
+// 飛行中の見た目は乗りものの大きさで切り替える:
+//   大型（64×64）: 主人公は なみのり状態の絵（乗るポーズ）に差し替え、
+//     選んだポケモンは連れ歩き用のオブジェクト枠を借りて種族グラフィックを
+//     主人公と同位置に表示し「乗りもの」にする。乗りものの移動はプレイヤーの
+//     移動アクションをそのまま複写して同期させる（自律移動は止める）。
+//   小型（32×32）: 種族グラフィックが小さく隠れてしまうため、専用の
+//     飛行グラフィック（主人公＋鳥の一枚絵、遊覧テスト8までの方式）を使う。
+//     連れ歩きポケモンは飛行中しまっておく。
 // 着地時は主人公を徒歩状態の絵に戻し、連れ歩き枠を通常の連れ歩きに戻す。
+
+// 小型用の専用飛行グラフィック（性別で切り替える）。
+#define SOARING_GFX_MALE   PLAYER_AVATAR_GFX_MALE_FLYING
+#define SOARING_GFX_FEMALE PLAYER_AVATAR_GFX_FEMALE_FLYING
+
+// この幅以上のフィールドグラフィックを持つ種族を「大型」とする。
+#define SOARING_LARGE_MOUNT_WIDTH 64
 
 // 離陸前の状態保存。セーブには残さない（ロード時ガードと整合させるため、
 // 復元はこの値ではなく Soaring_NormalizeStateOnLoad 側の決め打ちで行う）。
@@ -36,6 +47,7 @@ static bool8 sLandingRequested;
 static bool8 sHasMount;
 
 static void Soaring_EndFlight(void);
+static bool8 Soaring_IsLargeMount(u8 monIndex);
 static void Soaring_SetupMount(u8 monIndex);
 static void Soaring_RestoreFollower(void);
 static void Soaring_MirrorMountMovement(u16 movementAction);
@@ -66,15 +78,37 @@ void Soaring_StartFlight(u8 monIndex)
     FlagSet(WE_FLAG_NO_ENCOUNTER);
     FlagSet(FLAG_EXPANSION_SOARING);
 
-    // 主人公は なみのり状態の絵（乗るポーズ）に差し替える。復帰先は徒歩状態の
-    // 絵で決め打ちする（離陸アニメーションのポーズが graphicsId を技ポーズ用に
-    // 差し替えた後でここが呼ばれるため、生の値を保存すると着地時にポーズ用の
-    // 絵へ戻ってアニメ番号が合わずプレイヤーが透明になってしまう）。
-    ObjectEventSetGraphicsId(playerObjEvent,
-        GetPlayerAvatarGraphicsIdByStateId(PLAYER_AVATAR_STATE_SURFING));
+    // 復帰先は徒歩状態の絵で決め打ちする（離陸アニメーションのポーズが
+    // graphicsId を技ポーズ用に差し替えた後でここが呼ばれるため、生の値を
+    // 保存すると着地時にポーズ用の絵へ戻ってアニメ番号が合わずプレイヤーが
+    // 透明になってしまう。着地時は EndFlight が徒歩状態の絵へ戻す）。
+    if (Soaring_IsLargeMount(monIndex) == TRUE)
+    {
+        // 大型: 主人公は なみのり状態の絵（乗るポーズ）に差し替え、選んだ
+        // ポケモンを乗りものとして表示する。
+        ObjectEventSetGraphicsId(playerObjEvent,
+            GetPlayerAvatarGraphicsIdByStateId(PLAYER_AVATAR_STATE_SURFING));
+        Soaring_SetupMount(monIndex);
+    }
+    else
+    {
+        // 小型: 専用の飛行グラフィック（一枚絵）に差し替える。連れ歩き
+        // ポケモンは飛行中はしまっておく（着地時に出し直す）。
+        ObjectEventSetGraphicsId(playerObjEvent,
+            gSaveBlock2Ptr->playerGender == MALE ? SOARING_GFX_MALE : SOARING_GFX_FEMALE);
+        RemoveFollowingPokemon();
+    }
+}
 
-    // 選んだポケモンを乗りものとして表示する。
-    Soaring_SetupMount(monIndex);
+static bool8 Soaring_IsLargeMount(u8 monIndex)
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][monIndex];
+    const struct ObjectEventGraphicsInfo *graphicsInfo = SpeciesToGraphicsInfo(
+        GetMonData(mon, MON_DATA_SPECIES),
+        GetMonData(mon, MON_DATA_IS_SHINY),
+        GetMonData(mon, MON_DATA_IS_FEMALE));
+
+    return graphicsInfo != NULL && graphicsInfo->width >= SOARING_LARGE_MOUNT_WIDTH;
 }
 
 static void Soaring_EndFlight(void)
@@ -198,8 +232,9 @@ static void Soaring_MirrorMountMovement(u16 movementAction)
         ObjectEventForceSetHeldMovement(mountObjEvent, movementAction);
 }
 
-// 乗りものの絵と重なって見えるのを避けるため、飛行中はプレイヤーの絵を
-// 少し上へ、乗りものの絵を少し下へずらして「背に乗っている」ように見せる。
+// 大型（64×64）の乗りものは、プレイヤーの絵を少し上へ・乗りものの絵を
+// 少し下へずらすと「背に乗っている」ように見える。小型（32×32）では
+// ずらすと離れて浮いて見えるので、ずらさず重ねる（従来の見え方）。
 #define SOARING_PLAYER_Y_OFFSET (-8)
 #define SOARING_MOUNT_Y_OFFSET  (8)
 
@@ -207,10 +242,19 @@ static void Soaring_ApplySpriteOffsets(void)
 {
     struct ObjectEvent *playerObjEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
     struct ObjectEvent *mountObjEvent = Soaring_GetMountObject();
+    s16 playerOffset = 0;
+    s16 mountOffset = 0;
 
-    gSprites[playerObjEvent->spriteId].y2 = SOARING_PLAYER_Y_OFFSET;
+    if (mountObjEvent != NULL
+        && GetObjectEventGraphicsInfo(mountObjEvent->graphicsId)->width >= SOARING_LARGE_MOUNT_WIDTH)
+    {
+        playerOffset = SOARING_PLAYER_Y_OFFSET;
+        mountOffset = SOARING_MOUNT_Y_OFFSET;
+    }
+
+    gSprites[playerObjEvent->spriteId].y2 = playerOffset;
     if (mountObjEvent != NULL)
-        gSprites[mountObjEvent->spriteId].y2 = SOARING_MOUNT_Y_OFFSET;
+        gSprites[mountObjEvent->spriteId].y2 = mountOffset;
 }
 
 void Soaring_HandleFlightInput(enum Direction direction, u16 newKeys, u16 heldKeys)
