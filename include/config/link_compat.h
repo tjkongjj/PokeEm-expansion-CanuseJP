@@ -5,10 +5,10 @@
 #define LINK_PROJECT_ID          0x544B
 
 // Bump for synchronized battle/protocol changes.
-#define LINK_COMPAT_VERSION      17
+#define LINK_COMPAT_VERSION      18
 
 // Bump for transmitted Pokemon, battle, or contest data layout changes.
-#define LINK_DATA_LAYOUT_VERSION 1
+#define LINK_DATA_LAYOUT_VERSION 2
 
 #define LINK_VARIANT_STANDARD    1
 #define LINK_BUILD_VARIANT       LINK_VARIANT_STANDARD
