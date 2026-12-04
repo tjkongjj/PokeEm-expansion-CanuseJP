@@ -83,6 +83,15 @@ static EWRAM_DATA struct {
 EWRAM_DATA enum MoveRelearnerStates gMoveRelearnerState = MOVE_RELEARNER_LEVEL_UP_MOVES;
 EWRAM_DATA enum RelearnMode gRelearnMode = RELEARN_MODE_NONE;
 
+// The summary screen overwrites gMoveRelearnerState/gRelearnMode for its own
+// relearner, so save them before the forget-move detour and restore on return.
+static EWRAM_DATA struct
+{
+    enum MoveRelearnerStates state;
+    enum RelearnMode mode;
+    bool8 active;
+} sMoveRelearnerReturnContext = {0};
+
 static const u16 sFrontierUniversalRelearnerMoves[] =
 {
     MOVE_TERA_BLAST,
@@ -311,20 +320,6 @@ static void Task_MoveRelearner_LearnMove(u8 taskId);
 static void Task_MoveRelearner_Quit(u8 taskId);
 static void SortMovesAlphabetically(u16 *moves, u32 numMoves);
 static void QuickSortMoves(u16 *moves, s32 left, s32 right);
-static bool32 ShouldShowFrontierMove(enum Move move);
-static void CycleFrontierMoveFilter(void);
-
-enum FrontierMoveFilter
-{
-    FRONTIER_MOVE_FILTER_ALL,
-    FRONTIER_MOVE_FILTER_PHYSICAL,
-    FRONTIER_MOVE_FILTER_SPECIAL,
-    FRONTIER_MOVE_FILTER_STATUS,
-    FRONTIER_MOVE_FILTER_COUNT,
-};
-
-static u8 sFrontierMoveFilter = FRONTIER_MOVE_FILTER_ALL;
-
 static const struct RelearnType sRelearnTypes[MOVE_RELEARNER_COUNT] =
 {
     [MOVE_RELEARNER_LEVEL_UP_MOVES] = {
@@ -417,6 +412,8 @@ static void CB2_InitLearnMove_Basic(void)
     case 3:
         StoreMoveText();
         CreateLearnableMovesList();
+        if (sMoveRelearnerScrollState.listOffset > sMoveRelearnerStruct->numMenuChoices - sMoveRelearnerStruct->numToShowAtOnce)
+            sMoveRelearnerScrollState.listOffset = sMoveRelearnerStruct->numMenuChoices - sMoveRelearnerStruct->numToShowAtOnce;
         sMoveRelearnerStruct->moveListMenuTask = ListMenuInit(&gMultiuseListMenuTemplate, sMoveRelearnerScrollState.listOffset, sMoveRelearnerScrollState.listRow);
         gMain.state++;
         break;
@@ -462,7 +459,6 @@ void CB2_InitLearnMove(void)
     gTasks[sMoveRelearnerStruct->mainTask].tState = 0;
     gTasks[sMoveRelearnerStruct->mainTask].tPartyIndex = gSpecialVar_0x8004;
     gTasks[sMoveRelearnerStruct->mainTask].tMove = MOVE_NONE;
-    sFrontierMoveFilter = FRONTIER_MOVE_FILTER_ALL;
     if (gRelearnMode == RELEARN_MODE_PSS_PAGE_CONTEST_MOVES)
         gTasks[sMoveRelearnerStruct->mainTask].tCategory = CONTEST_INFO;
     else
@@ -479,6 +475,12 @@ static void CB2_InitLearnMoveReturnFromSelectMove(void)
     gTasks[sMoveRelearnerStruct->mainTask].tPartyIndex = gSpecialVar_0x8008;
     gTasks[sMoveRelearnerStruct->mainTask].tMove = gSpecialVar_0x8009;
     gTasks[sMoveRelearnerStruct->mainTask].tCategory = gSpecialVar_0x800A;
+    if (sMoveRelearnerReturnContext.active)
+    {
+        sMoveRelearnerReturnContext.active = FALSE;
+        gMoveRelearnerState = sMoveRelearnerReturnContext.state;
+        gRelearnMode = sMoveRelearnerReturnContext.mode;
+    }
     SetMainCallback2(CB2_InitLearnMove_Basic);
 }
 
@@ -568,6 +570,9 @@ static void UIShowMoveList(u8 taskId)
     gSpecialVar_0x8008 = gTasks[taskId].tPartyIndex;
     gSpecialVar_0x8009 = gTasks[taskId].tMove;
     gSpecialVar_0x800A = gTasks[taskId].tCategory;
+    sMoveRelearnerReturnContext.state = gMoveRelearnerState;
+    sMoveRelearnerReturnContext.mode = gRelearnMode;
+    sMoveRelearnerReturnContext.active = TRUE;
     ShowSelectMovePokemonSummaryScreen(gParties[B_TRAINER_PLAYER], gTasks[taskId].tPartyIndex, CB2_InitLearnMoveReturnFromSelectMove, gTasks[taskId].tMove);
     DestroyTask(taskId);
     FreeMoveRelearnerResources();
@@ -679,24 +684,6 @@ static void Task_MoveRelearner_HandleInput(u8 taskId)
 {
     s32 itemId = ListMenu_ProcessInput(sMoveRelearnerStruct->moveListMenuTask);
     ListMenuGetScrollAndRow(sMoveRelearnerStruct->moveListMenuTask, &sMoveRelearnerScrollState.listOffset, &sMoveRelearnerScrollState.listRow);
-
-    if (gMoveRelearnerState == MOVE_RELEARNER_FRONTIER_FULL_MOVES && JOY_NEW(SELECT_BUTTON))
-    {
-        PlaySE(SE_SELECT);
-
-        CycleFrontierMoveFilter();
-
-        sMoveRelearnerScrollState.listOffset = 0;
-        sMoveRelearnerScrollState.listRow = 0;
-
-        RemoveScrollArrows();
-        CreateLearnableMovesList();
-        RedrawListMenu(sMoveRelearnerStruct->moveListMenuTask);
-        ShowTeachMoveText();
-        AddScrollArrows();
-
-        return;
-    }
 
     switch (itemId)
     {
@@ -830,7 +817,6 @@ static void RemoveScrollArrows(void)
 static void CreateLearnableMovesList(void)
 {
     s32 i;
-    u16 shown = 0;
     struct BoxPokemon *boxmon = GetSelectedBoxMonFromPcOrParty();
 
     if (gRelearnMode == RELEARN_MODE_SCRIPT || sRelearnTypes[gMoveRelearnerState].isActive())
@@ -841,24 +827,16 @@ static void CreateLearnableMovesList(void)
 
     for (i = 0; i < sMoveRelearnerStruct->numMenuChoices; i++)
     {
-        enum Move move = sMoveRelearnerStruct->movesToLearn[i];
-
-        if (!ShouldShowFrontierMove(move))
-            continue;
-
-        sMoveRelearnerStruct->menuItems[shown].name = GetMoveName(move);
-        sMoveRelearnerStruct->menuItems[shown].id = move;
-        shown++;
+        sMoveRelearnerStruct->menuItems[i].name = GetMoveName(sMoveRelearnerStruct->movesToLearn[i]);
+        sMoveRelearnerStruct->menuItems[i].id = sMoveRelearnerStruct->movesToLearn[i];
     }
 
     GetBoxMonData(boxmon, MON_DATA_NICKNAME, gStringVar1);
 
-    sMoveRelearnerStruct->menuItems[shown].name = gText_Cancel;
-    sMoveRelearnerStruct->menuItems[shown].id = LIST_CANCEL;
+    sMoveRelearnerStruct->menuItems[i].name = gText_Cancel;
+    sMoveRelearnerStruct->menuItems[i].id = LIST_CANCEL;
 
-    shown++;
-
-    sMoveRelearnerStruct->numMenuChoices = shown;
+    sMoveRelearnerStruct->numMenuChoices++;
     sMoveRelearnerStruct->numToShowAtOnce = LoadMoveRelearnerMovesList(sMoveRelearnerStruct->menuItems, sMoveRelearnerStruct->numMenuChoices);
 }
 
@@ -965,33 +943,6 @@ static bool32 IsTmAvailable(enum Item item)
     if (gRelearnMode == RELEARN_MODE_SCRIPT)
         return TRUE;
     return CheckBagHasItem(item, 1);
-}
-
-static bool32 ShouldShowFrontierMove(enum Move move)
-{
-    if (gMoveRelearnerState != MOVE_RELEARNER_FRONTIER_FULL_MOVES)
-        return TRUE;
-
-    switch (sFrontierMoveFilter)
-    {
-    case FRONTIER_MOVE_FILTER_PHYSICAL:
-        return GetBattleMoveCategory(move) == DAMAGE_CATEGORY_PHYSICAL;
-    case FRONTIER_MOVE_FILTER_SPECIAL:
-        return GetBattleMoveCategory(move) == DAMAGE_CATEGORY_SPECIAL;
-    case FRONTIER_MOVE_FILTER_STATUS:
-        return GetBattleMoveCategory(move) == DAMAGE_CATEGORY_STATUS;
-    case FRONTIER_MOVE_FILTER_ALL:
-    default:
-        return TRUE;
-    }
-}
-
-static void CycleFrontierMoveFilter(void)
-{
-    sFrontierMoveFilter++;
-
-    if (sFrontierMoveFilter >= FRONTIER_MOVE_FILTER_COUNT)
-        sFrontierMoveFilter = FRONTIER_MOVE_FILTER_ALL;
 }
 
 static const u16 *GetStarterPartnerRelearnerMoves(enum Species species)

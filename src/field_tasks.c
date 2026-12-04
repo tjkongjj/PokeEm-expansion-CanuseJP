@@ -227,10 +227,10 @@ void PickupNotification_PrepareNext(void)
         if (!(mask & (1 << i)))
             continue;
         VarSet(VAR_PICKUP_NOTIF_MASK, mask & ~(1 << i));
-        heldItem = GetMonData(&gPlayerParty[i], MON_DATA_HELD_ITEM);
+        heldItem = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_HELD_ITEM);
         if (heldItem == ITEM_NONE)
             continue;
-        GetMonData(&gPlayerParty[i], MON_DATA_NICKNAME, gStringVar1);
+        GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_NICKNAME, gStringVar1);
         CopyItemName(heldItem, gStringVar2);
         gSpecialVar_Result = TRUE;
         return;
