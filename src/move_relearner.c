@@ -9,6 +9,7 @@
 #include "decompress.h"
 #include "event_data.h"
 #include "field_screen_effect.h"
+#include "frontier_tutor.h"
 #include "gpu_regs.h"
 #include "item.h"
 #include "move_relearner.h"
@@ -32,7 +33,6 @@
 #include "constants/rgb.h"
 #include "constants/songs.h"
 #include "data/tutor_moves.h"
-#include "data/pokemon/frontier_full_learnsets.h"
 
 // The different versions of hearts are selected using animation
 // commands.
@@ -82,6 +82,13 @@ static EWRAM_DATA struct {
 
 EWRAM_DATA enum MoveRelearnerStates gMoveRelearnerState = MOVE_RELEARNER_LEVEL_UP_MOVES;
 EWRAM_DATA enum RelearnMode gRelearnMode = RELEARN_MODE_NONE;
+
+static const u16 sFrontierUniversalRelearnerMoves[] =
+{
+    MOVE_TERA_BLAST,
+    MOVE_HIDDEN_POWER,
+    MOVE_UNAVAILABLE,
+};
 
 // Keep LGPE partner moves relearner-only so they do not alter the starter's
 // initial moves or normal level-up progression.
@@ -1010,7 +1017,7 @@ static u32 GetRelearnerLevelUpMoves(struct BoxPokemon *mon, u16 *moves)
     {
         const struct LevelUpMove *learnset = GetSpeciesLevelUpLearnset(species);
 
-        for (u32 i = 0; learnset[i].move != LEVEL_UP_MOVE_END; i++)
+        for (u32 i = 0; learnset[i].move != LEVEL_UP_MOVE_END && numMoves < MAX_RELEARNER_MOVES; i++)
         {
             if (learnset[i].level > level)
                 break;
@@ -1029,7 +1036,7 @@ static u32 GetRelearnerLevelUpMoves(struct BoxPokemon *mon, u16 *moves)
         }
 
         species = (P_PRE_EVO_MOVES ? GetSpeciesPreEvolution(species) : SPECIES_NONE);
-    } while (species != SPECIES_NONE);
+    } while (species != SPECIES_NONE && numMoves < MAX_RELEARNER_MOVES);
 
     if (partnerMoves != NULL)
     {
@@ -1069,7 +1076,7 @@ static u32 GetRelearnerEggMoves(struct BoxPokemon *mon, u16 *moves)
     if (eggMoves[0] == MOVE_UNAVAILABLE)
         return 0;
 
-    for (u32 i = 0; eggMoves[i] != MOVE_UNAVAILABLE; i++)
+    for (u32 i = 0; eggMoves[i] != MOVE_UNAVAILABLE && numMoves < MAX_RELEARNER_MOVES; i++)
     {
         if (!BoxMonKnowsMove(mon, eggMoves[i]))
             moves[numMoves++] = eggMoves[i];
@@ -1083,7 +1090,7 @@ static u32 GetRelearnerTMMoves(struct BoxPokemon *mon, u16 *moves)
     enum Species species = GetBoxMonData(mon, MON_DATA_SPECIES);
     u32 numMoves = 0;
 
-    for (u32 i = 0; i < NUM_ALL_MACHINES; i++)
+    for (u32 i = 0; i < NUM_ALL_MACHINES && numMoves < MAX_RELEARNER_MOVES; i++)
     {
         enum Item item = GetTMHMItemId(i + 1);
         enum Move move = GetTMHMMoveId(i + 1);
@@ -1109,7 +1116,7 @@ static u32 GetRelearnerTutorMoves(struct BoxPokemon *mon, u16 *moves)
     enum Species species = GetBoxMonData(mon, MON_DATA_SPECIES);
     u32 numMoves = 0;
 
-    for (u32 i = 0; gTutorMoves[i] != MOVE_UNAVAILABLE; i++)
+    for (u32 i = 0; gTutorMoves[i] != MOVE_UNAVAILABLE && numMoves < MAX_RELEARNER_MOVES; i++)
     {
         enum Move move = gTutorMoves[i];
 
@@ -1123,37 +1130,82 @@ static u32 GetRelearnerTutorMoves(struct BoxPokemon *mon, u16 *moves)
     return numMoves;
 }
 
+static bool32 IsFrontierSketchMove(enum Move move)
+{
+    return move > MOVE_NONE && move < MOVES_COUNT
+        && GetMovePP(move) != 0 && !IsMoveSketchBanned(move);
+}
+
+static u32 AddFrontierRelearnerMove(struct BoxPokemon *mon, u16 *moves, u32 count, enum Move move)
+{
+    if (move == MOVE_NONE || move == MOVE_UNAVAILABLE
+        || count >= MAX_RELEARNER_MOVES || BoxMonKnowsMove(mon, move))
+        return count;
+
+    for (u32 i = 0; i < count; i++)
+    {
+        if (moves[i] == move)
+            return count;
+    }
+
+    moves[count++] = move;
+    return count;
+}
+
 static u32 GetRelearnerFrontierFullMoves(struct BoxPokemon *mon, u16 *moves)
 {
     u16 species = GetBoxMonData(mon, MON_DATA_SPECIES);
-    const u16 *learnset;
+    const u16 *learnsets[] =
+    {
+        sFrontierUniversalRelearnerMoves,
+        GetFrontierFullLearnset(species),
+        GetFrontierEventLearnset(species),
+        GetFrontierZaDlcLearnset(species),
+        GetFrontierChampionsLearnset(species),
+    };
     u32 count = 0;
 
-    if (species >= NUM_SPECIES)
+    if (species == SPECIES_NONE || species >= NUM_SPECIES)
         return 0;
 
-    learnset = sFrontierFullLearnsets[species];
-    if (learnset == NULL)
-        return count;
-
-    for (u32 i = 0; learnset[i] != MOVE_UNAVAILABLE; i++)
+    for (u32 learnsetId = 0; learnsetId < ARRAY_COUNT(learnsets); learnsetId++)
     {
-        enum Move move = learnset[i];
+        const u16 *learnset = learnsets[learnsetId];
 
-        if (move == MOVE_NONE || move == MOVE_UNAVAILABLE)
+        if (learnset == NULL)
             continue;
 
-        if (BoxMonKnowsMove(mon, move))
-            continue;
+        for (u32 i = 0; learnset[i] != MOVE_UNAVAILABLE; i++)
+        {
+            count = AddFrontierRelearnerMove(mon, moves, count, learnset[i]);
+            if (count >= MAX_RELEARNER_MOVES)
+                return count;
+        }
+    }
 
-        moves[count++] = move;
-
-        if (count >= MAX_RELEARNER_MOVES)
-            break;
+    if (species == SPECIES_SMEARGLE)
+    {
+        for (enum Move move = MOVE_NONE + 1; move < MOVES_COUNT; move++)
+        {
+            if (IsFrontierSketchMove(move))
+                count = AddFrontierRelearnerMove(mon, moves, count, move);
+        }
     }
 
     return count;
 }
+
+#if TESTING
+u32 Test_GetRelearnerFrontierFullMoves(struct BoxPokemon *mon, u16 *moves)
+{
+    return GetRelearnerFrontierFullMoves(mon, moves);
+}
+
+u32 Test_GetRelearnerLevelUpMoves(struct BoxPokemon *mon, u16 *moves)
+{
+    return GetRelearnerLevelUpMoves(mon, moves);
+}
+#endif
 
 void Special_HasMoveToRelearn(void)
 {
@@ -1278,24 +1330,44 @@ static bool32 HasRelearnerTutorMoves(struct BoxPokemon *boxMon)
 static bool32 HasRelearnerFrontierFullMoves(struct BoxPokemon *boxMon)
 {
     u16 species = GetBoxMonData(boxMon, MON_DATA_SPECIES);
-    const u16 *learnset;
-
-    if (species >= NUM_SPECIES)
-        return FALSE;
-
-    learnset = sFrontierFullLearnsets[species];
-    if (learnset == NULL)
-        return FALSE;
-
-    for (u32 i = 0; learnset[i] != MOVE_UNAVAILABLE; i++)
+    const u16 *learnsets[] =
     {
-        enum Move move = learnset[i];
+        sFrontierUniversalRelearnerMoves,
+        GetFrontierFullLearnset(species),
+        GetFrontierEventLearnset(species),
+        GetFrontierZaDlcLearnset(species),
+        GetFrontierChampionsLearnset(species),
+    };
 
-        if (move == MOVE_NONE || move == MOVE_UNAVAILABLE)
+    if (species == SPECIES_NONE || species >= NUM_SPECIES)
+        return FALSE;
+
+    if (species == SPECIES_SMEARGLE)
+    {
+        for (enum Move move = MOVE_NONE + 1; move < MOVES_COUNT; move++)
+        {
+            if (IsFrontierSketchMove(move) && !BoxMonKnowsMove(boxMon, move))
+                return TRUE;
+        }
+    }
+
+    for (u32 learnsetId = 0; learnsetId < ARRAY_COUNT(learnsets); learnsetId++)
+    {
+        const u16 *learnset = learnsets[learnsetId];
+
+        if (learnset == NULL)
             continue;
 
-        if (!BoxMonKnowsMove(boxMon, move))
-            return TRUE;
+        for (u32 i = 0; learnset[i] != MOVE_UNAVAILABLE; i++)
+        {
+            enum Move move = learnset[i];
+
+            if (move == MOVE_NONE || move == MOVE_UNAVAILABLE)
+                continue;
+
+            if (!BoxMonKnowsMove(boxMon, move))
+                return TRUE;
+        }
     }
 
     return FALSE;

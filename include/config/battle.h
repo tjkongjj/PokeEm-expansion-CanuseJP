@@ -181,13 +181,13 @@
 #define B_FAINT_MOVE_EFFECT_TIMING      GEN_LATEST // Championsでは、さめはだ・てつのトゲなどで使用者が倒れても一部の技効果が発動する。
                                                    // 対象: はたきおとす・どろぼう・こうそくスピン・キラースピン・アイススピナー。
                                                    // 対象外: ひけん・ちえなみ・がんせきアックス。
-#define B_SHEER_FORCE_AGAINST_ABILITIES GEN_LATEST // Championsでは、ちからずくがぎゃくじょう・わるいてぐせの発動を防がない。
-                                                   // だっしゅつパック・だっしゅつボタンなどの処理順を確定できる情報が不足しているため、現時点では効果がない。
+#define B_SHEER_FORCE_TIMING            GEN_LATEST // Championsでは、ちからずくで一部の特性と道具の発動を防がない。
 #define B_ENCORE_PRIORITY               GEN_LATEST // Championsでは、選択した技ではなく、アンコールで固定された技の優先度を使う。
                                                    // 第9世代以前では、選択した技の優先度でアンコールの固定技を使う。
 #define B_RAGE_FIST                     GEN_LATEST // Championsでは、交代・ひんしでふんどのこぶしの蓄積をリセットする。
 #define B_MOVE_EFFECTS_BEFORE_MOVES     GEN_LATEST // Championsでは、別の技からアンコールでくちばしキャノンに固定された場合も効果が働く。
                                                    // この場合も準備アニメーションを行う。
+#define B_QUEUED_SWITCH_TIMINGS         GEN_LATEST // 交代効果が複数ある場合の発動順を世代に合わせる。
 
 // 特性の設定。
 #define B_GALE_WINGS                    GEN_LATEST // 第7世代以降では、はやてのつばさの発動にはHP満タンが必要。
@@ -226,6 +226,8 @@
 #define B_DANCER_ORDER                  GEN_LATEST // 第8世代以降では、おどりこを補正込みの素早さ順で発動する。第7世代は補正前の素早さを使い、遅い順に発動する。
 #define B_UNSEEN_FIST_PIERCING_DRILL    GEN_LATEST // 第8～9世代では、ふかしのこぶし・Piercing Drillは防御技を貫通して通常の100%のダメージを与え、防御技の接触効果も無視する。
                                                    // Championsでは、防御技へのダメージが25%になり、防御技の接触効果も無視しなくなる。
+#define B_RUN_AWAY                      GEN_LATEST // にげあしの効果を世代に合わせる。
+#define B_EMERGENCY_EXIT                GEN_LATEST // ききかいひ・にげごしの発動順を世代に合わせる。
 
 // 各種の一時的な状態の持続ターン。
 #define B_CONFUSION_TURNS    5
@@ -398,6 +400,7 @@
 #define B_PARTNER_MONS_MARKED_SEEN      FALSE      // TRUEでは、ダブルのパートナーが未遭遇のポケモンを出すと、図鑑の「見つけた」状態に登録する。
 #define B_MULTI_HALF_TEAMS              FALSE      // TRUEでは、同じ側に2人いる戦闘の手持ちを各3匹までにする。FALSEでもtrainers.partyのMulti Party: Halfで戦闘ごとに制限できる。
 #define B_TERA_ORB_ALWAYS_CHARGED       FALSE      // TRUEでは、テラスタルオーブを常に充填済みとし、B_FLAG_TERA_ORB_CHARGEDより優先する。個別に切り替える場合はフラグを使う。
+#define B_FAINTING_KEEPS_FORM           GEN_CHAMPIONS // ひんしになったポケモンのフォルムを維持する条件を世代に合わせる。
 
 #define NUM_BEEPS_GEN_LATEST            4                    // 4回繰り返す。
 #define NUM_BEEPS_GEN_3                 -1                   // 無限に繰り返す。
