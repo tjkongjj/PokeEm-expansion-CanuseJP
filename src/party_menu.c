@@ -140,8 +140,7 @@ enum {
 };
 
 enum {
-    PARTY_BOX_LEFT_COLUMN,
-    PARTY_BOX_RIGHT_COLUMN,
+    PARTY_BOX_GRID,
 };
 
 enum {
@@ -186,7 +185,7 @@ struct PartyMenuInternal
     TaskFunc task;
     MainCallback exitCallback;
     u32 chooseHalf:1;
-    u32 lastSelectedSlot:3;  // Used to return to same slot when going left/right bewtween columns
+    u32 lastSelectedSlot:3;  // Retained for the movement test hook; grid movement no longer uses it
     u32 spriteIdConfirmPokeball:7;
     u32 spriteIdCancelPokeball:7;
     u32 messageId:14;
@@ -332,7 +331,8 @@ static void Task_ReturnToChooseMonAfterText(u8);
 static void UpdateCurrentPartySelection(s8 *, s8);
 static void UpdatePartySelectionSingleLayout(s8 *, s8);
 static void UpdatePartySelectionDoubleLayout(s8 *, s8);
-static s8 GetNewSlotDoubleLayout(s8, s8);
+static void UpdatePartySelectionGridLayout(s8 *, s8, enum BattleTrainer, bool8);
+static s8 GetNewSlotGridLayout(s8, s8, enum BattleTrainer, bool8);
 static void PrintMessage(const u8 *);
 static void Task_PrintAndWaitForText(u8);
 static bool16 IsMonAllowedInPokemonJump(struct Pokemon *);
@@ -465,8 +465,7 @@ static void Task_ChooseMonForMoveRelearner(u8);
 static void CB2_ChooseMonForMoveRelearner(void);
 static void Task_BattlePyramidChooseMonHeldItems(u8);
 static void ShiftMoveSlot(struct BoxPokemon *, u8, u8);
-static void BlitBitmapToPartyWindow_LeftColumn(u8, u8, u8, u8, u8, bool8);
-static void BlitBitmapToPartyWindow_RightColumn(u8, u8, u8, u8, u8, bool8);
+static void BlitBitmapToPartyWindow_Grid(u8, u8, u8, u8, u8, bool8);
 static void CursorCb_Summary(u8);
 static void CursorCb_Switch(u8);
 static void CursorCb_Cancel1(u8);
@@ -999,7 +998,7 @@ static void LoadPartyMenuBoxes(enum PartyMenuLayout layout)
 
     for (i = 0; i < PARTY_SIZE; i++)
     {
-        sPartyMenuBoxes[i].infoRects = &sPartyBoxInfoRects[PARTY_BOX_RIGHT_COLUMN];
+        sPartyMenuBoxes[i].infoRects = &sPartyBoxInfoRects[PARTY_BOX_GRID];
         sPartyMenuBoxes[i].spriteCoords = sPartyMenuSpriteCoords[layout][i];
         sPartyMenuBoxes[i].windowId = i;
         sPartyMenuBoxes[i].monSpriteId = SPRITE_NONE;
@@ -1007,14 +1006,6 @@ static void LoadPartyMenuBoxes(enum PartyMenuLayout layout)
         sPartyMenuBoxes[i].pokeballSpriteId = SPRITE_NONE;
         sPartyMenuBoxes[i].statusSpriteId = SPRITE_NONE;
     }
-
-    // The first party mon goes in the left column
-    sPartyMenuBoxes[0].infoRects = &sPartyBoxInfoRects[PARTY_BOX_LEFT_COLUMN];
-
-    if (layout == PARTY_LAYOUT_MULTI_SHOWCASE)
-        sPartyMenuBoxes[3].infoRects = &sPartyBoxInfoRects[PARTY_BOX_LEFT_COLUMN];
-    else if (layout == PARTY_LAYOUT_DOUBLE || layout == PARTY_LAYOUT_MULTI)
-        sPartyMenuBoxes[1].infoRects = &sPartyBoxInfoRects[PARTY_BOX_LEFT_COLUMN];
 }
 
 static void RenderPartyMenuBox(u8 slot)
@@ -1919,100 +1910,99 @@ static void UpdateCurrentPartySelection(s8 *slotPtr, s8 movementDir)
 static void UpdatePartySelectionSingleLayout(s8 *slotPtr, s8 movementDir)
 {
     enum BattleTrainer partyTrainer = (gPartyMenu.layout == PARTY_LAYOUT_MULTI_FULL_PARTNER) ? B_TRAINER_PARTNER : B_TRAINER_PLAYER;
-    // PARTY_SIZE + 1 is Cancel, PARTY_SIZE is Confirm
-    switch (movementDir)
-    {
-    case MENU_DIR_UP:
-        if (*slotPtr == 0)
-        {
-            *slotPtr = PARTY_SIZE + 1;
-        }
-        else if (*slotPtr == PARTY_SIZE)
-        {
-            *slotPtr = gPartiesCount[partyTrainer] - 1;
-        }
-        else if (*slotPtr == PARTY_SIZE + 1)
-        {
-            if (sPartyMenuInternal->chooseHalf)
-                *slotPtr = PARTY_SIZE;
-            else
-                *slotPtr = gPartiesCount[partyTrainer] - 1;
-        }
-        else
-        {
-            (*slotPtr)--;
-        }
-        break;
-    case MENU_DIR_DOWN:
-        if (*slotPtr == PARTY_SIZE + 1)
-        {
-            *slotPtr = 0;
-        }
-        else
-        {
-            if (*slotPtr == gPartiesCount[partyTrainer] - 1)
-            {
-                if (sPartyMenuInternal->chooseHalf)
-                    *slotPtr = PARTY_SIZE;
-                else
-                    *slotPtr = PARTY_SIZE + 1;
-            }
-            else
-            {
-                (*slotPtr)++;
-            }
-        }
-        break;
-    case MENU_DIR_RIGHT:
-        if (gPartiesCount[partyTrainer] != 1 && *slotPtr == 0)
-        {
-            if (sPartyMenuInternal->lastSelectedSlot == 0)
-                *slotPtr = 1;
-            else
-                *slotPtr = sPartyMenuInternal->lastSelectedSlot;
-        }
-        break;
-    case MENU_DIR_LEFT:
-        if (*slotPtr != 0 && *slotPtr != PARTY_SIZE && *slotPtr != PARTY_SIZE + 1)
-        {
-            sPartyMenuInternal->lastSelectedSlot = *slotPtr;
-            *slotPtr = 0;
-        }
-        break;
-    }
+    UpdatePartySelectionGridLayout(slotPtr, movementDir, partyTrainer, FALSE);
 }
 
 static void UpdatePartySelectionDoubleLayout(s8 *slotPtr, s8 movementDir)
 {
-    // PARTY_SIZE + 1 is Cancel, PARTY_SIZE is Confirm
-    // newSlot is used temporarily as a movement direction during its later assignment
-    s8 newSlot = movementDir;
+    UpdatePartySelectionGridLayout(slotPtr, movementDir, B_TRAINER_PLAYER, TRUE);
+}
 
+// HGSS-style grid movement: the slots form two columns of three, with even
+// slots in the left column and odd slots in the right column. Left/Right move
+// within the same row, Up/Down move within the same column, and empty slots
+// are skipped so the cursor never lands on one.
+// When useSpeciesCheck is FALSE, a slot counts as occupied when it is within
+// the given trainer's party count. When TRUE, occupancy is checked per menu
+// id instead, which the layouts that interleave two parties require.
+static bool8 PartyGridSlotIsOccupied(s8 slot, enum BattleTrainer partyTrainer, bool8 useSpeciesCheck)
+{
+    if (useSpeciesCheck)
+        return GetMonData(GetPartyMonFromPartyMenuId(slot), MON_DATA_SPECIES) != SPECIES_NONE;
+    return slot < gPartiesCount[partyTrainer];
+}
+
+static s8 GetLastOccupiedPartyGridSlot(enum BattleTrainer partyTrainer, bool8 useSpeciesCheck)
+{
+    s8 slot;
+
+    for (slot = PARTY_SIZE - 1; slot >= 0; slot--)
+    {
+        if (PartyGridSlotIsOccupied(slot, partyTrainer, useSpeciesCheck))
+            return slot;
+    }
+    return 0;
+}
+
+static s8 GetNewSlotGridLayout(s8 slot, s8 movementDir, enum BattleTrainer partyTrainer, bool8 useSpeciesCheck)
+{
+    if (movementDir == MENU_DIR_LEFT || movementDir == MENU_DIR_RIGHT)
+    {
+        // The other column in the same row is the only possible destination
+        s8 target = (movementDir == MENU_DIR_RIGHT) ? slot + 1 : slot - 1;
+
+        if (target < 0 || target >= PARTY_SIZE)
+            return -1;
+        if ((target >> 1) != (slot >> 1))
+            return -1;
+        if (!PartyGridSlotIsOccupied(target, partyTrainer, useSpeciesCheck))
+            return -1;
+        return target;
+    }
+    else
+    {
+        // Scan the same column for the next occupied slot
+        s8 step = (movementDir == MENU_DIR_DOWN) ? 2 : -2;
+
+        for (slot += step; slot >= 0 && slot < PARTY_SIZE; slot += step)
+        {
+            if (PartyGridSlotIsOccupied(slot, partyTrainer, useSpeciesCheck))
+                return slot;
+        }
+        return -1;
+    }
+}
+
+static void UpdatePartySelectionGridLayout(s8 *slotPtr, s8 movementDir, enum BattleTrainer partyTrainer, bool8 useSpeciesCheck)
+{
+    s8 newSlot;
+
+    // PARTY_SIZE + 1 is Cancel, PARTY_SIZE is Confirm
     switch (movementDir)
     {
     case MENU_DIR_UP:
-        if (*slotPtr == 0)
+        if (*slotPtr == 0 || *slotPtr == 1)
         {
+            // The top row wraps around to Cancel
             *slotPtr = PARTY_SIZE + 1;
-            break;
         }
         else if (*slotPtr == PARTY_SIZE)
         {
-            *slotPtr = gPartiesCount[B_TRAINER_PLAYER] - 1;
-            break;
+            *slotPtr = GetLastOccupiedPartyGridSlot(partyTrainer, useSpeciesCheck);
         }
         else if (*slotPtr == PARTY_SIZE + 1)
         {
             if (sPartyMenuInternal->chooseHalf)
-            {
                 *slotPtr = PARTY_SIZE;
-                break;
-            }
-            (*slotPtr)--;
+            else
+                *slotPtr = GetLastOccupiedPartyGridSlot(partyTrainer, useSpeciesCheck);
         }
-        newSlot = GetNewSlotDoubleLayout(*slotPtr, newSlot);
-        if (newSlot != -1)
-            *slotPtr = newSlot;
+        else
+        {
+            newSlot = GetNewSlotGridLayout(*slotPtr, movementDir, partyTrainer, useSpeciesCheck);
+            if (newSlot != -1)
+                *slotPtr = newSlot;
+        }
         break;
     case MENU_DIR_DOWN:
         if (*slotPtr == PARTY_SIZE)
@@ -2025,64 +2015,42 @@ static void UpdatePartySelectionDoubleLayout(s8 *slotPtr, s8 movementDir)
         }
         else
         {
-            newSlot = GetNewSlotDoubleLayout(*slotPtr, MENU_DIR_DOWN);
-            if (newSlot == -1)
-            {
-                if (sPartyMenuInternal->chooseHalf)
-                    *slotPtr = PARTY_SIZE;
-                else
-                    *slotPtr = PARTY_SIZE + 1;
-            }
-            else
+            newSlot = GetNewSlotGridLayout(*slotPtr, movementDir, partyTrainer, useSpeciesCheck);
+            if (newSlot != -1)
             {
                 *slotPtr = newSlot;
             }
+            else if (sPartyMenuInternal->chooseHalf)
+            {
+                *slotPtr = PARTY_SIZE;
+            }
+            else
+            {
+                *slotPtr = PARTY_SIZE + 1;
+            }
+        }
+        break;
+    case MENU_DIR_LEFT:
+        if (*slotPtr == PARTY_SIZE)
+        {
+            // From Confirm, move to the last occupied slot, skipping empty slots
+            *slotPtr = GetLastOccupiedPartyGridSlot(partyTrainer, useSpeciesCheck);
+        }
+        else if (*slotPtr != PARTY_SIZE + 1)
+        {
+            newSlot = GetNewSlotGridLayout(*slotPtr, movementDir, partyTrainer, useSpeciesCheck);
+            if (newSlot != -1)
+                *slotPtr = newSlot;
         }
         break;
     case MENU_DIR_RIGHT:
-    {
-        u8 menuId;
-
-        if (*slotPtr == 0)
-            menuId = (sPartyMenuInternal->lastSelectedSlot == 3) ? 3 : 2;
-        else if (*slotPtr == 1)
-            menuId = (sPartyMenuInternal->lastSelectedSlot == 5) ? 5 : 4;
-        else
-            return;
-
-        struct Pokemon *party = NULL;
-        s8 partySlot = 0;
-        GetPartyAndSlotFromPartyMenuId(menuId, &party, &partySlot);
-
-        if (GetMonData(&party[partySlot], MON_DATA_SPECIES) != SPECIES_NONE)
-            *slotPtr = menuId;
-        break;
-    }
-    case MENU_DIR_LEFT:
-        if (*slotPtr == 2 || *slotPtr == 3)
+        if (*slotPtr != PARTY_SIZE && *slotPtr != PARTY_SIZE + 1)
         {
-            sPartyMenuInternal->lastSelectedSlot = *slotPtr;
-            *slotPtr = 0;
-        }
-        else if (*slotPtr == 4 || *slotPtr == 5)
-        {
-            sPartyMenuInternal->lastSelectedSlot = *slotPtr;
-            *slotPtr = 1;
+            newSlot = GetNewSlotGridLayout(*slotPtr, movementDir, partyTrainer, useSpeciesCheck);
+            if (newSlot != -1)
+                *slotPtr = newSlot;
         }
         break;
-    }
-}
-
-static s8 GetNewSlotDoubleLayout(s8 slotId, s8 movementDir)
-{
-    while (TRUE)
-    {
-        slotId += movementDir;
-
-        if ((u8)slotId >= PARTY_SIZE)
-            return -1;
-        if (GetMonData(GetPartyMonFromPartyMenuId(slotId), MON_DATA_SPECIES) != SPECIES_NONE)
-            return slotId;
     }
 }
 
@@ -2547,35 +2515,22 @@ static void BlitBitmapToPartyWindow(u8 windowId, const u8 *b, u8 c, u8 x, u8 y, 
     }
 }
 
-static void BlitBitmapToPartyWindow_LeftColumn(u8 windowId, u8 x, u8 y, u8 width, u8 height, bool8 hideHP)
+static void BlitBitmapToPartyWindow_Grid(u8 windowId, u8 x, u8 y, u8 width, u8 height, bool8 hideHP)
 {
     if (width == 0 && height == 0)
     {
-        width = 10;
-        height = 7;
+        width = 14;
+        height = 5;
     }
     if (hideHP == FALSE)
-        BlitBitmapToPartyWindow(windowId, sSlotTilemap_Main, 10, x, y, width, height);
+        BlitBitmapToPartyWindow(windowId, sSlotTilemap_Grid, 14, x, y, width, height);
     else
-        BlitBitmapToPartyWindow(windowId, sSlotTilemap_MainNoHP, 10, x, y, width, height);
-}
-
-static void BlitBitmapToPartyWindow_RightColumn(u8 windowId, u8 x, u8 y, u8 width, u8 height, bool8 hideHP)
-{
-    if (width == 0 && height == 0)
-    {
-        width = 18;
-        height = 3;
-    }
-    if (hideHP == FALSE)
-        BlitBitmapToPartyWindow(windowId, sSlotTilemap_Wide, 18, x, y, width, height);
-    else
-        BlitBitmapToPartyWindow(windowId, sSlotTilemap_WideNoHP, 18, x, y, width, height);
+        BlitBitmapToPartyWindow(windowId, sSlotTilemap_GridNoHP, 14, x, y, width, height);
 }
 
 static void DrawEmptySlot(u8 windowId)
 {
-    BlitBitmapToPartyWindow(windowId, sSlotTilemap_WideEmpty, 18, 0, 0, 18, 3);
+    BlitBitmapToPartyWindow(windowId, sSlotTilemap_GridEmpty, 14, 0, 0, 14, 5);
 }
 
 #define LOAD_PARTY_BOX_PAL(paletteIds, paletteOffsets)                                                    \
@@ -3363,7 +3318,8 @@ static void SwitchSelectedMons(u8 taskId)
         tSlot1Width = GetWindowAttribute(windowIds[0], WINDOW_WIDTH);
         tSlot1Height = GetWindowAttribute(windowIds[0], WINDOW_HEIGHT);
         tSlot1Offset = 0;
-        if (tSlot1Width == 10)
+        // In the grid layout, boxes in the left column slide left and boxes in the right column slide right
+        if (tSlot1Left < 8)
             tSlot1SlideDir = -1;
         else
             tSlot1SlideDir = 1;
@@ -3373,7 +3329,7 @@ static void SwitchSelectedMons(u8 taskId)
         tSlot2Width = GetWindowAttribute(windowIds[1], WINDOW_WIDTH);
         tSlot2Height = GetWindowAttribute(windowIds[1], WINDOW_HEIGHT);
         tSlot2Offset = 0;
-        if (tSlot2Width == 10)
+        if (tSlot2Left < 8)
             tSlot2SlideDir = -1;
         else
             tSlot2SlideDir = 1;
