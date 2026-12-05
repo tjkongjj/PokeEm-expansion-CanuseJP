@@ -7,6 +7,8 @@ void ItemUseOutOfBattle_Rod(u8 taskId);
 void ItemUseOutOfBattle_Itemfinder(u8 taskId);
 void ItemUseOutOfBattle_PokeblockCase(u8 taskId);
 void ItemUseOutOfBattle_FameChecker(u8 taskId);
+void ItemUseOutOfBattle_StoneCase(u8 taskId);
+void ItemUseOutOfBattle_CrystalCase(u8 taskId);
 void ItemUseOutOfBattle_CoinCase(u8 taskId);
 void ItemUseOutOfBattle_PokemonBoxLink(u8 taskId);
 void ItemUseOutOfBattle_PartyRoamerPark(u8 taskId);
