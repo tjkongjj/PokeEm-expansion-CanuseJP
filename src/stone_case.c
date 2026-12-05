@@ -267,7 +267,7 @@ static const struct WindowTemplate sWindowTemplates[] =
         .width = 30,
         .height = 13,
         .paletteNum = 15,
-        .baseBlock = 211
+        .baseBlock = 580
     },
     DUMMY_WIN_TEMPLATE
 };
@@ -395,6 +395,7 @@ static void CB2_StoneCaseSetup(void)
         sState->setupPhase++;
         break;
     case 2:
+        ResetTempTileDataBuffers();
         DecompressAndCopyTileDataToVram(1, sCaseBgTiles, 0, 0, 0);
         sState->setupPhase++;
         break;
@@ -461,7 +462,7 @@ static void StoneCase_VBlankCB(void)
 static void StoneCase_PrintHeader(void)
 {
     FillWindowPixelBuffer(WIN_HEADER, PIXEL_FILL(0));
-    AddTextPrinterParameterized4(WIN_HEADER, FONT_NORMAL, 2, 2, 0, 0, sHeaderColors, TEXT_SKIP_DRAW, GetItemName(StoneCase_GetCaseItem(sState->caseKind)));
+    AddTextPrinterParameterized4(WIN_HEADER, FONT_NORMAL, 12, 2, 0, 0, sHeaderColors, TEXT_SKIP_DRAW, GetItemName(StoneCase_GetCaseItem(sState->caseKind)));
     PutWindowTilemap(WIN_HEADER);
     CopyWindowToVram(WIN_HEADER, COPYWIN_FULL);
 }
@@ -469,7 +470,7 @@ static void StoneCase_PrintHeader(void)
 static void StoneCase_PrintMsgText(const u8 *text)
 {
     FillWindowPixelBuffer(WIN_MSG, PIXEL_FILL(0));
-    AddTextPrinterParameterized4(WIN_MSG, FONT_NORMAL, 2, 2, 0, 0, sMsgColors, TEXT_SKIP_DRAW, text);
+    AddTextPrinterParameterized4(WIN_MSG, FONT_NORMAL, 8, 2, 0, 0, sMsgColors, TEXT_SKIP_DRAW, text);
     PutWindowTilemap(WIN_MSG);
     CopyWindowToVram(WIN_MSG, COPYWIN_FULL);
 }
@@ -540,8 +541,8 @@ static void StoneCase_BuildListAndMenu(void)
     sListMenuTemplate.maxShowed = (n + 1 < 5) ? n + 1 : 5;
     sListMenuTemplate.windowId = WIN_LIST;
     sListMenuTemplate.header_X = 0;
-    sListMenuTemplate.item_X = 8;
-    sListMenuTemplate.cursor_X = 0;
+    sListMenuTemplate.item_X = 23;
+    sListMenuTemplate.cursor_X = 15;
     sListMenuTemplate.upText_Y = 2;
     sListMenuTemplate.cursorPal = 2;
     sListMenuTemplate.fillValue = 0;
