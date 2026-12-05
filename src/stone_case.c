@@ -290,7 +290,7 @@ static const u8 sText_Cancel[] = _("{JPN}やめる");
 static const u8 sText_Empty[] = _("{JPN}なにも はいっていない");
 static const u8 sText_Gave[] = _("{JPN}{STR_VAR_1}に {STR_VAR_2}を\nもたせた");
 static const u8 sText_Swapped[] = _("{JPN}{STR_VAR_1}に {STR_VAR_2}を もたせて\n{STR_VAR_3}を うけとった");
-static const u8 sText_SwapPrompt[] = _("{JPN}{STR_VAR_1}は {STR_VAR_2}を\nもっている。こうかんしますか？");
+static const u8 sText_SwapPrompt[] = _("{JPN}{STR_VAR_1}は {STR_VAR_2}を\nもっている。 こうかんしますか？");
 static const u8 sText_CantFull[] = _("{JPN}バッグも パソコンも いっぱいで\nこうかんできない");
 static const u8 sText_CantMail[] = _("{JPN}メールは こうかんできない");
 
@@ -386,6 +386,10 @@ static void CB2_StoneCaseSetup(void)
         memset(sState->bg1TilemapBuffer, 0, BG_SCREEN_SIZE);
         ResetBgsAndClearDma3BusyFlags(0);
         InitBgsFromTemplates(0, sBgTemplates, NELEMS(sBgTemplates));
+        SetGpuReg(REG_OFFSET_BG0HOFS, 0);
+        SetGpuReg(REG_OFFSET_BG0VOFS, 0);
+        SetGpuReg(REG_OFFSET_BG1HOFS, 0);
+        SetGpuReg(REG_OFFSET_BG1VOFS, 0);
         SetBgTilemapBuffer(1, sState->bg1TilemapBuffer);
         ScheduleBgCopyTilemapToVram(1);
         SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_OBJ_1D_MAP | DISPCNT_OBJ_ON);
