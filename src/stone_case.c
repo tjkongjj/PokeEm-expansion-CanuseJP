@@ -542,7 +542,7 @@ static void StoneCase_BuildListAndMenu(void)
     sListMenuTemplate.moveCursorFunc = NULL;
     sListMenuTemplate.itemPrintFunc = NULL;
     sListMenuTemplate.totalItems = n + 1;
-    sListMenuTemplate.maxShowed = (n + 1 < 5) ? n + 1 : 5;
+    sListMenuTemplate.maxShowed = (n + 1 < 4) ? n + 1 : 4;
     sListMenuTemplate.windowId = WIN_LIST;
     sListMenuTemplate.header_X = 0;
     sListMenuTemplate.item_X = 23;
