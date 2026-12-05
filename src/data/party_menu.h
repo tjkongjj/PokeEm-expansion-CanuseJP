@@ -37,11 +37,11 @@ static const struct PartyMenuBoxInfoRects sPartyBoxInfoRects[] =
         {
             //The below are the x, y, width, and height for each of the following info
             40,  4, 64, 13, // Nickname
-            20, 26, 26,  8, // Level
+            16, 26, 26,  8, // Level
             100,  4,  8,  8, // Gender
-            48, 26, 24,  8, // HP
-            63, 26, 24,  8, // Max HP
-            56, 26, 48,  3  // HP bar
+            52, 26, 24,  8, // HP
+            67, 26, 24,  8, // Max HP
+            56, 18, 48,  3  // HP bar
         },
         48, 16, 64, 16      // Description text (e.g. NO USE)
     },
