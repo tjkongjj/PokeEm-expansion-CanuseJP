@@ -14105,12 +14105,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BERRY_POUCH] =
     {
-        .name = ITEM_NAME("{JPN}ストーンぶくろ"),
-        .pluralName = ITEM_PLURAL_NAME("ストーンぶくろ"),
+        .name = ITEM_NAME("{JPN}ストーンケース"),
+        .pluralName = ITEM_PLURAL_NAME("ストーンケース"),
         .price = 0,
         .description = COMPOUND_STRING(
             "メガストーンを ほぞんする\n"
-            "{JPN}べんりな ふくろ"),
+            "{JPN}べんりな ケース"),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,

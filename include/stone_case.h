@@ -6,7 +6,7 @@
 
 enum StoneCaseKind
 {
-    STONE_CASE_MEGA,    // ストーンぶくろ (Mega Stones)
+    STONE_CASE_MEGA,    // ストーンケース (Mega Stones)
     STONE_CASE_CRYSTAL, // クリスタルケース (Z-Crystals)
 };
 
