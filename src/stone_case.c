@@ -20,6 +20,7 @@
 #include "text.h"
 #include "text_window.h"
 #include "window.h"
+#include "constants/battle.h"
 #include "constants/party_menu.h"
 #include "constants/rgb.h"
 #include "constants/songs.h"
@@ -319,7 +320,7 @@ static void StoneCase_BufferMonNickname(u8 slot)
 {
     u8 nickname[16];
 
-    GetMonData(&gPlayerParty[slot], MON_DATA_NICKNAME, nickname);
+    GetMonData(&gParties[B_TRAINER_PLAYER][slot], MON_DATA_NICKNAME, nickname);
     StringCopy(gStringVar1, nickname);
 }
 
@@ -372,7 +373,6 @@ static void CB2_StoneCaseSetup(void)
         FreeAllSpritePalettes();
         ResetPaletteFade();
         ResetSpriteData();
-        ResetSpriteState();
         ResetTasks();
         sState->setupPhase++;
         break;
@@ -599,7 +599,7 @@ static void Task_StoneCasePartyWait(u8 taskId)
         DestroyListMenuTask(sState->listMenuTaskId, NULL, NULL);
         sState->listMenuTaskId = 0xFF;
         FreeAllWindowBuffers();
-        InitPartyMenu(PARTY_MENU_TYPE_CHOOSE_MON, PARTY_LAYOUT_SINGLE, PARTY_ACTION_CHOOSE_NON_EGG_AND_CLOSE, FALSE, PARTY_MSG_GIVE_TO_WHICH_MON, Task_HandleChooseMonInput, StoneCase_ReturnFromPartyMenu);
+        ChooseMonToGiveItemFromCase(StoneCase_ReturnFromPartyMenu);
         DestroyTask(taskId);
     }
 }
@@ -611,7 +611,7 @@ static void StoneCase_ReturnFromPartyMenu(void)
     sState->needSwapConfirm = FALSE;
     if (slot < PARTY_SIZE)
     {
-        enum Item held = GetMonData(&gPlayerParty[slot], MON_DATA_HELD_ITEM);
+        enum Item held = GetMonData(&gParties[B_TRAINER_PLAYER][slot], MON_DATA_HELD_ITEM);
 
         sState->chosenSlot = slot;
         if (held == ITEM_NONE)
@@ -709,7 +709,7 @@ static void StoneCase_DoGive(void)
 
     itemBytes[0] = sState->chosenItem;
     itemBytes[1] = sState->chosenItem >> 8;
-    SetMonData(&gPlayerParty[sState->chosenSlot], MON_DATA_HELD_ITEM, itemBytes);
+    SetMonData(&gParties[B_TRAINER_PLAYER][sState->chosenSlot], MON_DATA_HELD_ITEM, itemBytes);
     StoneCase_SetOwned(sState->chosenItem, FALSE);
 }
 
