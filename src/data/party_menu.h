@@ -36,11 +36,11 @@ static const struct PartyMenuBoxInfoRects sPartyBoxInfoRects[] =
         BlitBitmapToPartyWindow_Grid,
         {
             //The below are the x, y, width, and height for each of the following info
-            40,  2, 64, 13, // Nickname
-             4, 29, 26,  8, // Level
-            100,  2,  8,  8, // Gender
-            48, 28, 24,  8, // HP
-            63, 28, 24,  8, // Max HP
+            40,  4, 64, 13, // Nickname
+            20, 26, 26,  8, // Level
+            100,  4,  8,  8, // Gender
+            48, 26, 24,  8, // HP
+            63, 26, 24,  8, // Max HP
             56, 26, 48,  3  // HP bar
         },
         48, 16, 64, 16      // Description text (e.g. NO USE)
@@ -147,7 +147,7 @@ static const struct WindowTemplate sSinglePartyMenuWindowTemplate[] =
 {
     { // Party mon 1
         .bg = 0,
-        .tilemapLeft = 0,
+        .tilemapLeft = 1,
         .tilemapTop = 0,
         .width = 14,
         .height = 5,
@@ -215,7 +215,7 @@ static const struct WindowTemplate sDoublePartyMenuWindowTemplate[] =
 {
     { // Party mon 1
         .bg = 0,
-        .tilemapLeft = 0,
+        .tilemapLeft = 1,
         .tilemapTop = 0,
         .width = 14,
         .height = 5,
@@ -283,7 +283,7 @@ static const struct WindowTemplate sMultiPartyMenuWindowTemplate[] =
 {
     { // Party mon 1
         .bg = 0,
-        .tilemapLeft = 0,
+        .tilemapLeft = 1,
         .tilemapTop = 0,
         .width = 14,
         .height = 5,
@@ -351,7 +351,7 @@ static const struct WindowTemplate sShowcaseMultiPartyMenuWindowTemplate[] =
 {
     { // Party mon 1
         .bg = 0,
-        .tilemapLeft = 0,
+        .tilemapLeft = 1,
         .tilemapTop = 0,
         .width = 14,
         .height = 5,
@@ -410,7 +410,7 @@ static const struct WindowTemplate sShowcaseMultiFullPartyMenuWindowTemplate[] =
 {
     { // Party mon 1
         .bg = 0,
-        .tilemapLeft = 0,
+        .tilemapLeft = 1,
         .tilemapTop = 0,
         .width = 14,
         .height = 5,
