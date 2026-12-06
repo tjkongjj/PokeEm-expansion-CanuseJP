@@ -358,7 +358,11 @@ static void PickupToast_Start(void)
     LoadMessageBoxAndBorderGfx();
     FillWindowPixelBuffer(win, PIXEL_FILL(0));
     DrawStdWindowFrame(win, FALSE);
-    AddTextPrinterParameterized(win, FONT_NORMAL, sPickupToastText, TOAST_TEXT_X, TOAST_TEXT_Y, TEXT_SKIP_DRAW, NULL);
+    // The text printer does not expand {STR_VAR_1} by itself (RenderText
+    // just skips the placeholder), so expand the nickname into the text
+    // first; printing the raw string shows "が なにかを" with no name.
+    StringExpandPlaceholders(gStringVar4, sPickupToastText);
+    AddTextPrinterParameterized(win, FONT_NORMAL, gStringVar4, TOAST_TEXT_X, TOAST_TEXT_Y, TEXT_SKIP_DRAW, NULL);
     CopyWindowToVram(win, COPYWIN_GFX);
 
     LoadMonIconPalette(sToastSpecies);
@@ -367,6 +371,10 @@ static void PickupToast_Start(void)
     {
         sToastIconId = spriteId;
         sToastIconUp = TRUE;
+        // Mon icons default to OAM priority 1, but the field's BG0 (the
+        // toast window's layer) is priority 0, so the white window would
+        // cover the icon. Raise this sprite above BG0.
+        gSprites[spriteId].oam.priority = 0;
     }
     sToastReveal = 0;
     sToastTimer = 0;
