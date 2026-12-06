@@ -234,16 +234,20 @@ static void Task_RunTimeBasedEvents(u8 taskId)
 // The standard frame is drawn 1 tile outside the window on all sides
 // (WindowFunc_DrawStandardFrame), so the window must sit 1 tile in from
 // the top-right corner or the frame's top row and right column fall
-// off-screen. With LEFT 10 / TOP 1 the frame spans tiles (9..29, 0..7).
-#define TOAST_LEFT        10
+// off-screen. With LEFT 14 / TOP 1 the frame spans tiles (13..29, 0..6).
+// The icon sits right before the text ("bun-tou sugu") and the window is
+// narrowed from the left to the icon, so the left margin is 4px too.
+// Height is 5 tiles: no Pickup mon has a big icon, so the 32px icon and
+// the 2 text lines fit with the content centred on y=28.
+#define TOAST_LEFT        14
 #define TOAST_TOP         1
-#define TOAST_WIDTH       19
-#define TOAST_HEIGHT      6
-#define TOAST_TEXT_X      42
+#define TOAST_WIDTH       15
+#define TOAST_HEIGHT      5
+#define TOAST_TEXT_X      32
 #define TOAST_TEXT_Y      8
-// Icon y follows the window down 1 tile so its position inside the
-// window (and against the text) is unchanged.
-#define TOAST_ICON_Y      32
+// Icon y centres the icon on the 5-tile window's middle (y=28), same
+// as the 2 text lines.
+#define TOAST_ICON_Y      28
 #define TOAST_STEP_TILES  3
 #define TOAST_SHOW_FRAMES 180
 
@@ -294,7 +298,7 @@ static void PickupToast_Paint(void)
         PutWindowRectTilemap(sToastWindowId, TOAST_WIDTH - sToastReveal, 0, sToastReveal, TOAST_HEIGHT);
     CopyBgTilemapBufferToVram(0);
     if (sToastIconUp)
-        gSprites[sToastIconId].x = (TOAST_LEFT + TOAST_WIDTH - sToastReveal) * 8 + 20;
+        gSprites[sToastIconId].x = (TOAST_LEFT + TOAST_WIDTH - sToastReveal) * 8 + 13;
 }
 
 static void PickupToast_Stop(bool8 clearTilemap)
@@ -373,7 +377,7 @@ static void PickupToast_Start(void)
     CopyWindowToVram(win, COPYWIN_GFX);
 
     LoadMonIconPalette(sToastSpecies);
-    spriteId = CreateMonIcon(sToastSpecies, SpriteCB_MonIcon, (TOAST_LEFT + TOAST_WIDTH) * 8 + 20, TOAST_ICON_Y, 0, sToastPersonality);
+    spriteId = CreateMonIcon(sToastSpecies, SpriteCB_MonIcon, (TOAST_LEFT + TOAST_WIDTH) * 8 + 13, TOAST_ICON_Y, 0, sToastPersonality);
     if (spriteId != SPRITE_NONE)
     {
         sToastIconId = spriteId;
