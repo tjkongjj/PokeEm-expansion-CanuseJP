@@ -1,3 +1,24 @@
+## このフォークのクレジット
+
+このフォーク（tjkongjj / PokeEm-expansion-CanuseJP）は、以下の方々・プロジェクトの成果の上に成り立っています。
+
+### このフォーク
+- **tjkongjj** — このフォークの開発（日本語化の継続、ストーリーやシステムの追加）
+- **koziyagoukei** — [PokeEm-expansion-CanuseJP](https://github.com/koziyagoukei/PokeEm-expansion-CanuseJP)（日本語対応の土台、frontier-hack ブランチ）
+
+### ベース・上流
+- **[rh-hideout / pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion)** — ベースとなる拡張版（開発者・貢献者は下記の Credits を参照。利用する際は RHH のクレジット表記をお願いします）
+- **[pret / pokeemerald](https://github.com/pret/pokeemerald)** — エメラルドの逆コンパイル
+
+### 移植・参考にした作品と作者
+- **クエストシステム** — [Pokémon Dreamstone Mysteries](https://github.com/dsmyst/dreamstone-mysteries) の仕組みを移植。原作者：**dsmyst**、デザイン：**Skeli**（Pokémon Unbound）、逆コンパイル版の実装：**pkmnsnfrm**（クレジットはソースコード内にも残しています）
+- **ゆうらん（自由飛行）** — **pm-start** の [fly-reload](https://github.com/pm-start/fly-reload) を仕様の参考にしました
+- **時報（フィールドニュース）** — ソース提供：**pkhk_BeGiNNeR**
+- **ものひろい通知のトースト表示** — **pkhk_BeGiNNeR** のトースト表示を参考にしました
+- **手持ち画面のHGSS化** — 2016年頃の手持ち画面準HGSS化パッチ（FR / Em）の仕様を参考に再実装しました
+
+---
+
 ## Credits ✨
 
 Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/en/reference/emoji-key/)):

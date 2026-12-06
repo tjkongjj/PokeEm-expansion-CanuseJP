@@ -189,7 +189,7 @@ cd <リポジトリ名>
 本プロジェクトを取得する場合の例:
 
 ```bash
-git clone https://github.com/koziyagoukei/PokeEm-expansion-CanuseJP.git
+git clone https://github.com/tjkongjj/PokeEm-expansion-CanuseJP.git
 cd PokeEm-expansion-CanuseJP
 ```
 
