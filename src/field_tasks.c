@@ -1,4 +1,5 @@
 #include "global.h"
+#include "bg.h"
 #include "bike.h"
 #include "clock.h"
 #include "event_data.h"
@@ -12,15 +13,21 @@
 #include "fieldmap.h"
 #include "item.h"
 #include "main.h"
+#include "map_name_popup.h"
+#include "menu.h"
 #include "metatile_behavior.h"
 #include "overworld.h"
 #include "palette.h"
 #include "pokemon.h"
+#include "pokemon_icon.h"
 #include "script.h"
+#include "sprite.h"
 #include "secret_base.h"
 #include "sound.h"
 #include "string_util.h"
 #include "task.h"
+#include "text.h"
+#include "window.h"
 #include "config/overworld.h"
 #include "constants/field_tasks.h"
 #include "constants/items.h"
@@ -198,43 +205,245 @@ static void Task_RunTimeBasedEvents(u8 taskId)
     }
 }
 
-// After a won battle, Cmd_pickup records the party slots whose Pokémon used
-// Pickup to grab an item in VAR_PICKUP_NOTIF_MASK. Once the player is back on
-// the field with free control, show a message for each of them.
-static void Task_PickupNotification(u8 taskId)
+// Pickup toast. After a won battle, Cmd_pickup records the party slots
+// whose Pokémon used Pickup to grab an item in VAR_PICKUP_NOTIF_MASK (the
+// item itself stays in the Pokémon's held slot). Once the player is back
+// on the field, this task shows a non-modal toast at the top-right for
+// each of them in party order: the Pokémon's party icon and the text
+// "{nickname}が なにかを ひろったようだ！" (the item name is not shown).
+// The player keeps control while a toast is up.
+//
+// The field news ticker has priority over the top of the screen: a toast
+// never starts while the ticker is active, and the ticker does not start
+// while a toast is up (see Task_FieldNews). Simultaneous display is not
+// possible anyway: the ticker rewrites BG0HOFS every frame while it
+// scrolls, which would drag the toast's window away from its icon sprite.
+//
+// Bug rules carried over from the field news work:
+//  - no non-zero-initialized statics (a plain .data section is discarded
+//    by the linker script); all state below is zero-initialized and
+//    TOAST_OFF is 0.
+//  - the toast never touches the BG scroll offsets.
+//  - its BG0 tiles (0x280-0x2F1) collide with nothing else on the field:
+//    dialogue/standard frames live at 0x200+, the ticker at 0x240-0x27F.
+//  - every exit path goes through PickupToast_Stop so the window and the
+//    icon sprite never leak.
+
+#define TOAST_BASE_TILE   0x280
+#define TOAST_PAL         15
+#define TOAST_LEFT        11
+#define TOAST_WIDTH       19
+#define TOAST_HEIGHT      6
+#define TOAST_TEXT_X      42
+#define TOAST_TEXT_Y      8
+#define TOAST_ICON_Y      24
+#define TOAST_STEP_TILES  3
+#define TOAST_SHOW_FRAMES 180
+
+enum PickupToastState
 {
-    if (VarGet(VAR_PICKUP_NOTIF_MASK) == 0)
-        return;
-    if (ArePlayerFieldControlsLocked() || ScriptContext_IsEnabled() || gPaletteFade.active)
-        return;
-    ScriptContext_SetupScript(EventScript_PickupNotification);
+    TOAST_OFF,
+    TOAST_SLIDE_IN,
+    TOAST_SHOW,
+    TOAST_SLIDE_OUT
+};
+
+static const u8 sPickupToastText[] = _("{STR_VAR_1}が なにかを\nひろったようだ！");
+
+static u8 sToastState;
+static u16 sToastTimer;
+static u8 sToastReveal;
+static u8 sToastWindowId;
+static bool8 sToastWindowUp;
+static u8 sToastIconId;
+static bool8 sToastIconUp;
+static u32 sToastLastFrame;
+static u16 sToastSpecies;
+static u32 sToastPersonality;
+
+bool8 IsPickupToastActive(void)
+{
+    return sToastState != TOAST_OFF;
 }
 
-// Called from EventScript_PickupNotification in a loop. Buffers the nickname
-// and held item of the next party slot recorded in VAR_PICKUP_NOTIF_MASK into
-// STR_VAR_1 / STR_VAR_2 and clears its bit. Sets VAR_RESULT to FALSE when no
-// recorded slot is left (or the item is somehow gone).
-void PickupNotification_PrepareNext(void)
+// Same guard set the field news ticker uses, plus the ticker itself: a
+// toast only lives on a free field. The control lock is included so a
+// toast also folds away before battles and menus, while its window and
+// sprite ids are still valid.
+static bool8 PickupToast_ShouldHide(void)
+{
+    return gMain.callback2 != CB2_Overworld
+        || ScriptContext_IsEnabled()
+        || ArePlayerFieldControlsLocked()
+        || gPaletteFade.active
+        || IsMapNamePopupActive()
+        || IsFieldNewsActive();
+}
+
+static void PickupToast_Paint(void)
+{
+    FillBgTilemapBufferRect(0, 0, TOAST_LEFT, 0, TOAST_WIDTH, TOAST_HEIGHT, 0);
+    if (sToastReveal > 0)
+        PutWindowRectTilemap(sToastWindowId, TOAST_WIDTH - sToastReveal, 0, sToastReveal, TOAST_HEIGHT);
+    CopyBgTilemapBufferToVram(0);
+    if (sToastIconUp)
+        gSprites[sToastIconId].x = (30 - sToastReveal) * 8 + 20;
+}
+
+static void PickupToast_Stop(bool8 clearTilemap)
+{
+    if (sToastIconUp)
+    {
+        FreeAndDestroyMonIconSprite(&gSprites[sToastIconId]);
+        sToastIconUp = FALSE;
+    }
+    if (sToastWindowUp)
+    {
+        if (clearTilemap)
+            ClearStdWindowAndFrame(sToastWindowId, TRUE);
+        RemoveWindow(sToastWindowId);
+        sToastWindowUp = FALSE;
+    }
+    sToastState = TOAST_OFF;
+    sToastTimer = 0;
+    sToastReveal = 0;
+}
+
+// Pops the next party slot recorded in VAR_PICKUP_NOTIF_MASK and buffers
+// what the toast needs (nickname in STR_VAR_1, species and personality
+// for the icon). Returns FALSE when no recorded slot is left (or the
+// picked-up item is somehow gone).
+static bool8 PickupToast_PrepareNext(void)
 {
     u32 i;
 
-    gSpecialVar_Result = FALSE;
     for (i = 0; i < PARTY_SIZE; i++)
     {
         u32 mask = VarGet(VAR_PICKUP_NOTIF_MASK);
-        enum Item heldItem;
 
         if (!(mask & (1 << i)))
             continue;
         VarSet(VAR_PICKUP_NOTIF_MASK, mask & ~(1 << i));
-        heldItem = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_HELD_ITEM);
-        if (heldItem == ITEM_NONE)
+        if (GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_HELD_ITEM) == ITEM_NONE)
             continue;
         GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_NICKNAME, gStringVar1);
-        CopyItemName(heldItem, gStringVar2);
-        gSpecialVar_Result = TRUE;
-        return;
+        sToastSpecies = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_SPECIES);
+        sToastPersonality = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_PERSONALITY);
+        return TRUE;
     }
+    return FALSE;
+}
+
+static void PickupToast_Start(void)
+{
+    static const struct WindowTemplate sToastWindowTemplate = {
+        .bg = 0,
+        .tilemapLeft = TOAST_LEFT,
+        .tilemapTop = 0,
+        .width = TOAST_WIDTH,
+        .height = TOAST_HEIGHT,
+        .paletteNum = TOAST_PAL,
+        .baseBlock = TOAST_BASE_TILE
+    };
+    u8 win = AddWindow(&sToastWindowTemplate);
+    u8 spriteId;
+
+    if (win == WINDOW_NONE)
+        return;
+    sToastWindowId = win;
+    sToastWindowUp = TRUE;
+
+    // Make sure palette 15 holds the standard window palette and the
+    // standard frame graphics are loaded (same as the field news ticker)
+    LoadMessageBoxAndBorderGfx();
+    FillWindowPixelBuffer(win, PIXEL_FILL(0));
+    DrawStdWindowFrame(win, FALSE);
+    AddTextPrinterParameterized(win, FONT_NORMAL, sPickupToastText, TOAST_TEXT_X, TOAST_TEXT_Y, TEXT_SKIP_DRAW, NULL);
+    CopyWindowToVram(win, COPYWIN_GFX);
+
+    LoadMonIconPalette(sToastSpecies);
+    spriteId = CreateMonIcon(sToastSpecies, SpriteCB_MonIcon, 30 * 8 + 20, TOAST_ICON_Y, 0, sToastPersonality);
+    if (spriteId != SPRITE_NONE)
+    {
+        sToastIconId = spriteId;
+        sToastIconUp = TRUE;
+    }
+    sToastReveal = 0;
+    sToastTimer = 0;
+    sToastState = TOAST_SLIDE_IN;
+}
+
+static void PickupToast_Update(void)
+{
+    switch (sToastState)
+    {
+    case TOAST_SLIDE_IN:
+        sToastReveal += TOAST_STEP_TILES;
+        if (sToastReveal >= TOAST_WIDTH)
+        {
+            sToastReveal = TOAST_WIDTH;
+            sToastState = TOAST_SHOW;
+            sToastTimer = 0;
+        }
+        PickupToast_Paint();
+        break;
+    case TOAST_SHOW:
+        if (++sToastTimer >= TOAST_SHOW_FRAMES)
+            sToastState = TOAST_SLIDE_OUT;
+        break;
+    case TOAST_SLIDE_OUT:
+        if (sToastReveal <= TOAST_STEP_TILES)
+            PickupToast_Stop(TRUE);
+        else
+        {
+            sToastReveal -= TOAST_STEP_TILES;
+            PickupToast_Paint();
+        }
+        break;
+    }
+}
+
+static void Task_PickupNotification(u8 taskId)
+{
+    u32 frame = gMain.vblankCounter2;
+
+    if (sToastState != TOAST_OFF)
+    {
+        if ((u32)(frame - sToastLastFrame) > 4)
+        {
+            // The task did not run for a while (battle, full-screen menu,
+            // ...): the window and sprite systems were reset meanwhile,
+            // so the saved ids are void. Drop them without touching
+            // anything; slots that were not shown yet stay in the mask
+            // and are shown once the field is free again.
+            sToastState = TOAST_OFF;
+            sToastWindowUp = FALSE;
+            sToastIconUp = FALSE;
+            sToastReveal = 0;
+            sToastTimer = 0;
+        }
+        else if (PickupToast_ShouldHide())
+        {
+            // While the map name popup owns the top rows its tilemap is
+            // left alone (same rule as the field news ticker); the stale
+            // rect is repainted by the next map load or toast.
+            PickupToast_Stop(!IsMapNamePopupActive());
+        }
+        else
+        {
+            PickupToast_Update();
+        }
+    }
+    sToastLastFrame = frame;
+
+    if (sToastState != TOAST_OFF)
+        return;
+    if (VarGet(VAR_PICKUP_NOTIF_MASK) == 0)
+        return;
+    if (PickupToast_ShouldHide())
+        return;
+    if (PickupToast_PrepareNext())
+        PickupToast_Start();
 }
 
 #undef tState

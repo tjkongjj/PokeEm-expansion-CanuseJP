@@ -1,5 +1,6 @@
 #include "global.h"
 #include "field_news.h"
+#include "field_tasks.h"
 #include "bg.h"
 #include "gpu_regs.h"
 #include "main.h"
@@ -440,7 +441,10 @@ void Task_FieldNews(u8 taskId)
     }
     sLastFrame = frame;
 
-    if (!sPending || sState != NEWS_OFF || FieldNews_ShouldHide())
+    // The pickup toast yields to the ticker, and in return the ticker
+    // waits while a toast is up: the ticker's BG0 scroll offsets would
+    // drag the toast's window away from its icon sprite.
+    if (!sPending || sState != NEWS_OFF || FieldNews_ShouldHide() || IsPickupToastActive())
         return;
     if (FieldNews_Start(sPendingHour))
         sPending = FALSE;
