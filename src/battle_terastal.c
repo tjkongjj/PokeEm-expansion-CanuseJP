@@ -102,11 +102,8 @@ bool32 CanTerastallize(enum BattlerId battler)
         return FALSE;
     }
 
-    bool32 frontierFollowUp = IsFrontierZFollowUpBattle();
-
     // Check if Trainer has already Terastallized.
-    if (HasTrainerUsedGimmick(battler, GIMMICK_TERA)
-     || (frontierFollowUp && HasTrainerUsedGimmick(battler, GIMMICK_DYNAMAX)))
+    if (IsGimmickLimitReached(battler, GIMMICK_TERA))
         return FALSE;
 
     // Check if this Pokemon has already used another gimmick.
@@ -123,7 +120,7 @@ bool32 CanTerastallize(enum BattlerId battler)
         return FALSE;
 
     // Check if battler is holding a Z-Crystal or Mega Stone.
-    if ((!TESTING || frontierFollowUp)
+    if ((!TESTING || UseZMoveFollowUpRules())
      && (holdEffect == HOLD_EFFECT_MEGA_STONE || (holdEffect == HOLD_EFFECT_Z_CRYSTAL && !zFollowUp)))
         return FALSE;
 

@@ -32,7 +32,7 @@
     "protocol": {
       "battle_controller_commands": "e75651b87efc2adb4441c6f9d016b7a5c87ad8e8dbfa2f59301fdec794e1a3cf",
       "battle_controller_requests": "e96abd3b5da6767581339bf8f3a569132350091d0a8e19167827c5a68d8a4fe5",
-      "battle_controller_returns": "ff6c969fa4f1e2b887294315603e117b8ea50f5514749d5148aae8866095a1f5",
+      "battle_controller_returns": "9b30245020fa805c391df70ee6976e53fe60887b903df3cb174dd7e52cd4d304",
       "battle_gimmicks": "970439450ec32f8ff5fad0e594224d55ebc07f6205bf07437053b90e5f0453f5",
       "battle_sync_config": "36002798d00add172bd874d488cc224e1edefd1eca012041de090251a2b3bc02",
       "battle_type_flags": "ff98d28d17414754d12b9a0be3509b63bb33233738d16c0a0e4e32edd3ddf935",
@@ -44,11 +44,11 @@
   },
   "data_layout_version": 2,
   "fingerprints": {
-    "combined": "4cbda18a9fdce68f58f5e5eaf3dfeea829025e97db3542f2e4c6204e020769df",
+    "combined": "670ccaf252509d66d964ed1acc7a0aaa424135f7015a59b852611405c6959138",
     "data_layout": "d0e165d060d75eb30518db9474370babae9c2b9c8e68788c1824cc9810a2fba6",
-    "protocol": "99a8ebe40d6c9422bf783d4d83d880fe8a6a617cbae46fcba1d09eeae72645aa"
+    "protocol": "814ca7da03b1be9723e0f5342e9e5a3bd686f019918744cf6f1e2b64d79af2fc"
   },
-  "link_compat_version": 18,
+  "link_compat_version": 19,
   "schema_version": 1,
   "summary": {
     "buffer_sizes": {

@@ -131,9 +131,7 @@ bool32 CanUseZMove(enum BattlerId battler)
         return FALSE;
 
     // Check if Trainer has already used a Z-Move.
-    if (HasTrainerUsedGimmick(battler, GIMMICK_Z_MOVE)
-     || (IsFrontierZFollowUpBattle()
-       && (HasTrainerUsedGimmick(battler, GIMMICK_TERA) || HasTrainerUsedGimmick(battler, GIMMICK_DYNAMAX))))
+    if (IsGimmickLimitReached(battler, GIMMICK_Z_MOVE))
         return FALSE;
 
     // Check if battler has another gimmick active.
