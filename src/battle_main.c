@@ -46,6 +46,7 @@
 #include "pokemon.h"
 #include "pokerus.h"
 #include "random.h"
+#include "raid_den.h"
 #include "recorded_battle.h"
 #include "roamer.h"
 #include "safari_zone.h"
@@ -3653,6 +3654,17 @@ static void TryDoEventsBeforeFirstTurn(void)
         memset(gQueuedStatBoosts, 0, sizeof(gQueuedStatBoosts));
         BattlePutTextOnWindow(gText_EmptyString3, B_WIN_MSG);
         AssignUsableGimmicks();
+        // Raid bosses always Dynamax for the whole battle; don't leave it
+        // to the wild AI's gimmick choice.
+        if (gBattleTypeFlags & BATTLE_TYPE_RAID)
+        {
+            enum BattlerId boss = GetBattlerAtPosition(B_POSITION_OPPONENT_LEFT);
+            if (IsActiveRaidBoss(boss))
+            {
+                gBattleStruct->gimmick.usableGimmick[boss] = GIMMICK_DYNAMAX;
+                gBattleStruct->gimmick.toActivate |= 1u << boss;
+            }
+        }
         SetShellSideArmCategory();
         SetAiLogicDataForTurn(gAiLogicData); // get assumed abilities, hold effects, etc of all battlers
         gBattleMainFunc = HandleTurnActionSelectionState;
@@ -4247,7 +4259,8 @@ static void HandleTurnActionSelectionState(void)
                                 gBattleStruct->gimmick.toActivate |= 1u << battler;
 
                             // Max Move check
-                            if (GetActiveGimmick(battler) == GIMMICK_DYNAMAX || IsGimmickSelected(battler, GIMMICK_DYNAMAX))
+                            if (GetActiveGimmick(battler) == GIMMICK_DYNAMAX || IsGimmickSelected(battler, GIMMICK_DYNAMAX)
+                             || ((gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(battler) && (gBattleStruct->gimmick.toActivate & (1u << battler))))
                             {
                                 gBattleStruct->dynamax.baseMoves[battler] = GetBattlerChosenMove(battler);
                             }

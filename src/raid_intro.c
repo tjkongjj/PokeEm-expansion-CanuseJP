@@ -54,7 +54,8 @@ static struct RaidIntroState *sState = NULL;
 
 static const u32 sBgTiles[] = INCBIN_U32("graphics/quest_menu/menu.4bpp.lz");
 static const u32 sBgPals[] = INCBIN_U32("graphics/quest_menu/menu.gbapal");
-static const u32 sBgTilemap[] = INCBIN_U32("graphics/quest_menu/menu.bin.lz");
+// Plain backdrop built from the quest-menu tileset: tile 16 is a solid
+// paper tile, tile 38 is a solid dark tile (bottom band for the footer).
 
 static const struct BgTemplate sBgTemplates[2] =
 {
@@ -80,7 +81,7 @@ static const struct WindowTemplate sWindowTemplates[] =
         .tilemapLeft = 0,
         .tilemapTop = 0,
         .width = 19,
-        .height = 14,
+        .height = 15,
         .paletteNum = 15,
         .baseBlock = 1
     },
@@ -92,7 +93,7 @@ static const struct WindowTemplate sWindowTemplates[] =
         .width = 30,
         .height = 5,
         .paletteNum = 15,
-        .baseBlock = 267
+        .baseBlock = 286
     },
     DUMMY_WIN_TEMPLATE
 };
@@ -212,7 +213,11 @@ static void CB2_RaidIntroSetup(void)
     case 3:
         if (FreeTempTileDataBuffersIfPossible() != TRUE)
         {
-            DecompressDataWithHeaderWram(sBgTilemap, sState->bg1TilemapBuffer);
+            u16 *tilemap = (u16 *)sState->bg1TilemapBuffer;
+            u16 i;
+
+            for (i = 0; i < 1024; i++)
+                tilemap[i] = (i / 32 < 15) ? 16 : 38;
             sState->setupPhase++;
         }
         break;
@@ -262,7 +267,7 @@ static void RaidIntro_PrintAll(void)
     u8 type2 = gSpeciesInfo[sState->species].types[1];
 
     FillWindowPixelBuffer(WIN_INFO, PIXEL_FILL(0));
-    AddTextPrinterParameterized4(WIN_INFO, FONT_NORMAL, 4, 2, 0, 0, sInfoColors, TEXT_SKIP_DRAW, GetSpeciesName(sState->species));
+    AddTextPrinterParameterized4(WIN_INFO, FONT_NORMAL, 8, 4, 0, 0, sInfoColors, TEXT_SKIP_DRAW, GetSpeciesName(sState->species));
 
     ptr = StringCopy(gStringVar4, sText_TypePrefix);
     ptr = StringCopy(ptr, gTypesInfo[type1].name);
@@ -271,19 +276,19 @@ static void RaidIntro_PrintAll(void)
         ptr = StringCopy(ptr, sText_TypeSep);
         StringCopy(ptr, gTypesInfo[type2].name);
     }
-    AddTextPrinterParameterized4(WIN_INFO, FONT_NORMAL, 4, 18, 0, 0, sInfoColors, TEXT_SKIP_DRAW, gStringVar4);
+    AddTextPrinterParameterized4(WIN_INFO, FONT_NORMAL, 8, 20, 0, 0, sInfoColors, TEXT_SKIP_DRAW, gStringVar4);
 
     ConvertIntToDecimalStringN(gStringVar1, sState->star, STR_CONV_MODE_LEFT_ALIGN, 1);
     StringExpandPlaceholders(gStringVar4, sText_StarLine);
-    AddTextPrinterParameterized4(WIN_INFO, FONT_NORMAL, 4, 34, 0, 0, sInfoColors, TEXT_SKIP_DRAW, gStringVar4);
+    AddTextPrinterParameterized4(WIN_INFO, FONT_NORMAL, 8, 36, 0, 0, sInfoColors, TEXT_SKIP_DRAW, gStringVar4);
 
     ConvertIntToDecimalStringN(gStringVar1, sState->recLevel, STR_CONV_MODE_LEFT_ALIGN, 3);
     StringExpandPlaceholders(gStringVar4, sText_RecLevel);
-    AddTextPrinterParameterized4(WIN_INFO, FONT_NORMAL, 4, 50, 0, 0, sInfoColors, TEXT_SKIP_DRAW, gStringVar4);
+    AddTextPrinterParameterized4(WIN_INFO, FONT_NORMAL, 8, 52, 0, 0, sInfoColors, TEXT_SKIP_DRAW, gStringVar4);
 
-    AddTextPrinterParameterized4(WIN_INFO, FONT_NORMAL, 4, 74, 0, 0, sInfoColors, TEXT_SKIP_DRAW, sText_Rule1);
-    AddTextPrinterParameterized4(WIN_INFO, FONT_NORMAL, 4, 90, 0, 0, sInfoColors, TEXT_SKIP_DRAW, sText_Rule2);
-    AddTextPrinterParameterized4(WIN_INFO, FONT_NORMAL, 4, 106, 0, 0, sInfoColors, TEXT_SKIP_DRAW, sText_Rule3);
+    AddTextPrinterParameterized4(WIN_INFO, FONT_NORMAL, 8, 72, 0, 0, sInfoColors, TEXT_SKIP_DRAW, sText_Rule1);
+    AddTextPrinterParameterized4(WIN_INFO, FONT_NORMAL, 8, 88, 0, 0, sInfoColors, TEXT_SKIP_DRAW, sText_Rule2);
+    AddTextPrinterParameterized4(WIN_INFO, FONT_NORMAL, 8, 104, 0, 0, sInfoColors, TEXT_SKIP_DRAW, sText_Rule3);
     PutWindowTilemap(WIN_INFO);
     CopyWindowToVram(WIN_INFO, COPYWIN_FULL);
 

@@ -4,7 +4,6 @@
 #include "decompress.h"
 #include "gpu_regs.h"
 #include "item.h"
-#include "list_menu.h"
 #include "main.h"
 #include "malloc.h"
 #include "menu.h"
@@ -43,20 +42,18 @@ struct RaidResultState
     u8 star;
     bool8 caught;
     u8 rewardCount;
-    u8 listMenuTaskId;
     enum Species species;
     struct RaidRewardEntry rewards[MAX_RAID_REWARDS];
     u8 rewardText[MAX_RAID_REWARDS][40];
-    struct ListMenuItem *listItems;
     u8 *bg1TilemapBuffer;
 };
 
 static struct RaidResultState *sState = NULL;
-static struct ListMenuTemplate sListMenuTemplate = {0};
 
 static const u32 sBgTiles[] = INCBIN_U32("graphics/quest_menu/menu.4bpp.lz");
 static const u32 sBgPals[] = INCBIN_U32("graphics/quest_menu/menu.gbapal");
-static const u32 sBgTilemap[] = INCBIN_U32("graphics/quest_menu/menu.bin.lz");
+// Plain backdrop built from the quest-menu tileset: tile 16 is a solid
+// paper tile, tile 38 is a solid dark tile (bottom band for the footer).
 
 static const struct BgTemplate sBgTemplates[2] =
 {
@@ -149,7 +146,7 @@ static void RaidResult_VBlankCB(void);
 static void Task_RaidResultInput(u8 taskId);
 static void Task_RaidResultExitWait(u8 taskId);
 static void RaidResult_PrintStatic(void);
-static void RaidResult_BuildList(void);
+static void RaidResult_PrintRewards(void);
 static void RaidResult_BailOut(void);
 
 void OpenRaidResultScreen(void)
@@ -167,7 +164,6 @@ void OpenRaidResultScreen(void)
     sState->rewardCount = GetRaidRewardCount();
     for (i = 0; i < sState->rewardCount; i++)
         sState->rewards[i] = *GetRaidReward(i);
-    sState->listMenuTaskId = 0xFF;
     SetMainCallback2(CB2_RaidResultSetup);
 }
 
@@ -175,8 +171,6 @@ static void RaidResult_BailOut(void)
 {
     if (sState->bg1TilemapBuffer != NULL)
         Free(sState->bg1TilemapBuffer);
-    if (sState->listItems != NULL)
-        Free(sState->listItems);
     Free(sState);
     sState = NULL;
     SetMainCallback2(CB2_ReturnToFieldContinueScriptPlayMapMusic);
@@ -226,7 +220,11 @@ static void CB2_RaidResultSetup(void)
     case 3:
         if (FreeTempTileDataBuffersIfPossible() != TRUE)
         {
-            DecompressDataWithHeaderWram(sBgTilemap, sState->bg1TilemapBuffer);
+            u16 *tilemap = (u16 *)sState->bg1TilemapBuffer;
+            u16 i;
+
+            for (i = 0; i < 1024; i++)
+                tilemap[i] = (i / 32 < 15) ? 16 : 38;
             sState->setupPhase++;
         }
         break;
@@ -238,7 +236,7 @@ static void CB2_RaidResultSetup(void)
         InitWindows(sWindowTemplates);
         DeactivateAllTextPrinters();
         RaidResult_PrintStatic();
-        RaidResult_BuildList();
+        RaidResult_PrintRewards();
         CreateTask(Task_RaidResultInput, 0);
         sState->setupPhase++;
         break;
@@ -291,69 +289,39 @@ static void RaidResult_PrintStatic(void)
     CopyWindowToVram(WIN_FOOTER, COPYWIN_FULL);
 }
 
-static void RaidResult_BuildList(void)
+// Rewards are printed as plain text (up to 4 rows fit the window).
+// The ListMenu version rendered nothing on device; revisit scrolling
+// when real drop tables can exceed 4 entries.
+static void RaidResult_PrintRewards(void)
 {
     u8 i;
     u8 *ptr;
+    u8 shown = (sState->rewardCount < 4) ? sState->rewardCount : 4;
 
+    FillWindowPixelBuffer(WIN_LIST, PIXEL_FILL(0));
     if (sState->rewardCount == 0)
     {
-        FillWindowPixelBuffer(WIN_LIST, PIXEL_FILL(0));
-        AddTextPrinterParameterized4(WIN_LIST, FONT_NORMAL, 4, 2, 0, 0, sTextColors, TEXT_SKIP_DRAW, sText_NoRewards);
-        PutWindowTilemap(WIN_LIST);
-        CopyWindowToVram(WIN_LIST, COPYWIN_FULL);
-        return;
+        AddTextPrinterParameterized4(WIN_LIST, FONT_NORMAL, 8, 2, 0, 0, sTextColors, TEXT_SKIP_DRAW, sText_NoRewards);
     }
-
-    sState->listItems = Alloc(sState->rewardCount * sizeof(struct ListMenuItem));
-    if (sState->listItems == NULL)
-        return;
-    for (i = 0; i < sState->rewardCount; i++)
+    else
     {
-        ptr = StringCopy(sState->rewardText[i], GetItemName(sState->rewards[i].item));
-        ptr = StringCopy(ptr, sText_Times);
-        ConvertIntToDecimalStringN(ptr, sState->rewards[i].count, STR_CONV_MODE_LEFT_ALIGN, 2);
-        sState->listItems[i].name = sState->rewardText[i];
-        sState->listItems[i].id = i;
+        for (i = 0; i < shown; i++)
+        {
+            ptr = StringCopy(sState->rewardText[i], GetItemName(sState->rewards[i].item));
+            ptr = StringCopy(ptr, sText_Times);
+            ConvertIntToDecimalStringN(ptr, sState->rewards[i].count, STR_CONV_MODE_LEFT_ALIGN, 2);
+            AddTextPrinterParameterized4(WIN_LIST, FONT_NORMAL, 8, 2 + i * 16, 0, 0, sTextColors, TEXT_SKIP_DRAW, sState->rewardText[i]);
+        }
     }
-
-    sListMenuTemplate.items = sState->listItems;
-    sListMenuTemplate.moveCursorFunc = NULL;
-    sListMenuTemplate.itemPrintFunc = NULL;
-    sListMenuTemplate.totalItems = sState->rewardCount;
-    sListMenuTemplate.maxShowed = (sState->rewardCount < 4) ? sState->rewardCount : 4;
-    sListMenuTemplate.windowId = WIN_LIST;
-    sListMenuTemplate.header_X = 0;
-    sListMenuTemplate.item_X = 23;
-    sListMenuTemplate.cursor_X = 15;
-    sListMenuTemplate.upText_Y = 2;
-    sListMenuTemplate.cursorPal = 2;
-    sListMenuTemplate.fillValue = 0;
-    sListMenuTemplate.cursorShadowPal = 3;
-    sListMenuTemplate.lettersSpacing = 0;
-    sListMenuTemplate.itemVerticalPadding = 0;
-    sListMenuTemplate.scrollMultiple = LIST_MULTIPLE_SCROLL_DPAD;
-    sListMenuTemplate.fontId = FONT_NORMAL;
-    sListMenuTemplate.cursorKind = 0;
-    sState->listMenuTaskId = ListMenuInit(&sListMenuTemplate, 0, 0);
     PutWindowTilemap(WIN_LIST);
+    CopyWindowToVram(WIN_LIST, COPYWIN_FULL);
 }
 
 static void Task_RaidResultInput(u8 taskId)
 {
     if (gPaletteFade.active)
         return;
-    if (sState->listMenuTaskId != 0xFF)
-    {
-        // Scrolling only: A/B on a row also closes the screen.
-        if (ListMenu_ProcessInput(sState->listMenuTaskId) != LIST_NOTHING_CHOSEN)
-        {
-            PlaySE(SE_SELECT);
-            BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_BLACK);
-            gTasks[taskId].func = Task_RaidResultExitWait;
-        }
-    }
-    else if (JOY_NEW(A_BUTTON | B_BUTTON))
+    if (JOY_NEW(A_BUTTON | B_BUTTON))
     {
         PlaySE(SE_SELECT);
         BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_BLACK);
@@ -365,8 +333,6 @@ static void Task_RaidResultExitWait(u8 taskId)
 {
     if (!gPaletteFade.active)
     {
-        if (sState->listMenuTaskId != 0xFF)
-            DestroyListMenuTask(sState->listMenuTaskId, NULL, NULL);
         FreeAllWindowBuffers();
         RaidResult_BailOut();
         DestroyTask(taskId);
