@@ -286,6 +286,7 @@ void MovementType_WanderLeftAndRight(struct Sprite *sprite);
 void MovementType_FaceDirection(struct Sprite *sprite);
 void MovementType_Player(struct Sprite *sprite);
 void MovementType_BerryTreeGrowth(struct Sprite *sprite);
+void MovementType_RaidDen(struct Sprite *sprite);
 void MovementType_FaceDownAndUp(struct Sprite *sprite);
 void MovementType_FaceLeftAndRight(struct Sprite *sprite);
 void MovementType_FaceUpAndLeft(struct Sprite *sprite);
@@ -379,6 +380,7 @@ u8 MovementType_WanderLeftAndRight_Step6(struct ObjectEvent *objectEvent, struct
 u8 MovementType_FaceDirection_Step0(struct ObjectEvent *objectEvent, struct Sprite *sprite);
 u8 MovementType_FaceDirection_Step1(struct ObjectEvent *objectEvent, struct Sprite *sprite);
 u8 MovementType_FaceDirection_Step2(struct ObjectEvent *objectEvent, struct Sprite *sprite);
+u8 MovementType_RaidDen_Normal(struct ObjectEvent *objectEvent, struct Sprite *sprite);
 u8 MovementType_BerryTreeGrowth_Normal(struct ObjectEvent *objectEvent, struct Sprite *sprite);
 u8 MovementType_BerryTreeGrowth_Move(struct ObjectEvent *objectEvent, struct Sprite *sprite);
 u8 MovementType_BerryTreeGrowth_SparkleStart(struct ObjectEvent *objectEvent, struct Sprite *sprite);

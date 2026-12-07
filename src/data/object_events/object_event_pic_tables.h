@@ -1011,6 +1011,17 @@ static const struct SpriteFrameImage sPicTable_Fossil[] = {
     obj_frame_tiles(gObjectEventPic_Fossil),
 };
 
+static const struct SpriteFrameImage sPicTable_RaidDen[] = {
+    overworld_frame(gObjectEventPic_RaidDen, 4, 4, 0),
+    overworld_frame(gObjectEventPic_RaidDen, 4, 4, 1),
+    overworld_frame(gObjectEventPic_RaidDen, 4, 4, 2),
+    overworld_frame(gObjectEventPic_RaidDen, 4, 4, 3),
+    overworld_frame(gObjectEventPic_RaidDen, 4, 4, 4),
+    overworld_frame(gObjectEventPic_RaidDen, 4, 4, 5),
+    overworld_frame(gObjectEventPic_RaidDen, 4, 4, 6),
+    overworld_frame(gObjectEventPic_RaidDen, 4, 4, 7),
+};
+
 static const struct SpriteFrameImage sPicTable_Regi[] = {
     obj_frame_tiles(gObjectEventPic_Regi),
     obj_frame_tiles(gObjectEventPic_Regi),

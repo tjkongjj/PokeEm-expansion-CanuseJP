@@ -332,6 +332,12 @@ gSpecials::
 	def_special ShakeCamera
 	def_special StartGroudonKyogreBattle
 	def_special BattleSetup_StartLegendaryBattle, waitstate=1
+	def_special PrepareRaidBattle
+	def_special BattleSetup_StartRaidBattle, waitstate=1
+	def_special PrepareRaidResult
+	def_special ClearRaidBattleState
+	def_special OpenRaidIntroScreen, waitstate=1
+	def_special OpenRaidResultScreen, waitstate=1
 	def_special StartRegiBattle, waitstate=1
 	def_special SetTrainerFacingDirection
 	def_special DoSealedChamberShakingEffect_Short, waitstate=1

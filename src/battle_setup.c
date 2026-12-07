@@ -25,6 +25,7 @@
 #include "fldeff_misc.h"
 #include "follower_npc.h"
 #include "gym_leader_rematch.h"
+#include "raid_den.h"
 #include "item.h"
 #include "load_save.h"
 #include "malloc.h"
@@ -623,6 +624,24 @@ void BattleSetup_StartLegendaryBattle(void)
         break;
     }
 
+    IncrementGameStat(GAME_STAT_TOTAL_BATTLES);
+    IncrementGameStat(GAME_STAT_WILD_BATTLES);
+    IncrementDailyWildBattles();
+    TryUpdateGymLeaderRematchFromWild();
+}
+
+void BattleSetup_StartRaidBattle(void)
+{
+    // Fall back to a normal scripted wild battle if no raid boss was prepared.
+    if (!IsActiveRaidBoss(B_POSITION_OPPONENT_LEFT))
+    {
+        BattleSetup_StartScriptedWildBattle();
+        return;
+    }
+    LockPlayerFieldControls();
+    gMain.savedCallback = CB2_EndScriptedWildBattle;
+    gBattleTypeFlags = BATTLE_TYPE_RAID;
+    CreateBattleStartTask(GetWildBattleTransition(), 0);
     IncrementGameStat(GAME_STAT_TOTAL_BATTLES);
     IncrementGameStat(GAME_STAT_WILD_BATTLES);
     IncrementDailyWildBattles();

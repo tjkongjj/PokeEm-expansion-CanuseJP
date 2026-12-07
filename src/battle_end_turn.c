@@ -1543,7 +1543,8 @@ static bool32 HandleEndTurnDynamax(enum BattlerId battler)
     gBattleStruct->eventState.endTurnBattler++;
 
     if (GetActiveGimmick(battler) == GIMMICK_DYNAMAX
-     && gBattleStruct->dynamax.dynamaxTurns[battler] > 0)
+     && gBattleStruct->dynamax.dynamaxTurns[battler] > 0
+     && !((gBattleTypeFlags & BATTLE_TYPE_RAID) && !IsOnPlayerSide(battler)))
     {
         if (--gBattleStruct->dynamax.dynamaxTurns[battler] == 0
          || (gBattleOutcome == B_OUTCOME_WON && IsOnPlayerSide(battler) && !(gBattleTypeFlags & BATTLE_TYPE_LINK)))

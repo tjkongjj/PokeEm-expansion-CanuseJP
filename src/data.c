@@ -86,6 +86,13 @@ static const union AffineAnimCmd sAffineAnim_Battler_Emerge[] =
     AFFINEANIMCMD_END,
 };
 
+// Raid boss hold: 256 / 0xAB ~= 1.5x (affine scales are reciprocal).
+static const union AffineAnimCmd sAffineAnim_Battler_RaidBoss[] =
+{
+    AFFINEANIMCMD_FRAME(0xAB, 0xAB, 0, 0),
+    AFFINEANIMCMD_END,
+};
+
 static const union AffineAnimCmd sAffineAnim_Battler_Return[] =
 {
     AFFINEANIMCMD_FRAME( -0x2,  -0x2, 0, 18),
@@ -186,6 +193,7 @@ const union AffineAnimCmd *const gAffineAnims_BattleSpriteOpponentSide[] =
     sAffineAnim_Battler_RotateUpAndBack,
     sAffineAnim_Battler_BigToSmall,
     sAffineAnim_Battler_Spin,
+    [BATTLER_AFFINE_RAID_BOSS] = sAffineAnim_Battler_RaidBoss,
 };
 
 const union AffineAnimCmd *const gAffineAnims_BattleSpriteContest[] =

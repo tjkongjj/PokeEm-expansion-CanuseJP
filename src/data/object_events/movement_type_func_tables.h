@@ -80,6 +80,10 @@ u8 (*const gMovementTypeFuncs_BerryTreeGrowth[])(struct ObjectEvent *, struct Sp
     MovementType_BerryTreeGrowth_SparkleEnd,
 };
 
+u8 (*const gMovementTypeFuncs_RaidDen[])(struct ObjectEvent *, struct Sprite *) = {
+    MovementType_RaidDen_Normal,
+};
+
 u8 (*const gMovementTypeFuncs_FaceDownAndUp[])(struct ObjectEvent *, struct Sprite *) = {
     MovementType_FaceDownAndUp_Step0,
     MovementType_FaceDownAndUp_Step1,

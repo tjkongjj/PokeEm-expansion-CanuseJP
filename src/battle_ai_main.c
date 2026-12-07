@@ -255,7 +255,7 @@ static bool32 IsSmartBattle(void)
     if (IsSpecialTrainer(TRAINER_BATTLE_PARAM.opponentA))
         return FALSE; // Don't set flags for link battle unless Battle Tower link multi mode
 
-    return gBattleTypeFlags & BATTLE_TYPE_HAS_AI || IsWildMonSmart();
+    return gBattleTypeFlags & BATTLE_TYPE_HAS_AI || IsWildMonSmart() || (gBattleTypeFlags & BATTLE_TYPE_RAID);
 }
 
 // かんたん: only the opponents get a simple AI that avoids useless moves.

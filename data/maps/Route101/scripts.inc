@@ -295,3 +295,47 @@ Route101_Text_WildPokemonInTallGrass:
 Route101_Text_RouteSign:
 	.string "ここは 101ばん どうろ\n"
 	.string "{JPN}{UP_ARROW} コトキタウン$"
+
+Route101_EventScript_RaidDen::
+	lock
+	goto_if_set FLAG_DAILY_RAID_DEN_00, Route101_EventScript_RaidDenClosed
+	setvar VAR_0x8004, 0
+	special OpenRaidIntroScreen
+	goto_if_ne VAR_RESULT, 1, Route101_EventScript_RaidDenEnd
+	setflag FLAG_DAILY_RAID_DEN_00
+	setvar VAR_0x8004, 0
+	special PrepareRaidBattle
+	special BattleSetup_StartRaidBattle
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, Route101_EventScript_RaidDenCaught
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, Route101_EventScript_RaidDenWon
+	special ClearRaidBattleState
+	release
+	end
+
+Route101_EventScript_RaidDenClosed::
+	msgbox Route101_Text_RaidDenClosed, MSGBOX_DEFAULT
+	release
+	end
+
+Route101_EventScript_RaidDenEnd::
+	release
+	end
+
+Route101_EventScript_RaidDenCaught::
+	setvar VAR_0x8004, 1
+	special PrepareRaidResult
+	special OpenRaidResultScreen
+	release
+	end
+
+Route101_EventScript_RaidDenWon::
+	setvar VAR_0x8004, 0
+	special PrepareRaidResult
+	special OpenRaidResultScreen
+	release
+	end
+
+Route101_Text_RaidDenClosed:
+	.string "{JPN}巣は しずかに なっている…\n"
+	.string "{JPN}また あした ちょうせん してみよう$"

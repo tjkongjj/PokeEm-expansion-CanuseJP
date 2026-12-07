@@ -16,6 +16,7 @@
 #include "battle_interface.h"
 #include "battle_anim.h"
 #include "data.h"
+#include "raid_den.h"
 
 // this file's functions
 static void CB2_ReshowBattleScreenAfterMenu(void);
@@ -313,6 +314,9 @@ void CreateBattlerSprite(enum BattlerId battler)
             posY = GetSubstituteSpriteDefault_Y(battler);
         else
             posY = GetBattlerSpriteDefault_Y(battler);
+
+        if ((gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(battler))
+            posY += 3; // the raid boss is drawn at 1.5x, lowered to match the design mock
 
         if (!IsOnPlayerSide(battler))
         {
