@@ -257,6 +257,11 @@ void PrepareRaidBattle(void)
     sRaidActive = TRUE;
 }
 
+bool8 IsRaidBattlePrepared(void)
+{
+    return sRaidActive;
+}
+
 // Note: does not check BATTLE_TYPE_RAID itself, because
 // BattleSetup_StartRaidBattle calls this before the flag is set.
 // Battle-side callers must also check (gBattleTypeFlags & BATTLE_TYPE_RAID).

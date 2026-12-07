@@ -633,7 +633,7 @@ void BattleSetup_StartLegendaryBattle(void)
 void BattleSetup_StartRaidBattle(void)
 {
     // Fall back to a normal scripted wild battle if no raid boss was prepared.
-    if (!IsActiveRaidBoss(B_POSITION_OPPONENT_LEFT))
+    if (!IsRaidBattlePrepared())
     {
         BattleSetup_StartScriptedWildBattle();
         return;

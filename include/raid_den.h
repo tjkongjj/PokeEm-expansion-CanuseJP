@@ -27,6 +27,7 @@ u8 GetRaidDenRecommendedLevel(u8 denId);
 
 // Battle side.
 void PrepareRaidBattle(void); // special: gSpecialVar_0x8004 = denId
+bool8 IsRaidBattlePrepared(void);
 bool8 IsActiveRaidBoss(enum BattlerId battler);
 void ApplyRaidBossHPMultiplier(struct Pokemon *mon);
 void ClearRaidBattleState(void);
