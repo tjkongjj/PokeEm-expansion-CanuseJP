@@ -4,18 +4,37 @@
 #include "battle_controllers.h"
 #include "battle_interface.h"
 #include "battle_gimmick.h"
+#include "battle_gimmick_extra.h"
 #include "battle_z_move.h"
 #include "battle_setup.h"
 #include "battle_util.h"
+#include "constants/battle_frontier.h"
 #include "item.h"
 #include "palette.h"
 #include "party_menu.h"
 #include "pokemon.h"
+#include "recorded_battle.h"
 #include "sprite.h"
 #include "util.h"
 #include "test_runner.h"
 
 #include "data/gimmicks.h"
+
+#define ACTIVE_GIMMICK_MASK (0x0F)
+#define USED_Z_MOVE_FLAG (0x40)
+#define USED_ANY_GIMMICK_FLAG (0x80)
+
+bool32 IsFrontierZFollowUpBattle(void)
+{
+    const u32 required = BATTLE_TYPE_TRAINER | BATTLE_TYPE_BATTLE_TOWER;
+    const u32 excluded = BATTLE_TYPE_DOUBLE | BATTLE_TYPE_MULTI | BATTLE_TYPE_LINK | BATTLE_TYPE_RECORDED_LINK;
+    if ((gBattleTypeFlags & required) != required || (gBattleTypeFlags & excluded))
+        return FALSE;
+    // Older recordings predate the new side limits. Pike rooms share the live Tower flag.
+    if (gBattleTypeFlags & BATTLE_TYPE_RECORDED)
+        return (gBattleTypeFlags & RECORDED_BATTLE_Z_FOLLOW_UP) != 0;
+    return gBattleScripting.specialTrainerBattleType == FACILITY_BATTLE_TOWER;
+}
 
 // Populates gBattleStruct->gimmick.usableGimmick for each battler.
 void AssignUsableGimmicks(void)
@@ -55,20 +74,23 @@ bool32 IsGimmickSelected(enum BattlerId battler, enum Gimmick gimmick)
     #if TESTING
     return (gBattleStruct->gimmick.toActivate & (1u << battler)) && gBattleStruct->gimmick.usableGimmick[battler] == gimmick;
     #else
-    return gBattleStruct->gimmick.usableGimmick[battler] == gimmick && gBattleStruct->gimmick.playerSelect;
+    return gBattleStruct->gimmick.usableGimmick[battler] == gimmick
+        && (gBattleStruct->gimmick.playerSelect
+         || (gBattleStruct->gimmick.toActivate & (1u << battler)));
     #endif
 }
 
 // Sets a battler as having a gimmick active using their party index.
 void SetActiveGimmick(enum BattlerId battler, enum Gimmick gimmick)
 {
-    gBattleStruct->gimmick.activeGimmick[GetBattlerTrainer(battler)][gBattlerPartyIndexes[battler]] = gimmick;
+    u8 *state = &gBattleStruct->gimmick.activeGimmick[GetBattlerTrainer(battler)][gBattlerPartyIndexes[battler]];
+    *state = (*state & (USED_ANY_GIMMICK_FLAG | USED_Z_MOVE_FLAG)) | gimmick;
 }
 
 // Returns a battler's active gimmick, if any.
 enum Gimmick GetActiveGimmick(enum BattlerId battler)
 {
-    return gBattleStruct->gimmick.activeGimmick[GetBattlerTrainer(battler)][gBattlerPartyIndexes[battler]];
+    return gBattleStruct->gimmick.activeGimmick[GetBattlerTrainer(battler)][gBattlerPartyIndexes[battler]] & ACTIVE_GIMMICK_MASK;
 }
 
 // FORM_CHANGE_FAINT reverted the party mon, but its Mega/Tera state remains active.
@@ -81,7 +103,7 @@ void RestoreGimmickFormAfterRevival(enum BattlerId battler)
 
     enum BattleTrainer trainer = GetBattlerTrainer(battler);
     struct Pokemon *mon = &GetBattlerParty(battler)[partyIndex];
-    enum Gimmick gimmick = gBattleStruct->gimmick.activeGimmick[trainer][partyIndex];
+    enum Gimmick gimmick = gBattleStruct->gimmick.activeGimmick[trainer][partyIndex] & ACTIVE_GIMMICK_MASK;
 
     switch (gimmick)
     {
@@ -133,14 +155,57 @@ bool32 HasTrainerUsedGimmick(enum BattlerId battler, enum Gimmick gimmick)
     return gBattleStruct->gimmick.activated[battler][gimmick];
 }
 
+bool32 HasBattlerUsedZMoveForFollowUp(enum BattlerId battler)
+{
+    // The side still owns the follow-up. Only the original Z user may bypass
+    // the per-Pokemon lock and the held Z-Crystal restriction.
+    return (gBattleStruct->gimmick.activeGimmick[GetBattlerTrainer(battler)][gBattlerPartyIndexes[battler]] & USED_Z_MOVE_FLAG) != 0;
+}
+
+bool32 HasBattlerUsedAnyGimmick(enum BattlerId battler)
+{
+    if (gBattleStruct->gimmick.activeGimmick[GetBattlerTrainer(battler)][gBattlerPartyIndexes[battler]] & USED_ANY_GIMMICK_FLAG)
+        return TRUE;
+
+    return FALSE;
+}
+
+bool32 CanUseSelectedGimmickWithMove(enum BattlerId battler, enum Move move)
+{
+    enum Gimmick gimmick = gBattleStruct->gimmick.usableGimmick[battler];
+
+    if (gimmick == GIMMICK_NONE)
+        return FALSE;
+    if (!CanActivateGimmick(battler, gimmick))
+        return FALSE;
+    if (gimmick == GIMMICK_Z_MOVE && (GetUsableZMove(battler, move) == MOVE_NONE || !IsViableZMove(battler, move)))
+        return FALSE;
+
+    return TRUE;
+}
+
 // Sets a gimmick as used by a trainer with checks for Multi Battles.
 void SetGimmickAsActivated(enum BattlerId battler, enum Gimmick gimmick)
 {
     gBattleStruct->gimmick.activated[battler][gimmick] = TRUE;
-    if (IsDoubleBattle() && (IsPartnerMonFromSameTrainer(battler) || (gimmick == GIMMICK_DYNAMAX)))
+    u8 *state = &gBattleStruct->gimmick.activeGimmick[GetBattlerTrainer(battler)][gBattlerPartyIndexes[battler]];
+    *state |= USED_ANY_GIMMICK_FLAG;
+    if (gimmick == GIMMICK_Z_MOVE && IsFrontierZFollowUpBattle())
+        *state |= USED_Z_MOVE_FLAG;
+    if (IsDoubleBattle() && (IsPartnerMonFromSameTrainer(battler) || (gimmick == GIMMICK_DYNAMAX) || (gBattleTypeFlags & BATTLE_TYPE_PYRAMID)))
         gBattleStruct->gimmick.activated[GetPartnerBattler(battler)][gimmick] = TRUE;
 }
 
+void ClearGimmickAsActivated(enum BattlerId battler, enum Gimmick gimmick)
+{
+    gBattleStruct->gimmick.activated[battler][gimmick] = FALSE;
+    u8 *state = &gBattleStruct->gimmick.activeGimmick[GetBattlerTrainer(battler)][gBattlerPartyIndexes[battler]];
+    *state &= ~USED_ANY_GIMMICK_FLAG;
+    if (gimmick == GIMMICK_Z_MOVE)
+        *state &= ~USED_Z_MOVE_FLAG;
+    if (IsDoubleBattle() && (IsPartnerMonFromSameTrainer(battler) || (gimmick == GIMMICK_DYNAMAX) || (gBattleTypeFlags & BATTLE_TYPE_PYRAMID)))
+        gBattleStruct->gimmick.activated[GetPartnerBattler(battler)][gimmick] = FALSE;
+}
 #define SINGLES_GIMMICK_TRIGGER_POS_X_OPTIMAL (30)
 #define SINGLES_GIMMICK_TRIGGER_POS_X_PRIORITY (31)
 #define SINGLES_GIMMICK_TRIGGER_POS_X_SLIDE (15)

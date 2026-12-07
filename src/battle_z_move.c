@@ -6,6 +6,7 @@
 #include "battle_controllers.h"
 #include "battle_interface.h"
 #include "battle_gimmick.h"
+#include "battle_gimmick_extra.h"
 #include "battle_message.h"
 #include "battle_z_move.h"
 #include "battle_scripts.h"
@@ -130,7 +131,9 @@ bool32 CanUseZMove(enum BattlerId battler)
         return FALSE;
 
     // Check if Trainer has already used a Z-Move.
-    if (HasTrainerUsedGimmick(battler, GIMMICK_Z_MOVE))
+    if (HasTrainerUsedGimmick(battler, GIMMICK_Z_MOVE)
+     || (IsFrontierZFollowUpBattle()
+       && (HasTrainerUsedGimmick(battler, GIMMICK_TERA) || HasTrainerUsedGimmick(battler, GIMMICK_DYNAMAX))))
         return FALSE;
 
     // Check if battler has another gimmick active.

@@ -5,6 +5,7 @@
 #include "battle_interface.h"
 #include "battle_terastal.h"
 #include "battle_gimmick.h"
+#include "battle_gimmick_extra.h"
 #include "battle_scripts.h"
 #include "event_data.h"
 #include "item.h"
@@ -101,8 +102,16 @@ bool32 CanTerastallize(enum BattlerId battler)
         return FALSE;
     }
 
+    bool32 frontierFollowUp = IsFrontierZFollowUpBattle();
+
     // Check if Trainer has already Terastallized.
-    if (HasTrainerUsedGimmick(battler, GIMMICK_TERA))
+    if (HasTrainerUsedGimmick(battler, GIMMICK_TERA)
+     || (frontierFollowUp && HasTrainerUsedGimmick(battler, GIMMICK_DYNAMAX)))
+        return FALSE;
+
+    // Check if this Pokemon has already used another gimmick.
+    bool32 zFollowUp = HasBattlerUsedZMoveForFollowUp(battler);
+    if (HasBattlerUsedAnyGimmick(battler) && !zFollowUp)
         return FALSE;
 
     // Check if AI battler is intended to Terastallize.
@@ -114,7 +123,8 @@ bool32 CanTerastallize(enum BattlerId battler)
         return FALSE;
 
     // Check if battler is holding a Z-Crystal or Mega Stone.
-    if (!TESTING && (holdEffect == HOLD_EFFECT_Z_CRYSTAL || holdEffect == HOLD_EFFECT_MEGA_STONE)) // tests make this check already
+    if ((!TESTING || frontierFollowUp)
+     && (holdEffect == HOLD_EFFECT_MEGA_STONE || (holdEffect == HOLD_EFFECT_Z_CRYSTAL && !zFollowUp)))
         return FALSE;
 
     // Every check passed!

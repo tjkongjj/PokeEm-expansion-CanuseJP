@@ -46,6 +46,7 @@
 #include "pokemon.h"
 #include "pokerus.h"
 #include "random.h"
+#include "battle_gimmick_extra.h"
 #include "raid_den.h"
 #include "recorded_battle.h"
 #include "roamer.h"
@@ -3901,6 +3902,60 @@ void SwitchPartyOrder(enum BattlerId battler)
     }
 }
 
+STATIC_ASSERT(GIMMICKS_COUNT <= 8, GimmickSelectionMaskMustFitInOneByte)
+
+static u32 GetMoveSelectionResponse(enum BattlerId battler)
+{
+    return (u32)gBattleResources->bufferB[battler][2]
+         | ((u32)gBattleResources->bufferB[battler][3] << 8)
+         | ((u32)gBattleResources->bufferB[battler][4] << 16)
+         | ((u32)gBattleResources->bufferB[battler][5] << 24);
+}
+
+static void ApplyChosenGimmickFromController(enum BattlerId battler)
+{
+    u32 response = GetMoveSelectionResponse(battler);
+    enum Gimmick gimmick = RET_GIMMICK_ID(response);
+    u8 movePosition = response & RET_MOVE_POSITION_MASK;
+
+    // Upstream keeps playerSelect per battler; this fork has a single flag.
+    gBattleStruct->gimmick.playerSelect = FALSE;
+    gBattleStruct->gimmick.toActivate &= ~(1u << battler);
+
+    if (!(response & RET_GIMMICK))
+        return;
+
+    // Legacy offline controllers and recordings may only return the selected bit.
+    if (!(gBattleTypeFlags & BATTLE_TYPE_LINK) && (!IsFrontierZFollowUpBattle() || gimmick == GIMMICK_NONE))
+    {
+        gimmick = gBattleStruct->gimmick.usableGimmick[battler];
+        if (gimmick > GIMMICK_NONE && gimmick < GIMMICKS_COUNT)
+        {
+            gBattleStruct->gimmick.toActivate |= 1u << battler;
+            return;
+        }
+        goto invalid;
+    }
+
+    if (gimmick <= GIMMICK_NONE || gimmick >= GIMMICKS_COUNT)
+        goto invalid;
+
+    // Validate the explicit selection against the complete battle state.
+    if (!CanActivateGimmick(battler, gimmick))
+        goto invalid;
+    if (gimmick == GIMMICK_Z_MOVE
+     && GetUsableZMove(battler, gBattleMons[battler].moves[movePosition]) == MOVE_NONE)
+        goto invalid;
+
+    gBattleStruct->gimmick.usableGimmick[battler] = gimmick;
+    gBattleStruct->gimmick.toActivate |= 1u << battler;
+    return;
+
+invalid:
+    gBattleStruct->gimmick.usableGimmick[battler] = GIMMICK_NONE;
+    gBattleResources->bufferB[battler][2] &= ~RET_GIMMICK;
+}
+
 enum
 {
     STATE_TURN_START_RECORD,
@@ -4223,6 +4278,8 @@ static void HandleTurnActionSelectionState(void)
                         return;
                     default:
                         RecordedBattle_CheckMovesetChanges(B_RECORD_MODE_PLAYBACK);
+                        if ((gBattleResources->bufferB[battler][2] | (gBattleResources->bufferB[battler][3] << 8)) != 0xFFFF)
+                            ApplyChosenGimmickFromController(battler);
                         if ((gBattleResources->bufferB[battler][2] | (gBattleResources->bufferB[battler][3] << 8)) == 0xFFFF)
                         {
                             gBattleCommunication[battler] = STATE_BEFORE_ACTION_CHOSEN;
@@ -4241,7 +4298,10 @@ static void HandleTurnActionSelectionState(void)
                         {
                             if (!(gBattleTypeFlags & BATTLE_TYPE_PALACE))
                             {
-                                RecordedBattle_SetBattlerAction(battler, gBattleResources->bufferB[battler][2]);
+                                u8 recordedMove = gBattleResources->bufferB[battler][2];
+                                if ((recordedMove & RET_GIMMICK) && IsFrontierZFollowUpBattle())
+                                    recordedMove |= gBattleStruct->gimmick.usableGimmick[battler] << RECORDED_MOVE_GIMMICK_SHIFT;
+                                RecordedBattle_SetBattlerAction(battler, recordedMove);
                                 RecordedBattle_SetBattlerAction(battler, gBattleResources->bufferB[battler][3]);
                             }
 
@@ -4254,13 +4314,8 @@ static void HandleTurnActionSelectionState(void)
                             if (GetBattlerHoldEffect(battler) == HOLD_EFFECT_LAGGING_TAIL)
                                 gProtectStructs[battler].laggingTail = TRUE;
 
-                            // Check to see if any gimmicks need to be prepared.
-                            if (gBattleResources->bufferB[battler][2] & RET_GIMMICK)
-                                gBattleStruct->gimmick.toActivate |= 1u << battler;
-
                             // Max Move check
-                            if (GetActiveGimmick(battler) == GIMMICK_DYNAMAX || IsGimmickSelected(battler, GIMMICK_DYNAMAX)
-                             || ((gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(battler) && (gBattleStruct->gimmick.toActivate & (1u << battler))))
+                            if (GetActiveGimmick(battler) == GIMMICK_DYNAMAX || IsGimmickSelected(battler, GIMMICK_DYNAMAX))
                             {
                                 gBattleStruct->dynamax.baseMoves[battler] = GetBattlerChosenMove(battler);
                             }

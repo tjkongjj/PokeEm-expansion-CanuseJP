@@ -6,6 +6,7 @@
 #include "battle_scripts.h"
 #include "battle_script_commands.h"
 #include "battle_gimmick.h"
+#include "battle_gimmick_extra.h"
 #include "data.h"
 #include "event_data.h"
 #include "graphics.h"
@@ -98,8 +99,16 @@ bool32 CanDynamax(enum BattlerId battler)
         || GET_BASE_SPECIES_ID(species) == SPECIES_ETERNATUS)
         return FALSE;
 
+    bool32 frontierFollowUp = IsFrontierZFollowUpBattle();
+
     // Check if Trainer has already Dynamaxed.
-    if (HasTrainerUsedGimmick(battler, GIMMICK_DYNAMAX))
+    if (HasTrainerUsedGimmick(battler, GIMMICK_DYNAMAX)
+     || (frontierFollowUp && HasTrainerUsedGimmick(battler, GIMMICK_TERA)))
+        return FALSE;
+
+    // Check if this Pokemon has already used another gimmick.
+    bool32 zFollowUp = HasBattlerUsedZMoveForFollowUp(battler);
+    if (HasBattlerUsedAnyGimmick(battler) && !zFollowUp)
         return FALSE;
 
     // Check if AI battler is intended to Dynamaxed.
@@ -111,7 +120,8 @@ bool32 CanDynamax(enum BattlerId battler)
         return FALSE;
 
     // Check if battler is holding a Z-Crystal or Mega Stone.
-    if (!TESTING && (holdEffect == HOLD_EFFECT_Z_CRYSTAL || holdEffect == HOLD_EFFECT_MEGA_STONE))  // tests make this check already
+    if ((!TESTING || frontierFollowUp)
+     && (holdEffect == HOLD_EFFECT_MEGA_STONE || (holdEffect == HOLD_EFFECT_Z_CRYSTAL && !zFollowUp)))
         return FALSE;
 
     // TODO: Cannot Dynamax in a Max Raid if you don't have Dynamax Energy.

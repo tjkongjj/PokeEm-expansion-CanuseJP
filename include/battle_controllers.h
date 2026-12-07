@@ -205,6 +205,12 @@ enum {
 // Special return values in gBattleBufferB from Battle Controller functions.
 #define RET_VALUE_LEVELED_UP   11
 #define RET_GIMMICK            (1 << 7)
+#define RET_MOVE_POSITION_MASK (MAX_MON_MOVES - 1)
+#define RET_TARGET_SHIFT       8
+#define RET_GIMMICK_ID_SHIFT   16
+#define RET_GIMMICK_MASK_SHIFT 24
+#define RET_GIMMICK_ID(value)  (((value) >> RET_GIMMICK_ID_SHIFT) & 0xFF)
+#define RET_GIMMICK_MASK(value) (((value) >> RET_GIMMICK_MASK_SHIFT) & 0xFF)
 
 struct UnusedControllerStruct
 {
