@@ -16,6 +16,7 @@
 #include "link.h"
 #include "menu.h"
 #include "palette.h"
+#include "party_menu.h"
 #include "recorded_battle.h"
 #include "string_util.h"
 #include "strings.h"
