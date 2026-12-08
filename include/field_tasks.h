@@ -2,6 +2,7 @@
 #define GUARD_FIELD_TASKS_H
 
 void SetUpFieldTasks(void);
+bool8 IsPickupToastActive(void);
 void ActivatePerStepCallback(u8 callbackId);
 void ResetFieldTasksArgs(void);
 void SetSootopolisGymCrackedIceMetatiles(void);
