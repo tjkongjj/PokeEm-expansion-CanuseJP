@@ -23,8 +23,15 @@
 #define SECTOR_ID_SAVEBLOCK1_END      4
 #define SECTOR_ID_PKMN_STORAGE_START  5
 #if FREE_SPECIAL_SAVE_SECTORS
-#define SECTOR_ID_PKMN_STORAGE_END   15
+// Frontier Journey: the PC storage is shared between the two save slots.
+// Logical sector ids cover one set of progress sectors (SaveBlock2 +
+// SaveBlock1) plus all shared storage chunks; see src/save.c for the
+// physical layout. NUM_SECTORS_PER_SLOT is the physical stride of a slot.
 #define NUM_SECTORS_PER_SLOT         16
+#define SECTOR_ID_PKMN_STORAGE_END   26
+#define NUM_PROGRESS_SECTORS         (SECTOR_ID_SAVEBLOCK1_END - SECTOR_ID_SAVEBLOCK2 + 1)
+#define NUM_STORAGE_SECTORS          (SECTOR_ID_PKMN_STORAGE_END - SECTOR_ID_PKMN_STORAGE_START + 1)
+#define NUM_LOGICAL_SECTORS          (NUM_PROGRESS_SECTORS + NUM_STORAGE_SECTORS)
 // Save Slot 1: 0-15;  Save Slot 2: 16-31. There are no special sectors.
 #else
 #define SECTOR_ID_PKMN_STORAGE_END   13

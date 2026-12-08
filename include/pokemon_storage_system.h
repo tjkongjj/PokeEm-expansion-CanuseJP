@@ -1,11 +1,9 @@
 #ifndef GUARD_POKEMON_STORAGE_SYSTEM_H
 #define GUARD_POKEMON_STORAGE_SYSTEM_H
 
-#if FREE_SPECIAL_SAVE_SECTORS
-#define TOTAL_BOXES_COUNT       18
-#else
-#define TOTAL_BOXES_COUNT       14
-#endif
+// Frontier Journey: 30 boxes. The PC storage sectors are shared between the
+// two save slots (see src/save.c), giving the storage 22 flash sectors.
+#define TOTAL_BOXES_COUNT       30
 #define IN_BOX_ROWS             5 // Number of rows, 6 Pokemon per row
 #define IN_BOX_COLUMNS          6 // Number of columns, 5 Pokemon per column
 #define IN_BOX_COUNT            (IN_BOX_ROWS * IN_BOX_COLUMNS)

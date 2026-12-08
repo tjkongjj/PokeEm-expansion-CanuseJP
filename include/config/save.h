@@ -2,12 +2,14 @@
 #define GUARD_CONFIG_SAVE_H
 
 // Increment for saved data layout changes, including map/layout ID changes.
-#define SAVE_FORMAT_SIGNATURE               0x46520003
+// 0x46520004: Frontier Journey shared PC storage layout (30 boxes).
+#define SAVE_FORMAT_SIGNATURE               0x46520004
 
 // Reassign the Hall of Fame, Trainer Hill and battle video sectors to the two
-// save slots (16 sectors each), which lets the PC hold 18 boxes. Hall of Fame
-// records, e-Reader Trainer Hill data and Frontier battle videos are not saved.
-// Setting this to FALSE restores 14 boxes and needs a new SAVE_FORMAT_SIGNATURE.
+// save slots (16 sectors each). Hall of Fame records, e-Reader Trainer Hill
+// data and Frontier battle videos are not saved. Frontier Journey also shares
+// the PC storage sectors between the two save slots, which lets the PC hold
+// 30 boxes; src/save.c requires this to stay TRUE.
 #define FREE_SPECIAL_SAVE_SECTORS           TRUE
 
 // Keep the implementation available, but omit all e-Reader entrypoints.
