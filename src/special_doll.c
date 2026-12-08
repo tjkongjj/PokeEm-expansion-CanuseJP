@@ -81,7 +81,11 @@ STATIC_ASSERT(SPECIAL_DOLL_COUNT <= 256, SpecialDollSavedIds);
 STATIC_ASSERT(SPECIAL_DOLL_CAPACITY < 255, SpecialDollInventoryCapacity);
 STATIC_ASSERT(SPECIAL_DOLL_GFX_FIRST > OBJ_EVENT_GFX_VAR_F, SpecialDollGraphicsRange);
 STATIC_ASSERT(SPECIAL_DOLL_GFX_FIRST + SPECIAL_DOLL_COUNT < OBJ_EVENT_MON_FEMALE, SpecialDollGraphicsFlags);
-STATIC_ASSERT(offsetof(struct SaveBlock3, specialDolls) == 72, SpecialDollAppendOnlySave);
+// Frontier Journey: OW_USE_FAKE_RTC is pinned on, and its fakeRTC field sits at the
+// head of SaveBlock3, so absolute offsets shift with the config. Assert the append-only
+// property instead: specialDolls must directly follow localRoom.
+STATIC_ASSERT(offsetof(struct SaveBlock3, specialDolls)
+    == offsetof(struct SaveBlock3, localRoom) + sizeof(struct LocalRoomSave), SpecialDollAppendOnlySave);
 STATIC_ASSERT(sizeof(struct SpecialDollSave) == 80, SpecialDollSaveSize);
 
 const struct Decoration *SpecialDoll_GetDecoration(u16 doll)

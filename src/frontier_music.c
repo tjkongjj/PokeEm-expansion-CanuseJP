@@ -128,7 +128,11 @@ static EWRAM_DATA struct FrontierMusicCatalog *sCatalog = NULL;
 STATIC_ASSERT(ARRAY_COUNT(sTracks) == FRONTIER_MUSIC_TRACK_COUNT, FrontierMusicCatalogSize);
 STATIC_ASSERT(FRONTIER_MUSIC_TRACK_COUNT > 0
     && FRONTIER_MUSIC_TRACK_COUNT <= 32 + 8 * sizeof(((struct FrontierMusicExtraSave *)0)->unlocked), FrontierMusicUnlockBits);
-STATIC_ASSERT(offsetof(struct SaveBlock3, frontierMusic) == 152, FrontierMusicAppendOnlySave);
+// Frontier Journey: OW_USE_FAKE_RTC is pinned on, and its fakeRTC field sits at the
+// head of SaveBlock3, so absolute offsets shift with the config. Assert the append-only
+// property instead: frontierMusic must directly follow specialDolls.
+STATIC_ASSERT(offsetof(struct SaveBlock3, frontierMusic)
+    == offsetof(struct SaveBlock3, specialDolls) + sizeof(struct SpecialDollSave), FrontierMusicAppendOnlySave);
 STATIC_ASSERT(sizeof(struct FrontierMusicSave) == 16, FrontierMusicSaveSize);
 STATIC_ASSERT(offsetof(struct SaveBlock3, frontierMusicExtra)
     == offsetof(struct SaveBlock3, pokevirus) + sizeof(struct FrontierPokevirusSave), FrontierMusicExtraAppendOnly);
