@@ -266,8 +266,9 @@ static bool32 IsSmartBattle(void)
 // The player's partner and link battles keep their usual AI.
 static bool32 UseFrontierEasyAi(enum BattlerId battler)
 {
-    return (gBattleTypeFlags & BATTLE_TYPE_FRONTIER)
-        && !(gBattleTypeFlags & (BATTLE_TYPE_LINK | BATTLE_TYPE_RECORDED_LINK))
+    // Frontier Journey: the difficulty setting is global (it lives in the pause-menu
+    // options), so かんたん applies to every trainer battle, not only Frontier ones.
+    return !(gBattleTypeFlags & (BATTLE_TYPE_LINK | BATTLE_TYPE_RECORDED_LINK))
         && (battler == B_BATTLER_1 || battler == B_BATTLER_3)
         && FrontierPractice_GetAiLevel() == FRONTIER_AI_LEVEL_EASY;
 }
@@ -349,12 +350,13 @@ u64 GetAiFlags(u16 trainerId, enum BattlerId battler)
         else if (gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_EREADER_TRAINER | BATTLE_TYPE_TRAINER_HILL | BATTLE_TYPE_SECRET_BASE))
         {
             flags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_CHECK_VIABILITY | AI_FLAG_TRY_TO_FAINT;
-
-            if (gBattleTypeFlags & BATTLE_TYPE_FRONTIER)
-                flags = GetFrontierHackAiFlags(flags);
+            // Frontier Journey: difficulty flags apply here unconditionally (see above).
+            flags = GetFrontierHackAiFlags(flags);
         }
         else
-            flags = GetTrainerAIFlagsFromId(trainerId);
+            // Frontier Journey: regular story trainers also get the difficulty flags
+            // on top of their own AI flags.
+            flags = GetFrontierHackAiFlags(GetTrainerAIFlagsFromId(trainerId));
     }
 
     // Dynamax timing comes on top of the difficulty's flags.
