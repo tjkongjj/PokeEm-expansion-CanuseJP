@@ -96,9 +96,9 @@
 #define FLAG_STORY_NAMED_TALKS_START   FLAG_UNUSED_0x034
 #define FLAG_STORY_NAMED_TALKS_END     FLAG_UNUSED_0x03F
 #define FLAG_UNUSED_0x034    0x34 // Unused Flag
-#define FLAG_UNUSED_0x035    0x35 // Unused Flag
-#define FLAG_UNUSED_0x036    0x36 // Unused Flag
-#define FLAG_UNUSED_0x037    0x37 // Unused Flag
+#define FLAG_MIRAGE_ISLAND_VISIBLE    0x35
+#define FLAG_MIRAGE_TOWER_COINS_1    0x36 // Mirage Tower Gimmighoul (left) coins taken
+#define FLAG_MIRAGE_TOWER_COINS_2    0x37 // Mirage Tower Gimmighoul (right) coins taken
 #define FLAG_UNUSED_0x038    0x38 // Unused Flag
 #define FLAG_UNUSED_0x039    0x39 // Unused Flag
 #define FLAG_UNUSED_0x03A    0x3A // Unused Flag

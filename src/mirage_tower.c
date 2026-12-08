@@ -302,13 +302,13 @@ void SetMirageTowerVisibility(void)
 
     if (VarGet(VAR_MIRAGE_TOWER_STATE))
     {
-        // Mirage Tower event has already been completed, hide it
+        // Mirage Tower is mid-collapse or just collapsed, hide it
         FlagClear(FLAG_MIRAGE_TOWER_VISIBLE);
         return;
     }
 
     rand = Random();
-    visible = rand & 1;
+    visible = (rand % 8) == 0;
     if (FlagGet(FLAG_FORCE_MIRAGE_TOWER_VISIBLE) == TRUE)
         visible = TRUE;
 
