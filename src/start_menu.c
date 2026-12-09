@@ -1,9 +1,10 @@
 #include "global.h"
 #include "config/save.h"
-#include "battle_connector.h"
+#include "config/overworld.h"
 #include "battle_pike.h"
 #include "battle_pyramid.h"
 #include "battle_pyramid_bag.h"
+#include "battle_connector.h"
 #include "bg.h"
 #include "debug.h"
 #include "event_data.h"
@@ -17,12 +18,15 @@
 #include "field_weather.h"
 #include "field_screen_effect.h"
 #include "frontier_pass.h"
+#include "frontier_util.h"
 #include "gpu_regs.h"
+#include "graphics.h"
 #include "international_string_util.h"
 #include "item_menu.h"
 #include "link.h"
 #include "load_save.h"
 #include "main.h"
+#include "map_name_popup.h"
 #include "menu.h"
 #include "new_game.h"
 #include "option_menu.h"
@@ -31,20 +35,21 @@
 #include "party_menu.h"
 #include "pokedex.h"
 #include "pokenav.h"
+#include "rtc.h"
 #include "safari_zone.h"
 #include "save.h"
 #include "scanline_effect.h"
 #include "script.h"
 #include "sound.h"
 #include "start_menu.h"
-#include "start_menu_ui.h"
 #include "strings.h"
 #include "string_util.h"
 #include "task.h"
 #include "text.h"
+#include "ultra_help.h"
+#include "wild_encounter.h"
 #include "text_window.h"
 #include "trainer_card.h"
-#include "ultra_help.h"
 #include "window.h"
 #include "union_room.h"
 #include "dexnav.h"
@@ -72,7 +77,6 @@ enum
     MENU_ACTION_DEBUG,
     MENU_ACTION_DEXNAV,
     MENU_ACTION_TIPS,
-    MENU_ACTION_COUNT,
 };
 
 // Save status
@@ -88,11 +92,20 @@ enum
 COMMON_DATA bool8 (*gMenuCallback)(void) = NULL;
 
 // EWRAM
+EWRAM_DATA static u8 sSafariBallsWindowId = 0;
+EWRAM_DATA static u8 sBattlePyramidFloorWindowId = 0;
+EWRAM_DATA static u8 sPlaceNameWindowId = 0;
+EWRAM_DATA static u8 sClockWindowId = 0;
+EWRAM_DATA static u8 sClockWindowWidthTiles = 0;
+EWRAM_DATA static bool8 sPlaceNameWindowShown = FALSE;
+EWRAM_DATA static bool8 sClockWindowShown = FALSE;
+EWRAM_DATA static s8 sClockLastHour = 0;
+EWRAM_DATA static s8 sClockLastMinute = 0;
 EWRAM_DATA static u8 sStartMenuCursorPos = 0;
+EWRAM_DATA static u8 sStartMenuScrollOffset = 0;
 EWRAM_DATA static u8 sNumStartMenuActions = 0;
-EWRAM_DATA static u8 sCurrentStartMenuActions[MENU_ACTION_COUNT] = {0};
+EWRAM_DATA static u8 sCurrentStartMenuActions[9] = {0};
 EWRAM_DATA static s8 sInitStartMenuData[2] = {0};
-EWRAM_DATA static bool8 sAnimateStartMenuOpen = FALSE;
 
 EWRAM_DATA static u8 (*sSaveDialogCallback)(void) = NULL;
 EWRAM_DATA static u8 sSaveDialogTimer = 0;
@@ -123,7 +136,6 @@ static bool8 BattlePyramidRetireStartCallback(void);
 static bool8 BattlePyramidRetireReturnCallback(void);
 static bool8 BattlePyramidRetireCallback(void);
 static bool8 HandleStartMenuInput(void);
-static bool8 StartMenuCloseCallback(void);
 
 // Save dialog callbacks
 static u8 SaveConfirmSaveCallback(void);
@@ -150,6 +162,16 @@ static void Task_SaveAfterLinkBattle(u8 taskId);
 static void Task_WaitForBattleTowerLinkSave(u8 taskId);
 static bool8 FieldCB_ReturnToFieldStartMenu(void);
 
+static const struct WindowTemplate sWindowTemplate_SafariBalls = {
+    .bg = 0,
+    .tilemapLeft = 1,
+    .tilemapTop = 1,
+    .width = 9,
+    .height = 4,
+    .paletteNum = 15,
+    .baseBlock = 0x8
+};
+
 static const u8 *const sPyramidFloorNames[FRONTIER_STAGES_PER_CHALLENGE + 1] =
 {
     gText_Floor1,
@@ -162,47 +184,51 @@ static const u8 *const sPyramidFloorNames[FRONTIER_STAGES_PER_CHALLENGE + 1] =
     gText_Peak
 };
 
+static const struct WindowTemplate sWindowTemplate_PyramidFloor = {
+    .bg = 0,
+    .tilemapLeft = 1,
+    .tilemapTop = 1,
+    .width = 10,
+    .height = 4,
+    .paletteNum = 15,
+    .baseBlock = 0x8
+};
+
+static const struct WindowTemplate sWindowTemplate_PyramidPeak = {
+    .bg = 0,
+    .tilemapLeft = 1,
+    .tilemapTop = 1,
+    .width = 12,
+    .height = 4,
+    .paletteNum = 15,
+    .baseBlock = 0x8
+};
+
+// Place name, shown at the top-left of the start menu
+static const struct WindowTemplate sWindowTemplate_PlaceName = {
+    .bg = 0,
+    .tilemapLeft = 1,
+    .tilemapTop = 1,
+    .width = 16,
+    .height = 2,
+    .paletteNum = 15,
+    .baseBlock = 0x8
+};
+
+// Clock, shown at the bottom-right of the start menu. It only ever
+// shows digits, so it can be one tile shorter than a text window.
+static const struct WindowTemplate sWindowTemplate_Clock = {
+    .bg = 0,
+    .tilemapLeft = 23,
+    .tilemapTop = 16,
+    .width = 4,
+    .height = 2,
+    .paletteNum = 15,
+    .baseBlock = 0x50
+};
+
 static const u8 sText_MenuDebug[] = _("デバッグ");
 static const u8 sText_MenuTips[] = _("TIPS");
-static const u8 sText_MenuCard[] = _("カード");
-static const u8 sText_MenuPass[] = _("パス");
-static const u8 sText_SafariStatus[] = _("ボール {STR_VAR_1}こ");
-static const u8 sText_DescPokedex[] = _("見つけた ポケモンの\n生態や 分布を 調べます。");
-static const u8 sText_DescPokemon[] = _("手持ちの ポケモンの\n強さや 技を 確認します。");
-static const u8 sText_DescBag[] = _("持っている 道具を 確認して\n使ったり 整理したりします。");
-static const u8 sText_DescPokeNav[] = _("マップや 登録した トレーナーの\n情報を 確認します。");
-static const u8 sText_DescCard[] = _("自分の トレーナーカードを\n確認します。");
-static const u8 sText_DescPass[] = _("シンボルや フロンティアの\n挑戦記録を 確認します。");
-static const u8 sText_DescSave[] = _("ここまでの 冒険を\nレポートに 記録します。");
-static const u8 sText_DescOption[] = _("音や 文字の速さなど\nゲームの 設定を 変更します。");
-static const u8 sText_DescExit[] = _("メニューを 閉じて\n冒険を 続けます。");
-static const u8 sText_DescSafari[] = _("サファリゲームを 終えて\n受付へ 戻ります。");
-static const u8 sText_DescRest[] = _("挑戦の 状態を 記録して\nバトルピラミッドを 中断します。");
-static const u8 sText_DescRetire[] = _("今回の 挑戦を 終えて\nバトルピラミッドの 受付へ 戻ります。");
-static const u8 sText_DescPyramidBag[] = _("バトルピラミッド用の 道具を\n確認したり 使ったりします。");
-static const u8 sText_DescDebug[] = _("デバッグ用の 機能を\n開きます。");
-static const u8 sText_DescDexNav[] = _("この場所で 出会える\n野生の ポケモンを 探します。");
-static const u8 sText_DescTips[] = _("施設のルールや ギミックなど\n冒険に 役立つ 情報を 読みます。");
-
-static const struct StartMenuUiEntry sStartMenuDisplayEntries[MENU_ACTION_COUNT] =
-{
-    [MENU_ACTION_POKEDEX] = {gText_MenuPokedex, sText_DescPokedex, START_ICON_POKEDEX},
-    [MENU_ACTION_POKEMON] = {gText_MenuPokemon, sText_DescPokemon, START_ICON_POKEMON},
-    [MENU_ACTION_BAG] = {gText_MenuBag, sText_DescBag, START_ICON_BAG},
-    [MENU_ACTION_POKENAV] = {gText_MenuPokenav, sText_DescPokeNav, START_ICON_POKENAV},
-    [MENU_ACTION_PLAYER] = {sText_MenuCard, sText_DescCard, START_ICON_CARD},
-    [MENU_ACTION_SAVE] = {gText_MenuSave, sText_DescSave, START_ICON_SAVE},
-    [MENU_ACTION_OPTION] = {gText_MenuOption, sText_DescOption, START_ICON_OPTION},
-    [MENU_ACTION_EXIT] = {gText_MenuExit, sText_DescExit, START_ICON_EXIT},
-    [MENU_ACTION_RETIRE_SAFARI] = {gText_MenuRetire, sText_DescSafari, START_ICON_RETIRE},
-    [MENU_ACTION_PLAYER_LINK] = {sText_MenuCard, sText_DescCard, START_ICON_CARD},
-    [MENU_ACTION_REST_FRONTIER] = {gText_MenuRest, sText_DescRest, START_ICON_REST},
-    [MENU_ACTION_RETIRE_FRONTIER] = {gText_MenuRetire, sText_DescRetire, START_ICON_RETIRE},
-    [MENU_ACTION_PYRAMID_BAG] = {gText_MenuBag, sText_DescPyramidBag, START_ICON_BAG},
-    [MENU_ACTION_DEBUG] = {sText_MenuDebug, sText_DescDebug, START_ICON_OPTION},
-    [MENU_ACTION_DEXNAV] = {gText_MenuDexNav, sText_DescDexNav, START_ICON_DEXNAV},
-    [MENU_ACTION_TIPS] = {sText_MenuTips, sText_DescTips, START_ICON_TIPS},
-};
 
 static const struct MenuAction sStartMenuItems[] =
 {
@@ -223,6 +249,66 @@ static const struct MenuAction sStartMenuItems[] =
     [MENU_ACTION_DEXNAV]          = {gText_MenuDexNav,  {.u8_void = StartMenuDexNavCallback}},
     [MENU_ACTION_TIPS]            = {sText_MenuTips,    {.u8_void = StartMenuTipsCallback}},
 };
+
+// The start menu window shows up to this many rows at a time; the list
+// scrolls inside the window as the cursor moves past its edges
+#define START_MENU_VISIBLE_ROWS 4
+
+static const u8 sText_StartMenuArrowUp[] = _("{UP_ARROW}");
+static const u8 sText_StartMenuArrowDown[] = _("{DOWN_ARROW}");
+
+// NOTE: Labels use FONT_NORMAL, not FONT_BOLD. In this fork FONT_BOLD is a
+// battle-bar-only font: gFonts[FONT_BOLD].fontFunction is NULL and RenderText
+// has no FONT_BOLD case, so printing with it from a window calls a NULL
+// function pointer and resets the game.
+
+// Icons in graphics/interface/start_menu_icons.png (4x3 grid of 16x16 icons)
+enum
+{
+    START_MENU_ICON_POKEDEX,
+    START_MENU_ICON_DEXNAV,
+    START_MENU_ICON_POKEMON,
+    START_MENU_ICON_BAG,
+    START_MENU_ICON_POKENAV,
+    START_MENU_ICON_PLAYER,
+    START_MENU_ICON_SAVE,
+    START_MENU_ICON_OPTION,
+    START_MENU_ICON_EXIT,
+    START_MENU_ICON_RETIRE,
+    START_MENU_ICON_REST,
+    START_MENU_ICON_DEBUG,
+    START_MENU_ICON_HINT, // sheet slot 12: the hint bulb (drawn by the hint feature)
+    START_MENU_ICON_TIPS, // sheet slot 13
+};
+
+static const u8 sStartMenuActionIcons[] =
+{
+    [MENU_ACTION_POKEDEX]         = START_MENU_ICON_POKEDEX,
+    [MENU_ACTION_POKEMON]         = START_MENU_ICON_POKEMON,
+    [MENU_ACTION_BAG]             = START_MENU_ICON_BAG,
+    [MENU_ACTION_POKENAV]         = START_MENU_ICON_POKENAV,
+    [MENU_ACTION_PLAYER]          = START_MENU_ICON_PLAYER,
+    [MENU_ACTION_SAVE]            = START_MENU_ICON_SAVE,
+    [MENU_ACTION_OPTION]          = START_MENU_ICON_OPTION,
+    [MENU_ACTION_EXIT]            = START_MENU_ICON_EXIT,
+    [MENU_ACTION_RETIRE_SAFARI]   = START_MENU_ICON_RETIRE,
+    [MENU_ACTION_PLAYER_LINK]     = START_MENU_ICON_PLAYER,
+    [MENU_ACTION_REST_FRONTIER]   = START_MENU_ICON_REST,
+    [MENU_ACTION_RETIRE_FRONTIER] = START_MENU_ICON_RETIRE,
+    [MENU_ACTION_PYRAMID_BAG]     = START_MENU_ICON_BAG,
+    [MENU_ACTION_DEBUG]           = START_MENU_ICON_DEBUG,
+    [MENU_ACTION_DEXNAV]          = START_MENU_ICON_DEXNAV,
+    [MENU_ACTION_TIPS]            = START_MENU_ICON_TIPS,
+};
+
+static void BlitStartMenuIcon(u8 action, u16 x, u16 y)
+{
+    u8 iconId = sStartMenuActionIcons[action];
+    // Sheet is 64px wide (8 tiles per row); each icon is a 2x2 tile block
+    u16 tileOffset = ((iconId / 4) * 16) + ((iconId % 4) * 2);
+
+    BlitBitmapRectToWindow(GetStartMenuWindowId(), &gStartMenuIcons_Gfx[tileOffset * 32], 0, 0, 64, 64, x, y, 16, 16);
+}
 
 static const struct BgTemplate sBgTemplates_LinkBattleSave[] =
 {
@@ -270,11 +356,15 @@ static void BuildSafariZoneStartMenu(void);
 static void BuildLinkModeStartMenu(void);
 static void BuildUnionRoomStartMenu(void);
 static void BuildBattlePikeStartMenu(void);
-static void BuildBattleConnectorStartMenu(void);
 static void BuildBattlePyramidStartMenu(void);
+static void BuildBattleConnectorStartMenu(void);
 static void BuildMultiPartnerRoomStartMenu(void);
+static void ShowSafariBallsWindow(void);
+static void ShowPyramidFloorWindow(void);
+static void ShowPlaceTimeWindows(void);
+static void UpdateClockWindow(void);
 static void RemoveExtraStartMenuWindows(void);
-static void DrawStartMenuDisplay(void);
+static bool32 PrintStartMenuActions(s8 *pIndex, u32 count);
 static bool32 InitStartMenuStep(void);
 static void InitStartMenu(void);
 static void CreateStartMenuTask(TaskFunc followupFunc);
@@ -298,7 +388,6 @@ static void HideStartMenuDebug(void);
 static void BuildStartMenuActions(void)
 {
     sNumStartMenuActions = 0;
-    AddStartMenuAction(MENU_ACTION_TIPS);
 
     if (IsOverworldLinkActive() == TRUE)
     {
@@ -360,6 +449,8 @@ static void BuildNormalStartMenu(void)
 
     AddStartMenuAction(MENU_ACTION_PLAYER);
     AddStartMenuAction(MENU_ACTION_SAVE);
+    if (VarGet(VAR_HAS_ENTERED_BATTLE_FRONTIER) != 0)
+        AddStartMenuAction(MENU_ACTION_TIPS);
     AddStartMenuAction(MENU_ACTION_OPTION);
     AddStartMenuAction(MENU_ACTION_EXIT);
 }
@@ -386,9 +477,6 @@ static void BuildSafariZoneStartMenu(void)
     AddStartMenuAction(MENU_ACTION_POKEMON);
     AddStartMenuAction(MENU_ACTION_BAG);
     AddStartMenuAction(MENU_ACTION_PLAYER);
-#if OW_ALLOW_SAFARI_SAVING
-    AddStartMenuAction(MENU_ACTION_SAVE);
-#endif
     AddStartMenuAction(MENU_ACTION_OPTION);
     AddStartMenuAction(MENU_ACTION_EXIT);
 }
@@ -423,22 +511,21 @@ static void BuildUnionRoomStartMenu(void)
     AddStartMenuAction(MENU_ACTION_EXIT);
 }
 
-// The Battle Connector keeps nothing of a run in the save, so it cannot be saved during one
+static void BuildBattlePikeStartMenu(void)
+{
+    AddStartMenuAction(MENU_ACTION_POKEDEX);
+    AddStartMenuAction(MENU_ACTION_POKEMON);
+    AddStartMenuAction(MENU_ACTION_PLAYER);
+    AddStartMenuAction(MENU_ACTION_OPTION);
+    AddStartMenuAction(MENU_ACTION_EXIT);
+}
+
 static void BuildBattleConnectorStartMenu(void)
 {
     if (FlagGet(FLAG_SYS_POKEDEX_GET) == TRUE)
         AddStartMenuAction(MENU_ACTION_POKEDEX);
     AddStartMenuAction(MENU_ACTION_POKEMON);
     AddStartMenuAction(MENU_ACTION_BAG);
-    AddStartMenuAction(MENU_ACTION_PLAYER);
-    AddStartMenuAction(MENU_ACTION_OPTION);
-    AddStartMenuAction(MENU_ACTION_EXIT);
-}
-
-static void BuildBattlePikeStartMenu(void)
-{
-    AddStartMenuAction(MENU_ACTION_POKEDEX);
-    AddStartMenuAction(MENU_ACTION_POKEMON);
     AddStartMenuAction(MENU_ACTION_PLAYER);
     AddStartMenuAction(MENU_ACTION_OPTION);
     AddStartMenuAction(MENU_ACTION_EXIT);
@@ -463,38 +550,231 @@ static void BuildMultiPartnerRoomStartMenu(void)
     AddStartMenuAction(MENU_ACTION_EXIT);
 }
 
-static void RemoveExtraStartMenuWindows(void)
+static void ShowSafariBallsWindow(void)
 {
-    StartMenuUi_Close();
+    sSafariBallsWindowId = AddWindow(&sWindowTemplate_SafariBalls);
+    PutWindowTilemap(sSafariBallsWindowId);
+    DrawStdWindowFrame(sSafariBallsWindowId, FALSE);
+    if (IS_FRLG)
+    {
+        ConvertIntToDecimalStringN(gStringVar1, GetSafariZoneStepCounter(), STR_CONV_MODE_RIGHT_ALIGN, 3);
+        ConvertIntToDecimalStringN(gStringVar2, 600, STR_CONV_MODE_RIGHT_ALIGN, 3);
+        ConvertIntToDecimalStringN(gStringVar3, GetSafariBallCount(), STR_CONV_MODE_RIGHT_ALIGN, 2);
+        StringExpandPlaceholders(gStringVar4, gText_MenuSafariStats);
+        AddTextPrinterParameterized(sSafariBallsWindowId, FONT_NORMAL, gStringVar4, 4, 3, 0xFF, NULL);
+    }
+    else
+    {
+        ConvertIntToDecimalStringN(gStringVar1, GetSafariBallCount(), STR_CONV_MODE_RIGHT_ALIGN, 2);
+        StringExpandPlaceholders(gStringVar4, gText_SafariBallStock);
+        AddTextPrinterParameterized(sSafariBallsWindowId, FONT_NORMAL, gStringVar4, 0, 1, TEXT_SKIP_DRAW, NULL);
+    }
+    CopyWindowToVram(sSafariBallsWindowId, COPYWIN_GFX);
 }
 
-static void DrawStartMenuDisplay(void)
+static void ShowPyramidFloorWindow(void)
 {
-    struct StartMenuUiEntry entries[MENU_ACTION_COUNT];
-    u8 status[64];
-    const u8 *statusText = NULL;
-    for (u32 i = 0; i < sNumStartMenuActions; i++)
+    if (gSaveBlock2Ptr->frontier.curChallengeBattleNum == FRONTIER_STAGES_PER_CHALLENGE)
+        sBattlePyramidFloorWindowId = AddWindow(&sWindowTemplate_PyramidPeak);
+    else
+        sBattlePyramidFloorWindowId = AddWindow(&sWindowTemplate_PyramidFloor);
+
+    PutWindowTilemap(sBattlePyramidFloorWindowId);
+    DrawStdWindowFrame(sBattlePyramidFloorWindowId, FALSE);
+    StringCopy(gStringVar1, sPyramidFloorNames[gSaveBlock2Ptr->frontier.curChallengeBattleNum]);
+    StringExpandPlaceholders(gStringVar4, gText_BattlePyramidFloor);
+    AddTextPrinterParameterized(sBattlePyramidFloorWindowId, FONT_NORMAL, gStringVar4, 0, 1, TEXT_SKIP_DRAW, NULL);
+    CopyWindowToVram(sBattlePyramidFloorWindowId, COPYWIN_GFX);
+}
+
+static void PrintClockWindowContents(void)
+{
+    u8 timeStr[16];
+    u32 x;
+
+    RtcCalcLocalTime();
+    sClockLastHour = gLocalTime.hours;
+    sClockLastMinute = gLocalTime.minutes;
+    FormatDecimalTimeWithoutSeconds(timeStr, gLocalTime.hours, gLocalTime.minutes, OW_POPUP_BW_TIME_MODE == OW_POPUP_BW_TIME_24_HR);
+    // Right-align the time inside the window
+    x = sClockWindowWidthTiles * 8 - GetStringWidth(FONT_NORMAL, timeStr, 0) - 11;
+    if ((s32)x < 2)
+        x = 2;
+    AddTextPrinterParameterized(sClockWindowId, FONT_NORMAL, timeStr, x, 2, TEXT_SKIP_DRAW, NULL);
+}
+
+static void ShowPlaceTimeWindows(void)
+{
+    // The Safari Balls and Pyramid Floor windows already use the top-left,
+    // so in those places the place name is skipped and only the clock shows
+    if (!GetSafariZoneFlag() && CurrentBattlePyramidLocation() == PYRAMID_LOCATION_NONE)
     {
-        u8 action = sCurrentStartMenuActions[i];
-        entries[i] = sStartMenuDisplayEntries[action];
-        if (action == MENU_ACTION_PLAYER && !IsOverworldLinkActive() && !InUnionRoom() && FlagGet(FLAG_SYS_FRONTIER_PASS))
-        {
-            entries[i].label = sText_MenuPass;
-            entries[i].description = sText_DescPass;
-        }
+        u8 mapName[MAP_POPUP_STRING_BUFFER_LENGTH];
+        struct WindowTemplate template = sWindowTemplate_PlaceName;
+        u32 widthTiles;
+
+        GetPopUpMapName(mapName, &gMapHeader);
+        // Fit the window width to the place name instead of always
+        // using the widest size
+        widthTiles = (GetStringWidth(FONT_NORMAL, mapName, 0) + 14 + 7) / 8;
+        if (widthTiles < 6)
+            widthTiles = 6;
+        if (widthTiles > 16)
+            widthTiles = 16;
+        template.width = widthTiles;
+
+        sPlaceNameWindowId = AddWindow(&template);
+        PutWindowTilemap(sPlaceNameWindowId);
+        DrawStdWindowFrame(sPlaceNameWindowId, FALSE);
+        AddTextPrinterParameterized(sPlaceNameWindowId, FONT_NORMAL, mapName, 2, 1, TEXT_SKIP_DRAW, NULL);
+        CopyWindowToVram(sPlaceNameWindowId, COPYWIN_GFX);
+        sPlaceNameWindowShown = TRUE;
     }
+
+    {
+        struct WindowTemplate template = sWindowTemplate_Clock;
+        u8 timeStr[16];
+        u32 widthTiles;
+
+        // Fit the window width to the time text, anchored to the
+        // bottom-right corner
+        RtcCalcLocalTime();
+        FormatDecimalTimeWithoutSeconds(timeStr, gLocalTime.hours, gLocalTime.minutes, OW_POPUP_BW_TIME_MODE == OW_POPUP_BW_TIME_24_HR);
+        widthTiles = (GetStringWidth(FONT_NORMAL, timeStr, 0) + 1 + 7) / 8;
+        if (widthTiles < 4)
+            widthTiles = 4;
+        if (widthTiles > 6)
+            widthTiles = 6;
+        template.width = widthTiles;
+        template.tilemapLeft = 29 - widthTiles;
+        sClockWindowWidthTiles = widthTiles;
+
+        sClockWindowId = AddWindow(&template);
+    }
+    PutWindowTilemap(sClockWindowId);
+    DrawStdWindowFrame(sClockWindowId, FALSE);
+    PrintClockWindowContents();
+    CopyWindowToVram(sClockWindowId, COPYWIN_GFX);
+    sClockWindowShown = TRUE;
+}
+
+// The in-game clock runs faster than real time, so the displayed minute can
+// change while the menu is open; redraw the clock when it does
+static void UpdateClockWindow(void)
+{
+    if (!sClockWindowShown)
+        return;
+
+    RtcCalcLocalTime();
+    if (gLocalTime.hours == sClockLastHour && gLocalTime.minutes == sClockLastMinute)
+        return;
+
+    FillWindowPixelBuffer(sClockWindowId, PIXEL_FILL(1));
+    PrintClockWindowContents();
+    CopyWindowToVram(sClockWindowId, COPYWIN_GFX);
+}
+
+static void RemoveExtraStartMenuWindows(void)
+{
     if (GetSafariZoneFlag())
     {
-        ConvertIntToDecimalStringN(gStringVar1, GetSafariBallCount(), STR_CONV_MODE_LEFT_ALIGN, 2);
-        StringExpandPlaceholders(status, sText_SafariStatus);
-        statusText = status;
+        ClearStdWindowAndFrameToTransparent(sSafariBallsWindowId, FALSE);
+        CopyWindowToVram(sSafariBallsWindowId, COPYWIN_GFX);
+        RemoveWindow(sSafariBallsWindowId);
     }
-    else if (CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE)
+    if (CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE)
     {
-        StringCopy(status, sPyramidFloorNames[min(gSaveBlock2Ptr->frontier.curChallengeBattleNum, FRONTIER_STAGES_PER_CHALLENGE)]);
-        statusText = status;
+        ClearStdWindowAndFrameToTransparent(sBattlePyramidFloorWindowId, FALSE);
+        RemoveWindow(sBattlePyramidFloorWindowId);
     }
-    StartMenuUi_Draw(entries, sNumStartMenuActions, sStartMenuCursorPos, statusText);
+    if (sPlaceNameWindowShown)
+    {
+        ClearStdWindowAndFrameToTransparent(sPlaceNameWindowId, FALSE);
+        CopyWindowToVram(sPlaceNameWindowId, COPYWIN_GFX);
+        RemoveWindow(sPlaceNameWindowId);
+        sPlaceNameWindowShown = FALSE;
+    }
+    if (sClockWindowShown)
+    {
+        ClearStdWindowAndFrameToTransparent(sClockWindowId, FALSE);
+        CopyWindowToVram(sClockWindowId, COPYWIN_GFX);
+        RemoveWindow(sClockWindowId);
+        sClockWindowShown = FALSE;
+    }
+}
+
+static u8 GetStartMenuVisibleRows(void)
+{
+    return (sNumStartMenuActions < START_MENU_VISIBLE_ROWS) ? sNumStartMenuActions : START_MENU_VISIBLE_ROWS;
+}
+
+// Prints one action if it is inside the visible (scrolled) range; coordinates are row-relative
+static void PrintStartMenuAction(u8 index)
+{
+    u8 row;
+
+    if (index < sStartMenuScrollOffset || index >= sStartMenuScrollOffset + START_MENU_VISIBLE_ROWS)
+        return;
+
+    row = index - sStartMenuScrollOffset;
+    if (sStartMenuItems[sCurrentStartMenuActions[index]].func.u8_void == StartMenuPlayerNameCallback)
+    {
+        PrintPlayerNameOnWindow(GetStartMenuWindowId(), sStartMenuItems[sCurrentStartMenuActions[index]].text, 25, (row << 4) + 1);
+    }
+    else
+    {
+        StringExpandPlaceholders(gStringVar4, sStartMenuItems[sCurrentStartMenuActions[index]].text);
+        AddTextPrinterParameterized(GetStartMenuWindowId(), FONT_NORMAL, gStringVar4, 25, (row << 4) + 1, TEXT_SKIP_DRAW, NULL);
+    }
+    BlitStartMenuIcon(sCurrentStartMenuActions[index], 8, row << 4);
+}
+
+// Up/down markers in the bottom strip under the last row, shown only when more
+// actions are hidden that way. The arrow glyphs hang ~14px below the print Y,
+// so the strip needs the full tile row kept free under the last action row
+static void DrawStartMenuScrollArrows(void)
+{
+    u16 y = (GetStartMenuVisibleRows() << 4) + 1;
+
+    if (sStartMenuScrollOffset > 0)
+        AddTextPrinterParameterized(GetStartMenuWindowId(), FONT_NORMAL, sText_StartMenuArrowUp, 54, y, TEXT_SKIP_DRAW, NULL);
+    if (sStartMenuScrollOffset + GetStartMenuVisibleRows() < sNumStartMenuActions)
+        AddTextPrinterParameterized(GetStartMenuWindowId(), FONT_NORMAL, sText_StartMenuArrowDown, 63, y, TEXT_SKIP_DRAW, NULL);
+}
+
+static void RedrawStartMenuWindow(void)
+{
+    u8 i;
+
+    FillWindowPixelBuffer(GetStartMenuWindowId(), PIXEL_FILL(1));
+    for (i = 0; i < sNumStartMenuActions; i++)
+        PrintStartMenuAction(i);
+    DrawStartMenuScrollArrows();
+    RedrawMenuCursor(sStartMenuCursorPos - sStartMenuScrollOffset, sStartMenuCursorPos - sStartMenuScrollOffset);
+    CopyWindowToVram(GetStartMenuWindowId(), COPYWIN_GFX);
+}
+
+static bool32 PrintStartMenuActions(s8 *pIndex, u32 count)
+{
+    s8 index = *pIndex;
+
+    do
+    {
+        PrintStartMenuAction(index);
+
+        index++;
+        if (index >= sNumStartMenuActions)
+        {
+            *pIndex = index;
+            return TRUE;
+        }
+
+        count--;
+    }
+    while (count != 0);
+
+    *pIndex = index;
+    return FALSE;
 }
 
 static bool32 InitStartMenuStep(void)
@@ -510,23 +790,37 @@ static bool32 InitStartMenuStep(void)
         BuildStartMenuActions();
         if (sStartMenuCursorPos >= sNumStartMenuActions)
             sStartMenuCursorPos = 0;
+        // Start scrolled so the restored cursor position is visible
+        sStartMenuScrollOffset = (sStartMenuCursorPos >= START_MENU_VISIBLE_ROWS)
+            ? sStartMenuCursorPos - (START_MENU_VISIBLE_ROWS - 1) : 0;
         sInitStartMenuData[0]++;
         break;
     case 2:
         LoadMessageBoxAndBorderGfx();
-        StartMenuUi_Open(sAnimateStartMenuOpen);
-        sAnimateStartMenuOpen = FALSE;
+        DrawStdWindowFrame(AddStartMenuWindow(sNumStartMenuActions), FALSE);
+        // Shares the window palette: entries 1-3 keep the text colors, the rest hold the icon colors
+        LoadPalette(gStartMenuIcons_Pal, BG_PLTT_ID(DLG_WINDOW_PALETTE_NUM), PLTT_SIZE_4BPP);
         sInitStartMenuData[1] = 0;
         sInitStartMenuData[0]++;
         break;
     case 3:
+        if (GetSafariZoneFlag())
+            ShowSafariBallsWindow();
+        if (CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE)
+            ShowPyramidFloorWindow();
+        ShowPlaceTimeWindows();
         sInitStartMenuData[0]++;
         break;
     case 4:
-        DrawStartMenuDisplay();
-        sInitStartMenuData[0]++;
+        if (PrintStartMenuActions(&sInitStartMenuData[1], 2))
+            sInitStartMenuData[0]++;
         break;
     case 5:
+        // The generic cursor works in visible rows; the absolute position stays in sStartMenuCursorPos
+        InitMenuNormal(GetStartMenuWindowId(), FONT_NORMAL, 0, 1, 16, GetStartMenuVisibleRows(), sStartMenuCursorPos - sStartMenuScrollOffset);
+        DrawStartMenuScrollArrows();
+        CopyWindowToVram(GetStartMenuWindowId(), COPYWIN_GFX);
+        CopyWindowToVram(GetStartMenuWindowId(), COPYWIN_MAP);
         return TRUE;
     }
 
@@ -603,62 +897,51 @@ void ShowStartMenu(void)
         PlayerFreeze();
         StopPlayerAvatar();
     }
-    // Only opening from the field animates; returning from a submenu shows it at once.
-    sAnimateStartMenuOpen = TRUE;
     CreateStartMenuTask(Task_ShowStartMenu);
     LockPlayerFieldControls();
 }
 
+// Moves the cursor in absolute action indices (with wrap-around) and keeps it
+// inside the visible rows, scrolling the window when it would leave them
 static void MoveStartMenuCursor(s8 delta)
 {
-    if (delta == -START_MENU_GRID_COLUMNS)
+    u8 prevPos = sStartMenuCursorPos;
+    u8 prevOffset = sStartMenuScrollOffset;
+    s16 newPos = (s16)sStartMenuCursorPos + delta;
+
+    if (newPos < 0)
+        newPos = sNumStartMenuActions - 1;
+    else if (newPos >= sNumStartMenuActions)
+        newPos = 0;
+    sStartMenuCursorPos = newPos;
+
+    if (sStartMenuCursorPos < sStartMenuScrollOffset)
+        sStartMenuScrollOffset = sStartMenuCursorPos;
+    else if (sStartMenuCursorPos >= sStartMenuScrollOffset + START_MENU_VISIBLE_ROWS)
+        sStartMenuScrollOffset = sStartMenuCursorPos - (START_MENU_VISIBLE_ROWS - 1);
+
+    if (sStartMenuScrollOffset != prevOffset)
     {
-        if (sStartMenuCursorPos >= START_MENU_GRID_COLUMNS)
-            sStartMenuCursorPos -= START_MENU_GRID_COLUMNS;
-        else
-            sStartMenuCursorPos = min((sNumStartMenuActions - 1) / START_MENU_GRID_COLUMNS * START_MENU_GRID_COLUMNS + sStartMenuCursorPos, sNumStartMenuActions - 1);
+        RedrawStartMenuWindow();
     }
-    else if (delta == START_MENU_GRID_COLUMNS)
+    else if (sStartMenuCursorPos != prevPos)
     {
-        if (sStartMenuCursorPos + START_MENU_GRID_COLUMNS < sNumStartMenuActions)
-            sStartMenuCursorPos += START_MENU_GRID_COLUMNS;
-        else
-            sStartMenuCursorPos %= START_MENU_GRID_COLUMNS;
+        RedrawMenuCursor(prevPos - prevOffset, sStartMenuCursorPos - sStartMenuScrollOffset);
+        CopyWindowToVram(GetStartMenuWindowId(), COPYWIN_GFX);
     }
-    else if (delta < 0)
-        sStartMenuCursorPos = sStartMenuCursorPos == 0 ? sNumStartMenuActions - 1 : sStartMenuCursorPos - 1;
-    else
-        sStartMenuCursorPos = (sStartMenuCursorPos + 1) % sNumStartMenuActions;
-    DrawStartMenuDisplay();
 }
 
 static bool8 HandleStartMenuInput(void)
 {
-    if (GetStartMenuWindowId() == WINDOW_NONE)
-    {
-        HideStartMenu();
-        return TRUE;
-    }
-    if (StartMenuUi_Animate())
-        return FALSE;
+    UpdateClockWindow();
+
     if (JOY_NEW(DPAD_UP))
-    {
-        PlaySE(SE_SELECT);
-        MoveStartMenuCursor(-START_MENU_GRID_COLUMNS);
-    }
-
-    if (JOY_NEW(DPAD_DOWN))
-    {
-        PlaySE(SE_SELECT);
-        MoveStartMenuCursor(START_MENU_GRID_COLUMNS);
-    }
-
-    if (JOY_NEW(DPAD_LEFT))
     {
         PlaySE(SE_SELECT);
         MoveStartMenuCursor(-1);
     }
-    if (JOY_NEW(DPAD_RIGHT))
+
+    if (JOY_NEW(DPAD_DOWN))
     {
         PlaySE(SE_SELECT);
         MoveStartMenuCursor(1);
@@ -692,22 +975,12 @@ static bool8 HandleStartMenuInput(void)
 
     if (JOY_NEW(START_BUTTON | B_BUTTON))
     {
-        PlaySE(SE_SELECT);
-        StartMenuUi_BeginClose();
-        gMenuCallback = StartMenuCloseCallback;
-        return FALSE;
+        RemoveExtraStartMenuWindows();
+        HideStartMenu();
+        return TRUE;
     }
 
     return FALSE;
-}
-
-// The player can move again once the menu has faded away.
-static bool8 StartMenuCloseCallback(void)
-{
-    if (StartMenuUi_Animate())
-        return FALSE;
-    HideStartMenuWindow();
-    return TRUE;
 }
 
 static bool8 StartMenuTipsCallback(void)
@@ -832,10 +1105,10 @@ static bool8 StartMenuOptionCallback(void)
 
 static bool8 StartMenuExitCallback(void)
 {
-    StartMenuUi_BeginClose();
-    gMenuCallback = StartMenuCloseCallback;
+    RemoveExtraStartMenuWindows();
+    HideStartMenu(); // Hide start menu
 
-    return FALSE;
+    return TRUE;
 }
 
 static bool8 StartMenuDebugCallback(void)
@@ -864,7 +1137,8 @@ static bool8 StartMenuSafariZoneRetireCallback(void)
 static void HideStartMenuDebug(void)
 {
     PlaySE(SE_SELECT);
-    StartMenuUi_Close();
+    ClearStdWindowAndFrame(GetStartMenuWindowId(), TRUE);
+    RemoveStartMenuWindow();
 }
 
 static bool8 StartMenuLinkModePlayerNameCallback(void)
@@ -872,7 +1146,6 @@ static bool8 StartMenuLinkModePlayerNameCallback(void)
     if (!gPaletteFade.active)
     {
         PlayRainStoppingSoundEffect();
-        RemoveExtraStartMenuWindows();
         CleanupOverworldWindowsAndTilemaps();
         ShowTrainerCardInLink(gLocalLinkPlayerId, CB2_ReturnToFieldWithOpenMenu);
 
@@ -1084,7 +1357,8 @@ static bool8 SaveErrorTimer(void)
 
 static u8 SaveConfirmSaveCallback(void)
 {
-    StartMenuUi_Close();
+    ClearStdWindowAndFrame(GetStartMenuWindowId(), FALSE);
+    RemoveStartMenuWindow();
     ShowSaveInfoWindow();
 
     if (CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE)
@@ -1274,7 +1548,8 @@ static void InitBattlePyramidRetire(void)
 
 static u8 BattlePyramidConfirmRetireCallback(void)
 {
-    StartMenuUi_Close();
+    ClearStdWindowAndFrame(GetStartMenuWindowId(), FALSE);
+    RemoveStartMenuWindow();
     ShowSaveMessage(gText_BattlePyramidConfirmRetire, BattlePyramidRetireYesNoCallback);
 
     return SAVE_IN_PROGRESS;
@@ -1526,7 +1801,10 @@ void SaveForBattleTowerLink(void)
 
 static void HideStartMenuWindow(void)
 {
-    StartMenuUi_Close();
+    ClearStdWindowAndFrame(GetStartMenuWindowId(), TRUE);
+    RemoveStartMenuWindow();
+    // Restore the message box palette overwritten by the start menu icon palette
+    LoadPalette(gMessageBox_Pal, BG_PLTT_ID(DLG_WINDOW_PALETTE_NUM), PLTT_SIZE_4BPP);
     ScriptUnfreezeObjectEvents();
     UnlockPlayerFieldControls();
 }
@@ -1545,7 +1823,6 @@ void AppendToList(u8 *list, u8 *pos, u8 newEntry)
 
 static bool8 StartMenuDexNavCallback(void)
 {
-    StartMenuUi_Close();
     CreateTask(Task_OpenDexNavFromStartMenu, 0);
     return TRUE;
 }

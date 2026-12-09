@@ -1981,6 +1981,8 @@ extern const u32 gPokenavCondition_Tilemap[];
 extern const u16 gPokenavOptions_Tilemap[];
 extern const u32 gPokenavOptions_Gfx[];
 extern const u32 gPokenavQuestLabel_Gfx[];
+extern const u16 gStartMenuIcons_Pal[16];
+extern const u8 gStartMenuIcons_Gfx[];
 extern const u16 gPokenavOptions_Pal[];
 extern const u16 gPokenavLeftHeader_Pal[];
 extern const u16 gPokenavHeader_Pal[];

@@ -41,7 +41,6 @@ enum
     MENUITEM_BUTTONMODE,
     MENUITEM_FRAMETYPE,
     MENUITEM_FRONTIER_AI,
-    MENUITEM_BANNED_SPECIES,
     MENUITEM_CANCEL,
     MENUITEM_COUNT,
 };
@@ -65,7 +64,6 @@ enum
 #define YPOS_BUTTONMODE   RowY(MENUITEM_BUTTONMODE)
 #define YPOS_FRAMETYPE    RowY(MENUITEM_FRAMETYPE)
 #define YPOS_FRONTIER_AI  RowY(MENUITEM_FRONTIER_AI)
-#define YPOS_BANNED       RowY(MENUITEM_BANNED_SPECIES)
 #define TAG_OPTION_SCROLL_ARROWS 0x1340
 STATIC_ASSERT(OPTION_VISIBLE_ROWS * OPTION_ROW_HEIGHT <= 14 * 8, OptionRowsFitWindow);
 STATIC_ASSERT(OPTION_VISIBLE_ROWS <= MENUITEM_COUNT, OptionVisibleRows);
@@ -90,7 +88,6 @@ static u8 ButtonMode_ProcessInput(u8 selection);
 static void ButtonMode_DrawChoices(u8 selection);
 static u8 FrontierAi_ProcessInput(u8 selection);
 static void FrontierAi_DrawChoices(u8 selection);
-static void BannedSpecies_DrawChoices(u8 selection);
 static void DrawAllChoices(u8 taskId);
 static bool32 ScrollToSelection(u8 selection);
 static void DrawHeaderText(void);
@@ -167,7 +164,6 @@ static const u8 *const sOptionMenuItemsNames[MENUITEM_COUNT] =
     [MENUITEM_BUTTONMODE]  = COMPOUND_STRING("ボタンモード"),
     [MENUITEM_FRAMETYPE]   = COMPOUND_STRING("ウィンドウ"),
     [MENUITEM_FRONTIER_AI] = COMPOUND_STRING("AIの つよさ"),
-    [MENUITEM_BANNED_SPECIES] = COMPOUND_STRING("きんしポケモン"),
     [MENUITEM_CANCEL]      = COMPOUND_STRING("もどる"),
 };
 
@@ -435,13 +431,6 @@ static void Task_OptionMenuProcessInput(u8 taskId)
             if (previousOption != gTasks[taskId].tFrontierAi)
                 FrontierAi_DrawChoices(gTasks[taskId].tFrontierAi);
             break;
-        case MENUITEM_BANNED_SPECIES:
-            previousOption = gTasks[taskId].tAllowBanned;
-            gTasks[taskId].tAllowBanned = BattleScene_ProcessInput(gTasks[taskId].tAllowBanned);
-
-            if (previousOption != gTasks[taskId].tAllowBanned)
-                BannedSpecies_DrawChoices(gTasks[taskId].tAllowBanned);
-            break;
         default:
             return;
         }
@@ -466,7 +455,9 @@ static void Task_OptionMenuSave(u8 taskId)
         FlagSet(FLAG_HIDE_BATTLE_TYPE_ICONS);
     else
         FlagClear(FLAG_HIDE_BATTLE_TYPE_ICONS);
-    // The same settings as the hub's difficulty machine and banned-species clerk.
+    // The same difficulty setting as the hub's difficulty machine.
+    // The banned-species flag is only mirrored here; its switch lives
+    // with the facility NPCs, not in this menu.
     VarSet(VAR_FRONTIER_AI_LEVEL, sFrontierAiLevels[gTasks[taskId].tFrontierAi]);
     if (gTasks[taskId].tAllowBanned)
         FlagSet(FLAG_FRONTIER_ALLOW_BANNED_SPECIES);
@@ -522,7 +513,6 @@ static void DrawAllChoices(u8 taskId)
     ButtonMode_DrawChoices(gTasks[taskId].tButtonMode);
     FrameType_DrawChoices(gTasks[taskId].tWindowFrameType);
     FrontierAi_DrawChoices(gTasks[taskId].tFrontierAi);
-    BannedSpecies_DrawChoices(gTasks[taskId].tAllowBanned);
 }
 
 static void DrawOptionMenuChoice(const u8 *text, u8 x, s32 y, u8 style)
@@ -800,12 +790,6 @@ static void FrontierAi_DrawChoices(u8 selection)
         GetStringCenterAlignXOffset(OPTION_FONT, sText_FrontierAiLevels[selection], 198 - 104) + 104, y, 1);
     DrawOptionMenuChoice(COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}{RIGHT_ARROW}"),
         GetStringRightAlignXOffset(OPTION_FONT, COMPOUND_STRING("{RIGHT_ARROW}"), 198), y, 0);
-}
-
-static void BannedSpecies_DrawChoices(u8 selection)
-{
-    DrawOptionMenuChoice(gText_BannedAllow, 104, YPOS_BANNED, selection != 0);
-    DrawOptionMenuChoice(gText_BannedForbid, GetStringRightAlignXOffset(OPTION_FONT, gText_BannedForbid, 198), YPOS_BANNED, selection == 0);
 }
 
 static void DrawHeaderText(void)

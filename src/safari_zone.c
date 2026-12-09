@@ -322,6 +322,11 @@ u32 GetSafariBallCount(void)
     return sNumSafariBalls;
 }
 
+u32 GetSafariZoneStepCounter(void)
+{
+    return sSafariZoneStepCounter;
+}
+
 void DecrementSafariBalls(void)
 {
     sNumSafariBalls--;

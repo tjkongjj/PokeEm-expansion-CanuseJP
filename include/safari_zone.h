@@ -38,6 +38,7 @@ void PrepareStartMenuSafariString();
 bool32 DoesSafariUsePlayerPokemon(void);
 
 u32 GetSafariBallCount(void);
+u32 GetSafariZoneStepCounter(void);
 u32 GetSafariZoneBallMultiplier(void);
 enum SafariActions GetSafariActions(void);
 void DecrementSafariBalls(void);
