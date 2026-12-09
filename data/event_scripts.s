@@ -866,7 +866,6 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/scripts/players_house.inc"
 	.include "data/scripts/pokedex_rating.inc"
 	.include "data/scripts/pokemon_league.inc"
-	.include "data/scripts/pokemon_mansion.inc"
 	.include "data/scripts/prof_birch.inc"
 
 @ Below could be split as ferry.inc aside from the Rusturf tunnel script
@@ -935,10 +934,8 @@ Common_EventScript_FerryDepartIsland::
 	.include "data/scripts/rival_graphics.inc"
 	.include "data/scripts/roulette.inc"
 	.include "data/scripts/route23.inc"
-	.include "data/scripts/seagallop.inc"
 	.include "data/scripts/set_gym_trainers.inc"
 	.include "data/scripts/silphco_doors.inc"
-	.include "data/scripts/static_pokemon.inc"
 	.include "data/text/battle_tent.inc"
 	.include "data/text/berries.inc"
 	.include "data/text/braille.inc"
