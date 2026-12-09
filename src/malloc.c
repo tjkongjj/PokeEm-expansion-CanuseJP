@@ -7,6 +7,16 @@
 static void *sHeapStart;
 static u32 sHeapSize;
 
+// TEMP (heap peak measurement build, remove after measuring):
+// the largest heap span (bytes from the heap start to the end of an
+// allocated block) ever reached since boot.
+static u32 sHeapHighWater;
+
+u32 GetHeapHighWater(void)
+{
+    return sHeapHighWater;
+}
+
 ALIGNED(4) EWRAM_DATA u8 gHeap[HEAP_SIZE] = {0};
 
 void PutMemBlockHeader(void *block, struct MemBlock *prev, struct MemBlock *next, u32 size)
@@ -76,6 +86,13 @@ static void *AllocInternal(void *heapStart, u32 size, const char *location)
 
                 pos->locationHi = ((uintptr_t)location) >> 14;
                 pos->locationLo = (uintptr_t)location;
+
+                // TEMP: record the high-water span of this allocation.
+                {
+                    u32 span = (u32)((const u8 *)pos + sizeof(struct MemBlock) + pos->size - (const u8 *)heapStart);
+                    if (span > sHeapHighWater)
+                        sHeapHighWater = span;
+                }
 
                 return pos->data;
             }
