@@ -58,7 +58,7 @@
 // The buffer for the bag item list needs to be large enough to hold the maximum
 // number of item slots that could fit in a single pocket, + 1 for Cancel.
 // This constant picks the max of the existing pocket sizes.
-#define MAX_POCKET_ITEMS  ((max(BAG_STONES_COUNT,            \
+#define MAX_POCKET_ITEMS  ((max(BAG_TMHM_COUNT,            \
                             max(BAG_BERRIES_COUNT,           \
                             max(BAG_ITEMS_COUNT,             \
                             max(BAG_KEYITEMS_COUNT,          \
@@ -1678,7 +1678,7 @@ static void OpenContextMenu(u8 taskId)
             switch (gBagPosition.pocket)
             {
             case POCKET_ITEMS:
-            case POCKET_STONES:
+            case POCKET_TM_HM:
                 if (GetItemTMHMIndex(gSpecialVar_ItemId) != 0)
                 {
                     gBagMenu->contextMenuItemsPtr = sContextMenuItems_TmHmPocket;
@@ -2778,7 +2778,7 @@ static void AddBagSortSubMenu(void)
         gBagMenu->contextMenuNumItems = NELEMS(sBagMenuSortPokeBalls);
         break;
     case POCKET_BERRIES:
-    case POCKET_STONES:
+    case POCKET_TM_HM:
         gBagMenu->contextMenuItemsPtr = sBagMenuSortBerriesStones;
         memcpy(&gBagMenu->contextMenuItemsBuffer, &sBagMenuSortBerriesStones, NELEMS(sBagMenuSortBerriesStones));
         gBagMenu->contextMenuNumItems = NELEMS(sBagMenuSortBerriesStones);
@@ -2999,7 +2999,7 @@ static s32 CompareItemsByIndex(enum Pocket pocketId, struct ItemSlot item1, stru
 
     switch (pocketId)
     {
-    case POCKET_STONES:
+    case POCKET_TM_HM:
         index1 = item1.itemId;
         index2 = item2.itemId;
         break;

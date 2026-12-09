@@ -124,7 +124,7 @@ enum PartyBattleOrder
 #define MAIL_COUNT (10 + PARTY_SIZE)
 #define SECRET_BASES_COUNT 20
 #define POKE_NEWS_COUNT 16
-#define PC_ITEMS_COUNT 50
+#define PC_ITEMS_COUNT 100
 #define OBJECT_EVENT_TEMPLATES_COUNT 64
 #define DECOR_MAX_SECRET_BASE 16
 #define DECOR_MAX_PLAYERS_HOUSE 12
@@ -139,10 +139,10 @@ enum PartyBattleOrder
 #define MAX_FUSION_STORAGE 4
 
 // Bag capacities are part of the save layout, independent of the obtainable item catalog.
-#define BAG_ITEMS_COUNT 206
-#define BAG_KEYITEMS_COUNT 12
-#define BAG_POKEBALLS_COUNT 5
-#define BAG_STONES_COUNT 30
+#define BAG_ITEMS_COUNT 50
+#define BAG_KEYITEMS_COUNT 50
+#define BAG_POKEBALLS_COUNT 25
+#define BAG_TMHM_COUNT 108
 #define BAG_BERRIES_COUNT (NUM_BERRIES - FREE_ENIGMA_BERRY)
 
 // Number of facilities for Ranking Hall.

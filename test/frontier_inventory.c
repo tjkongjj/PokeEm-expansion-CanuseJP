@@ -16,7 +16,7 @@ static const enum Item sFusionItems[] = {
 TEST("Bag redesign: obtainable item catalog is independent of the saved ordinary pocket capacity")
 {
     ClearBag();
-    EXPECT_EQ(BAG_ITEMS_COUNT, 206);
+    EXPECT_EQ(BAG_ITEMS_COUNT, 50);
     EXPECT_EQ(FRONTIER_OBTAINABLE_ITEMS_COUNT, ARRAY_COUNT(sFrontierObtainableItems));
     EXPECT_GE(FRONTIER_OBTAINABLE_ITEMS_COUNT, BAG_ITEMS_COUNT);
     for (u32 i = 0; i < ARRAY_COUNT(sFrontierObtainableItems); i++)
@@ -119,17 +119,17 @@ TEST("Bag redesign: fusion tools use existing key slots without changing saved p
 {
     struct PreviousBagLayout
     {
-        struct ItemSlot items[206];
-        struct ItemSlot keyItems[12];
-        struct ItemSlot pokeBalls[5];
-        struct ItemSlot stones[30];
+        struct ItemSlot items[50];
+        struct ItemSlot keyItems[50];
+        struct ItemSlot pokeBalls[25];
+        struct ItemSlot TMsHMs[108];
         struct ItemSlot berries[BAG_BERRIES_COUNT];
     };
     EXPECT_EQ(sizeof(struct Bag), sizeof(struct PreviousBagLayout));
     EXPECT_EQ(offsetof(struct Bag, items), offsetof(struct PreviousBagLayout, items));
     EXPECT_EQ(offsetof(struct Bag, keyItems), offsetof(struct PreviousBagLayout, keyItems));
     EXPECT_EQ(offsetof(struct Bag, pokeBalls), offsetof(struct PreviousBagLayout, pokeBalls));
-    EXPECT_EQ(offsetof(struct Bag, stones), offsetof(struct PreviousBagLayout, stones));
+    EXPECT_EQ(offsetof(struct Bag, TMsHMs), offsetof(struct PreviousBagLayout, TMsHMs));
     EXPECT_EQ(offsetof(struct Bag, berries), offsetof(struct PreviousBagLayout, berries));
     for (u32 i = 0; i < ARRAY_COUNT(sFusionItems); i++)
     {
@@ -150,7 +150,7 @@ TEST("Bag redesign: old eight-key inventory gains fusion tools without changing 
         EXPECT(AddBagItem(oldKeys[i], 1));
     for (u32 i = 0; i < BAG_ITEMS_COUNT; i++)
         EXPECT(AddBagItem(sFrontierObtainableItems[i], 1 + i));
-    struct ItemSlot ordinary[206];
+    struct ItemSlot ordinary[BAG_ITEMS_COUNT];
     memcpy(ordinary, gSaveBlock1Ptr->bag.items, sizeof(ordinary));
     GiveFrontierStarterInventory();
     for (u32 i = 0; i < ARRAY_COUNT(sFusionItems); i++)
@@ -171,6 +171,25 @@ TEST("Bag redesign: full key pocket never discards owned items and retries missi
     ClearBag();
     for (u32 i = 0; i < ARRAY_COUNT(oldKeys); i++)
         EXPECT(AddBagItem(oldKeys[i], 1));
+    // Fill the remaining key pocket slots with other key items so the pocket is full
+    for (enum Item item = ITEM_NONE + 1; item < ITEMS_COUNT; item++)
+    {
+        bool32 isFusion = FALSE;
+        u32 used = 0;
+        if (GetItemPocket(item) != POCKET_KEY_ITEMS || CheckBagHasItem(item, 1))
+            continue;
+        for (u32 i = 0; i < ARRAY_COUNT(sFusionItems); i++)
+            if (item == sFusionItems[i])
+                isFusion = TRUE;
+        if (isFusion)
+            continue;
+        for (u32 i = 0; i < BAG_KEYITEMS_COUNT; i++)
+            if (GetBagItemId(POCKET_KEY_ITEMS, i) != ITEM_NONE)
+                used++;
+        if (used >= BAG_KEYITEMS_COUNT)
+            break;
+        EXPECT(AddBagItem(item, 1));
+    }
     struct ItemSlot before[BAG_KEYITEMS_COUNT];
     memcpy(before, gSaveBlock1Ptr->bag.keyItems, sizeof(before));
     GiveFrontierStarterInventory();
@@ -187,31 +206,31 @@ TEST("Bag redesign: full key pocket never discards owned items and retries missi
             EXPECT_EQ(CountTotalItemQuantityInBag(oldKeys[i]), 1);
 }
 
-TEST("Bag redesign: all Mega Stones and Z-Crystals route to the stone pocket")
+TEST("Bag redesign: all Mega Stones and Z-Crystals live in the items pocket")
 {
     for (enum Item item = ITEM_NONE; item < ITEMS_COUNT; item++)
     {
         enum HoldEffect effect = GetItemHoldEffect(item);
-        EXPECT_EQ(GetItemPocket(item) == POCKET_STONES,
+        EXPECT_EQ(GetItemPocket(item) == POCKET_ITEMS,
             effect == HOLD_EFFECT_MEGA_STONE || effect == HOLD_EFFECT_Z_CRYSTAL);
     }
-    EXPECT_EQ(GetItemPocket(ITEM_TM01), POCKET_ITEMS);
-    EXPECT_EQ(GetItemPocket(ITEM_HM01), POCKET_ITEMS);
+    EXPECT_EQ(GetItemPocket(ITEM_TM01), POCKET_TM_HM);
+    EXPECT_EQ(GetItemPocket(ITEM_HM01), POCKET_TM_HM);
     EXPECT_NE(GetItemTMHMMoveId(ITEM_TM01), MOVE_NONE);
 }
 
-TEST("Bag redesign: stone pocket rejects a thirty-first type and recovers after removal")
+TEST("Bag redesign: items pocket rejects a fifty-first type and recovers after removal")
 {
     enum Item first = ITEM_NONE, rejected = ITEM_NONE;
     u32 count = 0;
     ClearBag();
     for (enum Item item = ITEM_NONE + 1; item < ITEMS_COUNT; item++)
     {
-        if (GetItemPocket(item) != POCKET_STONES)
+        if (GetItemPocket(item) != POCKET_ITEMS)
             continue;
         if (first == ITEM_NONE)
             first = item;
-        if (count++ < BAG_STONES_COUNT)
+        if (count++ < BAG_ITEMS_COUNT)
             EXPECT(AddBagItem(item, 1));
         else
         {
@@ -228,10 +247,10 @@ TEST("Bag redesign: stone pocket rejects a thirty-first type and recovers after 
     EXPECT(AddBagItem(rejected, 1));
 }
 
-TEST("Bag redesign: stones and berries keep a single stack capped at 999")
+TEST("Bag redesign: TMs and berries keep a single stack capped at 999")
 {
-    enum Item item = ITEM_GENGARITE;
-    PARAMETRIZE { item = ITEM_GENGARITE; }
+    enum Item item = ITEM_TM01;
+    PARAMETRIZE { item = ITEM_TM01; }
     PARAMETRIZE { item = ITEM_CHERI_BERRY; }
     ClearBag();
     EXPECT(AddBagItem(item, 500));

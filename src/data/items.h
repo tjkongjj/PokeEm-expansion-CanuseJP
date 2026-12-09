@@ -5681,7 +5681,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}フシギバナに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -5698,7 +5698,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING("{JPN}リザードンに 持たせると\n"
                                        "戦闘ちゅうに\n"
                                        "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -5715,7 +5715,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING("{JPN}リザードンに 持たせると\n"
                                        "戦闘ちゅうに\n"
                                        "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -5733,7 +5733,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}カメックスに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -5751,7 +5751,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}スピアーに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -5769,7 +5769,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ピジョットに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -5787,7 +5787,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}フーディンに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -5805,7 +5805,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ヤドランに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -5823,7 +5823,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ゲンガーに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -5841,7 +5841,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ガルーラに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -5859,7 +5859,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}カイロスに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -5877,7 +5877,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ギャラドスに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -5895,7 +5895,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}プテラに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -5912,7 +5912,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING("{JPN}ミュウツーに 持たせると\n"
                                        "戦闘ちゅうに\n"
                                        "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -5929,7 +5929,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING("{JPN}ミュウツーに 持たせると\n"
                                        "戦闘ちゅうに\n"
                                        "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -5947,7 +5947,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}デンリュウに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -5965,7 +5965,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ハガネールに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -5983,7 +5983,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ハッサムに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6001,7 +6001,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ヘラクロスに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6019,7 +6019,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ヘルガーに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6037,7 +6037,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}バンギラスに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6055,7 +6055,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ジュカインに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6073,7 +6073,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}バシャーモに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6091,7 +6091,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ラグラージに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6109,7 +6109,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}サーナイトに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6127,7 +6127,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ヤミラミに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6145,7 +6145,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}クチートに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6163,7 +6163,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ボスゴドラに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6181,7 +6181,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}チャーレムに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6199,7 +6199,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ライボルトに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6217,7 +6217,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}サメハダーに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6235,7 +6235,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}バクーダに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6253,7 +6253,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}チルタリスに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6271,7 +6271,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ジュペッタに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6288,7 +6288,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING("{JPN}アブソルに 持たせると\n"
                                        "戦闘ちゅうに\n"
                                        "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6306,7 +6306,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}オニゴーリに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6324,7 +6324,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ボーマンダに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6342,7 +6342,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}メタグロスに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6360,7 +6360,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ラティアスに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6378,7 +6378,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ラティオスに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6396,7 +6396,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ミミロップに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6413,7 +6413,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING("{JPN}ガブリアスに 持たせると\n"
                                        "戦闘ちゅうに\n"
                                        "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6430,7 +6430,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING("{JPN}ルカリオに 持たせると\n"
                                        "戦闘ちゅうに\n"
                                        "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6448,7 +6448,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ユキノオーに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6466,7 +6466,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}エルレイドに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6484,7 +6484,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}タブンネに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6502,7 +6502,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ディアンシーに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6520,7 +6520,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ピクシーに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6538,7 +6538,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ウツボットに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6556,7 +6556,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}スターミーに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6574,7 +6574,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}カイリューに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6592,7 +6592,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}メガニウムに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6610,7 +6610,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}オーダイルに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6628,7 +6628,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}エアームドに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6646,7 +6646,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ユキメノコに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6664,7 +6664,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}エンブオーに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6682,7 +6682,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ドリュウズに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6700,7 +6700,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ペンドラーに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6718,7 +6718,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ズルズキンに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6736,7 +6736,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}シビルドンに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6754,7 +6754,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}シャンデラに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6772,7 +6772,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ブリガロンに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6790,7 +6790,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}マフォクシーに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6808,7 +6808,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ゲッコウガに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6826,7 +6826,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}カエンジシに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6844,7 +6844,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}フラエッテに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6862,7 +6862,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}カラマネロに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6880,7 +6880,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ガメノデスに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6898,7 +6898,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ドラミドロに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6916,7 +6916,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ルチャブルに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6934,7 +6934,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ジガルデに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6952,7 +6952,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ジジーロンに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6970,7 +6970,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}タイレーツに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -6988,7 +6988,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ヒードランに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7006,7 +7006,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ダークライに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7024,7 +7024,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ゼラオラに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7041,7 +7041,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING("{JPN}ライチュウに 持たせると\n"
                                        "戦闘ちゅうに\n"
                                        "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7058,7 +7058,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING("{JPN}ライチュウに 持たせると\n"
                                        "戦闘ちゅうに\n"
                                        "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7076,7 +7076,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}チリーンに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7093,7 +7093,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING("{JPN}アブソルに 持たせると\n"
                                        "戦闘ちゅうに\n"
                                        "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7111,7 +7111,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ムクホークに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7128,7 +7128,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING("{JPN}ガブリアスに 持たせると\n"
                                        "戦闘ちゅうに\n"
                                        "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7145,7 +7145,7 @@ const struct ItemInfo gItemsInfo[] =
         .description = COMPOUND_STRING("{JPN}ルカリオに 持たせると\n"
                                        "戦闘ちゅうに\n"
                                        "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7163,7 +7163,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ゴルーグに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7181,7 +7181,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ニャオニクスに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7199,7 +7199,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ケケンカニに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7217,7 +7217,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}グソクムシャに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7235,7 +7235,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}マギアナに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7253,7 +7253,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}スコヴィランに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7271,7 +7271,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}セグレイブに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7289,7 +7289,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}シャリタツに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7307,7 +7307,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}キラフロルに 持たせると\n"
             "戦闘ちゅうに\n"
             "メガシンカ できる"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_MEGA_STONE,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7678,7 +7678,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ノーマルタイプの\n"
             "技を Zワザに\n"
             "グレードアップする"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7696,7 +7696,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ほのおタイプの\n"
             "技を Zワザに\n"
             "グレードアップする"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7714,7 +7714,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}みずタイプの\n"
             "技を Zワザに\n"
             "グレードアップする"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7732,7 +7732,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}でんきタイプの\n"
             "技を Zワザに\n"
             "グレードアップする"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7750,7 +7750,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}くさタイプの\n"
             "技を Zワザに\n"
             "グレードアップする"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7768,7 +7768,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}こおりタイプの\n"
             "技を Zワザに\n"
             "グレードアップする"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7786,7 +7786,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}かくとうタイプの\n"
             "技を Zワザに\n"
             "グレードアップする"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7804,7 +7804,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}どくタイプの\n"
             "技を Zワザに\n"
             "グレードアップする"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7822,7 +7822,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}地面タイプの\n"
             "技を Zワザに\n"
             "グレードアップする"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7840,7 +7840,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ひこうタイプの\n"
             "技を Zワザに\n"
             "グレードアップする"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7858,7 +7858,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}エスパータイプの\n"
             "技を Zワザに\n"
             "グレードアップする"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7876,7 +7876,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}むしタイプの\n"
             "技を Zワザに\n"
             "グレードアップする"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7894,7 +7894,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}いわタイプの\n"
             "技を Zワザに\n"
             "グレードアップする"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7912,7 +7912,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ゴーストタイプの\n"
             "技を Zワザに\n"
             "グレードアップする"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7930,7 +7930,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ドラゴンタイプの\n"
             "技を Zワザに\n"
             "グレードアップする"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7948,7 +7948,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}あくタイプの\n"
             "技を Zワザに\n"
             "グレードアップする"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7966,7 +7966,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}はがねタイプの\n"
             "技を Zワザに\n"
             "グレードアップする"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -7984,7 +7984,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}フェアリータイプの\n"
             "技を Zワザに\n"
             "グレードアップする"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -8002,7 +8002,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ピカチュウの\n"
             "ボルテッカーを\n"
             "Zワザに する"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -8020,7 +8020,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}イーブイの\n"
             "とっておきを\n"
             "Zワザに する"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -8038,7 +8038,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}カビゴンの\n"
             "ギガインパクトを\n"
             "Zワザに する"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -8056,7 +8056,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ミュウの\n"
             "サイコキネシスを\n"
             "Zワザに する"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -8074,7 +8074,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ジュナイパーの\n"
             "かげぬいを\n"
             "Zワザに する"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -8092,7 +8092,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ガオガエンの\n"
             "DDラリアットを\n"
             "Zワザに する"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -8110,7 +8110,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}アシレーヌの\n"
             "うたかたのアリアを\n"
             "Zワザに する"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -8128,7 +8128,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ルガルガンの\n"
             "ストーンエッジを\n"
             "Zワザに する"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -8146,7 +8146,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ミミッキュの\n"
             "じゃれつくを\n"
             "Zワザに する"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -8164,7 +8164,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ジャラランガの\n"
             "スケイルノイズを\n"
             "Zワザに する"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -8182,7 +8182,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}カプたちの\n"
             "しぜんのいかりを\n"
             "Zワザに する"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -8200,7 +8200,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ソルガレオの\n"
             "メテオドライブを\n"
             "Zワザに する"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -8218,7 +8218,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}ルナアーラの\n"
             "シャドーレイを\n"
             "Zワザに する"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -8236,7 +8236,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}マーシャドーの\n"
             "シャドースチールを\n"
             "Zワザに する"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -8254,7 +8254,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}アローラ ライチュウの\n"
             "10まんボルトを\n"
             "Zワザに する"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -8272,7 +8272,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}サトシの ピカチュウの\n"
             "10まんボルトを\n"
             "Zワザに する"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -8290,7 +8290,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}がったいした\n"
             "ネクロズマを あらたな\n"
             "姿にする けっしょう"),
-        .pocket = POCKET_STONES,
+        .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_Z_CRYSTAL,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -12299,7 +12299,7 @@ const struct ItemInfo gItemsInfo[] =
             "与えるが 攻撃を\n"
             "受けると ひるんでしまう"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12313,7 +12313,7 @@ const struct ItemInfo gItemsInfo[] =
             "てきを ひっかけて\n"
             "攻撃する"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12327,7 +12327,7 @@ const struct ItemInfo gItemsInfo[] =
             "てきを 混乱させる\n"
             "ことがある"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12341,7 +12341,7 @@ const struct ItemInfo gItemsInfo[] =
             "させて 特攻と\n"
             "特防を 上げる"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12355,7 +12355,7 @@ const struct ItemInfo gItemsInfo[] =
             "てきが 逃げると\n"
             "戦闘は おわる"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12369,7 +12369,7 @@ const struct ItemInfo gItemsInfo[] =
             "ふえる 猛毒を\n"
             "てきに 与える"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12389,7 +12389,7 @@ const struct ItemInfo gItemsInfo[] =
             "ダメージを 与える"),
         #endif
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12403,7 +12403,7 @@ const struct ItemInfo gItemsInfo[] =
             "攻撃と 防御の\n"
             "ちからを 上げる"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12417,7 +12417,7 @@ const struct ItemInfo gItemsInfo[] =
             "連続で はっしゃして\n"
             "てきを 攻撃する"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12431,7 +12431,7 @@ const struct ItemInfo gItemsInfo[] =
             "与える ダメージの\n"
             "りょうが 変化する"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12445,7 +12445,7 @@ const struct ItemInfo gItemsInfo[] =
             "ほのおタイプの\n"
             "技の威力が 上がる"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12459,7 +12459,7 @@ const struct ItemInfo gItemsInfo[] =
             "攻撃技 しか\n"
             "だせない ように する"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12477,7 +12477,7 @@ const struct ItemInfo gItemsInfo[] =
             "{JPN}こおらせる ことがある"),
         #endif
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12497,7 +12497,7 @@ const struct ItemInfo gItemsInfo[] =
             "こおらせる ことがある"),
         #endif
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12511,7 +12511,7 @@ const struct ItemInfo gItemsInfo[] =
             "使うと 次のターン\n"
             "うごけなく なってしまう"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12525,7 +12525,7 @@ const struct ItemInfo gItemsInfo[] =
             "特攻の ダメージを\n"
             "よわめる"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12539,7 +12539,7 @@ const struct ItemInfo gItemsInfo[] =
             "受けないが 連続して\n"
             "だすと 失敗しやすい"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12553,7 +12553,7 @@ const struct ItemInfo gItemsInfo[] =
             "みずタイプの\n"
             "技の威力が 上がる"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12567,7 +12567,7 @@ const struct ItemInfo gItemsInfo[] =
             "半分の HPを\n"
             "回復 できる"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12581,7 +12581,7 @@ const struct ItemInfo gItemsInfo[] =
             "まもられて 特殊\n"
             "状態に ならない"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12595,7 +12595,7 @@ const struct ItemInfo gItemsInfo[] =
             "いないほど 与える\n"
             "ダメージが 上がる"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12609,7 +12609,7 @@ const struct ItemInfo gItemsInfo[] =
             "吸収して 次の\n"
             "ターンに 攻撃する"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12623,7 +12623,7 @@ const struct ItemInfo gItemsInfo[] =
             "てきの 防御を\n"
             "下げる ことがある"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12637,7 +12637,7 @@ const struct ItemInfo gItemsInfo[] =
             "あたった てきを\n"
             "まひさせる ことがある"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12651,7 +12651,7 @@ const struct ItemInfo gItemsInfo[] =
             "あたった てきを\n"
             "まひさせる ことがある"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12665,7 +12665,7 @@ const struct ItemInfo gItemsInfo[] =
             "とんでいる てき以外に\n"
             "だいダメージを 与える"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12679,7 +12679,7 @@ const struct ItemInfo gItemsInfo[] =
             "いるほど 与える\n"
             "ダメージが 上がる"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12693,7 +12693,7 @@ const struct ItemInfo gItemsInfo[] =
             "もぐり 次のターンに\n"
             "てきを 攻撃する"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12707,7 +12707,7 @@ const struct ItemInfo gItemsInfo[] =
             "てきの 特防を\n"
             "下げる ことがある"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12721,7 +12721,7 @@ const struct ItemInfo gItemsInfo[] =
             "てきの 特防を\n"
             "下げる ことがある"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12735,7 +12735,7 @@ const struct ItemInfo gItemsInfo[] =
             "こわして てきに\n"
             "ダメージを あたえられる"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12749,7 +12749,7 @@ const struct ItemInfo gItemsInfo[] =
             "てきを まどわせて\n"
             "回避率を 上げる"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12763,7 +12763,7 @@ const struct ItemInfo gItemsInfo[] =
             "物理 攻撃の\n"
             "ダメージを よわめる"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12777,7 +12777,7 @@ const struct ItemInfo gItemsInfo[] =
             "素早さで てきに\n"
             "でんげきを あびせる."),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12791,7 +12791,7 @@ const struct ItemInfo gItemsInfo[] =
             "あたった てきを\n"
             "やけどさせる ことがある"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12805,7 +12805,7 @@ const struct ItemInfo gItemsInfo[] =
             "あたった てきに 毒を\n"
             "与えることが ある"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12819,7 +12819,7 @@ const struct ItemInfo gItemsInfo[] =
             "まいターン てきに\n"
             "ダメージを 与える"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12833,7 +12833,7 @@ const struct ItemInfo gItemsInfo[] =
             "やきつくす 攻撃\n"
             "やけどさせる ことがある"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12847,7 +12847,7 @@ const struct ItemInfo gItemsInfo[] =
             "ふうじて 攻撃\n"
             "素早さを さげられる"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12861,7 +12861,7 @@ const struct ItemInfo gItemsInfo[] =
             "ぜったいに よけられない\n"
             "攻撃を する"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12875,7 +12875,7 @@ const struct ItemInfo gItemsInfo[] =
             "連続で だせない\n"
             "ようにする"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12889,7 +12889,7 @@ const struct ItemInfo gItemsInfo[] =
             "攻撃の ちからを\n"
             "上げる ことが できる"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12903,7 +12903,7 @@ const struct ItemInfo gItemsInfo[] =
             "てきに 与える\n"
             "ついか 効果が かわる"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12917,7 +12917,7 @@ const struct ItemInfo gItemsInfo[] =
             "いじょうと HPを\n"
             "全回復 する"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12931,7 +12931,7 @@ const struct ItemInfo gItemsInfo[] =
             "メスなら オスに\n"
             "技が だしにくくなる"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12945,7 +12945,7 @@ const struct ItemInfo gItemsInfo[] =
             "みて てきが もっている\n"
             "道具を ぬすむ"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12959,7 +12959,7 @@ const struct ItemInfo gItemsInfo[] =
             "ひろげて そのまま\n"
             "てきに たいあたりする"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12973,7 +12973,7 @@ const struct ItemInfo gItemsInfo[] =
             "自分と てきの\n"
             "特性を 入れ替える"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -12987,7 +12987,7 @@ const struct ItemInfo gItemsInfo[] =
             "技を うばって\n"
             "自分に 使う"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13001,7 +13001,7 @@ const struct ItemInfo gItemsInfo[] =
             "できるが 特攻が\n"
             "ガクッと さがってしまう"),
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13012,7 +13012,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13023,7 +13023,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13034,7 +13034,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13045,7 +13045,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13056,7 +13056,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13067,7 +13067,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13078,7 +13078,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13089,7 +13089,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13100,7 +13100,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13111,7 +13111,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13122,7 +13122,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13133,7 +13133,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13144,7 +13144,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13155,7 +13155,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13166,7 +13166,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13177,7 +13177,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13188,7 +13188,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13199,7 +13199,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13210,7 +13210,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13221,7 +13221,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13232,7 +13232,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13243,7 +13243,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13254,7 +13254,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13265,7 +13265,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13276,7 +13276,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13287,7 +13287,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13298,7 +13298,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13309,7 +13309,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13320,7 +13320,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13331,7 +13331,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13342,7 +13342,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13353,7 +13353,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13364,7 +13364,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13375,7 +13375,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13386,7 +13386,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13397,7 +13397,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13408,7 +13408,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13419,7 +13419,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13430,7 +13430,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13441,7 +13441,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13452,7 +13452,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13463,7 +13463,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13474,7 +13474,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13485,7 +13485,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13496,7 +13496,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13507,7 +13507,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13518,7 +13518,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13529,7 +13529,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13540,7 +13540,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13551,7 +13551,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING("{JPN}?????"), // Todo
         .importance = I_REUSABLE_TMS,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13565,7 +13565,7 @@ const struct ItemInfo gItemsInfo[] =
             "するどいもので てきを\n"
             "きりつけて 攻撃する"),
         .importance = 1,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13579,7 +13579,7 @@ const struct ItemInfo gItemsInfo[] =
             "次の ターンに てきを\n"
             "攻撃する"),
         .importance = 1,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13593,7 +13593,7 @@ const struct ItemInfo gItemsInfo[] =
             "それを ものすごい\n"
             "ちからで たたきつける"),
         .importance = 1,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13607,7 +13607,7 @@ const struct ItemInfo gItemsInfo[] =
             "ちからを ためこみ\n"
             "てきを 攻撃する"),
         .importance = 1,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13621,7 +13621,7 @@ const struct ItemInfo gItemsInfo[] =
             "くらませて てきの\n"
             "命中率を 下げる"),
         .importance = 1,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13635,7 +13635,7 @@ const struct ItemInfo gItemsInfo[] =
             "てきの 防御を\n"
             "下げる ことがある"),
         .importance = 1,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13649,7 +13649,7 @@ const struct ItemInfo gItemsInfo[] =
             "いきおいで てきに\n"
             "とっしんする"),
         .importance = 1,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
@@ -13663,7 +13663,7 @@ const struct ItemInfo gItemsInfo[] =
             "もぐり 次のターンで\n"
             "てきを 攻撃する"),
         .importance = 1,
-        .pocket = POCKET_ITEMS,
+        .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },

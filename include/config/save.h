@@ -3,7 +3,7 @@
 
 // Increment for saved data layout changes, including map/layout ID changes.
 // 0x46520004: Frontier Journey shared PC storage layout (30 boxes).
-#define SAVE_FORMAT_SIGNATURE               0x46520004
+#define SAVE_FORMAT_SIGNATURE               0x46520005
 
 // Reassign the Hall of Fame, Trainer Hill and battle video sectors to the two
 // save slots (16 sectors each). Hall of Fame records, e-Reader Trainer Hill

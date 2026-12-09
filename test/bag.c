@@ -20,26 +20,26 @@ static void ExpectBagNameOrder(enum Pocket pocketId, u32 count)
     EXPECT_EQ(GetBagItemId(pocketId, count), ITEM_NONE);
 }
 
-TEST("Bag redesign: stones have their own pocket and sort by item ID")
+TEST("Bag redesign: TMs have their own pocket and sort by item ID")
 {
-    struct BagPocket *pocket = &gBagPockets[POCKET_STONES];
+    struct BagPocket *pocket = &gBagPockets[POCKET_TM_HM];
 
     RUN_OVERWORLD_SCRIPT(
-        additem ITEM_ULTRANECROZIUM_Z;
-        additem ITEM_GENGARITE;
-        additem ITEM_GRASSIUM_Z;
-        additem ITEM_VENUSAURITE;
+        additem ITEM_TM06;
+        additem ITEM_TM01;
+        additem ITEM_TM44;
+        additem ITEM_TM28;
     );
 
     SortItemsInBag(pocket, SORT_BY_INDEX);
     for (u32 i = 0; i < 4; i++)
     {
-        EXPECT_EQ(GetItemPocket(GetBagItemId(POCKET_STONES, i)), POCKET_STONES);
-        EXPECT_EQ(GetBagItemQuantity(POCKET_STONES, i), 1);
+        EXPECT_EQ(GetItemPocket(GetBagItemId(POCKET_TM_HM, i)), POCKET_TM_HM);
+        EXPECT_EQ(GetBagItemQuantity(POCKET_TM_HM, i), 1);
         if (i != 0)
-            EXPECT(GetBagItemId(POCKET_STONES, i - 1) < GetBagItemId(POCKET_STONES, i));
+            EXPECT(GetBagItemId(POCKET_TM_HM, i - 1) < GetBagItemId(POCKET_TM_HM, i));
     }
-    EXPECT_EQ(GetBagItemId(POCKET_STONES, 4), ITEM_NONE);
+    EXPECT_EQ(GetBagItemId(POCKET_TM_HM, 4), ITEM_NONE);
 }
 
 TEST("Berries are sorted correctly in the bag")
