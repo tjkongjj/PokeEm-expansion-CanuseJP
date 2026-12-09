@@ -16,6 +16,7 @@
 #include "text_window.h"
 #include "window.h"
 #include "constants/battle_frontier.h"
+#include "constants/map_groups.h"
 
 // "Next objective" hint window for the start menu (bottom-left).
 // The ladder below is evaluated top to bottom when the menu opens and
@@ -251,10 +252,10 @@ void ShowMenuHintWindow(void)
         || InMultiPartnerRoom() == TRUE)
         return;
 
-    // NOTE: the moving-truck check from the test branch is omitted here:
-    // MAP_INSIDE_OF_TRUCK is archived (maps_unused) on this base, so the
-    // constant does not exist yet. Re-add it when the map is restored
-    // in the Phase 4 vanilla revert.
+    // No hint window inside the moving truck at the start of the game
+    if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_INSIDE_OF_TRUCK)
+        && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_INSIDE_OF_TRUCK))
+        return;
 
     for (i = 0; i < ARRAY_COUNT(sMenuHintLadder); i++)
     {
