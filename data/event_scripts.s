@@ -853,6 +853,100 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/ultraflontie_PokemonCenter_2F_2/scripts.inc"
 
 	.include "data/maps/FrontierCubeTester/scripts.inc"
+	.include "data/scripts/aide.inc"
+	.include "data/scripts/apricorn_tree.inc"
+	.include "data/scripts/cave_of_origin.inc"
+	.include "data/scripts/elite_four.inc"
+	.include "data/scripts/gabby_and_ty.inc"
+	.include "data/scripts/hall_of_fame.inc"
+	.include "data/scripts/kecleon.inc"
+	.include "data/scripts/lilycove_lady.inc"
+	.include "data/scripts/mystery_event_club.inc"
+	.include "data/scripts/pc_transfer.inc"
+	.include "data/scripts/players_house.inc"
+	.include "data/scripts/pokedex_rating.inc"
+	.include "data/scripts/pokemon_league.inc"
+	.include "data/scripts/pokemon_mansion.inc"
+	.include "data/scripts/prof_birch.inc"
+
+@ Below could be split as ferry.inc aside from the Rusturf tunnel script
+Common_EventScript_FerryDepart::
+	delay 60
+	applymovement VAR_0x8004, Movement_FerryDepart
+	waitmovement 0
+	return
+
+Movement_FerryDepart:
+	walk_slow_right
+	walk_slow_right
+	walk_slow_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+EventScript_HideMrBriney::
+	setflag FLAG_HIDE_MR_BRINEY_DEWFORD_TOWN
+	setflag FLAG_HIDE_MR_BRINEY_BOAT_DEWFORD_TOWN
+	setflag FLAG_HIDE_ROUTE_109_MR_BRINEY
+	setflag FLAG_HIDE_ROUTE_109_MR_BRINEY_BOAT
+	setflag FLAG_HIDE_ROUTE_104_MR_BRINEY
+	setflag FLAG_HIDE_ROUTE_104_MR_BRINEY_BOAT
+	setflag FLAG_HIDE_BRINEYS_HOUSE_MR_BRINEY
+	setflag FLAG_HIDE_BRINEYS_HOUSE_PEEKO
+	setvar VAR_BRINEY_LOCATION, 0
+	return
+
+RusturfTunnel_EventScript_SetRusturfTunnelOpen::
+	removeobject LOCALID_RUSTURF_TUNNEL_WANDAS_BF
+	removeobject LOCALID_RUSTURF_TUNNEL_WANDA
+	clearflag FLAG_HIDE_VERDANTURF_TOWN_WANDAS_HOUSE_WANDAS_BOYFRIEND
+	clearflag FLAG_HIDE_VERDANTURF_TOWN_WANDAS_HOUSE_WANDA
+	setvar VAR_RUSTURF_TUNNEL_STATE, 6
+	setflag FLAG_RUSTURF_TUNNEL_OPENED
+	return
+
+EventScript_UnusedBoardFerry::
+	delay 30
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
+	showplayer
+	delay 30
+	applymovement LOCALID_PLAYER, Movement_UnusedBoardFerry
+	waitmovement 0
+	delay 30
+	return
+
+Movement_UnusedBoardFerry:
+	walk_up
+	step_end
+
+Common_EventScript_FerryDepartIsland::
+	call_if_eq VAR_FACING, DIR_SOUTH, Ferry_EventScript_DepartIslandSouth
+	call_if_eq VAR_FACING, DIR_WEST, Ferry_EventScript_DepartIslandWest
+	delay 30
+	hideplayer
+	call Common_EventScript_FerryDepart
+	return
+
+	.include "data/scripts/profile_man.inc"
+	.include "data/scripts/record_mix.inc"
+	.include "data/scripts/rival_graphics.inc"
+	.include "data/scripts/roulette.inc"
+	.include "data/scripts/route23.inc"
+	.include "data/scripts/seagallop.inc"
+	.include "data/scripts/set_gym_trainers.inc"
+	.include "data/scripts/silphco_doors.inc"
+	.include "data/scripts/static_pokemon.inc"
+	.include "data/text/battle_tent.inc"
+	.include "data/text/berries.inc"
+	.include "data/text/braille.inc"
+	.include "data/text/event_ticket_1.inc"
+	.include "data/text/event_ticket_2.inc"
+	.include "data/text/lottery_corner.inc"
+	.include "data/text/record_mix.inc"
+	.include "data/text/shoal_cave.inc"
 	.include "data/maps/PetalburgCity/scripts.inc"
 	.include "data/maps/SlateportCity/scripts.inc"
 	.include "data/maps/MauvilleCity/scripts.inc"
