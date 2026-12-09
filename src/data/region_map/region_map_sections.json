@@ -1634,6 +1634,38 @@
     {
       "id": "MAPSEC_LOCAL_ROOM",
       "name": "{JPN}マイルーム"
+    },
+    {
+      "id": "MAPSEC_JOHTO_AREA",
+      "name": "{JPN}ジョウト"
+    },
+    {
+      "id": "MAPSEC_SINNOH_AREA",
+      "name": "{JPN}シンオウ"
+    },
+    {
+      "id": "MAPSEC_UNOVA_AREA",
+      "name": "{JPN}イッシュ"
+    },
+    {
+      "id": "MAPSEC_KALOS_AREA",
+      "name": "{JPN}カロス"
+    },
+    {
+      "id": "MAPSEC_ALOLA_AREA",
+      "name": "{JPN}アローラ"
+    },
+    {
+      "id": "MAPSEC_GALAR_AREA",
+      "name": "{JPN}ガラル"
+    },
+    {
+      "id": "MAPSEC_HISUI_AREA",
+      "name": "{JPN}ヒスイ"
+    },
+    {
+      "id": "MAPSEC_PALDEA_AREA",
+      "name": "{JPN}パルデア"
     }
   ]
 }
