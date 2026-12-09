@@ -28,6 +28,7 @@
 #include "main.h"
 #include "map_name_popup.h"
 #include "menu.h"
+#include "menu_hint.h"
 #include "new_game.h"
 #include "option_menu.h"
 #include "overworld.h"
@@ -702,6 +703,7 @@ static void RemoveExtraStartMenuWindows(void)
         RemoveWindow(sClockWindowId);
         sClockWindowShown = FALSE;
     }
+    HideMenuHintWindow();
 }
 
 static u8 GetStartMenuVisibleRows(void)
@@ -810,6 +812,7 @@ static bool32 InitStartMenuStep(void)
         if (CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE)
             ShowPyramidFloorWindow();
         ShowPlaceTimeWindows();
+        ShowMenuHintWindow();
         sInitStartMenuData[0]++;
         break;
     case 4:

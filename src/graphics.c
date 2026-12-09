@@ -1891,6 +1891,7 @@ const u32 gPokenavOptions_Gfx[] = INCBIN_U32("build/extracted_contest/pokenav/op
 const u32 gPokenavQuestLabel_Gfx[] = INCBIN_U32("graphics/pokenav/quest_label.4bpp.lz");
 const u16 gStartMenuIcons_Pal[] = INCGFX_U16("graphics/interface/start_menu_icons.pal", ".gbapal");
 const u8 gStartMenuIcons_Gfx[] = INCGFX_U8("graphics/interface/start_menu_icons.png", ".4bpp");
+const u8 gMenuHintComplete_Gfx[] = INCGFX_U8("graphics/interface/menu_hint_complete.png", ".4bpp");
 const u16 gPokenavOptions_Pal[] = INCBIN_U16("build/extracted_contest/pokenav/options/options.gbapal");
 
 const u16 gPokenavHeader_Pal[] = INCBIN_U16("build/extracted_pokenav/header.gbapal");
