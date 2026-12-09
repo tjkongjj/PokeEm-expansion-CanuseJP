@@ -4111,9 +4111,12 @@ static void DebugAction_PCBag_Fill_PocketPokeBalls(u8 taskId)
 
 static void DebugAction_PCBag_Fill_PocketTMHMs(u8 taskId)
 {
-    for (enum Item itemId = ITEM_NONE + 1; itemId < ITEMS_COUNT; itemId++)
+    u16 index, itemId;
+
+    for (index = 0; index < NUM_ALL_MACHINES; index++)
     {
-        if (GetItemPocket(itemId) == POCKET_TM_HM && CheckBagHasSpace(itemId, 1))
+        itemId = GetTMHMItemId(index + 1);
+        if (CheckBagHasSpace(itemId, 1) && ItemIdToBattleMoveId(itemId) != MOVE_NONE)
             AddBagItem(itemId, 1);
     }
 }
