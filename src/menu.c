@@ -393,7 +393,15 @@ void DisplayYesNoMenuWithDefault(u8 initialCursorPos)
 u8 AddStartMenuWindow(u8 numActions)
 {
     if (sStartMenuWindowId == WINDOW_NONE)
-        sStartMenuWindowId = AddWindowParameterized(0, 22, 1, 7, (numActions * 2) + 2, 15, 0x139);
+    {
+        // The start menu shows up to four rows at a time and scrolls as the
+        // cursor moves; it is also one tile narrower than before to trim the
+        // right margin. The bottom tile rows are kept as the strip the scroll
+        // arrows are drawn in
+        if (numActions > 4)
+            numActions = 4;
+        sStartMenuWindowId = AddWindowParameterized(0, 20, 1, 9, (numActions * 2) + 2, 15, 0x139);
+    }
     return sStartMenuWindowId;
 }
 
