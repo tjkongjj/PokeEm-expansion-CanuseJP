@@ -13,7 +13,7 @@
 #define OW_DEFOG_FIELD_MOVE             FALSE      // 有効にすると、DPPtのようにきりばらいをフィールドで使える。
 #define OW_ROCK_CLIMB_FIELD_MOVE        FALSE      // 有効にすると、DPPtのようにロッククライムをフィールドで使える。
 #define OW_CHOOSE_FROM_PC_AND_PARTY     TRUE       // 有効にすると、技教えや交換などのNPCで、手持ちだけでなくボックスからもポケモンを選べる。
-#define OW_ROCK_SMASH_ITEMS             GEN_3      // 第4世代以降のいわくだきで道具を入手できる設定。
+#define OW_ROCK_SMASH_ITEMS             GEN_6      // 第4世代以降のいわくだきで道具を入手できる設定。
 #define OW_ROCK_SMASH_ITEMS_USE_DEFAULT_CHANCE    10 // 第4世代設定の道具入手率の既定値（%）。
 
 // アイテム入手時の説明枠。
