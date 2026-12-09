@@ -14,7 +14,6 @@
 #include "dma3.h"
 #include "gba/flash_internal.h"
 #include "load_save.h"
-#include "event_data.h"
 #include "gpu_regs.h"
 #include "agb_flash.h"
 #include "sound.h"
@@ -137,16 +136,6 @@ void AgbMainLoop(void)
     for (;;)
     {
         ReadKeys();
-
-        // TEMP (heap peak measurement build, remove after measuring):
-        // mirror the heap high-water mark (256-byte units) into spare
-        // var 0x40A8 (16552) so it can be read in the debug var viewer.
-        if (gSaveBlock1Ptr != NULL)
-        {
-            u16 hw = (u16)(GetHeapHighWater() >> 8);
-            if (VarGet(0x40A8) != hw)
-                VarSet(0x40A8, hw);
-        }
 
         if (gSoftResetDisabled == FALSE
          && JOY_HELD_RAW(A_BUTTON)
