@@ -1599,7 +1599,11 @@ void Task_HandleChooseMonInput(u8 taskId)
 
 static bool8 CanEnterPartyRoamerParkFromPartyMenu(void)
 {
-    return gPartyMenu.menuType == PARTY_MENU_TYPE_FIELD
+    // 封印: SELECTワープは使わない（チュートリアルの導線に組みにくく、
+    // エリアをバニラに戻すと歩行入口も無くなるため）。入口は
+    // ポケモンボックスのアイテムワープに一本化する。条件式は残しておく
+    return FALSE
+        && gPartyMenu.menuType == PARTY_MENU_TYPE_FIELD
         && gPartyMenu.layout == PARTY_LAYOUT_SINGLE
         && gPartyMenu.action == PARTY_ACTION_CHOOSE_MON
         && !InBattleFacilityChallenge()

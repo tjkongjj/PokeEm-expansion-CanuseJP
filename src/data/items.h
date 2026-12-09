@@ -14125,12 +14125,12 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .description = COMPOUND_STRING(
             "{JPN}いつでも ボックスに\n"
-            "アクセスして ポケモンを\n"
-            "あずけたり ひきだせる"),
+            "アクセスして ポケモンと\n"
+            "ふれあうことが できる"),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
-        .fieldUseFunc = ItemUseOutOfBattle_PokemonBoxLink,
+        .fieldUseFunc = ItemUseOutOfBattle_PartyRoamerPark,
         .iconPic = gItemIcon_PokemonBoxLink,
         .iconPalette = gItemIconPalette_PokemonBoxLink,
     },

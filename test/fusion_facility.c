@@ -198,17 +198,17 @@ TEST("Party resort warp: all Frontier challenge rooms block SELECT entry")
     EXPECT(!Test_CanEnterPartyRoamerParkFromPartyMenu());
 }
 
-TEST("Party resort warp: lobbies and ordinary maps retain SELECT entry")
+TEST("Party resort warp: SELECT entry is sealed on lobbies and ordinary maps")
 {
     u32 index = 0;
     for (u32 i = 0; i < ARRAY_COUNT(sAllowedMaps); i++)
         PARAMETRIZE { index = i; }
     SetMap(sAllowedMaps[index]);
     SetFieldPartyMenu();
-    EXPECT(Test_CanEnterPartyRoamerParkFromPartyMenu());
+    EXPECT(!Test_CanEnterPartyRoamerParkFromPartyMenu());
 }
 
-TEST("Party resort warp: stale challenge status does not block entry from the hub")
+TEST("Party resort warp: stale challenge status does not reopen the sealed entry from the hub")
 {
     u32 facility = 0, status = 0;
     for (u32 f = 0; f < NUM_FRONTIER_FACILITIES; f++)
@@ -218,7 +218,7 @@ TEST("Party resort warp: stale challenge status does not block entry from the hu
     SetFieldPartyMenu();
     VarSet(VAR_FRONTIER_FACILITY, facility);
     gSaveBlock2Ptr->frontier.challengeStatus = status;
-    EXPECT(Test_CanEnterPartyRoamerParkFromPartyMenu());
+    EXPECT(!Test_CanEnterPartyRoamerParkFromPartyMenu());
 }
 
 TEST("Party resort warp: resort dining bath villa shop and local room block recursive entry")
