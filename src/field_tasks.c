@@ -8,6 +8,7 @@
 #include "field_player_avatar.h"
 #include "field_special_scene.h"
 #include "field_tasks.h"
+#include "field_news.h"
 #include "fieldmap.h"
 #include "item.h"
 #include "local_room.h"
@@ -27,6 +28,7 @@
 #include "task.h"
 #include "text.h"
 #include "window.h"
+#include "config/overworld.h"
 #include "constants/field_tasks.h"
 #include "constants/items.h"
 #include "constants/songs.h"
@@ -214,13 +216,11 @@ static void Task_RunTimeBasedEvents(u8 taskId)
 // "{nickname}が なにかを ひろったようだ！" (the item name is not shown).
 // The player keeps control while a toast is up.
 //
-// Note for the frontier-Journey base: the field news ticker is not
-// ported yet, so the ticker coexistence hooks from the test branch (the
-// IsFieldNewsActive check in PickupToast_ShouldHide and the ticker-side
-// wait in Task_FieldNews) arrive together with the field news port. The
-// ticker would have priority over the top of the screen: it rewrites
-// BG0HOFS every frame while it scrolls, which would drag the toast's
-// window away from its icon sprite.
+// The field news ticker has priority over the top of the screen: a toast
+// never starts while the ticker is active, and the ticker does not start
+// while a toast is up (see Task_FieldNews). Simultaneous display is not
+// possible anyway: the ticker rewrites BG0HOFS every frame while it
+// scrolls, which would drag the toast's window away from its icon sprite.
 //
 // Bug rules carried over from the field news work:
 //  - no non-zero-initialized statics (a plain .data section is discarded
@@ -290,7 +290,8 @@ static bool8 PickupToast_ShouldHide(void)
         || ScriptContext_IsEnabled()
         || ArePlayerFieldControlsLocked()
         || gPaletteFade.active
-        || IsMapNamePopupActive();
+        || IsMapNamePopupActive()
+        || IsFieldNewsActive();
 }
 
 static void PickupToast_Paint(void)
@@ -483,6 +484,11 @@ void SetUpFieldTasks(void)
 
     if (!FuncIsActiveTask(Task_PickupNotification))
         CreateTask(Task_PickupNotification, 80);
+
+#if OW_FIELD_NEWS_TICKER
+    if (!FuncIsActiveTask(Task_FieldNews))
+        CreateTask(Task_FieldNews, 81);
+#endif
 }
 
 void ActivatePerStepCallback(u8 callbackId)
