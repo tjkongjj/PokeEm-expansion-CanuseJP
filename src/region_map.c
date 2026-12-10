@@ -1841,6 +1841,10 @@ void CB2_OpenFlyMap(void)
     case 1:
         ResetBgsAndClearDma3BusyFlags(0);
         InitBgsFromTemplates(1, sFlyMapBgTemplates, ARRAY_COUNT(sFlyMapBgTemplates));
+        // The grid party menu leaves its solid background tile at VRAM
+        // 0x06000000 (BG0 tile 0), and the Fly map's BG0 tilemap is all
+        // tile 0, so it would hide the map. Restore the blank tile.
+        CpuFill16(0, (void *)BG_CHAR_ADDR(0), TILE_SIZE_4BPP);
         gMain.state++;
         break;
     case 2:
