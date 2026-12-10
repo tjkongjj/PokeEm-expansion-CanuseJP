@@ -40,7 +40,6 @@
 #include "title_screen.h"
 #include "window.h"
 #include "mystery_gift_menu.h"
-#include "frontier_intro.h"
 
 /*
  * Main menu state machine
@@ -551,7 +550,7 @@ enum
 
 #define MAIN_MENU_BORDER_TILE   0x1D5
 #define BIRCH_DLG_BASE_TILE_NUM 0xFC
-#define BIRCH_INTRO_MON_SPECIES SPECIES_CHIMECHO_MEGA
+#define BIRCH_INTRO_MON_SPECIES SPECIES_GALLADE_MEGA
 
 static void CB2_MainMenu(void)
 {
@@ -1305,13 +1304,6 @@ static void HighlightSelectedMainMenuItem(enum PartyMenuType menuType, u8 select
 
 static void Task_NewGameBirchSpeech_Init(u8 taskId)
 {
-    if (!IS_FRLG)
-    {
-        DestroyTask(taskId);
-        FreeAllWindowBuffers();
-        SetMainCallback2(CB2_FrontierIntro);
-        return;
-    }
     SetGpuReg(REG_OFFSET_DISPCNT, 0);
     SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP);
     InitBgFromTemplate(&sBirchBgTemplate);

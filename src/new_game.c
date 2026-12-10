@@ -142,7 +142,7 @@ static void WarpToTruck(void)
     if (IS_FRLG)
         SetWarpDestination(MAP_GROUP(MAP_PALLET_TOWN_PLAYERS_HOUSE_2F), MAP_NUM(MAP_PALLET_TOWN_PLAYERS_HOUSE_2F), WARP_ID_NONE, 6, 6);
     else
-        SetWarpDestination(MAP_GROUP(MAP_ULTRA_FRONTIE_HUB), MAP_NUM(MAP_ULTRA_FRONTIE_HUB), WARP_ID_NONE, 13, 19);
+        SetWarpDestination(MAP_GROUP(MAP_INSIDE_OF_TRUCK), MAP_NUM(MAP_INSIDE_OF_TRUCK), WARP_ID_NONE, -1, -1);
     WarpIntoMap();
 }
 
@@ -258,8 +258,11 @@ void NewGameInitData(void)
     SetExpansionTestFlags();
     if (!IS_FRLG)
     {
-        VarSet(VAR_FRONTIER_INTRO_STATE, FRONTIER_INTRO_ARRIVAL);
-        VarSet(VAR_HAS_ENTERED_BATTLE_FRONTIER, 1);
+        // The frontier incident story is not used; mark it complete so the
+        // cafeteria/bath visitors are available from the start.
+        // VAR_HAS_ENTERED_BATTLE_FRONTIER is set by the Reception Gate script
+        // on first entry (the Frontier is reached after the Hall of Fame).
+        VarSet(VAR_FRONTIER_INTRO_STATE, FRONTIER_INTRO_COMPLETE);
     }
 }
 
