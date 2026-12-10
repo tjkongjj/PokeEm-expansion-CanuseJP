@@ -7,7 +7,7 @@
     "sha1": "d7cf8f156ba9c455d164e1ea780a6bf1945465c2",
     "crc32": "4881f3f8"
   },
-  "asset_count": 50,
+  "asset_count": 65,
   "assets": [
     {
       "symbol_id": "bpej.pokenav.sListArrow_Pal",
@@ -2590,6 +2590,862 @@
         {
           "kind": "consumed_by",
           "target": "src/graphics.c:gPokenavRibbonsSummaryBg_Tilemap"
+        }
+      ]
+    },
+    {
+      "symbol_id": "bpej.pokenav.sRegionMapCursorPal",
+      "status": "verified",
+      "group": "region_map",
+      "label": "sRegionMapCursorPal",
+      "consumer_file": "src/region_map.c",
+      "element_type": "u16",
+      "dimensions": "[]",
+      "source_file": "graphics/pokenav/region_map/cursor.pal",
+      "source_conversion": [
+        ".gbapal"
+      ],
+      "comparison_file": "build/assets/graphics/pokenav/region_map/cursor.pal.gbapal",
+      "rom_offset": "0x0057B1BC",
+      "size": 32,
+      "compression": "none",
+      "compressed_payload_size": null,
+      "transform": "copy",
+      "output_representation": "raw",
+      "output_path": "build/extracted_pokenav/region_map/cursor.gbapal",
+      "custom_path": "graphics/custom/bpej/pokenav/region_map/cursor.gbapal",
+      "expected_source_hash": "2e1b7fa2b168fb6f9f4732949deaad1d48fac9b6",
+      "expected_hash": "2e1b7fa2b168fb6f9f4732949deaad1d48fac9b6",
+      "decoded_size": 32,
+      "expected_decoded_hash": "2e1b7fa2b168fb6f9f4732949deaad1d48fac9b6",
+      "verification": {
+        "kind": "identical",
+        "byte_match": true,
+        "method": "BPEJ SHA1-verified ROM range; original build output decoded-byte comparison; JP disassembly provenance",
+        "comparison_size": 32,
+        "comparison_sha1": "2e1b7fa2b168fb6f9f4732949deaad1d48fac9b6",
+        "references": [
+          {
+            "file": "data/data.s",
+            "line": 7696,
+            "containing_rom_offset": "0x0057B10C",
+            "containing_size": 208
+          }
+        ],
+        "detail": "All decoded bytes match the original build conversion. ROM range is covered by JP data incbins; screen-local palettes/tables select duplicate byte sequences where necessary."
+      },
+      "relations": [
+        {
+          "kind": "replaces_asset",
+          "target": "graphics/pokenav/region_map/cursor.pal"
+        },
+        {
+          "kind": "consumed_by",
+          "target": "src/region_map.c:sRegionMapCursorPal"
+        }
+      ]
+    },
+    {
+      "symbol_id": "bpej.pokenav.sRegionMapCursorSmallGfxLZ",
+      "status": "verified",
+      "group": "region_map",
+      "label": "sRegionMapCursorSmallGfxLZ",
+      "consumer_file": "src/region_map.c",
+      "element_type": "u32",
+      "dimensions": "[]",
+      "source_file": "graphics/pokenav/region_map/cursor_small.png",
+      "source_conversion": [
+        ".4bpp.smol"
+      ],
+      "comparison_file": "build/assets/graphics/pokenav/region_map/cursor_small.png.4bpp",
+      "rom_offset": "0x0057B1DC",
+      "size": 68,
+      "compression": "gba_lz77",
+      "compressed_payload_size": 66,
+      "transform": "copy",
+      "output_representation": "gba_lz77_stream",
+      "output_path": "build/extracted_pokenav/region_map/cursor_small.4bpp.lz",
+      "custom_path": "graphics/custom/bpej/pokenav/region_map/cursor_small.4bpp.lz",
+      "expected_source_hash": "6fa9cb349147e5bccf2c383f57959605f31553ab",
+      "expected_hash": "6fa9cb349147e5bccf2c383f57959605f31553ab",
+      "decoded_size": 256,
+      "expected_decoded_hash": "1a5545a55f41ffe276f85c9d55a33bd9d8734774",
+      "verification": {
+        "kind": "identical",
+        "byte_match": true,
+        "method": "BPEJ SHA1-verified ROM range; original build output decoded-byte comparison; JP disassembly provenance",
+        "comparison_size": 256,
+        "comparison_sha1": "1a5545a55f41ffe276f85c9d55a33bd9d8734774",
+        "references": [
+          {
+            "file": "asm/region_map.s",
+            "function": "sub_08122DBC",
+            "line": 237
+          },
+          {
+            "file": "data/data.s",
+            "line": 7700,
+            "containing_rom_offset": "0x0057B1DC",
+            "containing_size": 68
+          }
+        ],
+        "detail": "All decoded bytes match the original build conversion. ROM range is covered by JP data incbins; screen-local palettes/tables select duplicate byte sequences where necessary."
+      },
+      "relations": [
+        {
+          "kind": "replaces_asset",
+          "target": "graphics/pokenav/region_map/cursor_small.png"
+        },
+        {
+          "kind": "consumed_by",
+          "target": "src/region_map.c:sRegionMapCursorSmallGfxLZ"
+        }
+      ]
+    },
+    {
+      "symbol_id": "bpej.pokenav.sRegionMapCursorLargeGfxLZ",
+      "status": "verified",
+      "group": "region_map",
+      "label": "sRegionMapCursorLargeGfxLZ",
+      "consumer_file": "src/region_map.c",
+      "element_type": "u32",
+      "dimensions": "[]",
+      "source_file": "graphics/pokenav/region_map/cursor_large.png",
+      "source_conversion": [
+        ".4bpp.smol"
+      ],
+      "comparison_file": "build/assets/graphics/pokenav/region_map/cursor_large.png.4bpp",
+      "rom_offset": "0x0057B220",
+      "size": 236,
+      "compression": "gba_lz77",
+      "compressed_payload_size": 235,
+      "transform": "copy",
+      "output_representation": "gba_lz77_stream",
+      "output_path": "build/extracted_pokenav/region_map/cursor_large.4bpp.lz",
+      "custom_path": "graphics/custom/bpej/pokenav/region_map/cursor_large.4bpp.lz",
+      "expected_source_hash": "e0cf38674ec98c140f790c085be64827b5d4abec",
+      "expected_hash": "e0cf38674ec98c140f790c085be64827b5d4abec",
+      "decoded_size": 1536,
+      "expected_decoded_hash": "5417bb1548430c73cd43b013beb3e2140c462027",
+      "verification": {
+        "kind": "identical",
+        "byte_match": true,
+        "method": "BPEJ SHA1-verified ROM range; original build output decoded-byte comparison; JP disassembly provenance",
+        "comparison_size": 1536,
+        "comparison_sha1": "5417bb1548430c73cd43b013beb3e2140c462027",
+        "references": [
+          {
+            "file": "asm/region_map.s",
+            "function": "sub_08122DBC",
+            "line": 249
+          },
+          {
+            "file": "data/data.s",
+            "line": 7704,
+            "containing_rom_offset": "0x0057B220",
+            "containing_size": 236
+          }
+        ],
+        "detail": "All decoded bytes match the original build conversion. ROM range is covered by JP data incbins; screen-local palettes/tables select duplicate byte sequences where necessary."
+      },
+      "relations": [
+        {
+          "kind": "replaces_asset",
+          "target": "graphics/pokenav/region_map/cursor_large.png"
+        },
+        {
+          "kind": "consumed_by",
+          "target": "src/region_map.c:sRegionMapCursorLargeGfxLZ"
+        }
+      ]
+    },
+    {
+      "symbol_id": "bpej.pokenav.sRegionMapBg_Pal",
+      "status": "verified",
+      "group": "region_map",
+      "label": "sRegionMapBg_Pal",
+      "consumer_file": "src/region_map.c",
+      "element_type": "u16",
+      "dimensions": "[]",
+      "source_file": "graphics/pokenav/region_map/map.pal",
+      "source_conversion": [
+        ".gbapal"
+      ],
+      "comparison_file": "build/assets/graphics/pokenav/region_map/map.pal.gbapal",
+      "rom_offset": "0x0057B30C",
+      "size": 64,
+      "compression": "none",
+      "compressed_payload_size": null,
+      "transform": "copy",
+      "output_representation": "raw",
+      "output_path": "build/extracted_pokenav/region_map/map.gbapal",
+      "custom_path": "graphics/custom/bpej/pokenav/region_map/map.gbapal",
+      "expected_source_hash": "d3b78728d54f1075a0f064687fe3fddbc49200f0",
+      "expected_hash": "d3b78728d54f1075a0f064687fe3fddbc49200f0",
+      "decoded_size": 64,
+      "expected_decoded_hash": "d3b78728d54f1075a0f064687fe3fddbc49200f0",
+      "verification": {
+        "kind": "identical",
+        "byte_match": true,
+        "method": "BPEJ SHA1-verified ROM range; original build output decoded-byte comparison; JP disassembly provenance",
+        "comparison_size": 64,
+        "comparison_sha1": "d3b78728d54f1075a0f064687fe3fddbc49200f0",
+        "references": [
+          {
+            "file": "asm/region_map.s",
+            "function": "sub_08122DBC",
+            "line": 226
+          },
+          {
+            "file": "data/data.s",
+            "line": 7708,
+            "containing_rom_offset": "0x0057B30C",
+            "containing_size": 64
+          }
+        ],
+        "detail": "All decoded bytes match the original build conversion. ROM range is covered by JP data incbins; screen-local palettes/tables select duplicate byte sequences where necessary."
+      },
+      "relations": [
+        {
+          "kind": "replaces_asset",
+          "target": "graphics/pokenav/region_map/map.pal"
+        },
+        {
+          "kind": "consumed_by",
+          "target": "src/region_map.c:sRegionMapBg_Pal"
+        }
+      ]
+    },
+    {
+      "symbol_id": "bpej.pokenav.sRegionMapBg_GfxLZ",
+      "status": "verified",
+      "group": "region_map",
+      "label": "sRegionMapBg_GfxLZ",
+      "consumer_file": "src/region_map.c",
+      "element_type": "u32",
+      "dimensions": "[]",
+      "source_file": "graphics/pokenav/region_map/map.png",
+      "source_conversion": [
+        ".8bpp.smol",
+        "-num_tiles 233 -Wnum_tiles"
+      ],
+      "comparison_file": "build/assets/graphics/pokenav/region_map/map.png_num_tiles_233__Wnum_tiles.8bpp",
+      "rom_offset": "0x0057B34C",
+      "size": 3428,
+      "compression": "gba_lz77",
+      "compressed_payload_size": 3426,
+      "transform": "copy",
+      "output_representation": "gba_lz77_stream",
+      "output_path": "build/extracted_pokenav/region_map/map.8bpp.lz",
+      "custom_path": "graphics/custom/bpej/pokenav/region_map/map.8bpp.lz",
+      "expected_source_hash": "bbed228045bd889204e81d89be0de050614624dd",
+      "expected_hash": "bbed228045bd889204e81d89be0de050614624dd",
+      "decoded_size": 14912,
+      "expected_decoded_hash": "4c486c9c47cc81ad217b2c4b99b325bd072d6934",
+      "verification": {
+        "kind": "identical",
+        "byte_match": true,
+        "method": "BPEJ SHA1-verified ROM range; original build output decoded-byte comparison; JP disassembly provenance",
+        "comparison_size": 14912,
+        "comparison_sha1": "4c486c9c47cc81ad217b2c4b99b325bd072d6934",
+        "references": [
+          {
+            "file": "asm/region_map.s",
+            "function": "sub_08122DBC",
+            "line": 169
+          },
+          {
+            "file": "asm/region_map.s",
+            "function": "sub_08122DBC",
+            "line": 176
+          },
+          {
+            "file": "data/data.s",
+            "line": 7712,
+            "containing_rom_offset": "0x0057B34C",
+            "containing_size": 3428
+          }
+        ],
+        "detail": "All decoded bytes match the original build conversion. ROM range is covered by JP data incbins; screen-local palettes/tables select duplicate byte sequences where necessary."
+      },
+      "relations": [
+        {
+          "kind": "replaces_asset",
+          "target": "graphics/pokenav/region_map/map.png"
+        },
+        {
+          "kind": "consumed_by",
+          "target": "src/region_map.c:sRegionMapBg_GfxLZ"
+        }
+      ]
+    },
+    {
+      "symbol_id": "bpej.pokenav.sRegionMapBg_TilemapLZ",
+      "status": "verified",
+      "group": "region_map",
+      "label": "sRegionMapBg_TilemapLZ",
+      "consumer_file": "src/region_map.c",
+      "element_type": "u32",
+      "dimensions": "[]",
+      "source_file": "graphics/pokenav/region_map/map.bin",
+      "source_conversion": [
+        ".smolTM"
+      ],
+      "comparison_file": "graphics/pokenav/region_map/map.bin",
+      "rom_offset": "0x0057C0B0",
+      "size": 844,
+      "compression": "gba_lz77",
+      "compressed_payload_size": 843,
+      "transform": "copy",
+      "output_representation": "gba_lz77_stream",
+      "output_path": "build/extracted_pokenav/region_map/map.bin.lz",
+      "custom_path": "graphics/custom/bpej/pokenav/region_map/map.bin.lz",
+      "expected_source_hash": "582c0a5c5a20428538373918c001c920b7e1a89e",
+      "expected_hash": "582c0a5c5a20428538373918c001c920b7e1a89e",
+      "decoded_size": 4096,
+      "expected_decoded_hash": "f129b76814be88f5d7055c53ac896ce9cfb4a3a0",
+      "verification": {
+        "kind": "identical",
+        "byte_match": true,
+        "method": "BPEJ SHA1-verified ROM range; original build output decoded-byte comparison; JP disassembly provenance",
+        "comparison_size": 4096,
+        "comparison_sha1": "f129b76814be88f5d7055c53ac896ce9cfb4a3a0",
+        "references": [
+          {
+            "file": "asm/region_map.s",
+            "function": "sub_08122DBC",
+            "line": 204
+          },
+          {
+            "file": "asm/region_map.s",
+            "function": "sub_08122DBC",
+            "line": 211
+          },
+          {
+            "file": "data/data.s",
+            "line": 7716,
+            "containing_rom_offset": "0x0057C0B0",
+            "containing_size": 844
+          }
+        ],
+        "detail": "All decoded bytes match the original build conversion. ROM range is covered by JP data incbins; screen-local palettes/tables select duplicate byte sequences where necessary."
+      },
+      "relations": [
+        {
+          "kind": "replaces_asset",
+          "target": "graphics/pokenav/region_map/map.bin"
+        },
+        {
+          "kind": "consumed_by",
+          "target": "src/region_map.c:sRegionMapBg_TilemapLZ"
+        }
+      ]
+    },
+    {
+      "symbol_id": "bpej.pokenav.sRegionMapPlayerIcon_BrendanPal",
+      "status": "verified",
+      "group": "region_map",
+      "label": "sRegionMapPlayerIcon_BrendanPal",
+      "consumer_file": "src/region_map.c",
+      "element_type": "u16",
+      "dimensions": "[]",
+      "source_file": "graphics/pokenav/region_map/brendan_icon.png",
+      "source_conversion": [
+        ".gbapal"
+      ],
+      "comparison_file": "build/assets/graphics/pokenav/region_map/brendan_icon.png.gbapal",
+      "rom_offset": "0x0057C3FC",
+      "size": 32,
+      "compression": "none",
+      "compressed_payload_size": null,
+      "transform": "copy",
+      "output_representation": "raw",
+      "output_path": "build/extracted_pokenav/region_map/brendan_icon.gbapal",
+      "custom_path": "graphics/custom/bpej/pokenav/region_map/brendan_icon.gbapal",
+      "expected_source_hash": "4e93efe1c300d44b05c2ec06e182bd2011682fba",
+      "expected_hash": "4e93efe1c300d44b05c2ec06e182bd2011682fba",
+      "decoded_size": 32,
+      "expected_decoded_hash": "4e93efe1c300d44b05c2ec06e182bd2011682fba",
+      "verification": {
+        "kind": "identical",
+        "byte_match": true,
+        "method": "BPEJ SHA1-verified ROM range; original build output decoded-byte comparison; JP disassembly provenance",
+        "comparison_size": 32,
+        "comparison_sha1": "4e93efe1c300d44b05c2ec06e182bd2011682fba",
+        "references": [
+          {
+            "file": "asm/region_map.s",
+            "function": "CreateRegionMapPlayerIcon",
+            "line": 2956
+          },
+          {
+            "file": "data/data.s",
+            "line": 7720,
+            "containing_rom_offset": "0x0057C3FC",
+            "containing_size": 32
+          }
+        ],
+        "detail": "All decoded bytes match the original build conversion. ROM range is covered by JP data incbins; screen-local palettes/tables select duplicate byte sequences where necessary."
+      },
+      "relations": [
+        {
+          "kind": "replaces_asset",
+          "target": "graphics/pokenav/region_map/brendan_icon.png"
+        },
+        {
+          "kind": "consumed_by",
+          "target": "src/region_map.c:sRegionMapPlayerIcon_BrendanPal"
+        }
+      ]
+    },
+    {
+      "symbol_id": "bpej.pokenav.sRegionMapPlayerIcon_BrendanGfx",
+      "status": "verified",
+      "group": "region_map",
+      "label": "sRegionMapPlayerIcon_BrendanGfx",
+      "consumer_file": "src/region_map.c",
+      "element_type": "u8",
+      "dimensions": "[]",
+      "source_file": "graphics/pokenav/region_map/brendan_icon.png",
+      "source_conversion": [
+        ".4bpp"
+      ],
+      "comparison_file": "build/assets/graphics/pokenav/region_map/brendan_icon.png.4bpp",
+      "rom_offset": "0x0057C41C",
+      "size": 128,
+      "compression": "none",
+      "compressed_payload_size": null,
+      "transform": "copy",
+      "output_representation": "raw",
+      "output_path": "build/extracted_pokenav/region_map/brendan_icon.4bpp",
+      "custom_path": "graphics/custom/bpej/pokenav/region_map/brendan_icon.4bpp",
+      "expected_source_hash": "0d8003f76b49e6c5fafe77a03513a172e46b78d2",
+      "expected_hash": "0d8003f76b49e6c5fafe77a03513a172e46b78d2",
+      "decoded_size": 128,
+      "expected_decoded_hash": "0d8003f76b49e6c5fafe77a03513a172e46b78d2",
+      "verification": {
+        "kind": "identical",
+        "byte_match": true,
+        "method": "BPEJ SHA1-verified ROM range; original build output decoded-byte comparison; JP disassembly provenance",
+        "comparison_size": 128,
+        "comparison_sha1": "0d8003f76b49e6c5fafe77a03513a172e46b78d2",
+        "references": [
+          {
+            "file": "asm/region_map.s",
+            "function": "CreateRegionMapPlayerIcon",
+            "line": 2955
+          },
+          {
+            "file": "data/data.s",
+            "line": 7724,
+            "containing_rom_offset": "0x0057C41C",
+            "containing_size": 128
+          }
+        ],
+        "detail": "All decoded bytes match the original build conversion. ROM range is covered by JP data incbins; screen-local palettes/tables select duplicate byte sequences where necessary."
+      },
+      "relations": [
+        {
+          "kind": "replaces_asset",
+          "target": "graphics/pokenav/region_map/brendan_icon.png"
+        },
+        {
+          "kind": "consumed_by",
+          "target": "src/region_map.c:sRegionMapPlayerIcon_BrendanGfx"
+        }
+      ]
+    },
+    {
+      "symbol_id": "bpej.pokenav.sRegionMapPlayerIcon_MayPal",
+      "status": "verified",
+      "group": "region_map",
+      "label": "sRegionMapPlayerIcon_MayPal",
+      "consumer_file": "src/region_map.c",
+      "element_type": "u16",
+      "dimensions": "[]",
+      "source_file": "graphics/pokenav/region_map/may_icon.png",
+      "source_conversion": [
+        ".gbapal"
+      ],
+      "comparison_file": "build/assets/graphics/pokenav/region_map/may_icon.png.gbapal",
+      "rom_offset": "0x0057C49C",
+      "size": 32,
+      "compression": "none",
+      "compressed_payload_size": null,
+      "transform": "copy",
+      "output_representation": "raw",
+      "output_path": "build/extracted_pokenav/region_map/may_icon.gbapal",
+      "custom_path": "graphics/custom/bpej/pokenav/region_map/may_icon.gbapal",
+      "expected_source_hash": "e8d05e983a55ad3228e5c347b75e8c3e24052537",
+      "expected_hash": "e8d05e983a55ad3228e5c347b75e8c3e24052537",
+      "decoded_size": 32,
+      "expected_decoded_hash": "e8d05e983a55ad3228e5c347b75e8c3e24052537",
+      "verification": {
+        "kind": "identical",
+        "byte_match": true,
+        "method": "BPEJ SHA1-verified ROM range; original build output decoded-byte comparison; JP disassembly provenance",
+        "comparison_size": 32,
+        "comparison_sha1": "e8d05e983a55ad3228e5c347b75e8c3e24052537",
+        "references": [
+          {
+            "file": "asm/region_map.s",
+            "function": "CreateRegionMapPlayerIcon",
+            "line": 3018
+          },
+          {
+            "file": "data/data.s",
+            "line": 7728,
+            "containing_rom_offset": "0x0057C49C",
+            "containing_size": 32
+          }
+        ],
+        "detail": "All decoded bytes match the original build conversion. ROM range is covered by JP data incbins; screen-local palettes/tables select duplicate byte sequences where necessary."
+      },
+      "relations": [
+        {
+          "kind": "replaces_asset",
+          "target": "graphics/pokenav/region_map/may_icon.png"
+        },
+        {
+          "kind": "consumed_by",
+          "target": "src/region_map.c:sRegionMapPlayerIcon_MayPal"
+        }
+      ]
+    },
+    {
+      "symbol_id": "bpej.pokenav.sRegionMapPlayerIcon_MayGfx",
+      "status": "verified",
+      "group": "region_map",
+      "label": "sRegionMapPlayerIcon_MayGfx",
+      "consumer_file": "src/region_map.c",
+      "element_type": "u8",
+      "dimensions": "[]",
+      "source_file": "graphics/pokenav/region_map/may_icon.png",
+      "source_conversion": [
+        ".4bpp"
+      ],
+      "comparison_file": "build/assets/graphics/pokenav/region_map/may_icon.png.4bpp",
+      "rom_offset": "0x0057C4BC",
+      "size": 128,
+      "compression": "none",
+      "compressed_payload_size": null,
+      "transform": "copy",
+      "output_representation": "raw",
+      "output_path": "build/extracted_pokenav/region_map/may_icon.4bpp",
+      "custom_path": "graphics/custom/bpej/pokenav/region_map/may_icon.4bpp",
+      "expected_source_hash": "5340b609ea463c42fb9eb842527b2f58d4cd4d94",
+      "expected_hash": "5340b609ea463c42fb9eb842527b2f58d4cd4d94",
+      "decoded_size": 128,
+      "expected_decoded_hash": "5340b609ea463c42fb9eb842527b2f58d4cd4d94",
+      "verification": {
+        "kind": "identical",
+        "byte_match": true,
+        "method": "BPEJ SHA1-verified ROM range; original build output decoded-byte comparison; JP disassembly provenance",
+        "comparison_size": 128,
+        "comparison_sha1": "5340b609ea463c42fb9eb842527b2f58d4cd4d94",
+        "references": [
+          {
+            "file": "asm/region_map.s",
+            "function": "CreateRegionMapPlayerIcon",
+            "line": 3017
+          },
+          {
+            "file": "data/data.s",
+            "line": 7732,
+            "containing_rom_offset": "0x0057C4BC",
+            "containing_size": 128
+          }
+        ],
+        "detail": "All decoded bytes match the original build conversion. ROM range is covered by JP data incbins; screen-local palettes/tables select duplicate byte sequences where necessary."
+      },
+      "relations": [
+        {
+          "kind": "replaces_asset",
+          "target": "graphics/pokenav/region_map/may_icon.png"
+        },
+        {
+          "kind": "consumed_by",
+          "target": "src/region_map.c:sRegionMapPlayerIcon_MayGfx"
+        }
+      ]
+    },
+    {
+      "symbol_id": "bpej.pokenav.sRegionMapFramePal",
+      "status": "verified",
+      "group": "region_map",
+      "label": "sRegionMapFramePal",
+      "consumer_file": "src/region_map.c",
+      "element_type": "u16",
+      "dimensions": "[]",
+      "source_file": "graphics/pokenav/region_map/frame.png",
+      "source_conversion": [
+        ".gbapal"
+      ],
+      "comparison_file": "build/assets/graphics/pokenav/region_map/frame.png.gbapal",
+      "rom_offset": "0x0057D528",
+      "size": 32,
+      "compression": "none",
+      "compressed_payload_size": null,
+      "transform": "copy",
+      "output_representation": "raw",
+      "output_path": "build/extracted_pokenav/region_map/frame.gbapal",
+      "custom_path": "graphics/custom/bpej/pokenav/region_map/frame.gbapal",
+      "expected_source_hash": "9a2215672ccdcfee5561f440a6bbc3a489341622",
+      "expected_hash": "9a2215672ccdcfee5561f440a6bbc3a489341622",
+      "decoded_size": 32,
+      "expected_decoded_hash": "9a2215672ccdcfee5561f440a6bbc3a489341622",
+      "verification": {
+        "kind": "identical",
+        "byte_match": true,
+        "method": "BPEJ SHA1-verified ROM range; original build output decoded-byte comparison; JP disassembly provenance",
+        "comparison_size": 32,
+        "comparison_sha1": "9a2215672ccdcfee5561f440a6bbc3a489341622",
+        "references": [
+          {
+            "file": "asm/region_map.s",
+            "function": "MCB2_FlyMap",
+            "line": 3646
+          },
+          {
+            "file": "data/data.s",
+            "line": 7784,
+            "containing_rom_offset": "0x0057D528",
+            "containing_size": 32
+          }
+        ],
+        "detail": "All decoded bytes match the original build conversion. ROM range is covered by JP data incbins; screen-local palettes/tables select duplicate byte sequences where necessary."
+      },
+      "relations": [
+        {
+          "kind": "replaces_asset",
+          "target": "graphics/pokenav/region_map/frame.png"
+        },
+        {
+          "kind": "consumed_by",
+          "target": "src/region_map.c:sRegionMapFramePal"
+        }
+      ]
+    },
+    {
+      "symbol_id": "bpej.pokenav.sRegionMapFrameGfxLZ",
+      "status": "verified",
+      "group": "region_map",
+      "label": "sRegionMapFrameGfxLZ",
+      "consumer_file": "src/region_map.c",
+      "element_type": "u32",
+      "dimensions": "[]",
+      "source_file": "graphics/pokenav/region_map/frame.png",
+      "source_conversion": [
+        ".4bpp.smol"
+      ],
+      "comparison_file": "build/assets/graphics/pokenav/region_map/frame.png.4bpp",
+      "rom_offset": "0x0057D548",
+      "size": 56,
+      "compression": "gba_lz77",
+      "compressed_payload_size": 56,
+      "transform": "copy",
+      "output_representation": "gba_lz77_stream",
+      "output_path": "build/extracted_pokenav/region_map/frame.4bpp.lz",
+      "custom_path": "graphics/custom/bpej/pokenav/region_map/frame.4bpp.lz",
+      "expected_source_hash": "d0e4d5a8f0d44e7b97ac15af34041be8edac312a",
+      "expected_hash": "d0e4d5a8f0d44e7b97ac15af34041be8edac312a",
+      "decoded_size": 192,
+      "expected_decoded_hash": "4160c7671e23dfa4929a4b685b40dbe5b8674559",
+      "verification": {
+        "kind": "identical",
+        "byte_match": true,
+        "method": "BPEJ SHA1-verified ROM range; original build output decoded-byte comparison; JP disassembly provenance",
+        "comparison_size": 192,
+        "comparison_sha1": "4160c7671e23dfa4929a4b685b40dbe5b8674559",
+        "references": [
+          {
+            "file": "asm/region_map.s",
+            "function": "MCB2_FlyMap",
+            "line": 3612
+          },
+          {
+            "file": "data/data.s",
+            "line": 7788,
+            "containing_rom_offset": "0x0057D548",
+            "containing_size": 56
+          }
+        ],
+        "detail": "All decoded bytes match the original build conversion. ROM range is covered by JP data incbins; screen-local palettes/tables select duplicate byte sequences where necessary."
+      },
+      "relations": [
+        {
+          "kind": "replaces_asset",
+          "target": "graphics/pokenav/region_map/frame.png"
+        },
+        {
+          "kind": "consumed_by",
+          "target": "src/region_map.c:sRegionMapFrameGfxLZ"
+        }
+      ]
+    },
+    {
+      "symbol_id": "bpej.pokenav.sRegionMapFrameTilemapLZ",
+      "status": "verified",
+      "group": "region_map",
+      "label": "sRegionMapFrameTilemapLZ",
+      "consumer_file": "src/region_map.c",
+      "element_type": "u32",
+      "dimensions": "[]",
+      "source_file": "graphics/pokenav/region_map/frame.bin",
+      "source_conversion": [
+        ".smolTM"
+      ],
+      "comparison_file": "graphics/pokenav/region_map/frame.bin",
+      "rom_offset": "0x0057D580",
+      "size": 184,
+      "compression": "gba_lz77",
+      "compressed_payload_size": 181,
+      "transform": "copy",
+      "output_representation": "gba_lz77_stream",
+      "output_path": "build/extracted_pokenav/region_map/frame.bin.lz",
+      "custom_path": "graphics/custom/bpej/pokenav/region_map/frame.bin.lz",
+      "expected_source_hash": "47893cb48bddfaff5ddbb3ec021b4ea94a8ea3ff",
+      "expected_hash": "47893cb48bddfaff5ddbb3ec021b4ea94a8ea3ff",
+      "decoded_size": 1280,
+      "expected_decoded_hash": "a5af07e944802cf9d4417de1705f6123e57d069e",
+      "verification": {
+        "kind": "identical",
+        "byte_match": true,
+        "method": "BPEJ SHA1-verified ROM range; original build output decoded-byte comparison; JP disassembly provenance",
+        "comparison_size": 1280,
+        "comparison_sha1": "a5af07e944802cf9d4417de1705f6123e57d069e",
+        "references": [
+          {
+            "file": "asm/region_map.s",
+            "function": "MCB2_FlyMap",
+            "line": 3620
+          },
+          {
+            "file": "data/data.s",
+            "line": 7792,
+            "containing_rom_offset": "0x0057D580",
+            "containing_size": 216
+          }
+        ],
+        "detail": "All decoded bytes match the original build conversion. ROM range is covered by JP data incbins; screen-local palettes/tables select duplicate byte sequences where necessary."
+      },
+      "relations": [
+        {
+          "kind": "replaces_asset",
+          "target": "graphics/pokenav/region_map/frame.bin"
+        },
+        {
+          "kind": "consumed_by",
+          "target": "src/region_map.c:sRegionMapFrameTilemapLZ"
+        }
+      ]
+    },
+    {
+      "symbol_id": "bpej.pokenav.sFlyTargetIcons_Pal",
+      "status": "verified",
+      "group": "region_map",
+      "label": "sFlyTargetIcons_Pal",
+      "consumer_file": "src/region_map.c",
+      "element_type": "u16",
+      "dimensions": "[]",
+      "source_file": "graphics/pokenav/region_map/fly_target_icons.png",
+      "source_conversion": [
+        ".gbapal"
+      ],
+      "comparison_file": "build/assets/graphics/pokenav/region_map/fly_target_icons.png.gbapal",
+      "rom_offset": "0x0057D638",
+      "size": 32,
+      "compression": "none",
+      "compressed_payload_size": null,
+      "transform": "copy",
+      "output_representation": "raw",
+      "output_path": "build/extracted_pokenav/region_map/fly_target_icons.gbapal",
+      "custom_path": "graphics/custom/bpej/pokenav/region_map/fly_target_icons.gbapal",
+      "expected_source_hash": "b56c81de6137ba7bbe58dcd4675adf2da1a603b7",
+      "expected_hash": "b56c81de6137ba7bbe58dcd4675adf2da1a603b7",
+      "decoded_size": 32,
+      "expected_decoded_hash": "b56c81de6137ba7bbe58dcd4675adf2da1a603b7",
+      "verification": {
+        "kind": "identical",
+        "byte_match": true,
+        "method": "BPEJ SHA1-verified ROM range; original build output decoded-byte comparison; JP disassembly provenance",
+        "comparison_size": 32,
+        "comparison_sha1": "b56c81de6137ba7bbe58dcd4675adf2da1a603b7",
+        "references": [
+          {
+            "file": "data/data.s",
+            "line": 7792,
+            "containing_rom_offset": "0x0057D580",
+            "containing_size": 216
+          }
+        ],
+        "detail": "All decoded bytes match the original build conversion. ROM range is covered by JP data incbins; screen-local palettes/tables select duplicate byte sequences where necessary."
+      },
+      "relations": [
+        {
+          "kind": "replaces_asset",
+          "target": "graphics/pokenav/region_map/fly_target_icons.png"
+        },
+        {
+          "kind": "consumed_by",
+          "target": "src/region_map.c:sFlyTargetIcons_Pal"
+        }
+      ]
+    },
+    {
+      "symbol_id": "bpej.pokenav.sFlyTargetIcons_Gfx",
+      "status": "verified",
+      "group": "region_map",
+      "label": "sFlyTargetIcons_Gfx",
+      "consumer_file": "src/region_map.c",
+      "element_type": "u32",
+      "dimensions": "[]",
+      "source_file": "graphics/pokenav/region_map/fly_target_icons.png",
+      "source_conversion": [
+        ".4bpp.smol"
+      ],
+      "comparison_file": "build/assets/graphics/pokenav/region_map/fly_target_icons.png.4bpp",
+      "rom_offset": "0x0057D658",
+      "size": 212,
+      "compression": "gba_lz77",
+      "compressed_payload_size": 210,
+      "transform": "copy",
+      "output_representation": "gba_lz77_stream",
+      "output_path": "build/extracted_pokenav/region_map/fly_target_icons.4bpp.lz",
+      "custom_path": "graphics/custom/bpej/pokenav/region_map/fly_target_icons.4bpp.lz",
+      "expected_source_hash": "aefe8045c64209be0dc1ac9f03ffa073d57207d3",
+      "expected_hash": "aefe8045c64209be0dc1ac9f03ffa073d57207d3",
+      "decoded_size": 448,
+      "expected_decoded_hash": "9e030082fa0cd97cde741215d5d4da1f16b23ded",
+      "verification": {
+        "kind": "identical",
+        "byte_match": true,
+        "method": "BPEJ SHA1-verified ROM range; original build output decoded-byte comparison; JP disassembly provenance",
+        "comparison_size": 448,
+        "comparison_sha1": "9e030082fa0cd97cde741215d5d4da1f16b23ded",
+        "references": [
+          {
+            "file": "asm/region_map.s",
+            "function": "sub_08124A58",
+            "line": 3932
+          },
+          {
+            "file": "data/data.s",
+            "line": 7796,
+            "containing_rom_offset": "0x0057D658",
+            "containing_size": 212
+          }
+        ],
+        "detail": "All decoded bytes match the original build conversion. ROM range is covered by JP data incbins; screen-local palettes/tables select duplicate byte sequences where necessary."
+      },
+      "relations": [
+        {
+          "kind": "replaces_asset",
+          "target": "graphics/pokenav/region_map/fly_target_icons.png"
+        },
+        {
+          "kind": "consumed_by",
+          "target": "src/region_map.c:sFlyTargetIcons_Gfx"
         }
       ]
     },
