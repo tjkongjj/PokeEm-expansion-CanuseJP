@@ -601,6 +601,8 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
 #include "constants/special_doll_list.h"
 #undef SPECIAL_DOLL
 #ifdef BUGFIX
+    {gObjectEventPal_BrendanFlying,         OBJ_EVENT_PAL_TAG_BRENDAN_FLYING},
+    {gObjectEventPal_MayFlying,             OBJ_EVENT_PAL_TAG_MAY_FLYING},
     {NULL,                                  OBJ_EVENT_PAL_TAG_NONE},
 #else
     {}, // BUG: FindObjectEventPaletteIndexByTag looks for OBJ_EVENT_PAL_TAG_NONE and not 0x0.
@@ -6561,7 +6563,9 @@ enum Collision GetCollisionAtCoords(struct ObjectEvent *objectEvent, s16 x, s16 
     enum Collision collision;
 
     #if OW_FLAG_NO_COLLISION != 0
-    if (FlagGet(OW_FLAG_NO_COLLISION))
+    // 当たり判定オフはプレイヤーだけに効かせる。全体に効かせると移動タイプの
+    // NPCまで壁や水を素通りして際限なくさまよってしまう（ゆうらん使用時に発生）。
+    if (FlagGet(OW_FLAG_NO_COLLISION) && objectEvent == &gObjectEvents[gPlayerAvatar.objectEventId])
         return COLLISION_NONE;
     #endif
 

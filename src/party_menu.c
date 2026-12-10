@@ -17,6 +17,7 @@
 #include "decompress.h"
 #include "easy_chat.h"
 #include "event_data.h"
+#include "event_object_lock.h"
 #include "event_object_movement.h"
 #include "evolution_scene.h"
 #include "field_control_avatar.h"
@@ -64,6 +65,7 @@
 #include "safari_zone.h"
 #include "scanline_effect.h"
 #include "script.h"
+#include "soaring.h"
 #include "sound.h"
 #include "sprite.h"
 #include "start_menu.h"
@@ -194,7 +196,7 @@ struct PartyMenuInternal
     u32 spriteIdCancelPokeball:7;
     u32 messageId:14;
     u8 windowId[3];
-    u8 actions[MAX_MON_MOVES + 5];
+    u8 actions[MAX_MON_MOVES + 6]; // +1 for FIELD_MOVE_SOARING, which is listed alongside FIELD_MOVE_FLY
     u8 numActions;
     u8 gridButtons[2];
     u16 gridMessage;
@@ -3219,7 +3221,12 @@ static u8 DisplaySelectionWindow(u8 windowType)
             fontColorsId = 4;
 
         if (sPartyMenuInternal->actions[i] >= MENU_FIELD_MOVES)
-            text = GetMoveName(FieldMove_GetMoveId(sPartyMenuInternal->actions[i] - MENU_FIELD_MOVES));
+        {
+            if (sPartyMenuInternal->actions[i] - MENU_FIELD_MOVES == FIELD_MOVE_SOARING)
+                text = gText_Soaring;
+            else
+                text = GetMoveName(FieldMove_GetMoveId(sPartyMenuInternal->actions[i] - MENU_FIELD_MOVES));
+        }
         else
             text = sCursorOptions[sPartyMenuInternal->actions[i]].text;
 
@@ -3293,6 +3300,9 @@ static void SetPartyMonFieldSelectionActions(struct Pokemon *mons, u8 slotId)
             if (shadowLayout.moves[i] == FieldMove_GetMoveId(j))
             {
                 AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, j + MENU_FIELD_MOVES);
+                // ゆうらんはそらをとぶ専用の追加項目なので、そらをとぶと並べて出す
+                if (j == FIELD_MOVE_FLY && FieldMove_IsVisible(FIELD_MOVE_SOARING))
+                    AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, FIELD_MOVE_SOARING + MENU_FIELD_MOVES);
                 break;
             }
         }
@@ -4716,6 +4726,35 @@ bool32 SetUpFieldMove_Fly(void)
 void CB2_ReturnToPartyMenuFromFlyMap(void)
 {
     InitPartyMenu(PARTY_MENU_TYPE_FIELD, PARTY_LAYOUT_SINGLE, PARTY_ACTION_CHOOSE_MON, TRUE, PARTY_MSG_CHOOSE_MON, Task_HandleChooseMonInput, CB2_ReturnToFieldWithOpenMenu);
+}
+
+static void FieldCallback_Soaring(void)
+{
+    // 離陸アニメーション（フィールドエフェクト）に引き継ぐ。凍結と操作ロックの
+    // 解除はエフェクトの終了ステップが行う（なみのりと同じ作り）。
+    gFieldEffectArguments[0] = GetCursorSelectionMonId();
+    FieldEffectStart(FLDEFF_USE_SOARING);
+}
+
+bool32 SetUpFieldMove_Soaring(void)
+{
+    // 使用可否はそらをとぶと同じ（屋内・洞窟では使えない）
+    if (!CheckFollowerNPCFlag(FOLLOWER_NPC_FLAG_CAN_LEAVE_ROUTE))
+        return FALSE;
+
+    // なみのり・自転車に乗った状態では離陸しない。
+    // ゆうらんはマップ再読込を挟まないため、着地時にアバター状態が
+    // 陸上と噛み合わなくなるのを避け、徒歩のときだけ使えるようにする。
+    if (!TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_ON_FOOT))
+        return FALSE;
+
+    if (Overworld_MapTypeAllowsTeleportAndFly(gMapHeader.mapType) == TRUE)
+    {
+        gFieldCallback2 = FieldCallback_PrepareFadeInFromMenu;
+        gPostMenuFieldCallback = FieldCallback_Soaring;
+        return TRUE;
+    }
+    return FALSE;
 }
 
 static void FieldCallback_Waterfall(void)

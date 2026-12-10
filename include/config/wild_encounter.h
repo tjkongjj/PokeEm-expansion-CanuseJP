@@ -3,7 +3,7 @@
 
 // 原作方式の遭遇。
 #define WE_VANILLA_RANDOM           TRUE    // TRUEでは、原作と同様に野生遭遇が可能なタイルでランダムにポケモンと遭遇する。
-#define WE_FLAG_NO_ENCOUNTER        0       // 指定したフラグが立っている場合、野生遭遇を無効にする。
+#define WE_FLAG_NO_ENCOUNTER        FLAG_EXPANSION_NO_ENCOUNTER       // 指定したフラグが立っている場合、野生遭遇を無効にする。
 
 // 野生のダブルバトル。
 #define WE_DOUBLE_WILD_CHANCE            0          // 野生遭遇で2匹同時に出現する確率（%）。

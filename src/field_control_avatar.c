@@ -31,6 +31,7 @@
 #include "safari_zone.h"
 #include "script.h"
 #include "secret_base.h"
+#include "soaring.h"
 #include "sound.h"
 #include "start_menu.h"
 #include "trainer_see.h"
@@ -170,6 +171,12 @@ int ProcessPlayerFieldInput(struct FieldInput *input)
     gSelectedObjectEvent = 0;
 
     gMsgIsSignPost = FALSE;
+
+    // ゆうらん飛行中は、ワープ・座標イベント・Aボタン調べ・看板・
+    // スタートメニュー・歩数効果などを丸ごと無効化する
+    if (Soaring_IsFlying() == TRUE)
+        return FALSE;
+
     playerDirection = GetPlayerFacingDirection();
     GetPlayerPosition(&position);
     metatileBehavior = MapGridGetMetatileBehaviorAt(position.x, position.y);
