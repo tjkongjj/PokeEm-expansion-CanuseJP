@@ -1956,7 +1956,7 @@ void CB2_NewGame(void)
     }
     else
     {
-        gFieldCallback = FieldCB_WarpExitFadeFromBlack;
+        gFieldCallback = ExecuteTruckSequence;
     }
     gFieldCallback2 = NULL;
     DoMapLoadLoop(&gMain.state);
