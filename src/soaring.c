@@ -203,6 +203,9 @@ static void Soaring_SetupMount(u8 monIndex)
     mountObjEvent->facingDirection = playerObjEvent->facingDirection;
     mountObjEvent->invisible = FALSE;
     StartSpriteAnim(&gSprites[mountObjEvent->spriteId], GetFaceDirectionAnimNum(mountObjEvent->facingDirection));
+    // 描画順は Soaring_ApplySpriteOffsets で毎フレーム管理するため、
+    // 通常の標高ベースの自動計算を止める（着地時にオブジェクトごと消える）
+    mountObjEvent->fixedPriority = TRUE;
     sHasMount = TRUE;
 }
 
@@ -255,6 +258,19 @@ static void Soaring_ApplySpriteOffsets(void)
     gSprites[playerObjEvent->spriteId].y2 = playerOffset;
     if (mountObjEvent != NULL)
         gSprites[mountObjEvent->spriteId].y2 = mountOffset;
+
+    // 描画順（subpriority は小さいほど手前）: 通常はプレイヤーと同値にして、
+    // スプライト番号の小さいプレイヤーを手前に出す（従来どおり）。
+    // 正面（南向き）のときだけ乗りものを 1 つ手前に出す
+    if (mountObjEvent != NULL)
+    {
+        u8 playerSubpriority = gSprites[playerObjEvent->spriteId].subpriority;
+
+        if (playerObjEvent->facingDirection == DIR_SOUTH && playerSubpriority > 0)
+            gSprites[mountObjEvent->spriteId].subpriority = playerSubpriority - 1;
+        else
+            gSprites[mountObjEvent->spriteId].subpriority = playerSubpriority;
+    }
 }
 
 void Soaring_HandleFlightInput(enum Direction direction, u16 newKeys, u16 heldKeys)
