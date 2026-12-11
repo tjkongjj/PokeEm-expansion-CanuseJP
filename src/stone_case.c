@@ -666,7 +666,7 @@ static void Task_StoneCaseConfirmInput(u8 taskId)
         break;
     case MENU_B_PRESSED:
         PlaySE(SE_SELECT);
-        // fallthrough
+        [[fallthrough]];
     case 1: // No
         EraseYesNoWindow();
         sState->needSwapConfirm = FALSE;
