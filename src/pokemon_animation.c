@@ -11,6 +11,7 @@
 #include "trig.h"
 #include "util.h"
 #include "data.h"
+#include "raid_den.h"
 #include "constants/battle_anim.h"
 #include "constants/rgb.h"
 
@@ -622,12 +623,34 @@ static void HandleStartAffineAnim(struct Sprite *sprite)
     sprite->affineAnimPaused = TRUE;
 }
 
+
+// Raid bosses are drawn at 1.5x for the whole battle. The intro
+// front/back animations drive the sprite matrix around a 1.0x base
+// (HandleSetAffineData / ResetSpriteAfterAnim), which used to shrink
+// the boss back to normal size as soon as its intro animation ran.
+static bool32 IsRaidBossSprite(struct Sprite *sprite)
+{
+    enum BattlerId battler = sprite->oam.paletteNum;
+
+    return gMain.inBattle
+        && (gBattleTypeFlags & BATTLE_TYPE_RAID)
+        && battler < MAX_BATTLERS_COUNT
+        && sprite == &gSprites[gBattlerSpriteIds[battler]]
+        && IsActiveRaidBoss(battler);
+}
+
 static void HandleSetAffineData(struct Sprite *sprite, s16 xScale, s16 yScale, u16 rotation)
 {
     if (!sprite->sDontFlip)
     {
         xScale *= -1;
         rotation *= -1;
+    }
+
+    if (IsRaidBossSprite(sprite))
+    {
+        xScale = xScale * 3 / 2;
+        yScale = yScale * 3 / 2;
     }
 
     SetAffineData(sprite, xScale, yScale, rotation);
@@ -687,6 +710,15 @@ static void ResetSpriteAfterAnim(struct Sprite *sprite)
         sprite->affineAnims = gAffineAnims_BattleSpriteOpponentSide;
     }
 #endif // BUGFIX
+
+    if (IsRaidBossSprite(sprite))
+    {
+        sprite->oam.affineMode = ST_OAM_AFFINE_DOUBLE;
+        CalcCenterToCornerVec(sprite, sprite->oam.shape, sprite->oam.size, sprite->oam.affineMode);
+        sprite->affineAnims = gAffineAnims_BattleSpriteOpponentSide;
+        sprite->affineAnimPaused = FALSE;
+        StartSpriteAffineAnim(sprite, BATTLER_AFFINE_RAID_BOSS);
+    }
 }
 
 static void Anim_CircularStretchTwice(struct Sprite *sprite)

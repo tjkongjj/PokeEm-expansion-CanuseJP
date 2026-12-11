@@ -3790,7 +3790,7 @@ bool32 EndTurnEvents(void) // Called from Battle Script
     // Solo raid: the player loses if the boss is still standing after 10 turns.
     if ((gBattleTypeFlags & BATTLE_TYPE_RAID)
      && gBattleOutcome == 0
-     && gBattleTurnCounter >= 10
+     && gBattleTurnCounter >= RAID_TURN_LIMIT
      && gBattleMons[GetBattlerAtPosition(B_POSITION_OPPONENT_LEFT)].hp > 0)
         gBattleOutcome = B_OUTCOME_LOST;
 

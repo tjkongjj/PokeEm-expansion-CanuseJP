@@ -88,11 +88,13 @@ static u8 sRaidDenId;
 static u8 sRaidStar;
 static u16 sRaidSpecies;
 static bool8 sRaidActive;
+static enum RaidCaptureSkipReason sCaptureSkipReason;
 
 // Last result, read by the result screen.
 static u16 sResultSpecies;
 static u8 sResultStar;
 static bool8 sResultCaught;
+static enum RaidCaptureSkipReason sResultCaptureSkipReason;
 static u8 sRewardCount;
 static struct RaidRewardEntry sRewards[MAX_RAID_REWARDS];
 
@@ -292,6 +294,13 @@ void ClearRaidBattleState(void)
     sRaidDenId = 0;
     sRaidStar = 0;
     sRaidSpecies = SPECIES_NONE;
+    sCaptureSkipReason = RAID_CAPTURE_NOT_SKIPPED;
+}
+
+void SetRaidCaptureSkipReason(enum RaidCaptureSkipReason reason)
+{
+    if (sRaidActive)
+        sCaptureSkipReason = reason;
 }
 
 void PrepareRaidResult(void)
@@ -301,6 +310,7 @@ void PrepareRaidResult(void)
     sResultSpecies = sRaidSpecies;
     sResultStar = sRaidStar;
     sResultCaught = (gSpecialVar_0x8004 != 0);
+    sResultCaptureSkipReason = sResultCaught ? RAID_CAPTURE_NOT_SKIPPED : sCaptureSkipReason;
     sRewardCount = 0;
 
     if (sRaidActive)
@@ -342,6 +352,11 @@ u8 GetRaidResultStar(void)
 bool8 GetRaidResultCaught(void)
 {
     return sResultCaught;
+}
+
+enum RaidCaptureSkipReason GetRaidResultCaptureSkipReason(void)
+{
+    return sResultCaptureSkipReason;
 }
 
 u8 GetRaidRewardCount(void)

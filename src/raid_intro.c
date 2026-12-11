@@ -98,11 +98,14 @@ static const struct WindowTemplate sWindowTemplates[] =
     DUMMY_WIN_TEMPLATE
 };
 
+// The shadow color must not be transparent: Japanese glyph bodies are
+// 1px strokes and the shadow pixels form the rest of the glyph, so a
+// transparent shadow erodes every character (left/top edges look cut).
 static const u8 sWhiteColors[3] =
 {
     TEXT_COLOR_TRANSPARENT,
     TEXT_COLOR_WHITE,
-    TEXT_COLOR_TRANSPARENT
+    TEXT_COLOR_DARK_GRAY
 };
 
 static const u8 sText_TypeSep[] = _("{JPN}・");
@@ -285,9 +288,9 @@ static void RaidIntro_PrintAll(void)
     // The mock's text is smaller than FONT_NORMAL: at normal size the
     // rules overflow the black panel (white on white) and the window
     // bottom. FONT_SMALL (12px tall) at this pitch fits both.
-    AddTextPrinterParameterized4(WIN_INFO, FONT_SMALL, 6, 103, 0, 0, sWhiteColors, TEXT_SKIP_DRAW, sText_Rule1);
-    AddTextPrinterParameterized4(WIN_INFO, FONT_SMALL, 6, 117, 0, 0, sWhiteColors, TEXT_SKIP_DRAW, sText_Rule2);
-    AddTextPrinterParameterized4(WIN_INFO, FONT_SMALL, 6, 131, 0, 0, sWhiteColors, TEXT_SKIP_DRAW, sText_Rule3);
+    AddTextPrinterParameterized4(WIN_INFO, FONT_SMALL, 8, 103, 0, 0, sWhiteColors, TEXT_SKIP_DRAW, sText_Rule1);
+    AddTextPrinterParameterized4(WIN_INFO, FONT_SMALL, 8, 117, 0, 0, sWhiteColors, TEXT_SKIP_DRAW, sText_Rule2);
+    AddTextPrinterParameterized4(WIN_INFO, FONT_SMALL, 8, 131, 0, 0, sWhiteColors, TEXT_SKIP_DRAW, sText_Rule3);
     PutWindowTilemap(WIN_INFO);
     CopyWindowToVram(WIN_INFO, COPYWIN_FULL);
 

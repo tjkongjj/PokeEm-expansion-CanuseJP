@@ -13,6 +13,7 @@
 #include "battle_tv.h"
 #include "battle_z_move.h"
 #include "battle_gimmick.h"
+#include "raid_den.h"
 #include "battle_info.h"
 #include "battle_ai_record.h"
 #include "battle_ai_util.h"
@@ -2255,7 +2256,22 @@ static void PlayerHandleChooseAction(enum BattlerId battler)
     BattleStringExpandPlaceholdersToDisplayedString(gText_WhatWillPkmnDo);
 
     enum BattlerId partner = GetBattlerAtPosition(B_POSITION_PLAYER_RIGHT);
-    if (B_SHOW_PARTNER_TARGET && HasAnyBattleFlags(BATTLE_TYPE_INGAME_PARTNER) && IsBattlerAlive(partner))
+    if (HasAnyBattleFlags(BATTLE_TYPE_RAID))
+    {
+        // Show the turns left (including this one) under the prompt:
+        // gBattleTurnCounter counts completed turns, and the raid is
+        // lost when it reaches RAID_TURN_LIMIT with the boss standing.
+        u32 remaining = gBattleTurnCounter < RAID_TURN_LIMIT
+                      ? RAID_TURN_LIMIT - gBattleTurnCounter : 0;
+        u8 *ptr;
+
+        StringCopy(gStringVar1, gDisplayedStringBattle);
+        ptr = StringAppend(gStringVar1, COMPOUND_STRING("{JPN}\n残り "));
+        ptr = ConvertIntToDecimalStringN(ptr, remaining, STR_CONV_MODE_LEFT_ALIGN, 2);
+        StringAppend(ptr, COMPOUND_STRING("{JPN}ターン"));
+        BattlePutTextOnWindow(gStringVar1, B_WIN_ACTION_PROMPT);
+    }
+    else if (B_SHOW_PARTNER_TARGET && HasAnyBattleFlags(BATTLE_TYPE_INGAME_PARTNER) && IsBattlerAlive(partner))
     {
         StringCopy(gStringVar1, COMPOUND_STRING("なかまの わざ:\n"));
         enum Move move = GetBattlerChosenMove(partner);

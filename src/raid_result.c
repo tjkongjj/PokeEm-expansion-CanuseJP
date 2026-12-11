@@ -52,6 +52,7 @@ struct RaidResultState
     u8 setupPhase;
     u8 star;
     bool8 caught;
+    enum RaidCaptureSkipReason captureSkipReason;
     u8 rewardCount;
     u16 scrollOffset;
     u8 scrollArrowTaskId;
@@ -118,23 +119,28 @@ static const struct WindowTemplate sWindowTemplates[] =
     DUMMY_WIN_TEMPLATE
 };
 
+// Shadow colors must not be transparent: Japanese glyph bodies are
+// 1px strokes and the shadow pixels form the rest of the glyph, so a
+// transparent shadow erodes every character (left/top edges look cut).
 static const u8 sWhiteColors[3] =
 {
     TEXT_COLOR_TRANSPARENT,
     TEXT_COLOR_WHITE,
-    TEXT_COLOR_TRANSPARENT
+    TEXT_COLOR_DARK_GRAY
 };
 
 static const u8 sDarkColors[3] =
 {
     TEXT_COLOR_TRANSPARENT,
     TEXT_COLOR_DARK_GRAY,
-    TEXT_COLOR_TRANSPARENT
+    TEXT_COLOR_LIGHT_GRAY
 };
 
 static const u8 sText_Clear[] = _("{JPN}クリア！");
 static const u8 sText_Caught[] = _("{JPN}つかまえた！");
 static const u8 sText_NotCaught[] = _("{JPN}つかまえなかった");
+static const u8 sText_NoBalls[] = _("{JPN}ボールが なかった");
+static const u8 sText_NoSpace[] = _("{JPN}あきが なかった");
 static const u8 sText_RewardsHeader[] = _("{JPN}ほうしゅう");
 static const u8 sText_NoRewards[] = _("{JPN}ほうしゅうは なかった");
 static const u8 sText_Times[] = _("{JPN} ×");
@@ -161,6 +167,7 @@ void OpenRaidResultScreen(void)
     sState->species = GetRaidResultSpecies();
     sState->star = GetRaidResultStar();
     sState->caught = GetRaidResultCaught();
+    sState->captureSkipReason = GetRaidResultCaptureSkipReason();
     sState->rewardCount = GetRaidRewardCount();
     for (i = 0; i < sState->rewardCount; i++)
         sState->rewards[i] = *GetRaidReward(i);
@@ -297,7 +304,14 @@ static void RaidResult_PrintStatic(void)
     FillWindowPixelBuffer(WIN_INFO, PIXEL_FILL(0));
     RaidResult_PrintCentered(sText_Clear, 26);
     RaidResult_PrintCentered(GetSpeciesName(sState->species), 50);
-    RaidResult_PrintCentered(sState->caught ? sText_Caught : sText_NotCaught, 84);
+    if (sState->caught)
+        RaidResult_PrintCentered(sText_Caught, 84);
+    else if (sState->captureSkipReason == RAID_CAPTURE_SKIPPED_NO_BALLS)
+        RaidResult_PrintCentered(sText_NoBalls, 84);
+    else if (sState->captureSkipReason == RAID_CAPTURE_SKIPPED_NO_SPACE)
+        RaidResult_PrintCentered(sText_NoSpace, 84);
+    else
+        RaidResult_PrintCentered(sText_NotCaught, 84);
     PutWindowTilemap(WIN_INFO);
     CopyWindowToVram(WIN_INFO, COPYWIN_FULL);
 

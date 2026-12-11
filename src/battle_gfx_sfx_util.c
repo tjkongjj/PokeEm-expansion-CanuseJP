@@ -6,6 +6,7 @@
 #include "battle_anim.h"
 #include "battle_gimmick.h"
 #include "battle_gimmick_extra.h"
+#include "raid_den.h"
 #include "constants/battle_anim.h"
 #include "battle_interface.h"
 #include "main.h"
@@ -1196,6 +1197,13 @@ void SetBattlerSpriteAffineMode(u8 affineMode)
             else
             {
                 gSprites[gBattlerSpriteIds[i]].oam.matrixNum = gBattleSpritesDataPtr->healthBoxesData[i].matrixNum;
+                // Raid bosses stay at 1.5x; DOUBLE keeps the enlarged
+                // sprite from being clipped to its 64x64 box.
+                if ((gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(i))
+                {
+                    gSprites[gBattlerSpriteIds[i]].oam.affineMode = ST_OAM_AFFINE_DOUBLE;
+                    CalcCenterToCornerVec(&gSprites[gBattlerSpriteIds[i]], gSprites[gBattlerSpriteIds[i]].oam.shape, gSprites[gBattlerSpriteIds[i]].oam.size, ST_OAM_AFFINE_DOUBLE);
+                }
             }
         }
     }

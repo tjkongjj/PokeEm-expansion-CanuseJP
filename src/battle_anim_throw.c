@@ -1428,7 +1428,12 @@ static void SpriteCB_Ball_Release_Wait(struct Sprite *sprite)
     if (gSprites[gBattlerSpriteIds[gBattleAnimTarget]].affineAnimEnded)
     {
         if ((gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(gBattleAnimTarget))
+        {
+            // DOUBLE so the 1.5x sprite is not clipped to its 64x64 box.
+            gSprites[gBattlerSpriteIds[gBattleAnimTarget]].oam.affineMode = ST_OAM_AFFINE_DOUBLE;
+            CalcCenterToCornerVec(&gSprites[gBattlerSpriteIds[gBattleAnimTarget]], gSprites[gBattlerSpriteIds[gBattleAnimTarget]].oam.shape, gSprites[gBattlerSpriteIds[gBattleAnimTarget]].oam.size, ST_OAM_AFFINE_DOUBLE);
             StartSpriteAffineAnim(&gSprites[gBattlerSpriteIds[gBattleAnimTarget]], BATTLER_AFFINE_RAID_BOSS);
+        }
         else
             StartSpriteAffineAnim(&gSprites[gBattlerSpriteIds[gBattleAnimTarget]], BATTLER_AFFINE_NORMAL);
         released = TRUE;

@@ -2510,7 +2510,12 @@ void BtlController_HandleLoadMonSprite(enum BattlerId battler)
     gSprites[gBattlerSpriteIds[battler]].oam.paletteNum = battler;
     StartSpriteAnim(&gSprites[gBattlerSpriteIds[battler]], 0);
     if ((gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(battler))
+    {
+        // DOUBLE so the 1.5x sprite is not clipped to its 64x64 box.
+        gSprites[gBattlerSpriteIds[battler]].oam.affineMode = ST_OAM_AFFINE_DOUBLE;
+        CalcCenterToCornerVec(&gSprites[gBattlerSpriteIds[battler]], gSprites[gBattlerSpriteIds[battler]].oam.shape, gSprites[gBattlerSpriteIds[battler]].oam.size, ST_OAM_AFFINE_DOUBLE);
         StartSpriteAffineAnim(&gSprites[gBattlerSpriteIds[battler]], BATTLER_AFFINE_RAID_BOSS);
+    }
 
     if (!HasAnyBattleFlags(BATTLE_TYPE_GHOST))
         SetBattlerShadowSpriteCallback(battler, species);

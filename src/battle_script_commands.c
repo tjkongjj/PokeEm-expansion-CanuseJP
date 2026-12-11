@@ -9243,16 +9243,24 @@ void BS_JumpIfNoBalls(void)
 
     // A caught mon goes to the party first, so full storage alone must
     // not skip the catch phase (raid bosses hit this on saves whose
-    // boxes are full of generated mons).
-    if (IsBagPocketNonEmpty(POCKET_POKE_BALLS)
-     && (CountPartyMons() < PARTY_SIZE || !IsPokemonStorageFull()))
+    // boxes are full of generated mons). Only skip when there is no
+    // ball at all, or neither the party nor storage has a free slot;
+    // record the reason so the raid result screen can show it instead
+    // of a bare "not caught".
+    if (!HasAtLeastOnePokeBall())
     {
-        gBattleStruct->victoryCatchState = VICTORY_CATCH_START;
-        gBattlescriptCurrInstr = cmd->nextInstr;
+        SetRaidCaptureSkipReason(RAID_CAPTURE_SKIPPED_NO_BALLS);
+        gBattlescriptCurrInstr = cmd->jumpInstr;
+    }
+    else if (IsPlayerPartyAndPokemonStorageFull())
+    {
+        SetRaidCaptureSkipReason(RAID_CAPTURE_SKIPPED_NO_SPACE);
+        gBattlescriptCurrInstr = cmd->jumpInstr;
     }
     else
     {
-        gBattlescriptCurrInstr = cmd->jumpInstr;
+        gBattleStruct->victoryCatchState = VICTORY_CATCH_START;
+        gBattlescriptCurrInstr = cmd->nextInstr;
     }
 }
 
