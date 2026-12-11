@@ -31,13 +31,13 @@ enum {
     TAG_LOGO_SHINE,
 };
 
-#define VERSION_BANNER_RIGHT_TILEOFFSET 64
-#define VERSION_BANNER_LEFT_X 98
-#define VERSION_BANNER_RIGHT_X 162
+// The subtitle ("Frontier Journey") is a 256x64 image made of four 64x64 sprites.
+// Each 64x64 8bpp sprite occupies 128 tile units (32 bytes each) in the sheet.
+#define VERSION_BANNER_TILEOFFSET 128
 #define VERSION_BANNER_Y 2
-#define VERSION_BANNER_Y_GOAL 66
+#define VERSION_BANNER_Y_GOAL 81
 #define START_BANNER_X 128
-#define START_BANNER_Y 88
+#define START_BANNER_Y 108
 
 #define CLEAR_SAVE_BUTTON_COMBO (B_BUTTON | SELECT_BUTTON | DPAD_UP)
 #define RESET_RTC_BUTTON_COMBO (B_BUTTON | SELECT_BUTTON | DPAD_LEFT)
@@ -57,6 +57,7 @@ static void CB2_GoToResetRtcScreen(void);
 static void CB2_GoToBerryFixScreen(void);
 #endif
 static void CB2_GoToCopyrightScreen(void);
+static void UpdateLegendaryMarkingColor(u8);
 
 static void SpriteCB_VersionBannerLeft(struct Sprite *sprite);
 static void SpriteCB_VersionBannerRight(struct Sprite *sprite);
@@ -70,14 +71,6 @@ static const u32 sTitleScreenRayquazaGfx[] = INCBIN_U32("build/extracted_intro/t
 static const u32 sTitleScreenRayquazaTilemap[] = INCBIN_U32("build/extracted_intro/title_screen/rayquaza.bin.lz");
 static const u32 sTitleScreenLogoShineGfx[] = INCBIN_U32("build/extracted_intro/title_screen/logo_shine.4bpp.lz");
 static const u32 sTitleScreenCloudsGfx[] = INCBIN_U32("build/extracted_intro/title_screen/clouds.4bpp.lz");
-
-static const u32 sTitleStillTiles[] = INCBIN_U32("graphics/custom/frontier_title/still.tiles.bin");
-static const u16 sTitleStillMap[] = INCBIN_U16("graphics/custom/frontier_title/still.map.bin");
-static const u16 sTitleStillPalette[] = INCBIN_U16("graphics/custom/frontier_title/still.palette.bin");
-STATIC_ASSERT(sizeof(sTitleStillTiles) <= 0x5000, TitleStillTilesDoNotOverlapMap);
-STATIC_ASSERT(sizeof(sTitleStillMap) == 0x800, TitleStillMapSize);
-STATIC_ASSERT(sizeof(sTitleStillPalette) == PLTT_SIZE_4BPP, TitleStillPaletteSize);
-
 
 // Used to blend "Emerald Version" as it passes over over the Pokemon banner.
 // Also used by the intro to blend the Game Freak name/logo in and out as they appear and disappear
@@ -118,85 +111,110 @@ const u16 gTitleScreenAlphaBlend[64] =
     [32 ... 63] = BLDALPHA_BLEND(0, 16)
 };
 
-static const struct OamData sVersionBannerLeftOamData =
+static const struct OamData sVersionBannerOamData =
 {
     .y = DISPLAY_HEIGHT,
     .affineMode = ST_OAM_AFFINE_OFF,
     .objMode = ST_OAM_OBJ_NORMAL,
     .mosaic = FALSE,
     .bpp = ST_OAM_8BPP,
-    .shape = SPRITE_SHAPE(64x32),
+    .shape = SPRITE_SHAPE(64x64),
     .x = 0,
     .matrixNum = 0,
-    .size = SPRITE_SIZE(64x32),
+    .size = SPRITE_SIZE(64x64),
     .tileNum = 0,
     .priority = 0,
     .paletteNum = 0,
     .affineParam = 0,
 };
 
-static const struct OamData sVersionBannerRightOamData =
-{
-    .y = DISPLAY_HEIGHT,
-    .affineMode = ST_OAM_AFFINE_OFF,
-    .objMode = ST_OAM_OBJ_NORMAL,
-    .mosaic = FALSE,
-    .bpp = ST_OAM_8BPP,
-    .shape = SPRITE_SHAPE(64x32),
-    .x = 0,
-    .matrixNum = 0,
-    .size = SPRITE_SIZE(64x32),
-    .tileNum = 0,
-    .priority = 0,
-    .paletteNum = 0,
-    .affineParam = 0,
-};
+#define NUM_VERSION_BANNER_SPRITES 4
 
-static const union AnimCmd sVersionBannerLeftAnimSequence[] =
+static const union AnimCmd sVersionBannerAnimSequence0[] =
 {
     ANIMCMD_FRAME(0, 30),
     ANIMCMD_END,
 };
 
-static const union AnimCmd sVersionBannerRightAnimSequence[] =
+static const union AnimCmd sVersionBannerAnimSequence1[] =
 {
-    ANIMCMD_FRAME(VERSION_BANNER_RIGHT_TILEOFFSET, 30),
+    ANIMCMD_FRAME(VERSION_BANNER_TILEOFFSET, 30),
     ANIMCMD_END,
 };
 
-static const union AnimCmd *const sVersionBannerLeftAnimTable[] =
+static const union AnimCmd sVersionBannerAnimSequence2[] =
 {
-    sVersionBannerLeftAnimSequence,
+    ANIMCMD_FRAME(VERSION_BANNER_TILEOFFSET * 2, 30),
+    ANIMCMD_END,
 };
 
-static const union AnimCmd *const sVersionBannerRightAnimTable[] =
+static const union AnimCmd sVersionBannerAnimSequence3[] =
 {
-    sVersionBannerRightAnimSequence,
+    ANIMCMD_FRAME(VERSION_BANNER_TILEOFFSET * 3, 30),
+    ANIMCMD_END,
 };
 
-static const struct SpriteTemplate sVersionBannerLeftSpriteTemplate =
+static const union AnimCmd *const sVersionBannerAnimTable0[] =
 {
-    .tileTag = TAG_VERSION,
-    .paletteTag = TAG_VERSION,
-    .oam = &sVersionBannerLeftOamData,
-    .anims = sVersionBannerLeftAnimTable,
-    .callback = SpriteCB_VersionBannerLeft,
+    sVersionBannerAnimSequence0,
 };
 
-static const struct SpriteTemplate sVersionBannerRightSpriteTemplate =
+static const union AnimCmd *const sVersionBannerAnimTable1[] =
 {
-    .tileTag = TAG_VERSION,
-    .paletteTag = TAG_VERSION,
-    .oam = &sVersionBannerRightOamData,
-    .anims = sVersionBannerRightAnimTable,
-    .callback = SpriteCB_VersionBannerRight,
+    sVersionBannerAnimSequence1,
 };
+
+static const union AnimCmd *const sVersionBannerAnimTable2[] =
+{
+    sVersionBannerAnimSequence2,
+};
+
+static const union AnimCmd *const sVersionBannerAnimTable3[] =
+{
+    sVersionBannerAnimSequence3,
+};
+
+// The leftmost sprite drives the alpha blend; the others just follow it down.
+static const struct SpriteTemplate sVersionBannerSpriteTemplates[NUM_VERSION_BANNER_SPRITES] =
+{
+    {
+        .tileTag = TAG_VERSION,
+        .paletteTag = TAG_VERSION,
+        .oam = &sVersionBannerOamData,
+        .anims = sVersionBannerAnimTable0,
+        .callback = SpriteCB_VersionBannerLeft,
+    },
+    {
+        .tileTag = TAG_VERSION,
+        .paletteTag = TAG_VERSION,
+        .oam = &sVersionBannerOamData,
+        .anims = sVersionBannerAnimTable1,
+        .callback = SpriteCB_VersionBannerRight,
+    },
+    {
+        .tileTag = TAG_VERSION,
+        .paletteTag = TAG_VERSION,
+        .oam = &sVersionBannerOamData,
+        .anims = sVersionBannerAnimTable2,
+        .callback = SpriteCB_VersionBannerRight,
+    },
+    {
+        .tileTag = TAG_VERSION,
+        .paletteTag = TAG_VERSION,
+        .oam = &sVersionBannerOamData,
+        .anims = sVersionBannerAnimTable3,
+        .callback = SpriteCB_VersionBannerRight,
+    },
+};
+
+// Sprite center X positions; the 256-wide subtitle is centered on screen.
+static const s16 sVersionBannerX[NUM_VERSION_BANNER_SPRITES] = {24, 88, 152, 216};
 
 static const struct CompressedSpriteSheet sSpriteSheet_EmeraldVersion[] =
 {
     {
         .data = gTitleScreenEmeraldVersionGfx,
-        .size = 0x1000,
+        .size = 0x4000,
         .tag = TAG_VERSION
     },
     {},
@@ -564,9 +582,11 @@ static void StartPokemonLogoShine(u8 mode)
 
 static void VBlankCB(void)
 {
+    ScanlineEffect_InitHBlankDmaTransfer();
     LoadOam();
     ProcessSpriteCopyRequests();
     TransferPlttBuffer();
+    SetGpuReg(REG_OFFSET_BG1VOFS, gBattle_BG1_Y);
 }
 
 void CB2_InitTitleScreen(void)
@@ -606,10 +626,12 @@ void CB2_InitTitleScreen(void)
         DecompressDataWithHeaderVram(gTitleScreenPokemonLogoGfx, (void *)(BG_CHAR_ADDR(0)));
         DecompressDataWithHeaderVram(gTitleScreenPokemonLogoTilemap, (void *)(BG_SCREEN_ADDR(9)));
         LoadPalette(gTitleScreenBgPalettes, BG_PLTT_ID(0), 15 * PLTT_SIZE_4BPP);
-        // The still uses the last palette bank, outside the existing logo's colors.
-        CpuCopy32(sTitleStillTiles, (void *)BG_CHAR_ADDR(2), sizeof(sTitleStillTiles));
-        CpuCopy16(sTitleStillMap, (void *)BG_SCREEN_ADDR(26), sizeof(sTitleStillMap));
-        LoadPalette(sTitleStillPalette, BG_PLTT_ID(15), sizeof(sTitleStillPalette));
+        // bg0 (Rayquaza)
+        DecompressDataWithHeaderVram(sTitleScreenRayquazaGfx, (void *)(BG_CHAR_ADDR(2)));
+        DecompressDataWithHeaderVram(sTitleScreenRayquazaTilemap, (void *)(BG_SCREEN_ADDR(26)));
+        // bg1 (clouds)
+        DecompressDataWithHeaderVram(sTitleScreenCloudsGfx, (void *)(BG_CHAR_ADDR(3)));
+        DecompressDataWithHeaderVram(gTitleScreenCloudsTilemap, (void *)(BG_SCREEN_ADDR(27)));
         ScanlineEffect_Stop();
         ResetTasks();
         ResetSpriteData();
@@ -640,7 +662,7 @@ void CB2_InitTitleScreen(void)
         break;
     case 4:
         PanFadeAndZoomScreen(DISPLAY_WIDTH / 2, DISPLAY_HEIGHT / 2, 0x100, 0);
-        SetGpuReg(REG_OFFSET_BG2X_L, -29 * 256);
+        SetGpuReg(REG_OFFSET_BG2X_L, -34 * 256);
         SetGpuReg(REG_OFFSET_BG2X_H, -1);
         SetGpuReg(REG_OFFSET_BG2Y_L, -32 * 256);
         SetGpuReg(REG_OFFSET_BG2Y_H, -1);
@@ -659,18 +681,18 @@ void CB2_InitTitleScreen(void)
         EnableInterrupts(INTR_FLAG_VBLANK);
         SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_MODE_1
                                     | DISPCNT_OBJ_1D_MAP
-                                    | DISPCNT_BG0_ON
                                     | DISPCNT_BG2_ON
                                     | DISPCNT_OBJ_ON
                                     | DISPCNT_WIN0_ON
                                     | DISPCNT_OBJWIN_ON);
-        m4aSongNumStart(MUS_FRONTIER_TITLE);
+        m4aSongNumStart(MUS_TITLE);
         gMain.state = 5;
         break;
     case 5:
         if (!UpdatePaletteFade())
         {
             StartPokemonLogoShine(SHINE_MODE_SINGLE_NO_BG_COLOR);
+            ScanlineEffect_InitWave(0, DISPLAY_HEIGHT, 4, 4, 0, SCANLINE_EFFECT_REG_BG1HOFS, TRUE);
             SetMainCallback2(MainCB2);
         }
         break;
@@ -699,31 +721,31 @@ static void Task_TitleScreenPhase1(u8 taskId)
     {
         u16 frameNum = gTasks[taskId].tCounter;
         if (frameNum == 176)
-            StartPokemonLogoShine(SHINE_MODE_SINGLE_NO_BG_COLOR);
+            StartPokemonLogoShine(SHINE_MODE_DOUBLE);
         else if (frameNum == 64)
-            StartPokemonLogoShine(SHINE_MODE_SINGLE_NO_BG_COLOR);
+            StartPokemonLogoShine(SHINE_MODE_SINGLE);
 
         gTasks[taskId].tCounter--;
     }
     else
     {
+        u8 i;
         u8 spriteId;
 
-        SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_MODE_1 | DISPCNT_OBJ_1D_MAP | DISPCNT_BG0_ON | DISPCNT_BG2_ON | DISPCNT_OBJ_ON);
+        SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_MODE_1 | DISPCNT_OBJ_1D_MAP | DISPCNT_BG2_ON | DISPCNT_OBJ_ON);
         SetGpuReg(REG_OFFSET_WININ, 0);
         SetGpuReg(REG_OFFSET_WINOUT, 0);
         SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT1_OBJ | BLDCNT_EFFECT_BLEND | BLDCNT_TGT2_ALL);
         SetGpuReg(REG_OFFSET_BLDALPHA, BLDALPHA_BLEND(16, 0));
         SetGpuReg(REG_OFFSET_BLDY, 0);
 
-        // Create left side of version banner
-        spriteId = CreateSprite(&sVersionBannerLeftSpriteTemplate, VERSION_BANNER_LEFT_X, VERSION_BANNER_Y, 0);
-        gSprites[spriteId].sAlphaBlendIdx = ARRAY_COUNT(gTitleScreenAlphaBlend);
-        gSprites[spriteId].sParentTaskId = taskId;
-
-        // Create right side of version banner
-        spriteId = CreateSprite(&sVersionBannerRightSpriteTemplate, VERSION_BANNER_RIGHT_X, VERSION_BANNER_Y, 0);
-        gSprites[spriteId].sParentTaskId = taskId;
+        // Create the subtitle banner sprites
+        for (i = 0; i < NUM_VERSION_BANNER_SPRITES; i++)
+        {
+            spriteId = CreateSprite(&sVersionBannerSpriteTemplates[i], sVersionBannerX[i], VERSION_BANNER_Y, 0);
+            gSprites[spriteId].sAlphaBlendIdx = ARRAY_COUNT(gTitleScreenAlphaBlend);
+            gSprites[spriteId].sParentTaskId = taskId;
+        }
 
         gTasks[taskId].tCounter = 144;
         gTasks[taskId].func = Task_TitleScreenPhase2;
@@ -737,6 +759,7 @@ static void Task_TitleScreenPhase1(u8 taskId)
 static void Task_TitleScreenPhase2(u8 taskId)
 {
     u32 yPos;
+    s16 xPos;
 
     // Skip to next phase when A, B, Start, or Select is pressed
     if (JOY_NEW(A_B_START_SELECT) || gTasks[taskId].tSkipToNext)
@@ -752,12 +775,13 @@ static void Task_TitleScreenPhase2(u8 taskId)
     else
     {
         gTasks[taskId].tSkipToNext = TRUE;
-        SetGpuReg(REG_OFFSET_BLDCNT, 0);
-        SetGpuReg(REG_OFFSET_BLDALPHA, 0);
+        SetGpuReg(REG_OFFSET_BLDCNT, BLDCNT_TGT1_BG1 | BLDCNT_EFFECT_BLEND | BLDCNT_TGT2_BG0 | BLDCNT_TGT2_BD);
+        SetGpuReg(REG_OFFSET_BLDALPHA, BLDALPHA_BLEND(6, 15));
         SetGpuReg(REG_OFFSET_BLDY, 0);
         SetGpuReg(REG_OFFSET_DISPCNT, DISPCNT_MODE_1
                                     | DISPCNT_OBJ_1D_MAP
                                     | DISPCNT_BG0_ON
+                                    | DISPCNT_BG1_ON
                                     | DISPCNT_BG2_ON
                                     | DISPCNT_OBJ_ON);
         CreatePressStartBanner(START_BANNER_X, START_BANNER_Y);
@@ -773,16 +797,16 @@ static void Task_TitleScreenPhase2(u8 taskId)
     if (!(gTasks[taskId].tCounter & 1) && gTasks[taskId].tBg2Y != 0)
         gTasks[taskId].tBg2Y++;
 
-    // Slide Pokemon logo up
+    // Slide Pokemon logo up (X trajectory shifted so the logo ends up centered)
     yPos = gTasks[taskId].tBg2Y * 256;
+    xPos = -34 + (32 + gTasks[taskId].tBg2Y) * 9 / 32;
+
     SetGpuReg(REG_OFFSET_BG2Y_L, yPos);
     SetGpuReg(REG_OFFSET_BG2Y_H, yPos / 0x10000);
-
-    gTasks[taskId].data[5] = 15; // Unused
-    gTasks[taskId].data[6] = 6;  // Unused
+    SetGpuReg(REG_OFFSET_BG2X_L, xPos * 256);
 }
 
-// Hold the still-life background and process the original title screen input.
+// Show Rayquaza silhouette and process main title screen input
 static void Task_TitleScreenPhase3(u8 taskId)
 {
     if (QUICKSTART && JOY_NEW(SELECT_BUTTON))
@@ -817,6 +841,15 @@ static void Task_TitleScreenPhase3(u8 taskId)
     {
         SetGpuReg(REG_OFFSET_BG2Y_L, 0);
         SetGpuReg(REG_OFFSET_BG2Y_H, 0);
+        SetGpuReg(REG_OFFSET_BG2X_L, -25 * 256);
+        SetGpuReg(REG_OFFSET_BG2X_H, -1);
+        if (++gTasks[taskId].tCounter & 1)
+        {
+            gTasks[taskId].tBg1Y++;
+            gBattle_BG1_Y = gTasks[taskId].tBg1Y / 2;
+            gBattle_BG1_X = 0;
+        }
+        UpdateLegendaryMarkingColor(gTasks[taskId].tCounter);
         if ((gMPlayInfo_BGM.status & 0xFFFF) == 0)
         {
             BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_WHITEALPHA);
@@ -859,3 +892,17 @@ static void CB2_GoToBerryFixScreen(void)
     }
 }
 #endif
+
+static void UpdateLegendaryMarkingColor(u8 frameNum)
+{
+    if ((frameNum % 4) == 0) // Change color every 4th frame
+    {
+        s32 intensity = Cos(frameNum, Q_8_8(0.5)) + Q_8_8(0.5);
+        u32 r = 31 - Q_8_8_TO_INT(intensity * 31);
+        u32 g = 31 - Q_8_8_TO_INT(intensity * 22);
+        u32 b = 12;
+
+        u16 color = RGB(r, g, b);
+        LoadPalette(&color, BG_PLTT_ID(14) + 15, sizeof(color));
+    }
+}
