@@ -315,9 +315,6 @@ void CreateBattlerSprite(enum BattlerId battler)
         else
             posY = GetBattlerSpriteDefault_Y(battler);
 
-        if ((gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(battler))
-            posY += 3; // the raid boss is drawn at 1.5x, lowered to match the design mock
-
         if (!IsOnPlayerSide(battler))
         {
             struct Pokemon *mon = GetBattlerMon(battler);

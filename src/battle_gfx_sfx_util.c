@@ -1188,22 +1188,29 @@ void SetBattlerSpriteAffineMode(u8 affineMode)
     {
         if (IsBattlerSpritePresent(i))
         {
+            // Move animations turn battler affine off (Controller_DoMoveAnimation),
+            // but the raid boss must stay at 1.5x: turning it off drew it at
+            // 1.0x, shifted up-left by the DOUBLE center-to-corner vector.
+            if (affineMode == ST_OAM_AFFINE_OFF
+                && (gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(i))
+                continue;
             gSprites[gBattlerSpriteIds[i]].oam.affineMode = affineMode;
             if (affineMode == ST_OAM_AFFINE_OFF)
             {
                 gBattleSpritesDataPtr->healthBoxesData[i].matrixNum = gSprites[gBattlerSpriteIds[i]].oam.matrixNum;
                 gSprites[gBattlerSpriteIds[i]].oam.matrixNum = 0;
             }
+            else if ((gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(i))
+            {
+                // Raid bosses stay at 1.5x; DOUBLE keeps the enlarged
+                // sprite from being clipped to its 64x64 box. Their
+                // matrix was never stashed above, so keep it as-is.
+                gSprites[gBattlerSpriteIds[i]].oam.affineMode = ST_OAM_AFFINE_DOUBLE;
+                CalcCenterToCornerVec(&gSprites[gBattlerSpriteIds[i]], gSprites[gBattlerSpriteIds[i]].oam.shape, gSprites[gBattlerSpriteIds[i]].oam.size, ST_OAM_AFFINE_DOUBLE);
+            }
             else
             {
                 gSprites[gBattlerSpriteIds[i]].oam.matrixNum = gBattleSpritesDataPtr->healthBoxesData[i].matrixNum;
-                // Raid bosses stay at 1.5x; DOUBLE keeps the enlarged
-                // sprite from being clipped to its 64x64 box.
-                if ((gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(i))
-                {
-                    gSprites[gBattlerSpriteIds[i]].oam.affineMode = ST_OAM_AFFINE_DOUBLE;
-                    CalcCenterToCornerVec(&gSprites[gBattlerSpriteIds[i]], gSprites[gBattlerSpriteIds[i]].oam.shape, gSprites[gBattlerSpriteIds[i]].oam.size, ST_OAM_AFFINE_DOUBLE);
-                }
             }
         }
     }

@@ -12,6 +12,12 @@
 #define MAX_RAID_REWARDS 8
 #define RAID_TURN_LIMIT 10
 
+// Raid boss sprite center Y in battle. The boss is drawn at 1.5x around
+// this center (mock: center (176, 42.5), art bottom y~77), regardless of
+// the species' frontPicYOffset, which would push small species too low
+// and hide their lower half behind the healthbox.
+#define RAID_BOSS_SPRITE_CENTER_Y 43
+
 struct RaidRewardEntry
 {
     u16 item;

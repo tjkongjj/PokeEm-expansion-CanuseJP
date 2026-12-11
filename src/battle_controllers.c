@@ -2159,8 +2159,7 @@ void StartSendOutAnim(enum BattlerId battler, bool32 dontClearTransform, bool32 
 
     gBattlerSpriteIds[battler] = CreateSprite(&gMultiuseSpriteTemplate,
                                         GetBattlerSpriteCoord(battler, BATTLER_COORD_X_2),
-                                        GetBattlerSpriteDefault_Y(battler)
-                                            + (((gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(battler)) ? 3 : 0),
+                                        GetBattlerSpriteDefault_Y(battler),
                                         GetBattlerSpriteSubpriority(battler));
 
     gSprites[gBattlerSpriteIds[battler]].data[0] = battler;
@@ -2494,9 +2493,6 @@ void BtlController_HandleLoadMonSprite(enum BattlerId battler)
         BattleLoadMonSpriteGfx(mon, battler);
         y = GetBattlerSpriteDefault_Y(battler);
     }
-    // Raid bosses appear Dynamaxed at 1.5x, lowered to match the mock.
-    if ((gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(battler))
-        y += 3;
     SetMultiuseSpriteTemplateToPokemon(species, GetBattlerPosition(battler));
 
     gBattlerSpriteIds[battler] = CreateSprite(&gMultiuseSpriteTemplate,

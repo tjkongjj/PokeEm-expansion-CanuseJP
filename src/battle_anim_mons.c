@@ -11,6 +11,7 @@
 #include "malloc.h"
 #include "palette.h"
 #include "pokemon_icon.h"
+#include "raid_den.h"
 #include "sprite.h"
 #include "task.h"
 #include "trig.h"
@@ -295,6 +296,11 @@ u8 GetBattlerSpriteCoord2(enum BattlerId battler, u8 coordType)
 
 u8 GetBattlerSpriteDefault_Y(enum BattlerId battler)
 {
+    // Raid bosses are drawn at 1.5x around a fixed center (see
+    // RAID_BOSS_SPRITE_CENTER_Y); the species pic offset would lower
+    // small species behind the healthbox.
+    if ((gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(battler))
+        return RAID_BOSS_SPRITE_CENTER_Y;
     return GetBattlerSpriteCoord(battler, BATTLER_COORD_Y_PIC_OFFSET_DEFAULT);
 }
 
@@ -1250,14 +1256,45 @@ void InitAnimFastLinearTranslationWithSpeedAndPos(struct Sprite *sprite)
     sprite->callback(sprite);
 }
 
+// Raid bosses are drawn at 1.5x for the whole battle, so every path that
+// drives their sprite matrix around a 1.0x base (move-anim RotScale tasks
+// and their resets) must be rebased, or the boss shrinks mid-animation.
+static bool8 IsRaidBossBattlerSprite(struct Sprite *sprite)
+{
+    enum BattlerId battler = sprite->data[0];
+
+    return (gBattleTypeFlags & BATTLE_TYPE_RAID)
+        && battler < MAX_BATTLERS_COUNT
+        && sprite == &gSprites[gBattlerSpriteIds[battler]]
+        && IsActiveRaidBoss(battler);
+}
+
+// ObjAffineSet scale params are inverse to the drawn size (0x100 = 1.0x,
+// smaller = bigger), so dividing by 1.5 keeps the boss at 1.5x.
+static s16 RaidBossRotScaleParam(struct Sprite *sprite, s16 scale)
+{
+    if (IsRaidBossBattlerSprite(sprite))
+        return scale * 2 / 3;
+    return scale;
+}
+
+static void RestoreRaidBossAffine(struct Sprite *sprite)
+{
+    sprite->oam.affineMode = ST_OAM_AFFINE_DOUBLE;
+    sprite->oam.objMode = ST_OAM_OBJ_NORMAL;
+    sprite->affineAnimPaused = FALSE;
+    CalcCenterToCornerVec(sprite, sprite->oam.shape, sprite->oam.size, sprite->oam.affineMode);
+    StartSpriteAffineAnim(sprite, BATTLER_AFFINE_RAID_BOSS);
+}
+
 void SetSpriteRotScale(u8 spriteId, s16 xScale, s16 yScale, u16 rotation)
 {
     int i;
     struct ObjAffineSrcData src;
     struct OamMatrix matrix;
 
-    src.xScale = xScale;
-    src.yScale = yScale;
+    src.xScale = RaidBossRotScaleParam(&gSprites[spriteId], xScale);
+    src.yScale = RaidBossRotScaleParam(&gSprites[spriteId], yScale);
     src.rotation = rotation;
     if (ShouldRotScaleSpeciesBeFlipped())
         src.xScale = -src.xScale;
@@ -1302,6 +1339,11 @@ void PrepareBattlerSpriteForRotScale(u8 spriteId, u8 objMode)
 void ResetSpriteRotScale(u8 spriteId)
 {
     SetSpriteRotScale(spriteId, 0x100, 0x100, 0);
+    if (IsRaidBossBattlerSprite(&gSprites[spriteId]))
+    {
+        RestoreRaidBossAffine(&gSprites[spriteId]);
+        return;
+    }
     gSprites[spriteId].oam.affineMode = ST_OAM_AFFINE_NORMAL;
     gSprites[spriteId].oam.objMode = ST_OAM_OBJ_NORMAL;
     gSprites[spriteId].affineAnimPaused = FALSE;
@@ -1332,8 +1374,8 @@ void TrySetSpriteRotScale(struct Sprite *sprite, bool8 recalcCenterVector, s16 x
         sprite->affineAnimPaused = TRUE;
         if (recalcCenterVector)
             CalcCenterToCornerVec(sprite, sprite->oam.shape, sprite->oam.size, sprite->oam.affineMode);
-        src.xScale = xScale;
-        src.yScale = yScale;
+        src.xScale = RaidBossRotScaleParam(sprite, xScale);
+        src.yScale = RaidBossRotScaleParam(sprite, yScale);
         src.rotation = rotation;
         if (ShouldRotScaleSpeciesBeFlipped())
             src.xScale = -src.xScale;
@@ -1349,6 +1391,11 @@ void TrySetSpriteRotScale(struct Sprite *sprite, bool8 recalcCenterVector, s16 x
 void ResetSpriteRotScale_PreserveAffine(struct Sprite *sprite)
 {
     TrySetSpriteRotScale(sprite, TRUE, 0x100, 0x100, 0);
+    if (IsRaidBossBattlerSprite(sprite))
+    {
+        RestoreRaidBossAffine(sprite);
+        return;
+    }
     sprite->affineAnimPaused = FALSE;
     CalcCenterToCornerVec(sprite, sprite->oam.shape, sprite->oam.size, sprite->oam.affineMode);
 }
