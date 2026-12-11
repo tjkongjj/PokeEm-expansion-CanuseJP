@@ -18,6 +18,7 @@
 #include "field_player_avatar.h"
 #include "field_weather.h"
 #include "fieldmap.h"
+#include "raid_den.h"
 #include "follower_npc.h"
 #include "follower_helper.h"
 #include "gpu_regs.h"
@@ -278,6 +279,7 @@ static void (*const sMovementTypeCallbacks[])(struct Sprite *) =
     [MOVEMENT_TYPE_FACE_RIGHT] = MovementType_FaceDirection,
     [MOVEMENT_TYPE_PLAYER] = MovementType_Player,
     [MOVEMENT_TYPE_BERRY_TREE_GROWTH] = MovementType_BerryTreeGrowth,
+    [MOVEMENT_TYPE_RAID_DEN] = MovementType_RaidDen,
     [MOVEMENT_TYPE_FACE_DOWN_AND_UP] = MovementType_FaceDownAndUp,
     [MOVEMENT_TYPE_FACE_LEFT_AND_RIGHT] = MovementType_FaceLeftAndRight,
     [MOVEMENT_TYPE_FACE_UP_AND_LEFT] = MovementType_FaceUpAndLeft,
@@ -413,6 +415,7 @@ const u8 gInitialMovementTypeFacingDirections[NUM_MOVEMENT_TYPES] = {
     [MOVEMENT_TYPE_FACE_RIGHT] = DIR_EAST,
     [MOVEMENT_TYPE_PLAYER] = DIR_SOUTH,
     [MOVEMENT_TYPE_BERRY_TREE_GROWTH] = DIR_SOUTH,
+    [MOVEMENT_TYPE_RAID_DEN] = DIR_SOUTH,
     [MOVEMENT_TYPE_FACE_DOWN_AND_UP] = DIR_SOUTH,
     [MOVEMENT_TYPE_FACE_LEFT_AND_RIGHT] = DIR_WEST,
     [MOVEMENT_TYPE_FACE_UP_AND_LEFT] = DIR_NORTH,
@@ -537,6 +540,9 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_RedLeaf,               OBJ_EVENT_PAL_TAG_RED_LEAF},
     {gObjectEventPal_Deoxys,                OBJ_EVENT_PAL_TAG_DEOXYS},
     {gObjectEventPal_BirthIslandStone,      OBJ_EVENT_PAL_TAG_BIRTH_ISLAND_STONE},
+    {gObjectEventPal_RaidDenBlue,           OBJ_EVENT_PAL_TAG_RAID_DEN_BLUE},
+    {gObjectEventPal_RaidDenRed,            OBJ_EVENT_PAL_TAG_RAID_DEN_RED},
+    {gObjectEventPal_RaidDenBlack,          OBJ_EVENT_PAL_TAG_RAID_DEN_BLACK},
     {gObjectEventPal_HoOh,                  OBJ_EVENT_PAL_TAG_HO_OH},
     {gObjectEventPal_Lugia,                 OBJ_EVENT_PAL_TAG_LUGIA},
     {gObjectEventPal_RubySapphireBrendan,   OBJ_EVENT_PAL_TAG_RS_BRENDAN},
@@ -4426,6 +4432,44 @@ bool8 MovementType_FaceDirection_Step2(struct ObjectEvent *objectEvent, struct S
     objectEvent->singleMovementActive = FALSE;
     return FALSE;
 }
+
+static bool8 ObjectEventCB2_RaidDen(struct ObjectEvent *objectEvent, struct Sprite *sprite);
+extern bool8 (*const gMovementTypeFuncs_RaidDen[])(struct ObjectEvent *objectEvent, struct Sprite *sprite);
+
+#define sRaidDenFlags data[7]
+
+#define RAID_DEN_FLAG_SET_GFX (1 << 0)
+
+void MovementType_RaidDen(struct Sprite *sprite)
+{
+    struct ObjectEvent *objectEvent;
+    u8 denId;
+    u8 paletteIndex;
+
+    objectEvent = &gObjectEvents[sprite->sObjEventId];
+    if (!(sprite->sRaidDenFlags & RAID_DEN_FLAG_SET_GFX))
+    {
+        denId = GetRaidDenIdAtCurrentMap(objectEvent->localId);
+        paletteIndex = FindObjectEventPaletteIndexByTag(GetRaidDenStatePaletteTag(denId));
+        if (paletteIndex != 0xFF)
+            UpdateSpritePalette(&sObjectEventSpritePalettes[paletteIndex], sprite);
+        StartSpriteAnim(sprite, IsRaidDenClosedToday(denId) ? RAID_DEN_ANIM_STILL : RAID_DEN_ANIM_SPIN);
+        sprite->sRaidDenFlags |= RAID_DEN_FLAG_SET_GFX;
+    }
+    UpdateObjectEventCurrentMovement(objectEvent, sprite, ObjectEventCB2_RaidDen);
+}
+
+static bool8 ObjectEventCB2_RaidDen(struct ObjectEvent *objectEvent, struct Sprite *sprite)
+{
+    return gMovementTypeFuncs_RaidDen[sprite->sTypeFuncId](objectEvent, sprite);
+}
+
+bool8 MovementType_RaidDen_Normal(struct ObjectEvent *objectEvent, struct Sprite *sprite)
+{
+    return FALSE;
+}
+
+#undef sRaidDenFlags
 
 static bool8 ObjectEventCB2_BerryTree(struct ObjectEvent *objectEvent, struct Sprite *sprite);
 extern bool8 (*const gMovementTypeFuncs_BerryTreeGrowth[])(struct ObjectEvent *objectEvent, struct Sprite *sprite);

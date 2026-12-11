@@ -421,6 +421,7 @@ enum
     OBJ_EVENT_GFX_POKEVIRUS_RIFT,
     OBJ_EVENT_GFX_BRENDAN_FLYING,
     OBJ_EVENT_GFX_MAY_FLYING,
+    OBJ_EVENT_GFX_RAID_DEN,
     NUM_OBJ_EVENT_GFX,
 };
 
@@ -617,6 +618,9 @@ enum
 #define OBJ_EVENT_PAL_TAG_BRENDAN_FLYING          0x1170
 #define OBJ_EVENT_PAL_TAG_MAY_FLYING              0x1171
 #endif //OW_FOLLOWERS_POKEBALLS
+#define OBJ_EVENT_PAL_TAG_RAID_DEN_BLUE           0x116B
+#define OBJ_EVENT_PAL_TAG_RAID_DEN_RED            0x116C
+#define OBJ_EVENT_PAL_TAG_RAID_DEN_BLACK          0x116D
 // Used as a placeholder follower graphic
 #define OBJ_EVENT_PAL_TAG_SUBSTITUTE              0x7611
 #define OBJ_EVENT_PAL_TAG_LIGHT                   0x8001

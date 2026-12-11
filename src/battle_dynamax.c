@@ -83,7 +83,8 @@ bool32 CanDynamax(enum BattlerId battler)
     enum Species species = GetBattlerVisualSpecies(battler);
     enum HoldEffect holdEffect = GetBattlerHoldEffectIgnoreNegation(battler);
 
-    if (!HasAnyBattleFlags(BATTLE_TYPE_TRAINER) && !IsOnPlayerSide(battler))
+    if (!HasAnyBattleFlags(BATTLE_TYPE_TRAINER) && !IsOnPlayerSide(battler)
+     && !HasAnyBattleFlags(BATTLE_TYPE_RAID))
         return FALSE;
 
     // Check if Player has a Dynamax Band.

@@ -1,0 +1,47 @@
+#ifndef GUARD_RAID_DEN_H
+#define GUARD_RAID_DEN_H
+
+#include "global.h"
+#include "battle.h"
+
+// Animation indices in sAnimTable_RaidDen (src/data/object_events/object_event_anims.h)
+#define RAID_DEN_ANIM_SPIN  0
+#define RAID_DEN_ANIM_STILL 1
+
+#define RAID_DEN_NONE 0xFF
+#define MAX_RAID_REWARDS 8
+
+struct RaidRewardEntry
+{
+    u16 item;
+    u16 count;
+};
+
+// Field side: den lookup and daily state (used by the den movement type).
+u8 GetRaidDenIdAtCurrentMap(u8 localId);
+bool8 IsRaidDenClosedToday(u8 denId);
+u8 GetRaidDenStarToday(u8 denId);
+u16 GetRaidDenStatePaletteTag(u8 denId);
+bool8 GetRaidDenBossToday(u8 denId, u16 *species, u8 *level);
+u8 GetRaidDenRecommendedLevel(u8 denId);
+
+// Battle side.
+void PrepareRaidBattle(void); // special: gSpecialVar_0x8004 = denId
+bool8 IsRaidBattlePrepared(void);
+bool8 IsActiveRaidBoss(enum BattlerId battler);
+void ApplyRaidBossHPMultiplier(struct Pokemon *mon);
+void ClearRaidBattleState(void);
+
+// Result side.
+void PrepareRaidResult(void); // special: gSpecialVar_0x8004 = caught (1) or not (0)
+u16 GetRaidResultSpecies(void);
+u8 GetRaidResultStar(void);
+bool8 GetRaidResultCaught(void);
+u8 GetRaidRewardCount(void);
+const struct RaidRewardEntry *GetRaidReward(u8 index);
+
+// Screens (specials with waitstate=1, see data/specials.inc).
+void OpenRaidIntroScreen(void);
+void OpenRaidResultScreen(void);
+
+#endif // GUARD_RAID_DEN_H

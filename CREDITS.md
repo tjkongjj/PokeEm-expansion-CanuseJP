@@ -16,6 +16,7 @@
 - **時報（フィールドニュース）** — ソース提供：**pkhk_BeGiNNeR**
 - **ものひろい通知のトースト表示** — **pkhk_BeGiNNeR** のトースト表示を参考にしました
 - **手持ち画面のHGSS化** — 2016年頃の手持ち画面準HGSS化パッチ（FR / Em）の仕様を参考に再実装しました
+- **レイドバトル（ソロレイド）** — 紹介・リザルト画面の背景と星アイコンは [CFRU-expansion](https://github.com/Shiny-Miner/CFRU-expansion)（**Shiny-Miner**）の素材を流用。星・レベル帯・報酬のテーブル設計は **Skeli** の [Pokémon Unbound](https://www.pokecommunity.com/threads/pok%C3%A9mon-unbound.382178/) を参考にしました
 
 ---
 

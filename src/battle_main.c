@@ -54,6 +54,7 @@
 #include "pokemon.h"
 #include "pokerus.h"
 #include "random.h"
+#include "raid_den.h"
 #include "recorded_battle.h"
 #include "roamer.h"
 #include "scanline_effect.h"
@@ -3703,6 +3704,17 @@ static void TryDoEventsBeforeFirstTurn(void)
         memset(gQueuedStatBoosts, 0, sizeof(gQueuedStatBoosts));
         BattlePutTextOnWindow(gText_EmptyString3, B_WIN_MSG);
         AssignUsableGimmicks();
+        // Raid bosses always Dynamax for the whole battle; don't leave it
+        // to the wild AI's gimmick choice.
+        if (gBattleTypeFlags & BATTLE_TYPE_RAID)
+        {
+            enum BattlerId boss = GetBattlerAtPosition(B_POSITION_OPPONENT_LEFT);
+            if (IsActiveRaidBoss(boss))
+            {
+                gBattleStruct->gimmick.usableGimmick[boss] = GIMMICK_DYNAMAX;
+                gBattleStruct->gimmick.toActivate |= 1u << boss;
+            }
+        }
         SetShellSideArmCategory();
         SetAiLogicDataForTurn(gAiLogicData); // get assumed abilities, hold effects, etc of all battlers
         gBattleMainFunc = HandleTurnActionSelectionState;
@@ -3779,6 +3791,13 @@ bool32 EndTurnEvents(void) // Called from Battle Script
 
     for (u32 i = 0; i < 5; i++)
         gBattleCommunication[i] = 0;
+
+    // Solo raid: the player loses if the boss is still standing after 10 turns.
+    if ((gBattleTypeFlags & BATTLE_TYPE_RAID)
+     && gBattleOutcome == 0
+     && gBattleTurnCounter >= 10
+     && gBattleMons[GetBattlerAtPosition(B_POSITION_OPPONENT_LEFT)].hp > 0)
+        gBattleOutcome = B_OUTCOME_LOST;
 
     if (gBattleOutcome != 0)
     {
@@ -3951,6 +3970,16 @@ static void ApplyChosenGimmickFromController(enum BattlerId battler)
     gBattleStruct->gimmick.playerSelect[battler] = FALSE;
     gBattleStruct->gimmick.toActivate &= ~(1u << battler);
 
+    // Solo raid bosses always Dynamax on their first move, regardless of
+    // what the wild AI chose (the pre-set bit above is cleared here).
+    if ((gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(battler)
+     && GetActiveGimmick(battler) != GIMMICK_DYNAMAX)
+    {
+        gBattleStruct->gimmick.usableGimmick[battler] = GIMMICK_DYNAMAX;
+        gBattleStruct->gimmick.toActivate |= 1u << battler;
+        return;
+    }
+
     if (!(response & RET_GIMMICK))
         return;
 
@@ -4013,7 +4042,7 @@ static void HandleTurnActionSelectionState(void)
             gPalaceSelectionBattleScripts[battler] = NULL;
             RecordedBattle_CopyBattlerMoves(battler);
             gBattleCommunication[battler] = STATE_BEFORE_ACTION_CHOSEN;
-            bool32 isAiBattler = (BattleTypeHasAi() || IsWildMonSmart()) && (BattlerHasAi(battler) && !HasAnyBattleFlags(BATTLE_TYPE_PALACE));
+            bool32 isAiBattler = (BattleTypeHasAi() || IsWildMonSmart() || HasAnyBattleFlags(BATTLE_TYPE_RAID)) && (BattlerHasAi(battler) && !HasAnyBattleFlags(BATTLE_TYPE_PALACE));
             if (isAiBattler)
             {
                 ComputeAiBattlerDecisions(battler); // Do AI score computations here so we can use them in AI_TrySwitchOrUseItem
@@ -4371,7 +4400,8 @@ static void HandleTurnActionSelectionState(void)
                                 gProtectStructs[battler].laggingTail = TRUE;
 
                             // Max Move check
-                            if (GetActiveGimmick(battler) == GIMMICK_DYNAMAX || IsGimmickSelected(battler, GIMMICK_DYNAMAX))
+                            if (GetActiveGimmick(battler) == GIMMICK_DYNAMAX || IsGimmickSelected(battler, GIMMICK_DYNAMAX)
+                             || ((gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(battler) && (gBattleStruct->gimmick.toActivate & (1u << battler))))
                             {
                                 gBattleStruct->dynamax.baseMoves[battler] = GetBattlerChosenMove(battler);
                             }

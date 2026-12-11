@@ -12,6 +12,7 @@
 #include "battle_pyramid.h"
 #include "battle_util.h"
 #include "battle_controllers.h"
+#include "raid_den.h"
 #include "battle_interface.h"
 #include "battle_setup.h"
 #include "battle_z_move.h"
@@ -9955,6 +9956,8 @@ void RecalcBattlerStats(enum BattlerId battler, struct Pokemon *mon, bool32 isDy
     if (GetActiveGimmick(battler) == GIMMICK_DYNAMAX && gChosenActionByBattler[battler] != B_ACTION_SWITCH)
     {
         ApplyDynamaxHPMultiplier(mon);
+        if ((gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(battler))
+            ApplyRaidBossHPMultiplier(mon);
         u32 newMaxHp = GetMonData(mon, MON_DATA_MAX_HP);
         if (!isDynamaxing)
         {

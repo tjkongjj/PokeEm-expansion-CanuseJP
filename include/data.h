@@ -23,6 +23,10 @@ enum {
     BATTLER_AFFINE_RETURN,
 };
 
+// Appended at the end of gAffineAnims_BattleSpriteOpponentSide only:
+// holds the solo raid boss at 1.5x. Never use on player-side sprites.
+#define BATTLER_AFFINE_RAID_BOSS 11
+
 struct MonCoords
 {
     // This would use a bitfield, but some function

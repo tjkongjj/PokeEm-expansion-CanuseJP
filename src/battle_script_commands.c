@@ -1,5 +1,6 @@
 #include "global.h"
 #include "shadow_pokemon.h"
+#include "raid_den.h"
 #include "battle_info.h"
 #include "battle_connector.h"
 #include "battle.h"
@@ -5656,6 +5657,16 @@ static void FinalizeCapture(void)
     {
         u32 friendship = (B_FRIEND_BALL_MODIFIER >= GEN_8 ? 150 : 200);
         SetMonData(caughtMon, MON_DATA_FRIENDSHIP, &friendship);
+    }
+
+    if ((gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(gBattlerTarget))
+    {
+        // Undo the Dynamax/star HP scaling on the caught boss:
+        // stats back to base values, current HP left at 1.
+        u32 hp = 1;
+
+        CalculateMonStats(caughtMon);
+        SetMonData(caughtMon, MON_DATA_HP, &hp);
     }
 }
 

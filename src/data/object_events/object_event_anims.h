@@ -1193,6 +1193,32 @@ static const union AnimCmd sAnim_HoOhStayStill[] =
     ANIMCMD_JUMP(0),
 };
 
+static const union AnimCmd sAnim_RaidDenSpin[] =
+{
+    ANIMCMD_FRAME(0, 7),
+    ANIMCMD_FRAME(1, 7),
+    ANIMCMD_FRAME(2, 7),
+    ANIMCMD_FRAME(3, 7),
+    ANIMCMD_FRAME(4, 7),
+    ANIMCMD_FRAME(5, 7),
+    ANIMCMD_FRAME(6, 7),
+    ANIMCMD_FRAME(7, 7),
+    ANIMCMD_JUMP(0),
+};
+
+static const union AnimCmd sAnim_RaidDenStill[] =
+{
+    ANIMCMD_FRAME(0, 8),
+    ANIMCMD_JUMP(0),
+};
+
+// Index 0 = spinning (blue/red), index 1 = still (black/closed).
+// Kept in sync with RAID_DEN_ANIM_SPIN / RAID_DEN_ANIM_STILL in include/raid_den.h.
+static const union AnimCmd *const sAnimTable_RaidDen[] = {
+    [ANIM_STAY_STILL] = sAnim_RaidDenSpin,
+    [ANIM_STAY_STILL + 1] = sAnim_RaidDenStill,
+};
+
 static const union AnimCmd *const sAnimTable_Inanimate[] = {
     [ANIM_STAY_STILL] = sAnim_StayStill,
 };

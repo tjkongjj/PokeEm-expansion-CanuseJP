@@ -1302,7 +1302,10 @@ void ItemUseOutOfBattle_EvolutionStone(u8 taskId)
 
 static u32 GetBallThrowableState(void)
 {
-    if (IsBattlerAlive(GetBattlerAtPosition(B_POSITION_OPPONENT_LEFT))
+    if ((gBattleTypeFlags & BATTLE_TYPE_RAID)
+     && gBattleStruct->victoryCatchState != VICTORY_CATCH_OPEN_BAG)
+        return BALL_THROW_UNABLE_DISABLED_FLAG;
+    else if (IsBattlerAlive(GetBattlerAtPosition(B_POSITION_OPPONENT_LEFT))
      && IsBattlerAlive(GetBattlerAtPosition(B_POSITION_OPPONENT_RIGHT)))
         return BALL_THROW_UNABLE_TWO_MONS;
     else if (IsPlayerPartyAndPokemonStorageFull() == TRUE)

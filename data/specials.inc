@@ -796,3 +796,9 @@ gSpecials::
 	def_special GcCompanion_Start, waitstate=1
 	def_special FrontierGcBattle_Start, waitstate=1
 	def_special GcLinkCheck_Start, waitstate=1
+	def_special PrepareRaidBattle
+	def_special BattleSetup_StartRaidBattle, waitstate=1
+	def_special PrepareRaidResult
+	def_special ClearRaidBattleState
+	def_special OpenRaidIntroScreen, waitstate=1
+	def_special OpenRaidResultScreen, waitstate=1
