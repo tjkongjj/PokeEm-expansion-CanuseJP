@@ -7,6 +7,7 @@ bool32 CanDynamax(enum BattlerId battler);
 bool32 IsGigantamaxed(enum BattlerId battler);
 void ApplyDynamaxHPMultiplier(struct Pokemon *mon);
 void ActivateDynamax(enum BattlerId battler);
+void ActivateDynamaxAtBattleStart(enum BattlerId battler);
 u32 GetNonDynamaxHP(enum BattlerId battler);
 u32 GetNonDynamaxMaxHP(enum BattlerId battler);
 void RevertDynamaxPartyHP(struct Pokemon *mon);

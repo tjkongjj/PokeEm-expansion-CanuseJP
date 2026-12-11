@@ -12,6 +12,7 @@
 #include "palette.h"
 #include "party_menu.h"
 #include "pokemon.h"
+#include "raid_den.h"
 #include "recorded_battle.h"
 #include "sprite.h"
 #include "util.h"
@@ -41,6 +42,10 @@ void AssignUsableGimmicks(void)
     for (enum BattlerId battler = 0; battler < gBattlersCount; ++battler)
     {
         gBattleStruct->gimmick.usableGimmick[battler] = GIMMICK_NONE;
+        // Raid bosses are Dynamaxed from the moment they appear; they
+        // never get to choose another gimmick.
+        if ((gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(battler))
+            continue;
         for (enum Gimmick gimmick = 0; gimmick < GIMMICKS_COUNT; ++gimmick)
         {
             if (CanActivateGimmick(battler, gimmick))

@@ -282,14 +282,17 @@ static void RaidIntro_PrintAll(void)
     StringExpandPlaceholders(gStringVar4, sText_RecLevel);
     RaidIntro_PrintCentered(gStringVar4, 78);
 
-    AddTextPrinterParameterized4(WIN_INFO, FONT_NORMAL, 11, 105, 0, 0, sWhiteColors, TEXT_SKIP_DRAW, sText_Rule1);
-    AddTextPrinterParameterized4(WIN_INFO, FONT_NORMAL, 11, 120, 0, 0, sWhiteColors, TEXT_SKIP_DRAW, sText_Rule2);
-    AddTextPrinterParameterized4(WIN_INFO, FONT_NORMAL, 11, 135, 0, 0, sWhiteColors, TEXT_SKIP_DRAW, sText_Rule3);
+    // The mock's text is smaller than FONT_NORMAL: at normal size the
+    // rules overflow the black panel (white on white) and the window
+    // bottom. FONT_SMALL (12px tall) at this pitch fits both.
+    AddTextPrinterParameterized4(WIN_INFO, FONT_SMALL, 6, 103, 0, 0, sWhiteColors, TEXT_SKIP_DRAW, sText_Rule1);
+    AddTextPrinterParameterized4(WIN_INFO, FONT_SMALL, 6, 117, 0, 0, sWhiteColors, TEXT_SKIP_DRAW, sText_Rule2);
+    AddTextPrinterParameterized4(WIN_INFO, FONT_SMALL, 6, 131, 0, 0, sWhiteColors, TEXT_SKIP_DRAW, sText_Rule3);
     PutWindowTilemap(WIN_INFO);
     CopyWindowToVram(WIN_INFO, COPYWIN_FULL);
 
     FillWindowPixelBuffer(WIN_FOOTER, PIXEL_FILL(0));
-    AddTextPrinterParameterized4(WIN_FOOTER, FONT_NORMAL, 11, 6, 0, 0, sWhiteColors, TEXT_SKIP_DRAW, sText_Footer);
+    AddTextPrinterParameterized4(WIN_FOOTER, FONT_SMALL, 10, 2, 0, 0, sWhiteColors, TEXT_SKIP_DRAW, sText_Footer);
     PutWindowTilemap(WIN_FOOTER);
     CopyWindowToVram(WIN_FOOTER, COPYWIN_FULL);
 }
@@ -298,7 +301,7 @@ static void RaidIntro_CreateBossSprite(void)
 {
     struct Sprite *sprite;
 
-    sState->spriteId = CreateMonPicSprite_Affine(sState->species, FALSE, 0, MON_PIC_AFFINE_FRONT, 182, 74, 14, TAG_NONE);
+    sState->spriteId = CreateMonPicSprite_Affine(sState->species, FALSE, 0, MON_PIC_AFFINE_FRONT, 182, 78, 14, TAG_NONE);
     if (sState->spriteId == 0xFFFF)
         return;
     sprite = &gSprites[sState->spriteId];

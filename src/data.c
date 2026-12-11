@@ -86,10 +86,11 @@ static const union AffineAnimCmd sAffineAnim_Battler_Emerge[] =
     AFFINEANIMCMD_END,
 };
 
-// Raid boss hold: 256 / 0xAB ~= 1.5x (affine scales are reciprocal).
+// Raid boss hold: 0x180 / 0x100 = 1.5x (affine scale params are
+// proportional to the drawn size; ConvertScaleParam inverts them).
 static const union AffineAnimCmd sAffineAnim_Battler_RaidBoss[] =
 {
-    AFFINEANIMCMD_FRAME(0xAB, 0xAB, 0, 0),
+    AFFINEANIMCMD_FRAME(0x180, 0x180, 0, 0),
     AFFINEANIMCMD_END,
 };
 

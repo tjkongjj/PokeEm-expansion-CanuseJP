@@ -15,6 +15,7 @@
 #include "battle_util.h"
 #include "battle_tv.h"
 #include "cable_club.h"
+#include "data.h"
 #include "event_data.h"
 #include "event_object_movement.h"
 #include "item.h"
@@ -25,6 +26,7 @@
 #include "palette.h"
 #include "party_menu.h"
 #include "pokemon_animation.h"
+#include "raid_den.h"
 #include "recorded_battle.h"
 #include "string_util.h"
 #include "sound.h"
@@ -2157,7 +2159,8 @@ void StartSendOutAnim(enum BattlerId battler, bool32 dontClearTransform, bool32 
 
     gBattlerSpriteIds[battler] = CreateSprite(&gMultiuseSpriteTemplate,
                                         GetBattlerSpriteCoord(battler, BATTLER_COORD_X_2),
-                                        GetBattlerSpriteDefault_Y(battler),
+                                        GetBattlerSpriteDefault_Y(battler)
+                                            + (((gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(battler)) ? 3 : 0),
                                         GetBattlerSpriteSubpriority(battler));
 
     gSprites[gBattlerSpriteIds[battler]].data[0] = battler;
@@ -2491,6 +2494,9 @@ void BtlController_HandleLoadMonSprite(enum BattlerId battler)
         BattleLoadMonSpriteGfx(mon, battler);
         y = GetBattlerSpriteDefault_Y(battler);
     }
+    // Raid bosses appear Dynamaxed at 1.5x, lowered to match the mock.
+    if ((gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(battler))
+        y += 3;
     SetMultiuseSpriteTemplateToPokemon(species, GetBattlerPosition(battler));
 
     gBattlerSpriteIds[battler] = CreateSprite(&gMultiuseSpriteTemplate,
@@ -2503,6 +2509,8 @@ void BtlController_HandleLoadMonSprite(enum BattlerId battler)
     gSprites[gBattlerSpriteIds[battler]].data[2] = species;
     gSprites[gBattlerSpriteIds[battler]].oam.paletteNum = battler;
     StartSpriteAnim(&gSprites[gBattlerSpriteIds[battler]], 0);
+    if ((gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(battler))
+        StartSpriteAffineAnim(&gSprites[gBattlerSpriteIds[battler]], BATTLER_AFFINE_RAID_BOSS);
 
     if (!HasAnyBattleFlags(BATTLE_TYPE_GHOST))
         SetBattlerShadowSpriteCallback(battler, species);

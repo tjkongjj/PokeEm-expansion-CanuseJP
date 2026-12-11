@@ -302,7 +302,7 @@ static void RaidResult_PrintStatic(void)
     CopyWindowToVram(WIN_INFO, COPYWIN_FULL);
 
     FillWindowPixelBuffer(WIN_FOOTER, PIXEL_FILL(0));
-    AddTextPrinterParameterized4(WIN_FOOTER, FONT_NORMAL, 11, 6, 0, 0, sWhiteColors, TEXT_SKIP_DRAW, sText_Footer);
+    AddTextPrinterParameterized4(WIN_FOOTER, FONT_SMALL, 10, 2, 0, 0, sWhiteColors, TEXT_SKIP_DRAW, sText_Footer);
     PutWindowTilemap(WIN_FOOTER);
     CopyWindowToVram(WIN_FOOTER, COPYWIN_FULL);
 }

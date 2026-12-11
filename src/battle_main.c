@@ -22,6 +22,7 @@
 #include "battle_info.h"
 #include "battle_tower.h"
 #include "battle_z_move.h"
+#include "battle_dynamax.h"
 #include "battle_gimmick.h"
 #include "battle_gimmick_extra.h"
 #include "berry.h"
@@ -3279,6 +3280,11 @@ static void DoBattleIntro(void)
                 #endif
             }
 
+            // Raid bosses appear already Dynamaxed, before their sprite
+            // and healthbox are created.
+            if ((gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(battler))
+                ActivateDynamaxAtBattleStart(battler);
+
             // Draw sprite.
             switch (GetBattlerPosition(battler))
             {
@@ -3704,17 +3710,6 @@ static void TryDoEventsBeforeFirstTurn(void)
         memset(gQueuedStatBoosts, 0, sizeof(gQueuedStatBoosts));
         BattlePutTextOnWindow(gText_EmptyString3, B_WIN_MSG);
         AssignUsableGimmicks();
-        // Raid bosses always Dynamax for the whole battle; don't leave it
-        // to the wild AI's gimmick choice.
-        if (gBattleTypeFlags & BATTLE_TYPE_RAID)
-        {
-            enum BattlerId boss = GetBattlerAtPosition(B_POSITION_OPPONENT_LEFT);
-            if (IsActiveRaidBoss(boss))
-            {
-                gBattleStruct->gimmick.usableGimmick[boss] = GIMMICK_DYNAMAX;
-                gBattleStruct->gimmick.toActivate |= 1u << boss;
-            }
-        }
         SetShellSideArmCategory();
         SetAiLogicDataForTurn(gAiLogicData); // get assumed abilities, hold effects, etc of all battlers
         gBattleMainFunc = HandleTurnActionSelectionState;
@@ -3970,13 +3965,11 @@ static void ApplyChosenGimmickFromController(enum BattlerId battler)
     gBattleStruct->gimmick.playerSelect[battler] = FALSE;
     gBattleStruct->gimmick.toActivate &= ~(1u << battler);
 
-    // Solo raid bosses always Dynamax on their first move, regardless of
-    // what the wild AI chose (the pre-set bit above is cleared here).
-    if ((gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(battler)
-     && GetActiveGimmick(battler) != GIMMICK_DYNAMAX)
+    // Solo raid bosses are Dynamaxed from the moment they appear, so
+    // ignore any gimmick the wild AI may have chosen for them.
+    if ((gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(battler))
     {
-        gBattleStruct->gimmick.usableGimmick[battler] = GIMMICK_DYNAMAX;
-        gBattleStruct->gimmick.toActivate |= 1u << battler;
+        gBattleStruct->gimmick.usableGimmick[battler] = GIMMICK_NONE;
         return;
     }
 

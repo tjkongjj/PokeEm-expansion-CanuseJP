@@ -9241,7 +9241,11 @@ void BS_JumpIfNoBalls(void)
 {
     NATIVE_ARGS(const u8 *jumpInstr);
 
-    if (IsBagPocketNonEmpty(POCKET_POKE_BALLS) && !IsPokemonStorageFull())
+    // A caught mon goes to the party first, so full storage alone must
+    // not skip the catch phase (raid bosses hit this on saves whose
+    // boxes are full of generated mons).
+    if (IsBagPocketNonEmpty(POCKET_POKE_BALLS)
+     && (CountPartyMons() < PARTY_SIZE || !IsPokemonStorageFull()))
     {
         gBattleStruct->victoryCatchState = VICTORY_CATCH_START;
         gBattlescriptCurrInstr = cmd->nextInstr;

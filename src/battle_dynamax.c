@@ -13,6 +13,7 @@
 #include "graphics.h"
 #include "item.h"
 #include "pokemon.h"
+#include "raid_den.h"
 #include "random.h"
 #include "sprite.h"
 #include "string_util.h"
@@ -228,6 +229,42 @@ void ActivateDynamax(enum BattlerId battler)
         TryDynamaxFormChange(battler, FORM_CHANGE_BATTLE_GIGANTAMAX);
 
     BattleScriptPushCursorAndCallback(BattleScript_DynamaxBegins);
+}
+
+// Puts a battler into the Dynamax state before it appears, with no
+// activation script: no ball return, growth animation, or message.
+// Used for raid bosses, which are Dynamaxed from the moment they
+// appear (as in Sword/Shield Max Raid Battles). Must be called
+// before the battler's sprite and healthbox are created so the
+// Dynamax tint and scaled HP apply from the first frame. The HP
+// handling mirrors ActivateDynamax + BattleScript_DynamaxBegins:
+// Gigantamax form change recalculates stats (including the raid
+// star multiplier via RecalcBattlerStats), otherwise the Dynamax
+// multiplier and the raid star multiplier are applied directly,
+// exactly as BS_UpdateDynamax plus RecalcBattlerStats would.
+void ActivateDynamaxAtBattleStart(enum BattlerId battler)
+{
+    struct Pokemon *mon = GetBattlerMon(battler);
+
+    if (GetActiveGimmick(battler) == GIMMICK_DYNAMAX)
+        return;
+
+    SetActiveGimmick(battler, GIMMICK_DYNAMAX);
+    SetGimmickAsActivated(battler, GIMMICK_DYNAMAX);
+    gBattleStruct->dynamax.dynamaxTurns[battler] = DYNAMAX_TURNS_COUNT;
+
+    if (!gBattleMons[battler].volatiles.transformed)
+        TryDynamaxFormChange(battler, FORM_CHANGE_BATTLE_GIGANTAMAX);
+
+    if (!IsGigantamaxed(battler))
+    {
+        ApplyDynamaxHPMultiplier(mon);
+        if ((gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(battler))
+            ApplyRaidBossHPMultiplier(mon);
+    }
+
+    gBattleMons[battler].hp = GetMonData(mon, MON_DATA_HP);
+    gBattleMons[battler].maxHP = GetMonData(mon, MON_DATA_MAX_HP);
 }
 
 void RevertDynamaxPartyHP(struct Pokemon *mon)

@@ -313,7 +313,10 @@ void PrepareRaidResult(void)
             {
                 const struct RaidRewardDef *def = &sRewardTables[t].rewards[i];
 
-                if ((Random() % 100) < def->rate && AddBagItem(def->item, def->count))
+                // Bag full (e.g. 999 of everything) must not silently
+                // eat the reward: fall back to PC item storage.
+                if ((Random() % 100) < def->rate
+                 && (AddBagItem(def->item, def->count) || AddPCItem(def->item, def->count)))
                 {
                     sRewards[sRewardCount].item = def->item;
                     sRewards[sRewardCount].count = def->count;
