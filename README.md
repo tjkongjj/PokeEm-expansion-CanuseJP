@@ -66,7 +66,7 @@ const u8 gText_EnglishExample[] = _("{ENG}HELLO");
 Windows + WSL / Ubuntuでの環境構築は [INSTALL.md](INSTALL.md) を参照してください。Git、make、Python 3、ARM向けツールチェインなどが必要です。以下は、必要なビルド環境を準備した後の手順です。
 
 ```sh
-git clone https://github.com/koziyagoukei/PokeEm-expansion-CanuseJP.git
+git clone https://github.com/tjkongjj/PokeEm-expansion-CanuseJP.git
 cd PokeEm-expansion-CanuseJP
 ```
 

@@ -12,6 +12,7 @@
 #include "strings.h"
 #include "load_save.h"
 #include "item_use.h"
+#include "stone_case.h"
 #include "battle_pyramid.h"
 #include "battle_pyramid_bag.h"
 #include "graphics.h"
@@ -350,6 +351,14 @@ bool32 AddBagItem(enum Item itemId, u16 count)
     // check Battle Pyramid Bag
     if (CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE || FlagGet(FLAG_STORING_ITEMS_IN_PYRAMID_BAG) == TRUE)
         return AddPyramidBagItem(itemId, count);
+
+    // Stone case / crystal case: one copy is stored in the case instead
+    if (StoneCase_TryDeposit(itemId))
+    {
+        if (count <= 1)
+            return TRUE;
+        count--;
+    }
 
     return BagPocket_AddItem(GetBagPocketForItem(itemId), itemId, count);
 }

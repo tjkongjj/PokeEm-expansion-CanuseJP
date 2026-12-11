@@ -14090,31 +14090,31 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_TM_CASE] =
     {
-        .name = ITEM_NAME("{JPN}わざマシンケース"),
+        .name = ITEM_NAME("{JPN}クリスタルケース"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "{JPN}技マシンを ほかんする\n"
-            "べんりな いれもの"),
+            "Zクリスタルを ほぞんする\n"
+            "{JPN}べんりな ケース"),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .fieldUseFunc = ItemUseOutOfBattle_CrystalCase,
         .iconPic = gItemIcon_TMCase,
         .iconPalette = gItemIconPalette_TMCase,
     },
 
     [ITEM_BERRY_POUCH] =
     {
-        .name = ITEM_NAME("{JPN}きのみぶくろ"),
-        .pluralName = ITEM_PLURAL_NAME("きのみぶくろ"),
+        .name = ITEM_NAME("{JPN}ストーンケース"),
+        .pluralName = ITEM_PLURAL_NAME("ストーンケース"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "{JPN}きのみを ほぞんする\n"
-            "べんりな いれもの"),
+            "メガストーンを ほぞんする\n"
+            "{JPN}べんりな ケース"),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .fieldUseFunc = ItemUseOutOfBattle_StoneCase,
         .iconPic = gItemIcon_BerryPouch,
         .iconPalette = gItemIconPalette_BerryPouch,
     },

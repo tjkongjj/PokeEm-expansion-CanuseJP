@@ -689,7 +689,9 @@ struct SaveBlock2
     u8 questData[QUEST_FLAGS_COUNT * QUEST_STATES];
     u8 subQuests[SUB_FLAGS_COUNT];
     u16 questDataInitMarker; // set once the two arrays above hold valid data (see src/quests.c)
-}; // sizeof=0xF34
+    u8 stoneCaseFlags[12];   // Mega Stone ownership bits (see src/stone_case.c)
+    u8 crystalCaseFlags[5];  // Z-Crystal ownership bits (see src/stone_case.c)
+}; // sizeof=0xF48
 
 extern struct SaveBlock2 *gSaveBlock2Ptr;
 
