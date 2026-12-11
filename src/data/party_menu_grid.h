@@ -1,7 +1,9 @@
 // The grid changes presentation only; party ownership and slot IDs stay intact.
 static bool32 UsePartyGrid(void)
 {
-    return gPartyMenu.layout < PARTY_LAYOUT_COUNT;
+    // HGSS-style party menu is in use; the grid presentation is disabled but
+    // kept in place so it can be restored by flipping this back.
+    return FALSE;
 }
 
 static bool32 HasMultiPartyColumns(void)
