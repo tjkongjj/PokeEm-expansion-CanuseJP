@@ -1,5 +1,4 @@
 #include "global.h"
-#include "frontier_inventory.h"
 #include "clock.h"
 #include "new_game.h"
 #include "quests.h"
@@ -156,9 +155,10 @@ void SetExpansionTestFlags(void)
 {
     // Verification ROM convenience flags. Do not enable flags that disable
     // normal play features or force shiny behavior here.
-    FlagSet(FLAG_EXPANSION_DYNAMAX_BATTLE);
-    FlagSet(FLAG_EXPANSION_TERA_ORB_CHARGED);
-    FlagSet(FLAG_EXPANSION_TERA_ORB_NO_COST);
+    // The Dynamax/Terastal flags (FLAG_EXPANSION_DYNAMAX_BATTLE,
+    // FLAG_EXPANSION_TERA_ORB_CHARGED, FLAG_EXPANSION_TERA_ORB_NO_COST) are
+    // not set here; they will be set by the future gimmick-obtainment
+    // events in the story.
     FlagSet(FLAG_EXPANSION_EXP_SHARE);
     // DexNav is shown in the START menu once the Pokedex is obtained
     // (FLAG_SYS_POKEDEX_GET), so FLAG_EXPANSION_DEXNAV_DISPLAY is not set here.
@@ -220,8 +220,6 @@ void NewGameInitData(void)
     DeactivateAllRoamers();
     gSaveBlock1Ptr->registeredItem = ITEM_NONE;
     ClearBag();
-    GiveFrontierStarterInventory();
-    AddBagItem(ITEM_BERSERK_GENE, 999);
     NewGameInitPCItems();
     ClearPokeblocks();
     ClearDecorationInventories();

@@ -27,10 +27,6 @@ UltraFrontieHub_OnFrame:
 
 UltraFrontieHub_OnTransition:
 	setrespawn HEAL_LOCATION_BATTLE_FRONTIER_OUTSIDE_EAST
-	goto_if_set FLAG_TEMP_1, UltraFrontieHub_OnTransition_Done
-	special Special_SetupFrontierHubState
-	setflag FLAG_TEMP_1
-UltraFrontieHub_OnTransition_Done:
 	end
 
 UltraFrontieHub_EventScript_FacilityWarpMenu::
@@ -154,42 +150,22 @@ UltraFrontieHub_Text_FrontierMoveTutor::
 UltraFrontieHub_EventScript_FrontierPokemonCreator::
 	lock
 	faceplayer
-	msgbox UltraFrontieHub_Text_FrontierPokemonCreator, MSGBOX_YESNO
-	compare VAR_RESULT, YES
-	goto_if_eq UltraFrontieHub_EventScript_OpenFrontierPokemonCreator
-	msgbox UltraFrontieHub_Text_Cancel, MSGBOX_DEFAULT
-	release
-	end
-
-UltraFrontieHub_EventScript_OpenFrontierPokemonCreator::
-	closemessage
-	special Special_OpenFrontierPokemonCreator
-	waitstate
+	msgbox UltraFrontieHub_Text_FrontierPokemonCreator, MSGBOX_DEFAULT
 	release
 	end
 
 UltraFrontieHub_Text_FrontierPokemonCreator::
-	.string "{JPN}新しい 仲間を 探すなら\nぼくに こえを かけてね！\pフロンティアようの\nポケモンを 作りますか？$"
+	.string "{JPN}新しい 仲間は 自分の 足で\n探すのが いちばんだよ！\pフロンティアようの ポケモンは\nもう 作ってないんだ。$"
 
 UltraFrontieHub_EventScript_FrontierItemGiver::
 	lock
 	faceplayer
-	msgbox UltraFrontieHub_Text_FrontierItemGiver, MSGBOX_YESNO
-	compare VAR_RESULT, YES
-	goto_if_eq UltraFrontieHub_EventScript_OpenFrontierItemGiver
-	msgbox UltraFrontieHub_Text_Cancel, MSGBOX_DEFAULT
-	release
-	end
-
-UltraFrontieHub_EventScript_OpenFrontierItemGiver::
-	closemessage
-	special Special_OpenFrontierItemGiver
-	waitstate
+	msgbox UltraFrontieHub_Text_FrontierItemGiver, MSGBOX_DEFAULT
 	release
 	end
 
 UltraFrontieHub_Text_FrontierItemGiver::
-	.string "{JPN}キルリアは 道具を 並べている。\nほしいものを 選んでみよう！$"
+	.string "{JPN}キルリアは 道具を 並べている。\p……でも 今は\n渡せないみたいだ。$"
 
 UltraFrontieHub_EventScript_SetFrontierAi::
 	lock
