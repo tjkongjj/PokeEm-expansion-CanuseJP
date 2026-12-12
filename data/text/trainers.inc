@@ -3396,7 +3396,7 @@ Route134_Text_KelvinDefeat:
 	.string "あわわわわ\nやめてください やめてくださいよ!$"
 
 Route134_Text_KelvinPostBattle:
-	.string "この上 なみのり まで できなかったら\n帰れないじゃ ないですか!\p……まあ 瀕死でも なみのり できますけど\n気分的に よろしくなくて$"
+	.string "この上 なみのり まで できなかったら\n帰れないじゃ ないですか!\p……まあ ひんしでも なみのり できますけど\n気分的に よろしくなくて$"
 
 Route134_Text_MarleyIntro:
 	.string "素早い 攻撃を かわせますこと?$"

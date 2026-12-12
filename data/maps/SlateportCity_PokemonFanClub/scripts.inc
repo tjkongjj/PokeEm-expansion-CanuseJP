@@ -304,7 +304,7 @@ SlateportCity_PokemonFanClub_Text_TreatPokemonWithLove:
 	.string "ポケモンって 一緒に いる\n人の 気持ちに すごく 敏感!\pあなたが ポケモンを 大事に すれば\nポケモンも あなたに 懐いてくれるわ!$"
 
 SlateportCity_PokemonFanClub_Text_PokemonDontLikeFainting:
-	.string "ポケモン勝負に 負けて\n瀕死に させて ばかりだと\lポケモンが どんどん すさんで\lトレーナーのこと 疑う ようになる\pつまり 懐いて くれなくなるよ$"
+	.string "ポケモン勝負に 負けて\nひんしに させて ばかりだと\lポケモンが どんどん すさんで\lトレーナーのこと 疑う ようになる\pつまり 懐いて くれなくなるよ$"
 
 SlateportCity_PokemonFanClub_Text_MonEnjoyedProtein:
 	.string "ポケモンって 道具\n使ってもらうのが 好きなのかな?\pだって タウリンとか あげると\nすごく うれしそうに するのよ!$"

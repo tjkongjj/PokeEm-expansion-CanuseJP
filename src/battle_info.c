@@ -552,7 +552,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     [INFO_PERISHING] =
     {
         COMPOUND_STRING("{JPN}ほろびのうた"),
-        COMPOUND_STRING("{JPN}カウントが {ENG}0{JPN}になると 瀕死になる")
+        COMPOUND_STRING("{JPN}カウントが {ENG}0{JPN}になると ひんしになる")
     },
     [INFO_SPIKES] =
     {

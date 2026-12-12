@@ -13,7 +13,7 @@ static const u8 sInfoText_ContestBasics1[] = _(
     "1匹を 選び 4人で きそいます。\n"
     "かっこよさ・美しさ・かわいさ・\n"
     "かしこさ・たくましさの 5部門。\n"
-    "タマゴと 瀕死の ポケモンは\n"
+    "タマゴと ひんしの ポケモンは\n"
     "参加できません。");
 static const u8 sInfoText_ContestBasics2[] = _(
     "{JPN}ノーマル / スーパー / ハイパー /\n"
