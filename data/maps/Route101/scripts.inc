@@ -257,43 +257,43 @@ Route101_Movement_BirchApproachPlayer:
 	step_end
 
 Route101_Text_HelpMe:
-	.string "たっ たすけて くれーっ!!$"
+	.string "たっ 助けて くれーっ!!$"
 
 Route101_Text_PleaseHelp:
-	.string "おーい! そこの きみ!\n"
-	.string "{JPN}たすけて おくれーっ!!\p"
+	.string "おーい! そこの 君!\n"
+	.string "{JPN}助けて おくれーっ!!\p"
 	.string "{JPN}そこに ある カバンに\n"
-	.string "{JPN}モンスターボールが はいってる!$"
+	.string "{JPN}モンスターボールが 入ってる!$"
 
 Route101_Text_DontLeaveMe:
-	.string "どっ どこへ いくんだ!?\n"
-	.string "{JPN}わたしを みすてないで おくれーっ!$"
+	.string "どっ どこへ 行くんだ!?\n"
+	.string "{JPN}私を 見捨てないで おくれーっ!$"
 
 Route101_Text_YouSavedMe:
 	.string "オダマキ『はあ はあ……\p"
-	.string "{JPN}やせいの ポケモンを ちょうさ しようと\n"
-	.string "{JPN}くさむらに はいったら\l"
-	.string "{JPN}とつぜん ポケモンに おそわれて……\p"
-	.string "{JPN}とにかく たすかったよ ありがとう!\p"
+	.string "{JPN}野生の ポケモンを 調査 しようと\n"
+	.string "{JPN}草むらに 入ったら\l"
+	.string "{JPN}突然 ポケモンに 襲われて……\p"
+	.string "{JPN}とにかく 助かったよ ありがとう!\p"
 	.string "{JPN}……おや?\p"
-	.string "{JPN}きみは {PLAYER}{KUN} じゃないか!\p"
-	.string "{JPN}こんな ところでは なんだから\n"
-	.string "{JPN}ちょっと けんきゅうじょ まで きておくれ$"
+	.string "{JPN}君は {PLAYER}{KUN} じゃないか!\p"
+	.string "{JPN}こんな 所では なんだから\n"
+	.string "{JPN}ちょっと 研究所 まで 来ておくれ$"
 
 Route101_Text_TakeTiredPokemonToPokeCenter:
-	.string "ポケモンが よわってきたら\n"
-	.string "{JPN}ポケモンセンターに いくと いいよ!\p"
-	.string "{JPN}ポケモンセンターなら すぐ ちかく\n"
+	.string "ポケモンが 弱ってきたら\n"
+	.string "{JPN}ポケモンセンターに 行くと いいよ!\p"
+	.string "{JPN}ポケモンセンターなら すぐ 近く\n"
 	.string "{JPN}コトキタウンに あるからね$"
 
 Route101_Text_WildPokemonInTallGrass:
-	.string "やせいの ポケモンは\n"
-	.string "{JPN}くさむらから とびだしてくる からな!\p"
-	.string "{JPN}こうして くさむらの なかに はいって\n"
+	.string "野生の ポケモンは\n"
+	.string "{JPN}草むらから とびだしてくる からな!\p"
+	.string "{JPN}こうして 草むらの 中に 入って\n"
 	.string "{JPN}つかまえたい ポケモンを さがすんだよ!$"
 
 Route101_Text_RouteSign:
-	.string "ここは 101ばん どうろ\n"
+	.string "ここは 101番道路\n"
 	.string "{JPN}{UP_ARROW} コトキタウン$"
 
 Route101_EventScript_RaidDen::

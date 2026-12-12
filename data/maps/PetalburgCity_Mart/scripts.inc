@@ -63,11 +63,11 @@ PetalburgCity_Mart_EventScript_Man::
 	end
 
 PetalburgCity_Mart_Text_WeakWillGrowStronger:
-	.string "いまは よわい ポケモンでも\nそだててあげれば きっと つよくなる!\pだいじ なのは\nポケモンへの あいじょうよ!$"
+	.string "今は 弱い ポケモンでも\n育ててあげれば きっと 強くなる!\p大事 なのは\nポケモンへの 愛情よ!$"
 
 PetalburgCity_Mart_Text_RepelIsUseful:
-	.string "むしよけスプレー つかってる?\nつかうと ポケモンが よってこないから\lいそぐとき べんり なんだぜ!$"
+	.string "むしよけスプレー 使ってる?\n使うと ポケモンが よってこないから\lいそぐ時 べんり なんだぜ!$"
 
 PetalburgCity_Mart_Text_TakeSomeAntidotesWithYou:
-	.string "きみ どくけし もってるかい?\pポケモン どくを くらったまま\nあるいていると たいりょく なくなって\lたおれちゃうから もっておくと いいよ!$"
+	.string "君 どくけし 持ってるかい?\pポケモン 毒を 食らったまま\n歩いていると 体力 なくなって\l倒れちゃうから 持っておくと いいよ!$"
 

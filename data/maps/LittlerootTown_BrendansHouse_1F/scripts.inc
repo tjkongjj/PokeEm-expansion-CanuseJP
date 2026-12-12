@@ -285,79 +285,79 @@ LittlerootTown_BrendansHouse_1F_Movement_BrendanGoUpstairs2:
 
 PlayersHouse_1F_Text_IsntItNiceInHere:
 	.string "ママ『ほら {PLAYER}!\n"
-	.string "{JPN}おうちの なかも すてき でしょ!$"
+	.string "{JPN}お家の 中も 素敵 でしょ!$"
 
 PlayersHouse_1F_Text_MoversPokemonGoSetClock:
-	.string "おうちの かたづけは\n"
-	.string "{JPN}ひっこしやさんの ポケモンが\l"
-	.string "{JPN}てつだって くれるから らくちんね!\p"
-	.string "{JPN}{PLAYER}も 2かいに ある\n"
-	.string "{JPN}じぶんの おへやに いってごらん!\p"
-	.string "{JPN}パパが ひっこしの おいわいに\n"
-	.string "{JPN}かってくれた とけいが あるから\l"
-	.string "{JPN}じかんを あわせて おきなさいよ$"
+	.string "お家の 片付けは\n"
+	.string "{JPN}引越し屋さんの ポケモンが\l"
+	.string "{JPN}手伝って くれるから 楽ちんね!\p"
+	.string "{JPN}{PLAYER}も 2階に ある\n"
+	.string "{JPN}自分の お部屋に 行ってごらん!\p"
+	.string "{JPN}パパが 引越しの お祝いに\n"
+	.string "{JPN}買ってくれた 時計が あるから\l"
+	.string "{JPN}時間を 合わせて おきなさいよ$"
 
 PlayersHouse_1F_Text_ArentYouInterestedInRoom:
 	.string "ママ『{PLAYER}\p"
-	.string "{JPN}じぶんの へやを みてこないの?$"
+	.string "{JPN}自分の 部屋を 見てこないの?$"
 
 PlayersHouse_1F_Text_GoSetTheClock:
 	.string "ママ『{PLAYER}\p"
-	.string "{JPN}おへやの とけい あわせてきて$"
+	.string "{JPN}お部屋の 時計 合わせてきて$"
 
 PlayersHouse_1F_Text_OhComeQuickly:
 	.string "ママ『……あ! {PLAYER}! {PLAYER}!\n"
-	.string "{JPN}はやく こっちに いらっしゃい!$"
+	.string "{JPN}早く こっちに いらっしゃい!$"
 
 PlayersHouse_1F_Text_MaybeDadWillBeOn:
-	.string "ママ『トウカの ジムが うつってるわ\n"
-	.string "{JPN}パパが でるかもよ!!$"
+	.string "ママ『トウカの ジムが 映ってるわ\n"
+	.string "{JPN}パパが 出るかもよ!!$"
 
 PlayersHouse_1F_Text_ItsOverWeMissedHim:
-	.string "ママ『あらら…… おわっちゃった\p"
-	.string "{JPN}パパが でてたみたい だったのに ざんねんね$"
+	.string "ママ『あらら…… 終わっちゃった\p"
+	.string "{JPN}パパが 出てたみたい だったのに 残念ね$"
 
 PlayersHouse_1F_Text_GoIntroduceYourselfNextDoor:
-	.string "……あ そうそう! このまち には\n"
-	.string "{JPN}オダマキはかせ っていう\l"
-	.string "{JPN}パパの おともだちが いるの\p"
-	.string "{JPN}はかせの いえは おとなり だから\n"
-	.string "{JPN}きちんと あいさつ してくると いいわ!$"
+	.string "……あ そうそう! この町 には\n"
+	.string "{JPN}オダマキ博士 っていう\l"
+	.string "{JPN}パパの お友達が いるの\p"
+	.string "{JPN}博士の 家は お隣 だから\n"
+	.string "{JPN}きちんと 挨拶 してくると いいわ!$"
 
 PlayersHouse_1F_Text_SeeYouHoney:
-	.string "ママ『いってらっしゃい!$"
+	.string "ママ『行ってらっしゃい!$"
 
 PlayersHouse_1F_Text_DidYouMeetProfBirch:
-	.string "ママ『オダマキはかせ には あえたの?$"
+	.string "ママ『オダマキ博士 には 会えたの?$"
 
 PlayersHouse_1F_Text_YouShouldRestABit:
 	.string "ママ『どう? {PLAYER}\n"
-	.string "{JPN}すこし つかれたんじゃ ないかしら?\p"
-	.string "{JPN}おうちで やすんでいくと いいわ$"
+	.string "{JPN}少し 疲れたんじゃ ないかしら?\p"
+	.string "{JPN}お家で 休んでいくと いいわ$"
 
 PlayersHouse_1F_Text_TakeCareHoney:
-	.string "ママ『じゃあ きをつけてね!$"
+	.string "ママ『じゃあ 気をつけてね!$"
 
 PlayersHouse_1F_Text_GotDadsBadgeHeresSomethingFromMom:
 	.string "ママ『あら\n"
-	.string "{JPN}その バッジ パパから もらったの!?\p"
+	.string "{JPN}その バッジ パパから 貰ったの!?\p"
 	.string "{JPN}じゃあ ママも これ あげようかな$"
 
 PlayersHouse_1F_Text_DontPushYourselfTooHard:
-	.string "あんまり むりは しないでね\n"
-	.string "{JPN}なにか あれば かえって くればいいから\p"
-	.string "{JPN}じゃあ がんばってね!$"
+	.string "あんまり 無理は しないでね\n"
+	.string "{JPN}何か あれば 帰って くればいいから\p"
+	.string "{JPN}じゃあ 頑張ってね!$"
 
 PlayersHouse_1F_Text_IsThatAPokenav:
 	.string "ママ『なあに それ? ポケナビ?\n"
-	.string "{JPN}デボンの ひとから いただいたの?\p"
+	.string "{JPN}デボンの 人から いただいたの?\p"
 	.string "{JPN}じゃあ ママの ことも\n"
-	.string "{JPN}とうろくして もらっちゃおうかな!\p"
+	.string "{JPN}登録して 貰っちゃおうかな!\p"
 	.string "{JPN}…… …… ……$"
 
 PlayersHouse_1F_Text_RegisteredMom:
 	.string "ママを\n"
-	.string "{JPN}ポケナビに とうろく した!$"
+	.string "{JPN}ポケナビに 登録 した!$"
 
 PlayersHouse_1F_Text_Vigoroth1:
 	.string "ふぎーっ$"
@@ -366,69 +366,69 @@ PlayersHouse_1F_Text_Vigoroth2:
 	.string "ふごっ ふご ふご……$"
 
 PlayersHouse_1F_Text_ReportFromPetalburgGym:
-	.string "インタビュアー『…… いじょう\n"
-	.string "{JPN}トウカジムの まえ からでした!$"
+	.string "インタビュアー『…… 以上\n"
+	.string "{JPN}トウカジムの 前 からでした!$"
 
 PlayersHouse_1F_Text_TheresAMovieOnTV:
-	.string "テレビで えいがを やってる!\p"
-	.string "{JPN}おとなと こどもが ふたり ならんで\n"
-	.string "{JPN}おおきな ピアノの うえで おどってる!\p"
-	.string "{JPN}もう いかなきゃ!$"
+	.string "テレビで 映画を やってる!\p"
+	.string "{JPN}大人と 子供が 二人 並んで\n"
+	.string "{JPN}大きな ピアノの 上で 踊ってる!\p"
+	.string "{JPN}もう 行かなきゃ!$"
 
 PlayersHouse_1F_Text_RunningShoesManual:
 	.string "ランニングシューズの\n"
-	.string "{JPN}せつめいしょが ある!\p"
+	.string "{JPN}説明書が ある!\p"
 	.string "{JPN}「ランニングシューズは\n"
-	.string "{JPN} Bボタンを おすことで いままでよりも\l"
-	.string "{JPN} はやく はしれるように なります!\p"
-	.string "{JPN} ランニングシューズを はいて\n"
-	.string "{JPN} おもいっきり そとを はしろう!」$"
+	.string "{JPN} Bボタンを 押すことで 今までよりも\l"
+	.string "{JPN} 速く 走れるように なります!\p"
+	.string "{JPN} ランニングシューズを 履いて\n"
+	.string "{JPN} 思いっきり 外を 走ろう!」$"
 
 PlayersHouse_1F_Text_TicketFromBrineyCameForYou:
 	.string "パパ『ん?\n"
 	.string "{JPN}{PLAYER}じゃ ないか!\p"
-	.string "{JPN}ひさしぶりに かおを みたが\n"
-	.string "{JPN}どこか たくましくなった……\l"
-	.string "{JPN}そんな かんじ だな\p"
+	.string "{JPN}久しぶりに 顔を 見たが\n"
+	.string "{JPN}どこか 逞しくなった……\l"
+	.string "{JPN}そんな 感じ だな\p"
 	.string "{JPN}……おっと そうだった\n"
-	.string "{JPN}ハギさん という ひとから\l"
-	.string "{JPN}おまえあてに なにか とどいていたぞ!$"
+	.string "{JPN}ハギさん という 人から\l"
+	.string "{JPN}お前宛てに 何か 届いていたぞ!$"
 
 PlayersHouse_1F_Text_PortsInSlateportLilycove:
-	.string "パパ『ふねのチケットか……\p"
-	.string "{JPN}ふねに のるなら カイナか ミナモに\n"
-	.string "{JPN}ふねのりばが あったよな$"
+	.string "パパ『船のチケットか……\p"
+	.string "{JPN}船に 乗るなら カイナか ミナモに\n"
+	.string "{JPN}船乗り場が あったよな$"
 
 PlayersHouse_1F_Text_BetterGetBackToGym:
-	.string "では わたしは\n"
-	.string "{JPN}トウカの ジムに もどるよ\p"
+	.string "では 私は\n"
+	.string "{JPN}トウカの ジムに 戻るよ\p"
 	.string "{JPN}ママ\n"
-	.string "{JPN}いえのこと たのんだよ$"
+	.string "{JPN}家のこと 頼んだよ$"
 
 PlayersHouse_1F_Text_DadShouldStayLonger:
 	.string "ママ『パパったら\n"
-	.string "{JPN}ひさしぶりに かえって きたのに\l"
-	.string "{JPN}ポケモンの はなし ばっかり!\p"
+	.string "{JPN}久しぶりに 帰って 来たのに\l"
+	.string "{JPN}ポケモンの 話 ばっかり!\p"
 	.string "{JPN}もっと ゆっくり すれば いいのにね!$"
 
 PlayersHouse_1F_Text_IsThatABreakingStory:
-	.string "ママ『なにかの ニュース かしら?$"
+	.string "ママ『何かの ニュース かしら?$"
 
 PlayersHouse_1F_Text_LatiEmergencyNewsFlash:
-	.string "りんじ ニュース です\p"
-	.string "{JPN}ホウエンちほうの かくちで\n"
-	.string "{JPN}……いろの ポケモンが とんでいた\l"
-	.string "{JPN}という じょうほうが よせられています\p"
-	.string "{JPN}いまのところ しょうたいは\n"
-	.string "{JPN}わかって いない ようです……\p"
-	.string "{JPN}では ひきつづき\n"
-	.string "{JPN}えいがを おたのしみ ください$"
+	.string "臨時 ニュース です\p"
+	.string "{JPN}ホウエン地方の 各地で\n"
+	.string "{JPN}……色の ポケモンが 飛んでいた\l"
+	.string "{JPN}という 情報が 寄せられています\p"
+	.string "{JPN}今のところ 正体は\n"
+	.string "{JPN}分かって いない ようです……\p"
+	.string "{JPN}では 引き続き\n"
+	.string "{JPN}映画を お楽しみ ください$"
 
 PlayersHouse_1F_Text_WhatColorDidTheySay:
 	.string "ママ『ねえ ねえ {PLAYER}\n"
-	.string "{JPN}いまの ニュース\l"
-	.string "{JPN}なにいろの ポケモンって いってたの?$"
+	.string "{JPN}今の ニュース\l"
+	.string "{JPN}何色の ポケモンって 言ってたの?$"
 
 PlayersHouse_1F_Text_StillUnknownPokemon:
 	.string "ママ『へえー まだまだ\n"
-	.string "{JPN}しられていない ポケモンは いるのねえ$"
+	.string "{JPN}知られていない ポケモンは いるのねえ$"

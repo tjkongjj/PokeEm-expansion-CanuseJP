@@ -53,11 +53,11 @@ OldaleTown_Mart_EventScript_Boy::
 	end
 
 OldaleTown_Mart_Text_PokeBallsAreSoldOut:
-	.string "なんでも うりきれ らしくて\nモンスターボール かえないの……$"
+	.string "何でも 売り切れ らしくて\nモンスターボール 買えないの……$"
 
 OldaleTown_Mart_Text_ImGoingToBuyPokeBalls:
-	.string "どんどん モンスターボール かって\nどんどん ポケモン つかまえちゃうわよ!$"
+	.string "どんどん モンスターボール 買って\nどんどん ポケモン 捕まえちゃうわよ!$"
 
 OldaleTown_Mart_Text_RestoreHPWithPotion:
-	.string "ポケモンは たいりょくが なくなると\nたたかう げんきも なくなる\pそんな ときは キズぐすりを つかって\nたいりょくを かいふく してあげるんだ!$"
+	.string "ポケモンは 体力が なくなると\nたたかう 元気も なくなる\pそんな ときは キズぐすりを つかって\n体力を かいふく してあげるんだ!$"
 

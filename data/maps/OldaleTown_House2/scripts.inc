@@ -10,8 +10,8 @@ OldaleTown_House2_EventScript_Man::
 	end
 
 OldaleTown_House2_Text_PokemonLevelUp:
-	.string "ポケモンって たたかうと\nレベルアップして つよくなるのよ!$"
+	.string "ポケモンって 戦うと\nレベルアップして 強くなるのよ!$"
 
 OldaleTown_House2_Text_YoullGoFurtherWithStrongPokemon:
-	.string "つれて あるく ポケモンが つよかったら\nとおくまで いけるように なるね!$"
+	.string "つれて 歩く ポケモンが 強かったら\n遠くまで 行けるように なるね!$"
 

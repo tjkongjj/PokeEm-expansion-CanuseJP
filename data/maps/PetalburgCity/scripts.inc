@@ -698,13 +698,13 @@ PetalburgCity_EventScript_GymBoy::
 	end
 
 PetalburgCity_Text_WhereIsWally:
-	.string "うちの ミツルは どこまで\nあそびに いっちゃったの かしら……\pもう そろそろ シダケタウンに\nでかける じかん だって いうのに……"
+	.string "うちの ミツルは どこまで\n遊びに 行っちゃったの かしら……\pもう そろそろ シダケタウンに\n出かける 時間 だって 言うのに……"
 	.string ""
 	.string ""
 	.string "$"
 
 PetalburgCity_Text_AreYouRookieTrainer:
-	.string "きみ! もしかして……\nトレーナーに なりたて かい?\pぼくら ポケモン トレーナーは\nあたらしい まちに とうちゃく したら\pまずは そこに どんな ジムがあるのか\nかくにん しておく ものなんだ!"
+	.string "きみ! もしかして……\nトレーナーに なりたて かい?\pぼくら ポケモン トレーナーは\n新しい 町に とうちゃく したら\pまずは そこに どんな ジムがあるのか\nかくにん しておく ものなんだ!"
 	.string ""
 	.string ""
 	.string ""
@@ -719,7 +719,7 @@ PetalburgCity_Text_ThisIsGymSign:
 	.string "$"
 
 PetalburgCity_Text_WaterReflection:
-	.string "ぼくの かおが すいめんに うつってる……\pきぼうに あふれた\nかがやく えがお……\pふあんと たたかう\nしずかな ちんもく……\pきみの かおは どんなふうに うつってる?"
+	.string "ぼくの 顔が すいめんに うつってる……\pきぼうに あふれた\nかがやく えがお……\pふあんと たたかう\nしずかな ちんもく……\pきみの 顔は どんなふうに うつってる?"
 	.string ""
 	.string ""
 	.string ""
@@ -727,36 +727,36 @@ PetalburgCity_Text_WaterReflection:
 	.string "$"
 
 PetalburgCity_Text_FullPartyExplanation:
-	.string "ポケモンを すでに 6ぴき もってるときに\nあたらしく ポケモンを つかまえる\pすると パソコン つうしんで じどうてきに\nボックスに おくられるのだよ!"
+	.string "ポケモンを 既に 6匹 持ってる時に\n新しく ポケモンを 捕まえる\pすると パソコン 通信で 自動的に\nボックスに 送られるのだよ!"
 	.string ""
 	.string ""
 	.string "$"
 
 PetalburgCity_Text_GymSign:
-	.string "トウカ シティ ポケモンジム\nリーダー センリ\lつよさを おいもとめる おとこ!"
+	.string "トウカ シティ ポケモンジム\nリーダー センリ\l強さを 追い求める 男!"
 	.string ""
 	.string "$"
 
 PetalburgCity_Text_CitySign:
-	.string "ここは トウカ シティ\nしぜんと ひとが ふれあう まち"
+	.string "ここは トウカ シティ\n自然と 人が 触れ合う 町"
 	.string "$"
 
 PetalburgCity_Text_WallyHouseSign:
-	.string "「ミツルの いえ」$"
+	.string "「ミツルの 家」$"
 
 PetalburgCity_Text_AreYouATrainer:
-	.string "きみ! その いでたちは……\nポケモン トレーナーさん かい?"
+	.string "君! その 出で立ちは……\nポケモン トレーナーさん かい?"
 	.string "$"
 
 PetalburgCity_Text_WellMaybeNot:
-	.string "…… …… ……\pいや それにしては\nふくが あまり よごれて いない……\pデビューしたての トレーナーか\nあるいは ふつうの おこさま…… かな?"
+	.string "…… …… ……\pいや それにしては\n服が あまり 汚れて いない……\pデビューしたての トレーナーか\nあるいは 普通の お子様…… かな?"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 PetalburgCity_Text_ImLookingForTalentedTrainers:
-	.string "わたしは さいのうある トレーナーを\nさがし もとめて\lかくちを たびして いるんだ\pよびとめたりして すまなかったね"
+	.string "私は 才能ある トレーナーを\n探し 求めて\l各地を 旅して いるんだ\p呼び止めたりして すまなかったね"
 	.string ""
 	.string ""
 	.string "$"

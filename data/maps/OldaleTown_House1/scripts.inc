@@ -6,5 +6,5 @@ OldaleTown_House1_EventScript_Woman::
 	end
 
 OldaleTown_House1_Text_LeftPokemonGoesOutFirst:
-	.string "ポケモンしょうぶの とき\nポケモンの リストの ひだりに いる\lポケモンが とびだして たたかうの\pだから つれあるく ポケモンが ふえてきたら\nポケモンの じゅんばんを かえると\lしょうぶが ゆうりに なるかも!$"
+	.string "ポケモン勝負の 時\nポケモンの リストの 左に いる\lポケモンが 飛び出して 戦うの\pだから 連れ歩く ポケモンが 増えてきたら\nポケモンの 順番を 変えると\l勝負が 有利に なるかも!$"
 

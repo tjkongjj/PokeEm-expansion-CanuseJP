@@ -319,36 +319,36 @@ PetalburgWoods_Text_NotAOneToBeFound:
 	.string "うーん\nいないなあ……$"
 
 PetalburgWoods_Text_HaveYouSeenShroomish:
-	.string "ねえ きみきみ このあたりで\nキノココって ポケモン みなかった?\pおじさん あの ポケモン すき なのよね"
+	.string "ねえ きみきみ この辺りで\nキノココって ポケモン 見なかった?\pおじさん あの ポケモン 好き なのよね"
 	.string ""
 	.string "$"
 
 PetalburgWoods_Text_IWasGoingToAmbushYou:
-	.string "まちぶせ していたのに\nいつまでも トウカのもりで うろうろと……\pまちくたびれたから きてやったぞ!"
+	.string "待ち伏せ していたのに\nいつまでも トウカの森で うろうろと……\p待ちくたびれたから 来てやったぞ!"
 	.string ""
 	.string "$"
 
 PetalburgWoods_Text_HandOverThosePapers:
-	.string "やい! デボンの けんきゅういん!\pその しょるいを こっちに よこしやがれ!"
+	.string "やい! デボンの 研究員!\pその 書類を こっちに 寄こしやがれ!"
 	.string "$"
 
 PetalburgWoods_Text_YouHaveToHelpMe:
-	.string "ひやー!\pきみ ポケモントレーナー だよね\nおじさんを たすけてよぉ"
+	.string "ひやー!\p君 ポケモントレーナー だよね\nおじさんを 助けてよぉ"
 	.string ""
 	.string "$"
 
 PetalburgWoods_Text_NoOneCrossesTeamAqua:
-	.string "……ん? なんだ おまえ?\nそいつを かばおう ってのか?\pアクアだんの じゃまを する やつは\nこどもでも ようしゃ しねえ!\lしょうぶ しやがれ!"
+	.string "……ん? 何だ お前?\nそいつを かばおう ってのか?\pアクア団の 邪魔を する 奴は\n子供でも 容赦 しねえ!\l勝負 しやがれ!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 PetalburgWoods_Text_YoureKiddingMe:
-	.string "……つ つよい じゃねーか!$"
+	.string "……つ 強い じゃねーか!$"
 
 PetalburgWoods_Text_YouveGotSomeNerve:
-	.string "むむむ…… アクアだんの\nじゃまを するとは なんて やつ!\lもう いっかい しょうぶ しろ!\p……と いいたい ところ だが\nもう てもちの ポケモンは いない\pそれに カナズミ シティにも アクアだんが\nねらっている ものが あるからな!\pきょうは これぐらいに しといてやらぁ!"
+	.string "むむむ…… アクア団の\n邪魔を するとは なんて 奴!\lもう 一回 勝負 しろ!\p……と 言いたい 所 だが\nもう 手持ちの ポケモンは いない\pそれに カナズミ シティにも アクア団が\n狙っている 物が あるからな!\p今日は これぐらいに しといてやらぁ!"
 	.string ""
 	.string ""
 	.string ""
@@ -358,7 +358,7 @@ PetalburgWoods_Text_YouveGotSomeNerve:
 	.string "$"
 
 PetalburgWoods_Text_ThatWasAwfullyClose:
-	.string "……ふぅ\nあぶない ところ だった!\pきみの おかげで だいじな しょるいを\nうばわれないで すんだよ!\p……そうだ! おれいに\nスーパーボールを あげちゃおう!"
+	.string "……ふぅ\n危ない 所 だった!\p君の おかげで 大事な 書類を\n奪われないで 済んだよ!\p……そうだ! お礼に\nスーパーボールを あげちゃおう!"
 	.string ""
 	.string ""
 	.string ""
@@ -366,20 +366,20 @@ PetalburgWoods_Text_ThatWasAwfullyClose:
 	.string "$"
 
 PetalburgWoods_Text_TeamAquaAfterSomethingInRustboro:
-	.string "……そういえば さっき アクアだんは\n「カナズミにも ねらっている ものがある」\lとか いってたよね……?"
+	.string "……そういえば さっき アクア団は\n「カナズミにも 狙っている 物がある」\lとか 言ってたよね……?"
 	.string ""
 	.string "$"
 
 PetalburgWoods_Text_ICantBeWastingTime:
-	.string "たいへんだ!!\nこうしちゃ いられない!"
+	.string "大変だ!!\nこうしちゃ いられない!"
 	.string "$"
 
 PetalburgWoods_Text_YoureLoadedWithItems:
-	.string "どうぐ いっぱいで\nスーパーボール あげられないね"
+	.string "道具 いっぱいで\nスーパーボール あげられないね"
 	.string "$"
 
 PetalburgWoods_Text_GoBugPokemonTeam:
-	.string "ポケモン いっぱい つかまえた!\pそら いけ!\nぼくの むしポケモン チーム!"
+	.string "ポケモン いっぱい つかまえた!\pそら 行け!\nぼくの 虫ポケモン チーム!"
 	.string ""
 	.string "$"
 
@@ -392,44 +392,44 @@ PetalburgWoods_Text_ImOutOfPokeBalls:
 	.string "$"
 
 PetalburgWoods_Text_InstantlyPopularWithBugPokemon:
-	.string "むしポケモンを がっこうに もっていくと\nそれだけで にんきもの だろ!?"
+	.string "虫ポケモンを 学校に もっていくと\nそれだけで にんきもの だろ!?"
 	.string "$"
 
 PetalburgWoods_Text_CantBePopularIfILose:
 	.string "まけると にんきものに なれないや$"
 
 PetalburgWoods_Text_PeopleRespectYou:
-	.string "でかい むしポケモン もってると\nそれだけで そんけー されるだろ!?"
+	.string "でかい 虫ポケモン もってると\nそれだけで そんけー されるだろ!?"
 	.string "$"
 
 PetalburgWoods_Text_IWantRematch1:
-	.string "むしポケモン そだったら また しょうぶだ!\nポケナビに とうろく するぞ"
+	.string "虫ポケモン そだったら また しょうぶだ!\nポケナビに とうろく するぞ"
 	.string "$"
 
 PetalburgWoods_Text_IWantRematch2:
-	.string "むしポケモン そだったら また しょうぶだ!\nポケナビに とうろく するぞ"
+	.string "虫ポケモン そだったら また しょうぶだ!\nポケナビに とうろく するぞ"
 	.string "$"
 
 PetalburgWoods_Text_MyPokemonHaveGrown:
-	.string "ぼくの むしポケモン そだったぞ!\nこれで また にんきもの だぜ!"
+	.string "ぼくの 虫ポケモン そだったぞ!\nこれで また にんきもの だぜ!"
 	.string "$"
 
 PetalburgWoods_Text_CantBePopularIfLose:
 	.string "まけると にんきものに なれないや$"
 
 PetalburgWoods_Text_IveBeenTrainingHard:
-	.string "つよい ポケモン もってると\nにんきものに なれるだろ?\lだから がんばって そだててるのさ!"
+	.string "強い ポケモン もってると\nにんきものに なれるだろ?\lだから がんばって そだててるのさ!"
 	.string ""
 	.string "$"
 
 PetalburgWoods_Text_StayOutOfTallGrass:
-	.string "よお! おまえの ポケモン げんき?\pてもちの ポケモンが よわっていて\nたたかわせたく ないときは なるべく\lくさむらを よけて あるくと いいよ!"
+	.string "よお! おまえの ポケモン 元気?\pてもちの ポケモンが 弱っていて\nたたかわせたく ないときは なるべく\l草むらを よけて 歩くと いいよ!"
 	.string ""
 	.string ""
 	.string "$"
 
 PetalburgWoods_Text_HiddenItemsExplanation:
-	.string "みえて いなくても\nどうぐが おちてることが あるから\lあしもとを しらべて いるんだ!"
+	.string "見えて いなくても\nどうぐが おちてることが あるから\lあしもとを しらべて いるんだ!"
 	.string ""
 	.string "$"
 
@@ -439,7 +439,7 @@ PetalburgWoods_Text_TryUsingThisItem:
 	.string "$"
 
 PetalburgWoods_Text_MiracleSeedExplanation:
-	.string "きせきのタネを\nポケモンに もたせてあげると くさタイプの\lわざの いりょくが あがるのよ\pきせきのタネの ほかにも\nポケモンに もたせると べんりな\lどうぐが あるらしいわね"
+	.string "きせきのタネを\nポケモンに もたせてあげると 草タイプの\lわざの いりょくが 上がるのよ\pきせきのタネの ほかにも\nポケモンに もたせると べんりな\lどうぐが あるらしいわね"
 	.string ""
 	.string ""
 	.string ""
@@ -447,7 +447,7 @@ PetalburgWoods_Text_MiracleSeedExplanation:
 	.string "$"
 
 PetalburgWoods_Text_TrainerTipsExperience:
-	.string "おとくな けいじばん!!\pしょうぶの とき\nいちど でも かおをだした ポケモンは\lけいけんちが もらえます!\pよわい ポケモンを リストの ひだりにして\nしょうぶのとき すぐに こうたい!\lこれで よわい ポケモンも そだちます!"
+	.string "お得な 掲示板!!\p勝負の 時\n一度 でも 顔を出した ポケモンは\l経験値が もらえます!\p弱い ポケモンを リストの 左にして\n勝負の時 すぐに 交代!\lこれで 弱い ポケモンも 育ちます!"
 	.string ""
 	.string ""
 	.string ""
@@ -456,7 +456,7 @@ PetalburgWoods_Text_TrainerTipsExperience:
 	.string "$"
 
 PetalburgWoods_Text_TrainerTipsPP:
-	.string "おとくな けいじばん!!\pポケモンには ヒットポイントの ほかに\nわざを くりだす ちからの もと\lパワーポイント というものが あります\pわざの パワーポイントが なくなったときも\nポケモンセンターに いきましょう!"
+	.string "お得な 掲示板!!\pポケモンには ヒットポイントの 他に\n技を 繰り出す 力の 元\lパワーポイント という物が あります\p技の パワーポイントが 無くなった時も\nポケモンセンターに 行きましょう!"
 	.string ""
 	.string ""
 	.string ""

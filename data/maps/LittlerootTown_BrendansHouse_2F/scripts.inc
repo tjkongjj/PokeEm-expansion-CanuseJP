@@ -270,30 +270,30 @@ PlayersHouse_2F_EventScript_GameCube::
 	end
 
 PlayersHouse_2F_Text_ClockIsStopped:
-	.string "かべの とけいが とまっている……\p"
-	.string "{JPN}じかんを あわせて おかなくちゃ!$"
+	.string "壁の 時計が 止まっている……\p"
+	.string "{JPN}時間を 合わせて おかなくちゃ!$"
 
 PlayersHouse_2F_Text_HowDoYouLikeYourRoom:
 	.string "ママ『{PLAYER}\n"
-	.string "{JPN}どう あたらしい へやは?\p"
-	.string "{JPN}うん! きれいに かたづいてるわね!\n"
-	.string "{JPN}したも もう かたづいたわ\l"
-	.string "{JPN}ポケモンが いると ほんとうに らくね!\p"
-	.string "{JPN}そうだ! つくえの うえの ものも\n"
-	.string "{JPN}だいじょうぶか みておいてね$"
+	.string "{JPN}どう 新しい 部屋は?\p"
+	.string "{JPN}うん! 綺麗に 片付いてるわね!\n"
+	.string "{JPN}下も もう 片付いたわ\l"
+	.string "{JPN}ポケモンが いると 本当に 楽ね!\p"
+	.string "{JPN}そうだ! 机の 上の 物も\n"
+	.string "{JPN}大丈夫か 見ておいてね$"
 
 PlayersHouse_2F_Text_Notebook:
-	.string "{PLAYER}は ノートを ひらいた!\p"
-	.string "{JPN}たんけんの こころえ その1\n"
-	.string "{JPN}スタートボタンで メニューが ひらく!\p"
-	.string "{JPN}たんけんの こころえ その2\n"
-	.string "{JPN}ポケモン レポートで きろく できる!\p"
-	.string "{JPN}あとは まっしろ だ……$"
+	.string "{PLAYER}は ノートを 開いた!\p"
+	.string "{JPN}探検の 心得 その1\n"
+	.string "{JPN}スタートボタンで メニューが 開く!\p"
+	.string "{JPN}探検の 心得 その2\n"
+	.string "{JPN}ポケモン レポートで 記録 できる!\p"
+	.string "{JPN}あとは 真っ白 だ……$"
 
 Common_Text_LookCloserAtMap:
-	.string "{PLAYER}は ホウエンちほうの\nタウンマップに かおを ちかづけた!$"
+	.string "{PLAYER}は ホウエン地方の\nタウンマップに 顔を 近づけた!$"
 
 PlayersHouse_2F_Text_ItsAGameCube:
 	.string "ゲームキューブが ある!\p"
-	.string "{JPN}コントローラの かわりに\n"
-	.string "{JPN}ゲームボーイ アドバンスが つながってる!$"
+	.string "{JPN}コントローラの 代わりに\n"
+	.string "{JPN}ゲームボーイ アドバンスが 繋がってる!$"

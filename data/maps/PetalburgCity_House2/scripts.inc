@@ -10,8 +10,8 @@ PetalburgCity_House2_EventScript_SchoolKid::
 	end
 
 PetalburgCity_House2_Text_NormanBecameGymLeader:
-	.string "この まちの あたらしい\nジムリーダーに なった センリさん\pとおくに すんでいた ごかぞくを\nこっちに よびよせた らしいのよね$"
+	.string "この 町の 新しい\nジムリーダーに なった センリさん\p遠くに 住んでいた ご家族を\nこっちに 呼び寄せた らしいのよね$"
 
 PetalburgCity_House2_Text_BattledNormanOnce:
-	.string "まえに いちど しょうぶ してみたけど\nさすがに センリさんは つよいね!\pなんというか こう……\p「ポケモン ひとすじに いきる!」\nっていうのを ヒシヒシと かんじたよ!$"
+	.string "前に 一度 しょうぶ してみたけど\nさすがに センリさんは 強いね!\pなんというか こう……\p「ポケモン ひとすじに 生きる!」\nっていうのを ヒシヒシと かんじたよ!$"
 

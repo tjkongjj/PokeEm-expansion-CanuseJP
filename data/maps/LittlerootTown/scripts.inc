@@ -905,73 +905,73 @@ LittlerootTown_EventScript_GiveRunningShoes::
 	return
 
 LittlerootTown_Text_OurNewHomeLetsGoInside:
-	.string "ママ『{PLAYER} おつかれさま!\p"
-	.string "{JPN}ながいあいだ トラックに ゆられて\n"
-	.string "{JPN}たいへん だったでしょ?\p"
+	.string "ママ『{PLAYER} お疲れさま!\p"
+	.string "{JPN}長い間 トラックに 揺られて\n"
+	.string "{JPN}大変 だったでしょ?\p"
 	.string "{JPN}ここが ミシロタウンよ!\p"
-	.string "{JPN}どう? これが わたしたちの\n"
-	.string "{JPN}あたらしい おうち!\p"
-	.string "{JPN}ちょっと こふうな かんじで\n"
-	.string "{JPN}すみやすそうな ところ でしょ?\p"
-	.string "{JPN}こんどは {PLAYER}の おへやも あるのよ!\n"
-	.string "{JPN}さあ なかに はいりましょ!$"
+	.string "{JPN}どう? これが 私たちの\n"
+	.string "{JPN}新しい お家!\p"
+	.string "{JPN}ちょっと 古風な 感じで\n"
+	.string "{JPN}住みやすそうな 所 でしょ?\p"
+	.string "{JPN}今度は {PLAYER}の お部屋も あるのよ!\n"
+	.string "{JPN}さあ 中に 入りましょ!$"
 
 LittlerootTown_Text_WaitPlayer:
-	.string "ママ『まって {PLAYER}!$"
+	.string "ママ『待って {PLAYER}!$"
 
 LittlerootTown_Text_WearTheseRunningShoes:
 	.string "ママ『{PLAYER}! {PLAYER}!\n"
-	.string "{JPN}オダマキはかせに あいさつ した?\p"
+	.string "{JPN}オダマキ博士に 挨拶 した?\p"
 	.string "{JPN}あら! かわいい ポケモン!\n"
-	.string "{JPN}オダマキはかせ に いただいたのね\p"
-	.string "{JPN}やっぱり パパの こども なのね……\n"
-	.string "{JPN}ポケモンと いっしょに いるのが\l"
-	.string "{JPN}さまに なっているわよ!\p"
-	.string "{JPN}ほらっ! ぼうけんに でるなら\n"
-	.string "{JPN}ランニングシューズを はくと いいわ!\p"
-	.string "{JPN}いろんな ところ\n"
-	.string "{JPN}はしれるように なるわよ!$"
+	.string "{JPN}オダマキ博士 に いただいたのね\p"
+	.string "{JPN}やっぱり パパの 子供 なのね……\n"
+	.string "{JPN}ポケモンと 一緒に いるのが\l"
+	.string "{JPN}様に なっているわよ!\p"
+	.string "{JPN}ほらっ! 冒険に 出るなら\n"
+	.string "{JPN}ランニングシューズを 履くと いいわ!\p"
+	.string "{JPN}いろんな 所\n"
+	.string "{JPN}走れるように なるわよ!$"
 
 LittlerootTown_Text_SwitchShoesWithRunningShoes:
 	.string "{PLAYER}は ランニングシューズに\n"
-	.string "{JPN}はきかえた!$"
+	.string "{JPN}履き替えた!$"
 
 LittlerootTown_Text_ExplainRunningShoes:
 	.string "ママ『{PLAYER}!\n"
-	.string "{JPN}これが せつめいしょ よ\p"
+	.string "{JPN}これが 説明書 よ\p"
 	.string "{JPN}「ランニングシューズは\n"
-	.string "{JPN} Bボタンを おすことで いままでよりも\l"
-	.string "{JPN} はやく はしれるように なります!\p"
-	.string "{JPN} ランニングシューズを はいて\n"
-	.string "{JPN} おもいっきり そとを はしろう!」$"
+	.string "{JPN} Bボタンを 押すことで 今までよりも\l"
+	.string "{JPN} 速く 走れるように なります!\p"
+	.string "{JPN} ランニングシューズを 履いて\n"
+	.string "{JPN} 思いっきり 外を 走ろう!」$"
 
 LittlerootTown_Text_ComeHomeIfAnythingHappens:
 	.string "…… …… ……\n"
 	.string "{JPN}…… …… ……\p"
-	.string "{JPN}あなたが じぶんの ポケモンを\n"
-	.string "{JPN}もつように なった だなんて……\l"
-	.string "{JPN}パパが しったら おおよろこび するわよ!\p"
-	.string "{JPN}……でも むりは しないでね\n"
-	.string "{JPN}なにか あれば かえって くればいいから\p"
-	.string "{JPN}じゃあ がんばってね!$"
+	.string "{JPN}あなたが 自分の ポケモンを\n"
+	.string "{JPN}持つように なった だなんて……\l"
+	.string "{JPN}パパが 知ったら 大喜び するわよ!\p"
+	.string "{JPN}……でも 無理は しないでね\n"
+	.string "{JPN}何か あれば 帰って くればいいから\p"
+	.string "{JPN}じゃあ 頑張ってね!$"
 
 LittlerootTown_Text_CanUsePCToStoreItems:
-	.string "パソコンを つかえば\n"
-	.string "{JPN}どうぐや ポケモンが ほぞん できるんだ!\p"
-	.string "{JPN}かがくの ちからって しびれるーっ!$"
+	.string "パソコンを 使えば\n"
+	.string "{JPN}道具や ポケモンが 保存 できるんだ!\p"
+	.string "{JPN}科学の 力って 痺れるーっ!$"
 
 LittlerootTown_Text_BirchSpendsDaysInLab:
 	.string "ずーっと けんきゅうしつに こもって\n"
-	.string "{JPN}しらべものを しているかと おもえば\l"
-	.string "{JPN}とつぜん のやまに とびだしていく……\p"
+	.string "{JPN}しらべものを しているかと 思えば\l"
+	.string "{JPN}とつぜん 野山に とびだしていく……\p"
 	.string "{JPN}オダマキはかせって いったい\n"
-	.string "{JPN}いつ うちに かえっているんだろう?$"
+	.string "{JPN}いつ うちに 帰っているんだろう?$"
 
 LittlerootTown_Text_IfYouGoInGrassPokemonWillJumpOut:
 	.string "あの あの あのね!\p"
-	.string "{JPN}ここから さきの どうろ\n"
-	.string "{JPN}くさむらに はいると\l"
-	.string "{JPN}やせいの ポケモンが でてくるの!$"
+	.string "{JPN}ここから 先の どうろ\n"
+	.string "{JPN}草むらに 入ると\l"
+	.string "{JPN}野生の ポケモンが 出てくるの!$"
 
 LittlerootTown_Text_DangerousIfYouDontHavePokemon:
 	.string "じぶんの ポケモンを もってないと\n"
@@ -979,43 +979,43 @@ LittlerootTown_Text_DangerousIfYouDontHavePokemon:
 
 LittlerootTown_Text_CanYouGoSeeWhatsHappening:
 	.string "ねえ ねえ!\p"
-	.string "{JPN}いま まちの そとから\n"
-	.string "{JPN}こわーい ポケモンの こえが きこえたよ!\p"
-	.string "{JPN}なにが おこってるのか みにいきたいけど\n"
+	.string "{JPN}今 町の 外から\n"
+	.string "{JPN}こわーい ポケモンの 声が 聞こえたよ!\p"
+	.string "{JPN}何が おこってるのか 見に行きたいけど\n"
 	.string "{JPN}わたし ポケモン もってないし……\p"
 	.string "{JPN}{STR_VAR_1}\n"
-	.string "{JPN}わたしの かわりに みてきて くれる?$"
+	.string "{JPN}わたしの かわりに 見てきて くれる?$"
 
 LittlerootTown_Text_YouSavedBirch:
 	.string "{STR_VAR_1}の おかげで\n"
 	.string "{JPN}はかせ たすかった! よかったー$"
 
 LittlerootTown_Text_GoodLuckCatchingPokemon:
-	.string "ポケモンを つかまえに いくの?\n"
+	.string "ポケモンを つかまえに 行くの?\n"
 	.string "{JPN}がんばってね!$"
 
 LittlerootTown_Text_TownSign:
 	.string "ここは ミシロ タウン\n"
-	.string "{JPN}どんな いろにも そまらない まち$"
+	.string "{JPN}どんな 色にも 染まらない 町$"
 
 LittlerootTown_Text_ProfBirchsLab:
-	.string "「オダマキ ポケモン けんきゅうじょ」$"
+	.string "「オダマキ ポケモン 研究所」$"
 
 LittlerootTown_Text_PlayersHouse:
-	.string "「{PLAYER}の いえ」$"
+	.string "「{PLAYER}の 家」$"
 
 LittlerootTown_Text_ProfBirchsHouse:
-	.string "「オダマキ はかせの いえ」$"
+	.string "「オダマキ 博士の 家」$"
 
 LittlerootTown_Text_BirchSomethingToShowYouAtLab:
 	.string "オダマキ『いやー {PLAYER}{KUN}!\n"
-	.string "{JPN}それにしても みごと だったね\p"
-	.string "{JPN}さいしょに きみを みたときから\n"
-	.string "{JPN}ただもの ではないと おもったけど\l"
+	.string "{JPN}それにしても 見事 だったね\p"
+	.string "{JPN}最初に 君を 見た時から\n"
+	.string "{JPN}只者 ではないと 思ったけど\l"
 	.string "{JPN}まさか これほど とはねえ\p"
 	.string "{JPN}そうそう!\n"
-	.string "{JPN}きみに あげた ポケモンずかん\l"
-	.string "{JPN}まだ もってるよね?\p"
-	.string "{JPN}ちょっと はなしが あるから\n"
-	.string "{JPN}いっしょに けんきゅうじょまで おいで$"
+	.string "{JPN}君に あげた ポケモン図鑑\l"
+	.string "{JPN}まだ 持ってるよね?\p"
+	.string "{JPN}ちょっと 話が あるから\n"
+	.string "{JPN}一緒に 研究所まで おいで$"
 

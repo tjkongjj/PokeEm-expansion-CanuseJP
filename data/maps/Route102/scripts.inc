@@ -74,7 +74,7 @@ Route102_EventScript_Allen::
 	end
 
 Route102_Text_WatchMeCatchPokemon:
-	.string "ミツル『{PLAYER}さん……\nポケモンって こういう くさむらに\lいたり するんでしょ……?\pぼくが じょうずに　つかまえられるか\nそこで みてて くださいね……\p……うわっ!!$"
+	.string "ミツル『{PLAYER}さん……\nポケモンって こういう 草むらに\lいたり するんでしょ……?\pぼくが じょうずに　つかまえられるか\nそこで 見てて くださいね……\p……うわっ!!$"
 
 Route102_Text_WallyIDidIt:
 	.string "ミツル『やった…… ぼくの……\nぼくの ポケモンだ……!!$"
@@ -83,13 +83,13 @@ Route102_Text_LetsGoBack:
 	.string "{PLAYER}さん ありがとう!\nジムに もどろうよ!$"
 
 Route102_Text_ImNotVeryTall:
-	.string "ぼく…… せが ひくいから\nくさむらを あるくと もぐっちゃうんだ\pハッパが はなの あなに はいって\nふぁ　ふぁ ふぁ ふぁ……\pぶわっくしょーん!$"
+	.string "ぼく…… せが 低いから\n草むらを 歩くと もぐっちゃうんだ\pはっぱが はなの あなに 入って\nふぁ　ふぁ ふぁ ふぁ……\pぶわっくしょーん!$"
 
 Route102_Text_CatchWholeBunchOfPokemon:
 	.string "ポケモン たくさん つかまえよーっと!$"
 
 Route102_Text_RouteSignOldale:
-	.string "ここは 102ばん どうろ\n{RIGHT_ARROW} コトキタウン$"
+	.string "ここは 102番道路\n{RIGHT_ARROW} コトキタウン$"
 
 Route102_Text_RouteSignPetalburg:
-	.string "ここは 102ばん どうろ\n{LEFT_ARROW} トウカシティ$"
+	.string "ここは 102番道路\n{LEFT_ARROW} トウカシティ$"

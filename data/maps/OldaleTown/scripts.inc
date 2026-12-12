@@ -341,53 +341,53 @@ OldaleTown_Movement_ReturnToOriginalPosition:
 
 OldaleTown_Text_SavingMyProgress:
 	.string "ちょっと ひとやすみ したいから\n"
-	.string "{JPN}レポート かいてるの$"
+	.string "{JPN}レポート 書いてるの$"
 
 OldaleTown_Text_IWorkAtPokemonMart:
-	.string "おれ フレンドリィショップの てんいん!\p"
-	.string "{JPN}きみ! きみ!\n"
+	.string "俺 フレンドリィショップの 店員!\p"
+	.string "{JPN}君! 君!\n"
 	.string "{JPN}ちょっと ついてきて!$"
 
 OldaleTown_Text_ThisIsAPokemonMart:
 	.string "ここが フレンドリィショップ!\n"
-	.string "{JPN}あおい やねが めじるし なのさ!\p"
-	.string "{JPN}ポケモンを つかまえる ボールとか\n"
-	.string "{JPN}いろんな グッズを うってるよ!\p"
+	.string "{JPN}青い 屋根が 目印 なのさ!\p"
+	.string "{JPN}ポケモンを 捕まえる ボールとか\n"
+	.string "{JPN}いろんな グッズを 売ってるよ!\p"
 	.string "{JPN}キミには サービスとして\n"
 	.string "{JPN}これを あげよう!$"
 
 OldaleTown_Text_PotionExplanation:
-	.string "どんな ときでも つかえる\n"
-	.string "{JPN}キズぐすりは ばあいに よっては\l"
-	.string "{JPN}ポケモンセンターより たよりに なるからね$"
+	.string "どんな 時でも 使える\n"
+	.string "{JPN}キズぐすりは 場合に よっては\l"
+	.string "{JPN}ポケモンセンターより 頼りに なるからね$"
 
 OldaleTown_Text_WaitDontComeInHere:
 	.string "あーー!\n"
-	.string "{JPN}こっちに はいらないで くれよ!\p"
-	.string "{JPN}めずらしい ポケモンの あしあとを\n"
-	.string "{JPN}はっけん したんだ!\l"
-	.string "{JPN}スケッチが おわるまで まっててくれよ$"
+	.string "{JPN}こっちに 入らないで くれよ!\p"
+	.string "{JPN}珍しい ポケモンの 足跡を\n"
+	.string "{JPN}発見 したんだ!\l"
+	.string "{JPN}スケッチが 終わるまで 待っててくれよ$"
 
 OldaleTown_Text_DiscoveredFootprints:
-	.string "めずらしい ポケモンの あしあとを\n"
-	.string "{JPN}はっけん したんだ!\l"
-	.string "{JPN}スケッチが おわるまで まっててくれよ$"
+	.string "珍しい ポケモンの 足跡を\n"
+	.string "{JPN}発見 したんだ!\l"
+	.string "{JPN}スケッチが 終わるまで 待っててくれよ$"
 
 OldaleTown_Text_FinishedSketchingFootprints:
-	.string "かんせい させた めずらしい\n"
-	.string "{JPN}ポケモンの あしあとの スケッチ\l"
-	.string "{JPN}よくみたら じぶんの あしあと だったよ……$"
+	.string "完成 させた 珍しい\n"
+	.string "{JPN}ポケモンの 足跡の スケッチ\l"
+	.string "{JPN}よく見たら 自分の 足跡 だったよ……$"
 
 OldaleTown_Text_MayLetsGoBack:
 	.string "ハルカ『{PLAYER}{KUN}!\n"
 	.string "{JPN}こっち こっち!\l"
-	.string "{JPN}はやく かえろうよ!$"
+	.string "{JPN}早く 帰ろうよ!$"
 
 OldaleTown_Text_BrendanLetsGoBack:
-	.string "ユウキ『オレ さきに\n"
-	.string "{JPN}けんきゅうじょに もどるから\l"
-	.string "{JPN}{PLAYER}も はやく こいよな$"
+	.string "ユウキ『オレ 先に\n"
+	.string "{JPN}研究所に 戻るから\l"
+	.string "{JPN}{PLAYER}も 早く 来いよな$"
 
 OldaleTown_Text_TownSign:
 	.string "ここは コトキ タウン\n"
-	.string "{JPN}なにかが かすかに はじまる ところ$"
+	.string "{JPN}何かが 微かに 始まる 所$"

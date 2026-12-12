@@ -53,20 +53,20 @@ PetalburgCity_PokemonCenter_1F_EventScript_SayMudkipType::
 	return
 
 PetalburgCity_PokemonCenter_1F_Text_PCStorageSystem:
-	.string "パソコンで つかえる\nポケモン あずかり システム……\pつくった やつは\nすげー かがくに くわしいんだろうな!$"
+	.string "パソコンで 使える\nポケモン 預かり システム……\p作った やつは\nすげー 科学に 詳しいんだろうな!$"
 
 PetalburgCity_PokemonCenter_1F_Text_OranBerryRegainedHP:
-	.string "ポケモンに オレンのみ を たべさせたら\nたいりょくが かいふく したんだぜ!$"
+	.string "ポケモンに オレンのみ を 食べさせたら\n体力が かいふく したんだぜ!$"
 
 PetalburgCity_PokemonCenter_1F_Text_ManyTypesOfPokemon:
-	.string "ポケモンには\nいろいろ タイプが あるの!\pで タイプには あいしょうが あるから\nポケモンしょうぶの とき\lゆうり だったり ふり だったりするの$"
+	.string "ポケモンには\n色々 タイプが あるの!\pで タイプには 相性が あるから\nポケモン勝負の 時\l有利 だったり 不利 だったりするの$"
 
 PetalburgCity_PokemonCenter_1F_Text_TreeckoIsGrassType:
-	.string "たとえば あなたの キモリは\nくさタイプ でしょ\pみずタイプや じめんタイプに つよくて\nほのおタイプが にがて なのよね!$"
+	.string "例えば あなたの キモリは\nくさタイプ でしょ\pみずタイプや じめんタイプに 強くて\nほのおタイプが 苦手 なのよね!$"
 
 PetalburgCity_PokemonCenter_1F_Text_TorchicIsFireType:
-	.string "たとえば あなたの\nアチャモは ほのおタイプ でしょ\pくさタイプや むしタイプに つよくて\nみずタイプが にがて なんだ!$"
+	.string "例えば あなたの\nアチャモは ほのおタイプ でしょ\pくさタイプや むしタイプに 強くて\nみずタイプが 苦手 なんだ!$"
 
 PetalburgCity_PokemonCenter_1F_Text_MudkipIsWaterType:
-	.string "たとえば あなたの\nミズゴロウは みずタイプ だよね\pほのおタイプに つよくて\nくさタイプや でんきタイプが にがて ね!$"
+	.string "例えば あなたの\nミズゴロウは みずタイプ だよね\pほのおタイプに 強くて\nくさタイプや でんきタイプが 苦手 ね!$"
 

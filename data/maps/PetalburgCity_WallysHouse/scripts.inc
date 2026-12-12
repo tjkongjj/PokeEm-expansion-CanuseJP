@@ -66,28 +66,28 @@ PetalburgCity_WallysHouse_EventScript_ReceivedHMSurf::
 	end
 
 PetalburgCity_WallysHouse_Text_ThanksForPlayingWithWally:
-	.string "きみは……\nそうか {PLAYER}{KUN} だね?\pさっきは ミツルの あいてを してくれて\nありがとう……\pあのこは うまれた ときから\nからだが じょうぶでは なくてね\pそれで すこしの あいだ シダケタウンの\nわたしの しんせきの うちで\lあずかってもらう ことに したんだよ\pあそこは ここよりも ずっと\nくうきが きれいな ところ だからね!\p……で ミツルかい? ミツルなら\nもう しゅっぱつ していったよ\pいまごろは どの あたりかなあ……$"
+	.string "君は……\nそうか {PLAYER}{KUN} だね?\pさっきは ミツルの 相手を してくれて\nありがとう……\pあの子は 生まれた 時から\n体が 丈夫では なくてね\pそれで 少しの 間 シダケタウンの\n私の 親戚の 家で\l預かってもらう ことに したんだよ\pあそこは ここよりも ずっと\n空気が きれいな ところ だからね!\p……で ミツルかい? ミツルなら\nもう 出発 していったよ\p今頃は どの 辺りかなあ……$"
 
 PetalburgCity_WallysHouse_Text_WonderHowWallyIsDoing:
 	.string "ミツルは どうしてるかなあ……$"
 
 PetalburgCity_WallysHouse_Text_PleaseExcuseUs:
-	.string "{PLAYER}{KUN}!\nむりに よびだして すまなかったね!\pミツルは シダケタウンに いってから\nすっかり げんきを とりもどしたよ!\pそれも みんな きみの おかげさ!\pなにしろ このまちを でるときに\nミツルが ポケモンを つかまえるのを\lてつだって くれただろう?\pあのときの ことが ミツルは とっても\nうれしかった らしいんだ!\pいや ミツル だけじゃない\nちちおやの わたしも うれしいよ!\pあのこに きみの ような\nやさしい ともだちが できたことが ね!\pそのおれい という わけでは ないけど\nこれを うけとって くれないか!$"
+	.string "{PLAYER}{KUN}!\n無理に 呼び出して すまなかったね!\pミツルは シダケタウンに 行ってから\nすっかり 元気を 取り戻したよ!\pそれも みんな 君の おかげさ!\p何しろ この町を 出る時に\nミツルが ポケモンを 捕まえるのを\l手伝って くれただろう?\pあの時の ことが ミツルは とっても\nうれしかった らしいんだ!\pいや ミツル だけじゃない\n父親の 私も うれしいよ!\pあの子に 君の ような\n優しい 友達が できたことが ね!\pそのお礼 という わけでは ないけど\nこれを 受け取って くれないか!$"
 
 PetalburgCity_WallysHouse_Text_SurfGoAllSortsOfPlaces:
-	.string "なみのりを つかえるように なれば\n"
-	.string "いろんな ばしょに いけるように なるよ！$"
+	.string "なみのりを 使えるように なれば\n"
+	.string "色んな 場所に 行けるように なるよ!$"
 
 PetalburgCity_WallysHouse_Text_WallyIsComingHomeSoon:
-	.string "もうすぐ ミツルが かえってくるぞ!\nたのしみだなあ……!$"
+	.string "もうすぐ ミツルが 帰ってくるぞ!\n楽しみだなあ……!$"
 
 PetalburgCity_WallysHouse_Text_YouMetWallyInEverGrandeCity:
-	.string "ええっ!? サイユウシティで\nミツルと であった だって……?\pんもう {PLAYER}{KUN}ってばー\pいくら あのこが げんきに なったからって\nそんな とおくの まち まで\lひとりで いけるわけ ないよねえ……$"
+	.string "ええっ!? サイユウシティで\nミツルと 出会った だって……?\pんもう {PLAYER}{KUN}ってばー\pいくら あの子が 元気に なったからって\nそんな 遠くの 町 まで\l一人で 行けるわけ ないよねえ……$"
 
 PetalburgCity_WallysHouse_Text_WallyWasReallyHappy:
-	.string "ミツルが ポケモンを つかまえた って\n"
-	.string "すごく うれしそうに はなしていたの\p"
-	.string "あのこの あんな えがお ひさしぶり$"
+	.string "ミツルが ポケモンを 捕まえた って\n"
+	.string "すごく うれしそうに 話していたの\p"
+	.string "あの子の あんな 笑顔 久しぶり$"
 
 PetalburgCity_WallysHouse_Text_WallyLeftWithoutTelling:
-	.string "うちの しゅじんには ないしょ だけど\pじつは ミツルったら シダケタウンを\nかってに でて いっちゃった らしいの……\pあのこ からだは よわかったけど\nあんがい しっかりした せいかく だから\lかならず ぶじで かえってくると\lわたしは しんじてるわ!$"
+	.string "うちの 主人には 内緒 だけど\p実は ミツルったら シダケタウンを\n勝手に 出て 行っちゃった らしいの……\pあの子 体は 弱かったけど\n案外 しっかりした 性格 だから\l必ず 無事で 帰ってくると\l私は 信じてるわ!$"

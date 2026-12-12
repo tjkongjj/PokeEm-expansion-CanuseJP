@@ -287,69 +287,69 @@ Route103_EventScript_Isabelle::
 	end
 
 Route103_Text_MayRoute103Pokemon:
-	.string "ハルカ『えーと 103ばん どうろに いる\n"
+	.string "ハルカ『えーと 103番道路に いる\n"
 	.string "{JPN}ポケモンは あれと あれね……$"
 
 Route103_Text_MayLetsBattle:
 	.string "あら {PLAYER}{KUN}!\p"
-	.string "{JPN}……そうか! おとうさん から\n"
+	.string "{JPN}……そうか! お父さん から\n"
 	.string "{JPN}ポケモンを プレゼントして もらったのね!\p"
 	.string "{JPN}せっかくだから ちょっと\n"
-	.string "{JPN}ポケモンしょうぶ しようよ!\p"
+	.string "{JPN}ポケモン勝負 しようよ!\p"
 	.string "{JPN}トレーナーって どんな ものか\n"
-	.string "{JPN}あたしが おしえて あげるから!$"
+	.string "{JPN}あたしが 教えて あげるから!$"
 
 Route103_Text_MayDefeated:
-	.string "うわっ! すごい すごい!\n{PLAYER}{KUN} つよい じゃない!$"
+	.string "うわっ! すごい すごい!\n{PLAYER}{KUN} 強い じゃない!$"
 
 Route103_Text_MayTimeToHeadBack:
-	.string "ハルカ『あたし おとうさんが\n"
-	.string "{JPN}あなたの ことを ちゅうもく するのも\l"
-	.string "{JPN}わかるような きが する!\p"
+	.string "ハルカ『あたし お父さんが\n"
+	.string "{JPN}あなたの ことを 注目 するのも\l"
+	.string "{JPN}分かるような 気が する!\p"
 	.string "{JPN}だって もらって すぐの ポケモンが\n"
-	.string "{JPN}もう あなたに なついているもの!\p"
+	.string "{JPN}もう あなたに 懐いているもの!\p"
 	.string "{JPN}あなたなら どんな ポケモンとでも\n"
-	.string "{JPN}なかよく なれるかも!\p"
+	.string "{JPN}仲良く なれるかも!\p"
 	.string "{JPN}じゃあ\n"
-	.string "{JPN}けんきゅうじょに かえろっか!$"
+	.string "{JPN}研究所に 帰ろっか!$"
 
 Route103_Text_BrendanRoute103Pokemon:
 	.string "ユウキ『そうか あいつと あいつが\n"
-	.string "{JPN}103ばん どうろに いる ポケモンか……$"
+	.string "{JPN}103番道路に いる ポケモンか……$"
 
 Route103_Text_BrendanLetsBattle:
 	.string "おや? {PLAYER}!\p"
-	.string "{JPN}……そうか とうさん から\n"
+	.string "{JPN}……そうか 父さん から\n"
 	.string "{JPN}ポケモンを もらったのか\p"
 	.string "{JPN}じゃあ ついでだ\n"
-	.string "{JPN}ポケモンしょうぶ してやろうか?\p"
+	.string "{JPN}ポケモン勝負 してやろうか?\p"
 	.string "{JPN}トレーナーって どんな ものか\n"
-	.string "{JPN}オレが おしえてやるよ!$"
+	.string "{JPN}オレが 教えてやるよ!$"
 
 Route103_Text_BrendanDefeated:
 	.string "ふうん\n"
-	.string "{JPN}{PLAYER}って つよいんだね$"
+	.string "{JPN}{PLAYER}って 強いんだね$"
 
 Route103_Text_BrendanTimeToHeadBack:
-	.string "ユウキ『とうさんが\n"
-	.string "{JPN}{PLAYER}の ことを ちゅうもく するのも\l"
-	.string "{JPN}わかったような きが する……\p"
+	.string "ユウキ『父さんが\n"
+	.string "{JPN}{PLAYER}の ことを 注目 するのも\l"
+	.string "{JPN}分かったような 気が する……\p"
 	.string "{JPN}もらって すぐの ポケモンが\n"
-	.string "{JPN}もう なついているよ\p"
+	.string "{JPN}もう 懐いているよ\p"
 	.string "{JPN}{PLAYER}なら どんな ポケモンとでも\n"
-	.string "{JPN}なかよく なれるかも しれないな\p"
+	.string "{JPN}仲良く なれるかも しれないな\p"
 	.string "{JPN}じゃ\n"
-	.string "{JPN}けんきゅうじょに もどろうか$"
+	.string "{JPN}研究所に 戻ろうか$"
 
 Route103_Text_ShouldHaveBroughtPotion:
 	.string "ぼくの ポケモン もう へろへろ……\n"
 	.string "{JPN}キズぐすり もってくれば よかった……$"
 
 Route103_Text_ShortcutToOldale:
-	.string "ここから うみを わたっていけば\n"
-	.string "{JPN}コトキタウンまで ちかみちが できるぞ!\p"
-	.string "{JPN}ふふふ おとくな じょうほう だろ?$"
+	.string "ここから 海を 渡っていけば\n"
+	.string "{JPN}コトキタウンまで 近道が できるぞ!\p"
+	.string "{JPN}ふふふ お得な 情報 だろ?$"
 
 Route103_Text_RouteSign:
-	.string "ここは 103ばん どうろ\n"
+	.string "ここは 103番道路\n"
 	.string "{JPN}{DOWN_ARROW} コトキタウン$"
