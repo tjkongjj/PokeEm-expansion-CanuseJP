@@ -119,8 +119,8 @@ Text_Bookshelf::
 	.string "books.$"
 
 Text_NothingButPokemonBooks::
-	.string "ほんだなに ならんでいるのは\n"
-	.string "ポケモンの ほん ばかりだ$"
+	.string "本棚に 並んでいるのは\n"
+	.string "ポケモンの 本 ばかりだ$"
 
 Text_ATownMap::
 	.string "A TOWN MAP.$"

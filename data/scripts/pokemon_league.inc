@@ -64,5 +64,5 @@ PokemonLeague_EventScript_DoLightingEffect::
 	return
 
 Text_VoiceRangOutDontRunAway::
-	.string "どこからか こえが きこえる\n"
-	.string "にげるんじゃない!$"
+	.string "どこからか 声が 聞こえる\n"
+	.string "逃げるんじゃない!$"

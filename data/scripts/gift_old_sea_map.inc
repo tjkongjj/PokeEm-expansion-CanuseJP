@@ -35,13 +35,13 @@ OldSeaMap_Obtained:
 	end
 
 sText_MysteryGiftOldSeaMapForYou:
-	.string "{JPN}ふしぎなおくりもの を ごりよう\nいただき ありがとう ございます!\l{PLAYER}さま ですね\pあなたさま あてに\nこの かいずが\lおくられて きました$"
+	.string "{JPN}ふしぎなおくりもの を ご利用\nいただき ありがとう ございます!\l{PLAYER}さま ですね\pあなたさま 宛てに\nこの 海図が\l送られて きました$"
 
 sText_MysteryGiftOldSeaMapUseAtPort:
-	.string "{JPN}ミナモシティの ふなつきば で\nつかえる ようですね\pぜひ ごりよう してみては\nいかがでしょうか?$"
+	.string "{JPN}ミナモシティの 船着き場 で\n使える ようですね\pぜひ ご利用 してみては\nいかがでしょうか?$"
 
 sText_MysteryGiftOldSeaMapThankYou:
-	.string "{JPN}ふしぎなおくりもの を ごりよう\nいただき ありがとう ございました$"
+	.string "{JPN}ふしぎなおくりもの を ご利用\nいただき ありがとう ございました$"
 
 sText_MysteryGiftOldSeaMapBagFull:
-	.string "{JPN}しかし {PLAYER}さま!\nたいせつなものが いっぱい です\pパソコンに あずけてから\nまた きてください$"
+	.string "{JPN}しかし {PLAYER}さま!\nたいせつなものが いっぱい です\pパソコンに 預けてから\nまた 来てください$"

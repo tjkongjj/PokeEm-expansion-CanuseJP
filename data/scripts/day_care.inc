@@ -266,99 +266,99 @@ EventScript_EggHatch::
 	end
 
 Route117_Text_SeeWifeIfYoudLikeMeToRaiseMon:
-	.string "わしは そだてや じいさんじゃ\pここで みんなの だいじな ポケモンの\nめんどうを みて おるのじゃよ\pなにか そだてて ほしければ\nばあさんに たのんで おくれ$"
+	.string "わしは 育て屋 じいさんじゃ\pここで みんなの 大事な ポケモンの\n面倒を 見て おるのじゃよ\p何か 育てて ほしければ\nばあさんに 頼んで おくれ$"
 
 Route117_Text_DoYouWantEgg:
-	.string "おお! あんたか\pあずかっていた ポケモンを\nそだてていたら……なんと!\pポケモンが タマゴを\nもっておったんじゃ!\pどこから もってきたか わからんが\nあんたの ポケモンが もってたんじゃ\pやっぱり ほしいじゃろ?$"
+	.string "おお! あんたか\p預かっていた ポケモンを\n育てていたら……なんと!\pポケモンが タマゴを\n持っておったんじゃ!\pどこから 持ってきたか 分からんが\nあんたの ポケモンが 持ってたんじゃ\pやっぱり ほしいじゃろ?$"
 
 Route117_Text_YourMonIsDoingFine:
-	.string "おお あんたか! よくきたな\n{STR_VAR_1}は げんきじゃぞ$"
+	.string "おお あんたか! よく来たな\n{STR_VAR_1}は 元気じゃぞ$"
 
 Route117_Text_IllKeepIt:
 	.string "それじゃ わしが もらおう\nありがとよ$"
 
 Route117_Text_YouHaveNoRoomForIt:
-	.string "てもちが いっぱいの ようじゃな…\nてもちを せいりしてから またきなさい$"
+	.string "手持ちが いっぱいの ようじゃな…\n手持ちを 整理してから また来なさい$"
 
 Route117_Text_ReceivedEgg:
-	.string "{PLAYER}は そだてや じいさんから\nタマゴを もらった!$"
+	.string "{PLAYER}は 育て屋 じいさんから\nタマゴを もらった!$"
 
 Route117_Text_TakeGoodCareOfIt:
-	.string "だいじにそだてなさいよ!$"
+	.string "大事に育てなさいよ!$"
 
 Route117_Text_FriendlyWithOtherTrainersMon:
-	.string "ところで あんたの {STR_VAR_1}じゃが\pなんか {STR_VAR_2}とこの {STR_VAR_3}と\nなかよく あそんで おったぞ\pしかも なにやら メールを\nもらっておった ようじゃ$"
+	.string "ところで あんたの {STR_VAR_1}じゃが\pなんか {STR_VAR_2}とこの {STR_VAR_3}と\n仲よく 遊んで おったぞ\pしかも 何やら メールを\nもらっておった ようじゃ$"
 
 @ Unused
 Route117_Text_SeeWifeIfYouWantToPickUpMon:
-	.string "{JPN}ポケモンを ひきとりたい ときは\nばさんに いって おくれ$"
+	.string "{JPN}ポケモンを 引き取りたい ときは\nばさんに 言って おくれ$"
 
 Route117_Text_YourMonsAreDoingFine:
-	.string "おお あんたか! よくきたな\n{STR_VAR_1}と {STR_VAR_2}は げんきじゃぞ$"
+	.string "おお あんたか! よく来たな\n{STR_VAR_1}と {STR_VAR_2}は 元気じゃぞ$"
 
 Route117_Text_IWillKeepDoYouWantIt:
-	.string "わしが もらってしまうぞ\nほんとうは ほしいんじゃろ?$"
+	.string "わしが もらってしまうぞ\n本当は ほしいんじゃろ?$"
 
 Route117_PokemonDayCare_Text_WouldYouLikeUsToRaiseAMon:
-	.string "わしは そだてや ばあさんじゃ\pおまえさんの かわりに ポケモンを\nそだてて あげるよ\pなにか そだてて ほしいのかい?$"
+	.string "わしは 育て屋 ばあさんじゃ\pおまえさんの 代わりに ポケモンを\n育てて あげるよ\p何か 育てて ほしいのかい?$"
 
 Route117_PokemonDayCare_Text_WhichMonShouldWeRaise:
-	.string "どのこを そだてて みるかね?$"
+	.string "どの子を 育てて みるかね?$"
 
 Route117_PokemonDayCare_Text_WellRaiseYourMon:
-	.string "それでは {STR_VAR_1}を\nしばらく あずかるぞ\pてきとうに じかんが\nたったら またきなさい$"
+	.string "それでは {STR_VAR_1}を\nしばらく 預かるぞ\p適当に 時間が\n経ったら また来なさい$"
 
 Route117_PokemonDayCare_Text_WeCanRaiseOneMore:
-	.string "2ひき までなら あずかれるけど\nもう 1ぴき そだててみるかい?$"
+	.string "2匹 までなら 預かれるけど\nもう 1匹 育ててみるかい?$"
 
 Route117_PokemonDayCare_Text_HusbandWasLookingForYou:
-	.string "じいさんが あんたを さがして おったぞ$"
+	.string "じいさんが あんたを 探して おったぞ$"
 
 Route117_PokemonDayCare_Text_FineThenComeAgain:
-	.string "そうかい それじゃ また きておくれ$"
+	.string "そうかい それじゃ また 来ておくれ$"
 
 Route117_PokemonDayCare_Text_NotEnoughMoney:
-	.string "おかねが たりない ようじゃのう…$"
+	.string "お金が 足りない ようじゃのう…$"
 
 Route117_PokemonDayCare_Text_TakeOtherOneBackToo:
-	.string "もう 1ぴきも ひきとるかい?$"
+	.string "もう 1匹も 引き取るかい?$"
 
 Route117_PokemonDayCare_Text_ComeAgain:
-	.string "それじゃ また きておくれ$"
+	.string "それじゃ また 来ておくれ$"
 
 Route117_PokemonDayCare_Text_GoodToSeeYou:
-	.string "おお あんたか! よくきたな\nおまえさんの ポケモンは ゲンキじゃぞ$"
+	.string "おお あんたか! よく来たな\nおまえさんの ポケモンは ゲンキじゃぞ$"
 
 Route117_PokemonDayCare_Text_YourMonHasGrownXLevels:
-	.string "{STR_VAR_1}は レベルで いうと\n{STR_VAR_2}くらい そだって おるぞ$"
+	.string "{STR_VAR_1}は レベルで 言うと\n{STR_VAR_2}くらい 育って おるぞ$"
 
 Route117_PokemonDayCare_Text_YourTeamIsFull:
-	.string "てもちの ポケモンがいっぱいじゃよ!\nポケモンを せいりしてから きなさい$"
+	.string "手持ちの ポケモンがいっぱいじゃよ!\nポケモンを 整理してから 来なさい$"
 
 @ Unused
 Route117_PokemonDayCare_Text_TakeBackWhichMon:
-	.string "{JPN}どっちの ポケモンを ひきとるかい?$"
+	.string "{JPN}どっちの ポケモンを 引き取るかい?$"
 
 Route117_PokemonDayCare_Text_ItWillCostX:
 	.string "{STR_VAR_1}を ひきとるなら\nりょうきんは {STR_VAR_2}円 だよ$"
 
 Route117_PokemonDayCare_Text_HeresYourMon:
-	.string "はいよ たしかに!\nじゃあ ポケモンを つれていきなさい!$"
+	.string "はいよ 確かに!\nじゃあ ポケモンを 連れて行きなさい!$"
 
 Route117_PokemonDayCare_Text_TookBackMon:
-	.string "{PLAYER}は そだてや ばあさんから\n{STR_VAR_1}を ひきとった!$"
+	.string "{PLAYER}は 育て屋 ばあさんから\n{STR_VAR_1}を 引き取った!$"
 
 Route117_PokemonDayCare_Text_YouHaveJustOneMon:
-	.string "おや? ポケモンが\n1ぴき しか いないようだな\pまた きなさいよ$"
+	.string "おや? ポケモンが\n1匹 しか いないようだな\pまた 来なさいよ$"
 
 Route117_PokemonDayCare_Text_TakeYourMonBack:
-	.string "ポケモンを ひきとるかい?$"
+	.string "ポケモンを 引き取るかい?$"
 
 Route117_PokemonDayCare_Text_WhatWillYouBattleWith:
-	.string "その ポケモンを あずけると\nたたかえなく なるぞ\pまた きなさいよ$"
+	.string "その ポケモンを 預けると\n戦えなく なるぞ\pまた 来なさいよ$"
 
 Text_EggHatchHuh:
 	.string "おや…?$"
 
 Route117_PokemonDayCare_Text_YoullBeLeftWithJustOne:
-	.string "おや? おまえさん\nその ポケモンを あずけると\lぜんぶで ポケモンが 1ぴき だけに\lなって しまう みたいじゃな\pもうちょっと たくさん つかまえてから\nきてみては どうじゃ?$"
+	.string "おや? おまえさん\nその ポケモンを 預けると\l全部で ポケモンが 1匹 だけに\lなって しまう みたいじゃな\pもうちょっと たくさん 捕まえてから\n来てみては どうじゃ?$"

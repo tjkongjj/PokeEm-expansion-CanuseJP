@@ -92,38 +92,38 @@ ProfileMan_EventScript_Ret::
 	return
 
 ProfileMan_Text_CollectTrainerProfiles:
-	.string "こんにちは\nえがおの すてきな トレーナーさん!\pぼくは ポケモントレーナーさん たちの\nプロフィールを あつめるのが\lしゅみ なんだけど……$"
+	.string "こんにちは\n笑顔の 素敵な トレーナーさん!\p僕は ポケモントレーナーさん たちの\nプロフィールを 集めるのが\l趣味 なんだけど……$"
 
 ProfileMan_Text_MayISeeYourProfile:
-	.string "どうかな? きみの プロフィール\nぼくに おしえて もらえないかな?$"
+	.string "どうかな? 君の プロフィール\n僕に 教えて もらえないかな?$"
 
 ProfileMan_Text_EasyChatExplanation:
-	.string "プロフィールは すきな ことばを\n4つ くみあわせて つくるんだよ!\pこれから ぼくが\nてきとうな 4つの ことばで つくった\lプロフィールを みせるから\pきみは その ことばを\nすきなものに いれかえて\lきみだけの プロフィールに してね!\pえらべる ことばは\nすごく たくさん あるから\lグループに わかれて いるんだ\lポケモン とか せいかつ とか しゅみ…\lという ぐあいにね!\pだから まずは\nグループを えらんで……\lそのあとに えらんだ グループの\lことばが いくつも でてくるから\lそこから すきな ことばを\lみつけてね!$"
+	.string "プロフィールは 好きな 言葉を\n4つ 組み合わせて 作るんだよ!\pこれから 僕が\n適当な 4つの 言葉で 作った\lプロフィールを 見せるから\p君は その 言葉を\n好きなものに 入れ替えて\l君だけの プロフィールに してね!\p選べる 言葉は\nすごく たくさん あるから\lグループに 分かれて いるんだ\lポケモン とか 生活 とか 趣味…\lという 具合にね!\pだから まずは\nグループを 選んで……\lその後に 選んだ グループの\l言葉が いくつも 出てくるから\lそこから 好きな 言葉を\l見つけてね!$"
 
 ProfileMan_Text_LetsSeeItThen:
-	.string "やった! ありがとう!\nじゃ さっそく きかせてよ!$"
+	.string "やった! ありがとう!\nじゃ 早速 聞かせてよ!$"
 
 ProfileMan_Text_ImagineYouWouldHaveWonderfulProfile:
-	.string "そんなあ……\pきみの プロフィールは さぞかし\nすてきだと おもうんだけど なぁ……$"
+	.string "そんなあ……\p君の プロフィールは さぞかし\n素敵だと 思うんだけど なぁ……$"
 
 ProfileMan_Text_NotIntoItRightNow:
-	.string "あれ? いまは きが のらないんだね?\pだったら いつでも いいよ!$"
+	.string "あれ? 今は 気が 乗らないんだね?\pだったら いつでも いいよ!$"
 
 ProfileMan_Text_YouHaveWonderfulSmile:
-	.string "こんにちは\nえがおの すてきな トレーナーさん!$"
+	.string "こんにちは\n笑顔の 素敵な トレーナーさん!$"
 
 ProfileMan_Text_MayISeeYourNewProfile:
-	.string "きみの あたらしい プロフィールを\nおしえて くれるのかな?$"
+	.string "君の 新しい プロフィールを\n教えて くれるのかな?$"
 
 ProfileMan_Text_EvenBetterThanLastProfile:
-	.string "やった! ありがとう!\pじゃあ まえにも まして\nすてきな やつを きたい してるよ!$"
+	.string "やった! ありがとう!\pじゃあ 前にも 増して\n素敵な やつを 期待 してるよ!$"
 
 ProfileMan_Text_LikeProfileWayItIs:
-	.string "いまの ままが いいんだね?\pそうだよね とても すてきな\nプロフィール だもの!$"
+	.string "今の ままが いいんだね?\pそうだよね とても 素敵な\nプロフィール だもの!$"
 
 ProfileMan_Text_FantasticProfile:
-	.string "すっ すばらしい!\pまさに きみ そのもの って かんじの\nすてきな プロフィール!\pこれを きいた ひとは\nだれもが きみの とりこに なるだろうね!\pどうも ありがとう!$"
+	.string "すっ 素晴らしい!\pまさに 君 そのもの って 感じの\n素敵な プロフィール!\pこれを 聞いた 人は\n誰もが 君の 虜に なるだろうね!\pどうも ありがとう!$"
 
 @ Unused
 ProfileMan_Text_YouKnowSecretSaying:
-	.string "{JPN}ややっ!\nその ことばを しっている とは……\pという ことは きみも\nふしぎな できごと クラブの なかま だね!$"
+	.string "{JPN}ややっ!\nその 言葉を 知っている とは……\pという ことは 君も\n不思議な 出来事 クラブの 仲間 だね!$"

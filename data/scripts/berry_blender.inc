@@ -1,74 +1,74 @@
 .set NUM_OPPONENTS, VAR_0x8009
 
 BerryBlender_Text_WantToMakePokeblocks:
-	.string "お! おじさんと いっしょに\nポロックを つくりたいのかい?$"
+	.string "お! おじさんと 一緒に\nポロックを 作りたいのかい?$"
 
 BerryBlender_Text_Excellent:
 	.string "そうか!$"
 
 BerryBlender_Text_MadeOldTimerSad:
-	.string "そうか…\nおじさん さみしい…$"
+	.string "そうか…\nおじさん 寂しい…$"
 
 BerryBlender_Text_KnowHowToMakePokeblocks:
-	.string "じゃあ ポロックの つくりかたは\nもう しってるかい?$"
+	.string "じゃあ ポロックの 作り方は\nもう 知ってるかい?$"
 
 BerryBlender_Text_LetsBerryBlender:
-	.string "じゃあ はじめるぞ!\pレッツ きのみブレンダー!!$"
+	.string "じゃあ 始めるぞ!\pレッツ きのみブレンダー!!$"
 
 BerryBlender_Text_ExplainBerryBlending:
-	.string "よし せつめいするぞ!\pなぁに かんたんな ことだ!\pきのみブレンダーの マークが\nじぶんの ところに きたら\lボタンを おせば いいだけだ\pまあ じっさいに やってみれば\nすぐ わかるさ!$"
+	.string "よし 説明するぞ!\pなぁに 簡単な ことだ!\pきのみブレンダーの マークが\n自分の ところに 来たら\lボタンを 押せば いいだけだ\pまあ 実際に やってみれば\nすぐ 分かるさ!$"
 
 BerryBlender_Text_DontHaveAnyBerries:
-	.string "あれ?\nでも きのみを もってない みたいだね\pきのみが ないと ポロックは\nつくれないんだよ$"
+	.string "あれ?\nでも きのみを 持ってない みたいだね\pきのみが ないと ポロックは\n作れないんだよ$"
 
 BerryBlender_Text_CanHaveOneOfMyBerries:
-	.string "しかたないなぁ もう\pおじさんの あまった きのみで\nよければ あげるよ!\pこれで いっしょに きのみブレンダーで\nポロックを つくろうや$"
+	.string "仕方ないなぁ もう\pおじさんの 余った きのみで\nよければ あげるよ!\pこれで 一緒に きのみブレンダーで\nポロックを 作ろうや$"
 
 BerryBlender_Text_DontHaveAnyBerriesToSpare:
-	.string "おじさんの あまりの きのみが あれば\nあげるん だけど…\pきょうは もう あまって ないんだ\nまた こんど やろうな$"
+	.string "おじさんの 余りの きのみが あれば\nあげるん だけど…\p今日は もう 余って ないんだ\nまた 今度 やろうな$"
 
 BerryBlender_Text_PokeblockCaseIsFull:
-	.string "でも ポロックケースが\nいっぱいの ようだね\pポロックを へらしてから\nまた おいで$"
+	.string "でも ポロックケースが\nいっぱいの ようだね\pポロックを 減らしてから\nまた おいで$"
 
 BerryBlender_Text_DontHavePokeblockCase:
-	.string "でも ポロックケースを\nまだもって ないようだね\pポロックケースを\nもらってから またおいで$"
+	.string "でも ポロックケースを\nまだ持って ないようだね\pポロックケースを\nもらってから またおいで$"
 
 BerryBlender_Text_LetsGetBlendingAlready:
-	.string "はやく まぜようぜ!!$"
+	.string "早く 混ぜようぜ!!$"
 
 BerryBlender_Text_WhatKindOfPokeblockWillIGet:
 	.string "どんな ポロックが できるのかしら?\nドキドキ しちゃう!$"
 
 BerryBlender_Text_WantToBlendPokeblocksWithUs:
-	.string "よっしっ! おにいさん たちと いっしょに\nポロックを つくりたいんだね!$"
+	.string "よっしっ! おにいさん たちと 一緒に\nポロックを 作りたいんだね!$"
 
 BerryBlender_Text_Okay:
 	.string "よっしっ!$"
 
 BerryBlender_Text_ThatsTooBad:
-	.string "ざんねんだよ……\pでも おにいさん たちは\nいつでも きみを まってる からね!$"
+	.string "残念だよ……\pでも おにいさん たちは\nいつでも 君を 待ってる からね!$"
 
 BerryBlender_Text_KnowHowToMakePokeblocks2:
-	.string "もちろん ポロックの つくりかたは\nしっているよね?$"
+	.string "もちろん ポロックの 作り方は\n知っているよね?$"
 
 BerryBlender_Text_LetsBerryBlender2:
-	.string "よっしっ! じゃあ はじめるよ!\pレッツ きのみブレンダー!!$"
+	.string "よっしっ! じゃあ 始めるよ!\pレッツ きのみブレンダー!!$"
 
 BerryBlender_Text_ExplainBerryBlending2:
-	.string "よっしっ!\nおにいさんが せつめいして あげよう!\pきのみブレンダーの マークが\nじぶんの ところに きたら\lボタンを おすんだよ!\pとっても\nかんたんな ことだろう?$"
+	.string "よっしっ!\nおにいさんが 説明して あげよう!\pきのみブレンダーの マークが\n自分の ところに 来たら\lボタンを 押すんだよ!\pとっても\n簡単な ことだろう?$"
 
 BerryBlender_Text_DontHaveAnyBerries2:
-	.string "……と おもったら\nきみ きのみを もっていない みたいだね\pきのみが ないと ポロックは\nつくれないんだよ……\pおにいさん たちは\nいつも ここに いるから\lきのみを みつけたら また やろうね!$"
+	.string "……と 思ったら\n君 きのみを 持っていない みたいだね\pきのみが ないと ポロックは\n作れないんだよ……\pおにいさん たちは\nいつも ここに いるから\lきのみを 見つけたら また やろうね!$"
 
 BerryBlender_Text_PokeblockCaseIsFull2:
-	.string "……と おもったら\nポロックケースが いっぱいの ようだね\pポロックを へらしてから\nまた きてね$"
+	.string "……と 思ったら\nポロックケースが いっぱいの ようだね\pポロックを 減らしてから\nまた 来てね$"
 
 BerryBlender_Text_DontHavePokeblockCase2:
-	.string "……と おもったら\nきみ ポロックケースを\lまだ もって ないようだね\pポロックケースを\nもらってから また きてね$"
+	.string "……と 思ったら\n君 ポロックケースを\lまだ 持って ないようだね\pポロックケースを\nもらってから また 来てね$"
 
 @ Unused
 BerryBlender_Text_MakePokeblocksWithOurGroup:
-	.string "{JPN}あらあら! おばさん たちと いっしょに\nポロックを つくりたいのかしら?$"
+	.string "{JPN}あらあら! おばさん たちと 一緒に\nポロックを 作りたいのかしら?$"
 
 BerryBlender_Text_OhDear:
 	.string "あらあら!$"
@@ -77,37 +77,37 @@ BerryBlender_Text_LeftUsInShock:
 	.string "あらあら……\pおばさん たち とっても ショック!$"
 
 BerryBlender_Text_KnowHowToMakePokeblocks3:
-	.string "じゃあ もちろん ポロックの つくりかたは\nしっているわね?$"
+	.string "じゃあ もちろん ポロックの 作り方は\n知っているわね?$"
 
 BerryBlender_Text_LetsBerryBlender3:
-	.string "あらあら! じゃあ はじめるよ!\pレッツ きのみブレンダー!!$"
+	.string "あらあら! じゃあ 始めるよ!\pレッツ きのみブレンダー!!$"
 
 BerryBlender_Text_ExplainBerryBlending3:
-	.string "あらあら!\pじゃあ おばさんが\nやさしく せつめいして あげるわね!\pきのみブレンダーの マークが\nじぶんの ところに きたら\lボタンを バシッと おすだけで いいのよ!\lかんたん ねー!$"
+	.string "あらあら!\pじゃあ おばさんが\n優しく 説明して あげるわね!\pきのみブレンダーの マークが\n自分の ところに 来たら\lボタンを バシッと 押すだけで いいのよ!\l簡単 ねー!$"
 
 BerryBlender_Text_DontHaveAnyBerries3:
-	.string "あなた きのみを もってないわね\pきのみが ないと ポロックは\nつくれないのよ……\pおばさん たち いつでも ここで\nポロックを つくっているから\lきのみを みつけたら また やろうね!$"
+	.string "あなた きのみを 持ってないわね\pきのみが ないと ポロックは\n作れないのよ……\pおばさん たち いつでも ここで\nポロックを 作っているから\lきのみを 見つけたら また やろうね!$"
 
 BerryBlender_Text_PokeblockCaseIsFull3:
-	.string "ポロックケースが\nいっぱいの ようね\pポロックを へらしてから\nまた きてね$"
+	.string "ポロックケースが\nいっぱいの ようね\pポロックを 減らしてから\nまた 来てね$"
 
 BerryBlender_Text_DontHavePokeblockCase3:
-	.string "ポロックケースを\nまだ もって ないようね\pポロックケースを\nもらってから また きてね$"
+	.string "ポロックケースを\nまだ 持って ないようね\pポロックケースを\nもらってから また 来てね$"
 
 BerryBlender_Text_SetNewBlenderRecord:
-	.string "よっしっ! きょうこそ\nブレンダーの さいこうそくどを だすぞ!$"
+	.string "よっしっ! 今日こそ\nブレンダーの 最高速度を 出すぞ!$"
 
 BerryBlender_Text_LookGoodAtBlendingJoinUs:
-	.string "あらあら!\nあなた まぜるの うまそうね!\lいっしょに やらない?$"
+	.string "あらあら!\nあなた 混ぜるの 上手そうね!\l一緒に やらない?$"
 
 BerryBlender_Text_MakeDeliciousPokeblocks:
-	.string "おいしい ポロックを つくって\nわたしの ポケモンを\lもっと もっと かわいく するのー$"
+	.string "おいしい ポロックを 作って\nわたしの ポケモンを\lもっと もっと かわいく するのー$"
 
 BerryBlender_Text_SaveGameBeforeBerryBlenderLink:
-	.string "きのみブレンダーで ともだちと いっしょに\nきのみから ポロックを つくります\pつうしんに はいる まえに\nレポートを かいても よろしいですか?$"
+	.string "きのみブレンダーで 友達と 一緒に\nきのみから ポロックを 作ります\p通信に 入る 前に\nレポートを 書いても よろしいですか?$"
 
 BerryBlender_Text_SearchingForFriends:
-	.string "ともだちを さがしています\n……Bボタンで キャンセル$"
+	.string "友達を 探しています\n……Bボタンで キャンセル$"
 
 BerryBlender_Text_Player1Arrived:
 	.string "{STR_VAR_1}さんが きました$"
@@ -119,28 +119,28 @@ BerryBlender_Text_AllPlayersArrived:
 	.string "{STR_VAR_1}さん {STR_VAR_2}さん\n{STR_VAR_3}さんが きました$"
 
 BerryBlender_Text_NoBerriesLink:
-	.string "きのみが ないので\nきのみブレンダーは つかえません$"
+	.string "きのみが ないので\nきのみブレンダーは 使えません$"
 
 BerryBlender_Text_PokeblockCaseIsFullLink:
-	.string "ポロックケースが いっぱい なので\nきのみブレンダーは つかえません$"
+	.string "ポロックケースが いっぱい なので\nきのみブレンダーは 使えません$"
 
 BerryBlender_Text_DontHavePokeblockCaseLink:
-	.string "ポロックケースが ないので\nきのみブレンダーは つかえません$"
+	.string "ポロックケースが ないので\nきのみブレンダーは 使えません$"
 
 BerryBlender_Text_LoveMakingPokeblocks:
-	.string "わしは ポロックを\nつくるのが だいすきで\pいつも きのみを\nもって きてるんだ$"
+	.string "わしは ポロックを\n作るのが 大好きで\pいつも きのみを\n持って きてるんだ$"
 
 BerryBlender_Text_MakePokeblocksUsingBerryBlender:
-	.string "もし よかったら\nいっしょに きのみブレンダーで\lポロックを つくろうや$"
+	.string "もし よかったら\n一緒に きのみブレンダーで\lポロックを 作ろうや$"
 
 BerryBlender_Text_DontHaveAnyBerriesHaveOne:
-	.string "あれ?\nきのみを もってないの?\pしかたないなぁ もう\pおじさんの あまった きのみで\nよければ あげるよ!$"
+	.string "あれ?\nきのみを 持ってないの?\p仕方ないなぁ もう\pおじさんの 余った きのみで\nよければ あげるよ!$"
 
 BerryBlender_Text_UseItToMakePokeblocksTogether:
-	.string "これで いっしょに きのみブレンダーで\nポロックを つくろうや$"
+	.string "これで 一緒に きのみブレンダーで\nポロックを 作ろうや$"
 
 BerryBlender_Text_DontHaveAnyBerriesNoneToSpare:
-	.string "あれ?\nきのみを もってないの?\pおじさんの あまりが あれば\nあげるん だけど…\pきょうは もう あまって\nないんだ すまんな$"
+	.string "あれ?\nきのみを 持ってないの?\pおじさんの 余りが あれば\nあげるん だけど…\p今日は もう 余って\nないんだ すまんな$"
 
 BerryBlender_EventScript_BerryBlender1::
 	lockall

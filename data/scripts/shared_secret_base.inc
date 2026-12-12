@@ -202,13 +202,13 @@ SecretBase_EventScript_SkittyTV::
 	end
 
 SecretBase_Text_SmallIndentInWall::
-	.string "かべに ちいさな くぼみが ある$"
+	.string "壁に 小さな くぼみが ある$"
 
 SecretBase_Text_IndentUseSecretPower::
-	.string "かべに ちいさな くぼみが ある\pひみつのちからを つかいますか?$"
+	.string "壁に 小さな くぼみが ある\pひみつのちからを 使いますか?$"
 
 SecretBase_Text_DiscoveredSmallCavern::
-	.string "ちいさな どうくつを はっけん!$"
+	.string "小さな 洞窟を 発見!$"
 
 SecretBase_Text_WantToMakeYourSecretBaseHere:
-	.string "ここに ひみつきちを つくりますか?$"
+	.string "ここに ひみつきちを 作りますか?$"

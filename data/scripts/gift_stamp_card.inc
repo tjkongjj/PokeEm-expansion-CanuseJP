@@ -15,7 +15,7 @@ MysteryGiftScript_StampCard::
 	end
 
 sText_MysteryGiftStampCard:
-	.string "{JPN}スタンプカードを ごりよういただき\n"
+	.string "{JPN}スタンプカードを ご利用いただき\n"
 	.string "ありがとうございます\p"
-	.string "あと {STR_VAR_1}こで スタンプカードが\n"
+	.string "あと {STR_VAR_1}個で スタンプカードが\n"
 	.string "いっぱいに なります$"

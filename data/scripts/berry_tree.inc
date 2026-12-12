@@ -255,50 +255,50 @@ BerryTree_EventScript_PlantBerry::
 	return
 
 BerryTree_Text_ItsSoftLoamySoil:
-	.string "ふかふかの つちだ!$"
+	.string "ふかふかの 土だ!$"
 
 BerryTree_Text_WantToPlant:
-	.string "ふかふかの つちだ!\nきのみを うめますか？$"
+	.string "ふかふかの 土だ!\nきのみを 埋めますか?$"
 
 BerryTree_Text_PlantedOneBerry:
-	.string "{PLAYER}は ふかふかの つちに\n{STR_VAR_1}のみを うめた!$"
+	.string "{PLAYER}は ふかふかの 土に\n{STR_VAR_1}のみを 埋めた!$"
 
 BerryTree_Text_BerryGrowthStage1:
 .if OW_BERRY_SIX_STAGES == TRUE
-	.string "{JPN}{STR_VAR_1}のみを うめた ばしょだ!"
+	.string "{JPN}{STR_VAR_1}のみを 埋めた 場所だ!"
 .else
-	.string "{JPN}{STR_VAR_1}のみを うめた ばしょだ!$"
+	.string "{JPN}{STR_VAR_1}のみを 埋めた 場所だ!$"
 .endif
 
 BerryTree_Text_BerryGrowthStage2:
 .if OW_BERRY_SIX_STAGES == TRUE
-	.string "{JPN}{STR_VAR_1}の めが でてきた!$"
+	.string "{JPN}{STR_VAR_1}の 芽が 出てきた!$"
 .else
-	.string "{JPN}{STR_VAR_1}の めが でてきた!$"
+	.string "{JPN}{STR_VAR_1}の 芽が 出てきた!$"
 .endif
 
 BerryTree_Text_BerryGrowthStage3:
 .if OW_BERRY_SIX_STAGES == TRUE
-	.string "{JPN}{STR_VAR_1}の みきが おおきく なってきた!$"
+	.string "{JPN}{STR_VAR_1}の 幹が 大きく なってきた!$"
 .else
-	.string "{JPN}{STR_VAR_1}の みきが おおきく なってきた!$"
+	.string "{JPN}{STR_VAR_1}の 幹が 大きく なってきた!$"
 .endif
 
 BerryTree_Text_BerryGrowthStageTrunk:
-	.string "{STR_VAR_1}の めが でてきた!$"
+	.string "{STR_VAR_1}の 芽が 出てきた!$"
 
 BerryTree_Text_BerryGrowthStageBudding:
-	.string "{STR_VAR_1}に つぼみが ついた!$"
+	.string "{STR_VAR_1}に つぼみが 付いた!$"
 
 BerryTree_Text_BerryGrowthStage4:
 .if OW_BERRY_SIX_STAGES == TRUE
-	.string "{JPN}{STR_VAR_1}の はなが {STR_VAR_2} さいてる!$"
+	.string "{JPN}{STR_VAR_1}の 花が {STR_VAR_2} 咲いてる!$"
 .else
-	.string "{JPN}{STR_VAR_1}の はなが {STR_VAR_2} さいてる!$"
+	.string "{JPN}{STR_VAR_1}の 花が {STR_VAR_2} 咲いてる!$"
 .endif
 
 BerryTree_Text_CareAdverbGreat:
-	.string "{JPN}とてもうつくしく$"
+	.string "{JPN}とても美しく$"
 
 BerryTree_Text_CareAdverbPoor:
 	.string "{JPN}かわいく$"
@@ -307,28 +307,28 @@ BerryTree_Text_CareAdverbGood:
 	.string "{JPN}きれいに$"
 
 BerryTree_Text_WantToPick:
-	.string "{STR_VAR_1}のみが {STR_VAR_2}こ できてる!\p{STR_VAR_1}のみを とりますか？$"
+	.string "{STR_VAR_1}のみが {STR_VAR_2}個 できてる!\p{STR_VAR_1}のみを 取りますか?$"
 
 BerryTree_Text_PickedTheBerry:
-	.string "{PLAYER}は {STR_VAR_1}のみを {STR_VAR_2}こ とった!$"
+	.string "{PLAYER}は {STR_VAR_1}のみを {STR_VAR_2}個 取った!$"
 
 BerryTree_Text_PutAwayBerry:
-	.string "{PLAYER}は {STR_VAR_1}のみを\nきのみポケットに しまった!\pつちは もとの ふかふかに もどった!$"
+	.string "{PLAYER}は {STR_VAR_1}のみを\nきのみポケットに しまった!\p土は 元の ふかふかに 戻った!$"
 
 BerryTree_Text_BerryPocketFull:
-	.string "バッグの きのみポケットが いっぱいだった\p{STR_VAR_1}のみを あきらめた$"
+	.string "バッグの きのみポケットが いっぱいだった\p{STR_VAR_1}のみを 諦めた$"
 
 BerryTree_Text_BerryLeftUnpicked:
 	.string "{PLAYER}は {STR_VAR_1}のみを\nそのままに しておいた$"
 
 BerryTree_Text_WantToWater:
-	.string "もっている ホエルコじょうろ で\n{STR_VAR_1}に みずを あげますか？$"
+	.string "持っている ホエルコじょうろ で\n{STR_VAR_1}に 水を あげますか?$"
 
 BerryTree_Text_WateredTheBerry:
-	.string "{PLAYER}は {STR_VAR_1}に みずを あげた!$"
+	.string "{PLAYER}は {STR_VAR_1}に 水を あげた!$"
 
 BerryTree_Text_PlantIsDelighted:
-	.string "とっても よろこんでる みたい!$"
+	.string "とっても 喜んでる みたい!$"
 
 BerryTree_Text_ExclamationPoint:
 	.string "!$"
@@ -368,9 +368,9 @@ BerryTree_EventScript_PickBerry_Mutation::
 	end
 
 BerryTree_Text_WantToPick_Mutation:
-	.string "{STR_VAR_1}のみが {STR_VAR_2}こ\n"
-	.string "{STR_VAR_3}のみが 1こ できてる!\p"
-	.string "きのみを とりますか?$"
+	.string "{STR_VAR_1}のみが {STR_VAR_2}個\n"
+	.string "{STR_VAR_3}のみが 1個 できてる!\p"
+	.string "きのみを 取りますか?$"
 
 BerryTree_Text_BerryLeftUnpicked_Mutation:
 	.string "{PLAYER}は {STR_VAR_1}のみと\n"
@@ -379,14 +379,14 @@ BerryTree_Text_BerryLeftUnpicked_Mutation:
 BerryTree_Text_BerryPocketFull_Mutation:
 	.string "バッグの きのみポケットが いっぱいだった\p"
 	.string "{STR_VAR_1}のみと {STR_VAR_3}のみを\n"
-	.string "あきらめた$"
+	.string "諦めた$"
 
 BerryTree_Text_PickedTheBerry_Mutation:
-	.string "{PLAYER}は {STR_VAR_1}のみを {STR_VAR_2}こ\n"
-	.string "{STR_VAR_3}のみを 1こ とった!$"
+	.string "{PLAYER}は {STR_VAR_1}のみを {STR_VAR_2}個\n"
+	.string "{STR_VAR_3}のみを 1個 取った!$"
 
 BerryTree_Text_PutAwayBerry_Mutation:
-	.string "{PLAYER}は {STR_VAR_1}のみと\n{STR_VAR_3}のみを きのみポケットに しまった!\pつちは もとの ふかふかに もどった!$"
+	.string "{PLAYER}は {STR_VAR_1}のみと\n{STR_VAR_3}のみを きのみポケットに しまった!\p土は 元の ふかふかに 戻った!$"
 .endif
 
 .if OW_BERRY_MULCH_USAGE == TRUE
@@ -398,10 +398,10 @@ BerryTree_EventScript_UseMulch::
 	return
 
 BerryTree_Text_WantToMulch:
-	.string "ふかふかの つちだ!\nこやしを つかいますか?$"
+	.string "ふかふかの 土だ!\n肥料を 使いますか?$"
 
 BerryTree_Text_ScatteredMulch:
-	.string "{PLAYER}は ふかふかの つちに\n{STR_VAR_1}を まいた!$"
+	.string "{PLAYER}は ふかふかの 土に\n{STR_VAR_1}を まいた!$"
 .endif
 
 .if OW_BERRY_WEEDS == TRUE
@@ -423,11 +423,11 @@ BerryTree_EventScript_PullOutWeed::
 	return
 
 BerryTree_Text_WeedIsGrowing:
-	.string "ざっそうが はえている\n"
-	.string "ひきぬきますか?$"
+	.string "雑草が 生えている\n"
+	.string "引き抜きますか?$"
 
 BerryTree_Text_PulledOutTheWeed:
-	.string "{PLAYER}は ざっそうを ひきぬいた!$"
+	.string "{PLAYER}は 雑草を 引き抜いた!$"
 .endif
 
 .if OW_BERRY_PESTS == TRUE
@@ -444,5 +444,5 @@ BerryTree_EventScript_EncounterPests::
 	return
 
 BerryTree_Text_APokemonAppeared:
-	.string "ポケモンが とびだしてきた!$"
+	.string "ポケモンが 飛び出してきた!$"
 .endif

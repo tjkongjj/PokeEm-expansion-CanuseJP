@@ -521,25 +521,25 @@ LilycoveCity_PokemonCenter_1F_EventScript_Pikachu::
 	end
 
 LilycoveCity_PokemonCenter_1F_Text_ImTheFavorLady:
-	.string "わたし おねだり おねえさん……$"
+	.string "わたし おねだり お姉さん……$"
 
 LilycoveCity_PokemonCenter_1F_Text_ObsessedWithThing:
-	.string "わたし さいきん\n{STR_VAR_1}した ものに むちゅうなの……$"
+	.string "わたし 最近\n{STR_VAR_1}した ものに 夢中なの……$"
 
 LilycoveCity_PokemonCenter_1F_Text_ThankYouForLastTime:
-	.string "あら……\nこのまえは どうも……$"
+	.string "あら……\nこの前は どうも……$"
 
 LilycoveCity_PokemonCenter_1F_Text_PlayerGaveMeBadThing:
-	.string "まえにね……\n{STR_VAR_3}さん だった かしら……\p{STR_VAR_1} だからって\n{STR_VAR_2}を くれたのよ\pだけど ちっとも\n{STR_VAR_1}じゃ なかったのよ!$"
+	.string "前にね……\n{STR_VAR_3}さん だった かしら……\p{STR_VAR_1} だからって\n{STR_VAR_2}を くれたのよ\pだけど ちっとも\n{STR_VAR_1}じゃ なかったのよ!$"
 
 LilycoveCity_PokemonCenter_1F_Text_PlayerGaveMeGreatThing:
-	.string "まえにね {STR_VAR_3}さんが\nとても {STR_VAR_1}な {STR_VAR_2}を\lわたしに くれたの\pすごく たいせつに してるのよ$"
+	.string "前にね {STR_VAR_3}さんが\nとても {STR_VAR_1}な {STR_VAR_2}を\lわたしに くれたの\p凄く 大切に してるのよ$"
 
 LilycoveCity_PokemonCenter_1F_Text_WillYouShareThing:
-	.string "ねえ…… もし よかったら\nあなたの もってる {STR_VAR_1}な もの\lわたしに わけて くれない かしら?$"
+	.string "ねえ…… もし よかったら\nあなたの 持ってる {STR_VAR_1}な もの\lわたしに 分けて くれない かしら?$"
 
 LilycoveCity_PokemonCenter_1F_Text_WhatWillYouGiveMe:
-	.string "……ほんと? なにを いただけるの?$"
+	.string "……ほんと? 何を いただけるの?$"
 
 LilycoveCity_PokemonCenter_1F_Text_IsThatSoGoodbye:
 	.string "あっ そう……\nじゃあ さよならね……$"
@@ -548,31 +548,31 @@ LilycoveCity_PokemonCenter_1F_Text_NotWillingToShare:
 	.string "あら…… いただけないの?$"
 
 LilycoveCity_PokemonCenter_1F_Text_IllTryToCherishIt:
-	.string "えっ……\n{STR_VAR_2}って {STR_VAR_1}?\p……へえぇ そうなの かしらねぇ……\pとりあえず ありがとう……\nきっと たいせつに するわね……$"
+	.string "えっ……\n{STR_VAR_2}って {STR_VAR_1}?\p……へえぇ そうなの かしらねぇ……\pとりあえず ありがとう……\nきっと 大切に するわね……$"
 
 LilycoveCity_PokemonCenter_1F_Text_IWillCherishThis:
-	.string "まぁ……\pなかなか {STR_VAR_1}な {STR_VAR_2}ね\nすてき じゃない…… うっとり するわ……\pありがとう……\nたいせつに するわね……$"
+	.string "まぁ……\pなかなか {STR_VAR_1}な {STR_VAR_2}ね\n素敵 じゃない…… うっとり するわ……\pありがとう……\n大切に するわね……$"
 
 LilycoveCity_PokemonCenter_1F_Text_IWillTreasureThis:
-	.string "……す す すっ\pすっごーいっ!\nなんて {STR_VAR_1}! {STR_VAR_1}なのっ!\pここまで {STR_VAR_1}な {STR_VAR_2}が\nよのなかに あるなんて!\pありがとう!\pいっしょう わたしの\nたからものに するわ!$"
+	.string "……す す すっ\pすっごーいっ!\nなんて {STR_VAR_1}! {STR_VAR_1}なのっ!\pここまで {STR_VAR_1}な {STR_VAR_2}が\n世の中に あるなんて!\pありがとう!\p一生 わたしの\n宝物に するわ!$"
 
 LilycoveCity_PokemonCenter_1F_Text_IllGiveYouThisInReturn:
-	.string "すてきな ものを くれた おれいに\nとっておきの プレゼントを あ・げ・る!\lだいじにして ちょうだいね……$"
+	.string "素敵な ものを くれた お礼に\nとっておきの プレゼントを あ・げ・る!\l大事にして ちょうだいね……$"
 
 LilycoveCity_PokemonCenter_1F_Text_YouDontHaveSpaceForIt:
-	.string "あら もちきれない じゃないの……\pどうぐを せいり してから\nまた いらっしゃい……$"
+	.string "あら 持ちきれない じゃないの……\p道具を 整理 してから\nまた いらっしゃい……$"
 
 LilycoveCity_PokemonCenter_1F_Text_ImTheQuizLady:
-	.string "あたし クイズ おねえさん!\nクイズ だーいすき!$"
+	.string "あたし クイズ お姉さん!\nクイズ だーいすき!$"
 
 LilycoveCity_PokemonCenter_1F_Text_WaitingToTakeYourQuiz:
-	.string "あれっ?\pいまは あなたの かんがえた クイズに\nチャレンジする ひとを さがしてるの!\lだから また こんどね!$"
+	.string "あれっ?\p今は あなたの 考えた クイズに\nチャレンジする 人を 探してるの!\lだから また 今度ね!$"
 
 LilycoveCity_PokemonCenter_1F_Text_WaitingForChallenger:
-	.string "いま {STR_VAR_1}さんの かんがえた クイズに\nこたえて くれる ひとを さがしてるの!$"
+	.string "今 {STR_VAR_1}さんの 考えた クイズに\n答えて くれる 人を 探してるの!$"
 
 LilycoveCity_PokemonCenter_1F_Text_TakeQuizChallenge:
-	.string "せいかい したら\nしょうひんも あるよー!\lあなた チャレンジ して みない?$"
+	.string "正解 したら\n商品も あるよー!\lあなた チャレンジ して みない?$"
 
 LilycoveCity_PokemonCenter_1F_Text_WaitForAnswer:
 	.string "…… …… …… ……\n…… …… …… ……$"
@@ -581,69 +581,69 @@ LilycoveCity_PokemonCenter_1F_Text_HowBoringBye:
 	.string "つまんないの! バイバイ!$"
 
 LilycoveCity_PokemonCenter_1F_Text_YoureGoingToQuit:
-	.string "えっー! あきらめちゃうの?$"
+	.string "えっー! 諦めちゃうの?$"
 
 LilycoveCity_PokemonCenter_1F_Text_TakeTheQuizAnotherTime:
 	.string "また チャレンジ してねー!$"
 
 LilycoveCity_PokemonCenter_1F_Text_YouGotItRight:
-	.string "すっごい! せいかい!\nきゃー! あなたって センス あるねー!$"
+	.string "すっごい! 正解!\nきゃー! あなたって センス あるねー!$"
 
 LilycoveCity_PokemonCenter_1F_Text_YouGotItRightYouveWonPersonsPrize:
-	.string "クイズ せいかい おめでとー!\n{STR_VAR_1}さん からの\lごほうびが ありまーす!$"
+	.string "クイズ 正解 おめでとー!\n{STR_VAR_1}さん からの\lご褒美が ありまーす!$"
 
 @ Unused
 LilycoveCity_PokemonCenter_1F_Text_XReceivedOneY:
 	.string "{JPN}{STR_VAR_1}は\n{STR_VAR_2}を もらった!$"
 
 LilycoveCity_PokemonCenter_1F_Text_YourBagIsFilledUp:
-	.string "あれー? どうぐが いっぱい みたいだよ!\nバッグを せいり してから また きてね!$"
+	.string "あれー? 道具が いっぱい みたいだよ!\nバッグを 整理 してから また 来てね!$"
 
 LilycoveCity_PokemonCenter_1F_Text_WrongTheCorrectAnswerIs:
-	.string "うーん…… は・ず・れ!\nせいかいは {STR_VAR_3}でした!$"
+	.string "うーん…… は・ず・れ!\n正解は {STR_VAR_3}でした!$"
 
 LilycoveCity_PokemonCenter_1F_Text_IGetToKeepPrize:
-	.string "ざんねん でしたー!\pクイズ せいかいの しょうひんの\n{STR_VAR_1}は\lおねえさんが もらっちゃいまーす!$"
+	.string "残念 でしたー!\pクイズ 正解の 商品の\n{STR_VAR_1}は\lお姉さんが もらっちゃいまーす!$"
 
 LilycoveCity_PokemonCenter_1F_Text_MakeYourOwnQuiz:
-	.string "ねえ! ねえ! あなたも\nクイズ つくって みない?$"
+	.string "ねえ! ねえ! あなたも\nクイズ 作って みない?$"
 
 LilycoveCity_PokemonCenter_1F_Text_MaybeNextTime:
-	.string "そっか……\nじゃあー また こんどね!$"
+	.string "そっか……\nじゃあー また 今度ね!$"
 
 LilycoveCity_PokemonCenter_1F_Text_PickYourPrize:
-	.string "じゃあー まず\nクイズに せいかいした ひとに\lあげる しょうひんを きめてね!\pただし クイズに チャレンジした ひとが\nこたえを はずしちゃった ときは\lおねえさんが しょうひん もらっちゃうよ!\lちゅうい してね!$"
+	.string "じゃあー まず\nクイズに 正解した 人に\lあげる 商品を 決めてね!\pただし クイズに チャレンジした 人が\n答えを 外しちゃった ときは\lお姉さんが 商品 もらっちゃうよ!\l注意 してね!$"
 
 LilycoveCity_PokemonCenter_1F_Text_QuitChoosingPrize:
-	.string "しょうひんを きめないと\nクイズは できないよ!\lつくるの やめちゃうの?$"
+	.string "商品を 決めないと\nクイズは できないよ!\l作るの やめちゃうの?$"
 
 LilycoveCity_PokemonCenter_1F_Text_WriteYourQuiz:
-	.string "すてきな しょうひんだね!\pじゃあ つぎに クイズの\nもんだいと こたえを かんがえてね!$"
+	.string "素敵な 商品だね!\pじゃあ 次に クイズの\n問題と 答えを 考えてね!$"
 
 LilycoveCity_PokemonCenter_1F_Text_QuitWritingQuizQuestion:
-	.string "クイズの もんだい つくるの やめる?$"
+	.string "クイズの 問題 作るの やめる?$"
 
 @ Unused
 LilycoveCity_PokemonCenter_1F_Text_QuitWritingQuizAnswer:
-	.string "{JPN}クイズの こたえ きめるの やめる?$"
+	.string "{JPN}クイズの 答え 決めるの やめる?$"
 
 LilycoveCity_PokemonCenter_1F_Text_IllLookForAChallenger:
-	.string "おつかれさまー!\pすてきな クイズが できたね!\pさっそく チャレンジ してくれる ひとを\nさがしに いって くるね!$"
+	.string "お疲れさまー!\p素敵な クイズが できたね!\pさっそく チャレンジ してくれる 人を\n探しに 行って くるね!$"
 
 LilycoveCity_PokemonCenter_1F_Text_ImTheContestLady:
-	.string "あたし コンテスト おねえさん!\nコンテスト だいすきー!$"
+	.string "あたし コンテスト お姉さん!\nコンテスト 大好きー!$"
 
 LilycoveCity_PokemonCenter_1F_Text_ThankForPokeblock:
-	.string "このまえは ポロック ありがとー!$"
+	.string "この前は ポロック ありがとー!$"
 
 LilycoveCity_PokemonCenter_1F_Text_MyFriendDisplaysQuality:
-	.string "こっちは おともだちの {STR_VAR_1}だよ!\nとーっても {STR_VAR_2}い のよ!\pでもねー もっと もっと\n{STR_VAR_2}く なると おもうんだー!$"
+	.string "こっちは お友達の {STR_VAR_1}だよ!\nとーっても {STR_VAR_2}い のよ!\pでもねー もっと もっと\n{STR_VAR_2}く なると 思うんだー!$"
 
 LilycoveCity_PokemonCenter_1F_Text_DontHaveAPokeblockCase:
-	.string "だから おねがいー!\pあなたの ポロックー ひとつで いいから\nあたしたちに ちょうだい!\p…… って あれー?\nあなた ポロックケース もってないじゃん?\lしかたないなー じゃあ また こんどねー!$"
+	.string "だから お願いー!\pあなたの ポロックー 一つで いいから\nあたしたちに ちょうだい!\p…… って あれー?\nあなた ポロックケース 持ってないじゃん?\l仕方ないなー じゃあ また 今度ねー!$"
 
 LilycoveCity_PokemonCenter_1F_Text_AskingForOnePokeblock:
-	.string "だから おねがい!\pあなたの ポロック ひとつで いいから\nあたしたちに ちょうだい!$"
+	.string "だから お願い!\pあなたの ポロック 一つで いいから\nあたしたちに ちょうだい!$"
 
 LilycoveCity_PokemonCenter_1F_Text_ICantHaveOnePokeblock:
 	.string "えー! ポロック くれないの?$"
@@ -652,16 +652,16 @@ LilycoveCity_PokemonCenter_1F_Text_WhatACheapskate:
 	.string "ちぇっ! けちー!$"
 
 LilycoveCity_PokemonCenter_1F_Text_IllUseYourPokeblock:
-	.string "わーい! やったー!\pさっそく たべさせて みよーっと!$"
+	.string "わーい! やったー!\pさっそく 食べさせて みよーっと!$"
 
 LilycoveCity_PokemonCenter_1F_Text_NoChangeThanks:
-	.string "……なんか ぜんぜん\nかわってない ような……\pうーん……\pまあ いっか!\nどうも ありがとー$"
+	.string "……なんか 全然\n変わってない ような……\pうーん……\pまあ いっか!\nどうも ありがとー$"
 
 LilycoveCity_PokemonCenter_1F_Text_ReallyImprovedThanks:
-	.string "わーっ! すっごく よろこんでるよー!\pそれに {STR_VAR_1}の {STR_VAR_2}さに\nみがきが かかった みたい!\lどうも ありがとー!$"
+	.string "わーっ! すっごく 喜んでるよー!\pそれに {STR_VAR_1}の {STR_VAR_2}さに\n磨きが かかった みたい!\lどうも ありがとー!$"
 
 LilycoveCity_PokemonCenter_1F_Text_ReadyToEnterContests:
-	.string "うーん……\pそろそろ コンテストに\nさんかして みようかなー?\pもしも どこかで あたし たちを\nみかけたら ぜったい おうえん してねー!$"
+	.string "うーん……\pそろそろ コンテストに\n参加して みようかなー?\pもしも どこかで あたし たちを\n見かけたら 絶対 応援 してねー!$"
 
 LilycoveCity_PokemonCenter_1F_Text_Zigzagoon:
 	.string "{STR_VAR_1}『ぐうぐぅ!$"

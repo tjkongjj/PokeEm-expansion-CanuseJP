@@ -36,13 +36,13 @@ MysticTicket_Obtained:
 	end
 
 sText_MysticTicketForYou:
-	.string "{JPN}ふしぎなおくりもの を ごりよう\nいただき ありがとう ございます!\l{PLAYER}さま ですね\pあなたさま あてに\nこの チケットが\lおくられて きました$"
+	.string "{JPN}ふしぎなおくりもの を ご利用\nいただき ありがとう ございます!\l{PLAYER}さま ですね\pあなたさま 宛てに\nこの チケットが\l送られて きました$"
 
 sText_MysticTicketUseAtPort:
-	.string "{JPN}ミナモシティの ふなつきば で\nつかえる ようですね\pぜひ ごりよう してみては\nいかがでしょうか?$"
+	.string "{JPN}ミナモシティの 船着き場 で\n使える ようですね\pぜひ ご利用 してみては\nいかがでしょうか?$"
 
 sText_MysticTicketThankYou:
-	.string "{JPN}ふしぎなおくりもの を ごりよう\nいただき ありがとう ございました$"
+	.string "{JPN}ふしぎなおくりもの を ご利用\nいただき ありがとう ございました$"
 
 sText_MysticTicketBagFull:
-	.string "{JPN}しかし {PLAYER}さま!\nたいせつなものが いっぱい です\pパソコンに あずけてから\nまた きてください$"
+	.string "{JPN}しかし {PLAYER}さま!\nたいせつなものが いっぱい です\pパソコンに 預けてから\nまた 来てください$"

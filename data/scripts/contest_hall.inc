@@ -1637,5 +1637,5 @@ ContestHall_Text_SecondStageOfJudging:
 	.string "{JPN}2次 審査は いよいよ\nおまちかねの アピールタイム!\lわざで アピール しまくりましょうー!$"
 
 ContestHall_Text_LetsAppeal:
-	.string "{JPN}では はりきって どうぞ!\n"
+	.string "{JPN}では 張り切って どうぞ!\n"
 	.string "レッツ! アピール!$"
