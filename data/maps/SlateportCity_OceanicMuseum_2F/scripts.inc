@@ -269,7 +269,7 @@ SlateportCity_OceanicMuseum_2F_EventScript_MuseumPatron3::
 	end
 
 SlateportCity_OceanicMuseum_2F_Text_ThankYouForTheParts:
-	.string "はい? クスノキは わたし だが……?\pおお! それは デボンの ツワブキさんに\nたのんで おいた パーツだね!\pいやー どうも ごくろうさま!\nおかげで しゅっぱつ できそうだ……"
+	.string "はい? クスノキは わたし だが……?\pおお! それは デボンの ツワブキさんに\n頼んで おいた パーツだね!\pいやー どうも ご苦労さま!\nおかげで 出発 できそうだ……"
 	.string ""
 	.string ""
 	.string ""
@@ -280,46 +280,46 @@ SlateportCity_OceanicMuseum_2F_Text_WellTakeThoseParts:
 	.string "$"
 
 SlateportCity_OceanicMuseum_2F_Text_SternWhoAreYou:
-	.string "クスノキ『だ だれだ きみたちは!$"
+	.string "クスノキ『だ 誰だ 君たちは!$"
 
 SlateportCity_OceanicMuseum_2F_Text_WereTeamAqua:
-	.string "おれたち アクアだん!\pリーダーが そのパーツを ほしがってるんだ!\nなにも いわずに よこせ!"
+	.string "おれたち アクア団!\pリーダーが そのパーツを 欲しがってるんだ!\n何も 言わずに よこせ!"
 	.string ""
 	.string "$"
 
 SlateportCity_OceanicMuseum_2F_Text_Grunt1Defeat:
-	.string "うわー!\nこどもに やられちまった!"
+	.string "うわー!\n子供に やられちまった!"
 	.string "$"
 
 SlateportCity_OceanicMuseum_2F_Text_BossGoingToBeFurious:
-	.string "やばい……\nリーダーに おこられちまうぞ……"
+	.string "やばい……\nリーダーに 怒られちまうぞ……"
 	.string "$"
 
 SlateportCity_OceanicMuseum_2F_Text_LetMeTakeCareOfThis:
-	.string "ふん! だらしない やつめ!\nここは おれに まかせてもらうぜ!"
+	.string "ふん! だらしない やつめ!\nここは おれに 任せてもらうぜ!"
 	.string "$"
 
 SlateportCity_OceanicMuseum_2F_Text_Grunt2Defeat:
-	.string "なんだと!\nおれも まけてしまった!"
+	.string "何だと!\nおれも 負けてしまった!"
 	.string "$"
 
 SlateportCity_OceanicMuseum_2F_Text_MeddlingKid:
-	.string "ど どうしよう……\nパーツを うばえないと まずくないか?\pうむ……\nまさか こどもに じゃま されるなんて\lこれっぽっちも おもってなかったぜ"
+	.string "ど どうしよう……\nパーツを 奪えないと まずくないか?\pうむ……\nまさか 子供に 邪魔 されるなんて\lこれっぽっちも 思ってなかったぜ"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_OceanicMuseum_2F_Text_CameToSeeWhatsTakingSoLong:
-	.string "パーツを うばうのに\nいつまで かかっているのかと おもえば\lこんな こどもに じゃま されていたのか?"
+	.string "パーツを 奪うのに\nいつまで かかっているのかと 思えば\lこんな 子供に 邪魔 されていたのか?"
 	.string ""
 	.string "$"
 
 SlateportCity_OceanicMuseum_2F_Text_ArchieWarning:
-	.string "われわれは\nうみを あいする アクアだん!\pそして おれは\nアクアだんの リーダー アオギリだ\pわれわれの じゃまをする おまえは……\nま まさか!\lマグマだんの なかま なのか!?\pいや それにしては\nみにつけている ふくが ちがうな\p…… …… ……\n…… …… ……\pポケモンも ひとも すべての いのちは\nうみから うまれた……\pだから アクアだんは\nうみを ふやそうと しているのだよ\pどうだい?\nとても すばらしい ことだろう?\pまあ いい……\nまだ わかい おまえに\lわれわれの りそうなど わかるまい……\pだが このさきも われわれの\nかつどうを じゃまする つもりなら\lただでは すまさない からな!\pそれだけは おぼえて おくのだ!$"
+	.string "我々は\n海を 愛する アクア団!\pそして おれは\nアクア団の リーダー アオギリだ\p我々の 邪魔をする おまえは……\nま まさか!\lマグマ団の 仲間 なのか!?\pいや それにしては\n身に付けている 服が 違うな\p…… …… ……\n…… …… ……\pポケモンも 人も 全ての 命は\n海から 生まれた……\pだから アクア団は\n海を 増やそうと しているのだよ\pどうだい?\nとても 素晴らしい ことだろう?\pまあ いい……\nまだ 若い おまえに\l我々の 理想など 分かるまい……\pだが この先も 我々の\n活動を 邪魔する つもりなら\lただでは 済まさない からな!\pそれだけは 覚えて おくのだ!$"
 
 SlateportCity_OceanicMuseum_2F_Text_SternThankYouForSavingUs:
-	.string "クスノキ『きみは……\nそうか {PLAYER}{KUN} というのか……\pいやあ あぶない ところ だった!\nたすけてくれて ありがとうよ!\pおっと そうだった!\nデボンに たのんでおいた パーツを\lもってきて くれたの わすれていたよ!"
+	.string "クスノキ『君は……\nそうか {PLAYER}{KUN} というのか……\pいやあ 危ない ところ だった!\n助けてくれて ありがとうよ!\pおっと そうだった!\nデボンに 頼んでおいた パーツを\l持ってきて くれたの 忘れていたよ!"
 	.string ""
 	.string ""
 	.string ""
@@ -328,7 +328,7 @@ SlateportCity_OceanicMuseum_2F_Text_SternThankYouForSavingUs:
 	.string "$"
 
 SlateportCity_OceanicMuseum_2F_Text_SternIveGotToGo:
-	.string "クスノキ『おっと!\nこうしちゃ いられない!\pそろそろ かいてい ちょうさに\nしゅっぱつ する じかんだ!\pわたしは これで しつれい するけど\nきみは ゆっくり かんないを\lけんぶつ していって くれたまえ!"
+	.string "クスノキ『おっと!\nこうしちゃ いられない!\pそろそろ 海底 調査に\n出発 する 時間だ!\pわたしは これで 失礼 するけど\n君は ゆっくり 館内を\l見物 していって くれたまえ!"
 	.string ""
 	.string ""
 	.string ""
@@ -337,32 +337,32 @@ SlateportCity_OceanicMuseum_2F_Text_SternIveGotToGo:
 	.string "$"
 
 SlateportCity_OceanicMuseum_2F_Text_RemindsMeOfAbandonedShip:
-	.string "ふねの もけいを みておると\nムロの ちかくに ある\lすてられぶねを おもいだすのう……"
+	.string "船の 模型を 見ておると\nムロの 近くに ある\lすてられぶねを 思い出すのう……"
 	.string ""
 	.string "$"
 
 SlateportCity_OceanicMuseum_2F_Text_DontRunInMuseum:
-	.string "はくぶつかんの なかを\nはしり まわるんじゃ ありませんよッ!"
+	.string "博物館の 中を\n走り 回るんじゃ ありませんよッ!"
 	.string "$"
 
 SlateportCity_OceanicMuseum_2F_Text_WantToRideSubmarine:
-	.string "せんすいてい かっこいー!\nおれも のりてーよ!"
+	.string "せんすいてい かっこいー!\nおれも 乗りてーよ!"
 	.string "$"
 
 SlateportCity_OceanicMuseum_2F_Text_WaterQualitySample1:
-	.string "「すいしつ サンプル 1」\nと かかれた ラベルが はってある!\pうみは みんな つながって いるのに\nちいきに よって すこし ちがうらしい"
+	.string "「水質 サンプル 1」\nと 書かれた ラベルが 貼ってある!\p海は みんな 繋がって いるのに\n地域に よって 少し 違うらしい"
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_OceanicMuseum_2F_Text_WaterQualitySample2:
-	.string "「すいしつ サンプル 2」\nと かかれた ラベルが はってある!\pちいきが ちがえば うみの みずの\nしょっぱさも ちがったり するのかな?"
+	.string "「水質 サンプル 2」\nと 書かれた ラベルが 貼ってある!\p地域が 違えば 海の 水の\nしょっぱさも 違ったり するのかな?"
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_OceanicMuseum_2F_Text_PressureExperiment:
-	.string "ゴムで できた ボールが\nふくらんだり しぼんだり している!\p「うみの そこには すいあつ といって\n みずじたいの おもさが かかります」\p「あさい ところでは すいあつも かるく\n ふかい ところでは なんまんトン もの\l すいあつが かかるのです」"
+	.string "ゴムで できた ボールが\n膨らんだり 萎んだり している!\p「海の 底には 水圧 といって\n 水自体の 重さが かかります」\p「浅い ところでは 水圧も 軽く\n 深い ところでは 何万トン もの\l 水圧が かかるのです」"
 	.string ""
 	.string ""
 	.string ""
@@ -371,38 +371,38 @@ SlateportCity_OceanicMuseum_2F_Text_PressureExperiment:
 	.string "$"
 
 SlateportCity_OceanicMuseum_2F_Text_HoennModel:
-	.string "「ホウエン ちほうの もけい」\pホウエンちほう ぜんたいの ミニチュアだ!\nミシロタウンは どのへん だろう?"
+	.string "「ホウエン 地方の 模型」\pホウエン地方 全体の ミニチュアだ!\nミシロタウンは どの辺 だろう?"
 	.string ""
 	.string "$"
 
 SlateportCity_OceanicMuseum_2F_Text_DeepSeawaterDisplay:
-	.string "かいすいの ながれに ついての てんじだ!\p「うみの そこに ちかい ところ では\n みずの おんどや えんぶんの ちがいで\l うみの みずが ながれて いきます」"
+	.string "海水の 流れに ついての 展示だ!\p「海の 底に 近い ところ では\n 水の 温度や 塩分の 違いで\l 海の 水が 流れて いきます」"
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_OceanicMuseum_2F_Text_SurfaceSeawaterDisplay:
-	.string "かいすいの ながれに ついての てんじだ!\p「うみの ひょうめん あたり では\n かぜの ちからに よって\l うみの みずが ながれて いきます」"
+	.string "海水の 流れに ついての 展示だ!\p「海の 表面 あたり では\n 風の 力に よって\l 海の 水が 流れて いきます」"
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_OceanicMuseum_2F_Text_SSTidalReplica:
-	.string "「れんらくせん タイドリップごう」\pこれは げんざい クスノキ ぞうせんじょで\nつくられている ふねの もけい です!"
+	.string "「連絡船 タイドリップ号」\pこれは 現在 クスノキ 造船所で\n作られている 船の 模型 です!"
 	.string ""
 	.string "$"
 
 SlateportCity_OceanicMuseum_2F_Text_SubmarineReplica:
-	.string "「せんすいてい かいえん 1ごう」\pうみの そこを ちょうさ するための\nこうせいのう せんすいていの もけい です!"
+	.string "「潜水艇 かいえん 1号」\p海の 底を 調査 するための\n高性能 潜水艇の 模型 です!"
 	.string ""
 	.string "$"
 
 SlateportCity_OceanicMuseum_2F_Text_SumbersibleReplica:
-	.string "「せんすい ポッド」\pかいていで さぎょうを するための\nむじん こがたポッドの もけい です!"
+	.string "「潜水 ポッド」\p海底で 作業を するための\n無人 小型ポッドの 模型 です!"
 	.string ""
 	.string "$"
 
 SlateportCity_OceanicMuseum_2F_Text_SSAnneReplica:
-	.string "「サント・アンヌ ごう」\pせかいを いっしゅう している\nごうか きゃくせんの もけい です!"
+	.string "「サント・アンヌ 号」\p世界を 一周 している\n豪華 客船の 模型 です!"
 	.string ""
 	.string "$"

@@ -133,32 +133,32 @@ Route113_EventScript_Wyatt::
 	end
 
 Route113_Text_AshCanBeFashionedIntoGlass:
-	.string "ワハハ!!\nいまの かがくりょくは すごいですぞ!\pなんと この かざんばいを\nガラスに かえることが できるのです!"
+	.string "ワハハ!!\n今の 科学力は すごいですぞ!\pなんと この 火山灰を\nガラスに 変えることが できるのです!"
 	.string ""
 	.string ""
 	.string "$"
 
 Route113_Text_FunWalkingThroughAsh:
-	.string "かざんばい つもった くさむらの うえ\nあるくと どこを とおったか わかるから\lたのしく なっちゃう!"
+	.string "火山灰 つもった 草むらの 上\n歩くと どこを 通ったか わかるから\l楽しく なっちゃう!"
 	.string ""
 	.string ""
 	.string "$"
 
 Route113_Text_RouteSign111:
-	.string "ここは 113ばん どうろ\n{RIGHT_ARROW} 111ばん どうろ"
+	.string "ここは 113番 道路\n{RIGHT_ARROW} 111番 道路"
 	.string "$"
 
 Route113_Text_RouteSignFallarbor:
-	.string "ここは 113ばん どうろ\n{LEFT_ARROW} ハジツゲタウン"
+	.string "ここは 113番 道路\n{LEFT_ARROW} ハジツゲタウン"
 	.string "$"
 
 Route113_Text_TrainerTipsRegisterKeyItems:
-	.string "おとくな けいじばん!!\pバッグの たいせつなものに いれた\nどうぐを とうろく しておくと\lセレクトボタンを おすだけで\lつかえるように なって べんり です!"
+	.string "お得な 掲示板!!\pバッグの たいせつなものに 入れた\n道具を 登録 しておくと\lセレクトボタンを 押すだけで\l使えるように なって 便利 です!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 Route113_Text_GlassWorkshopSign:
-	.string "「ガラスざいくの おみせ」\nかざんばい から ガラスの どうぐ"
+	.string "「ガラス細工の お店」\n火山灰 から ガラスの 道具"
 	.string "$"

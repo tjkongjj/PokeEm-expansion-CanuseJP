@@ -223,7 +223,7 @@ SlateportCity_OceanicMuseum_1F_Movement_FamiliarGruntExitNorth:
 	step_end
 
 SlateportCity_OceanicMuseum_1F_Text_WouldYouLikeToEnter:
-	.string "うみの かがく はくぶつかんへ\nようこそ いらっしゃいませ!\pにゅうじょうりょう 50えんに なります\nけんがく して いきますか?"
+	.string "海の 科学 博物館へ\nようこそ いらっしゃいませ!\p入場料 50円に なります\n見学 して いきますか?"
 	.string ""
 	.string ""
 	.string "$"
@@ -232,62 +232,62 @@ SlateportCity_OceanicMuseum_1F_Text_PleaseEnjoyYourself:
 	.string "ごゆっくり どうぞ!$"
 
 SlateportCity_OceanicMuseum_1F_Text_NotEnoughMoney:
-	.string "……あら おかねが たりませんわ$"
+	.string "……あら お金が 足りませんわ$"
 
 SlateportCity_OceanicMuseum_1F_Text_CatchUpWithYourGroup:
-	.string "……あら さっきの だんたいさん?\nあなただけ おくれちゃって しかたないわね\lはやく とおっちゃって!"
+	.string "……あら さっきの 団体さん?\nあなただけ 遅れちゃって 仕方ないわね\l早く 通っちゃって!"
 	.string ""
 	.string "$"
 
 SlateportCity_OceanicMuseum_1F_Text_AquaExistForGoodOfAll:
-	.string "みんなの ために\nわれわれ アクアだんは いるのよ!"
+	.string "みんなの ために\n我々 アクア団は いるのよ!"
 	.string "$"
 
 SlateportCity_OceanicMuseum_1F_Text_OurBossIsntHere:
-	.string "げんちしゅうごう で\nここに あつまったのは いいけど……\pかんじんの リーダーが まだ こないんだ"
+	.string "現地集合 で\nここに 集まったのは いいけど……\p肝心の リーダーが まだ 来ないんだ"
 	.string ""
 	.string "$"
 
 SlateportCity_OceanicMuseum_1F_Text_WouldStuffHereMakeMeRich:
-	.string "ここに おいてある もの\nかっぱらうと もうかるかな?"
+	.string "ここに 置いてある もの\nかっぱらうと 儲かるかな?"
 	.string "$"
 
 SlateportCity_OceanicMuseum_1F_Text_CanLearnForNefariousDeeds:
-	.string "この ちしきを いかして\nわるいこと してやるか……"
+	.string "この 知識を 活かして\n悪いこと してやるか……"
 	.string "$"
 
 SlateportCity_OceanicMuseum_1F_Text_RustboroBungled:
-	.string "なかまが カナズミで ドジらなければ\nここに こなくて すんだのによ!"
+	.string "仲間が カナズミで ドジらなければ\nここに 来なくて 済んだのによ!"
 	.string "$"
 
 SlateportCity_OceanicMuseum_1F_Text_DidntHaveMoney:
-	.string "さっき 50えんが なくて\nうけつけで すごい じかん かかったよ……"
+	.string "さっき 50円が なくて\n受付で 凄い 時間 かかったよ……"
 	.string "$"
 
 SlateportCity_OceanicMuseum_1F_Text_LearnAboutSeaForBattling:
-	.string "うみのこと べんきょう して\nポケモンしょうぶに やくだてたいの"
+	.string "海のこと 勉強 して\nポケモン勝負に 役立てたいの"
 	.string "$"
 
 SlateportCity_OceanicMuseum_1F_Text_SternIsRoleModel:
-	.string "わたくしッ\nうみを みると こうふん するのですッ!\pそんな わたくしに とって\nクスノキかんちょうは\lあこがれの ひと ナンバー1 なのですッ!"
+	.string "わたくしッ\n海を 見ると 興奮 するのですッ!\pそんな わたくしに とって\nクスノキ館長は\l憧れの 人 ナンバー1 なのですッ!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_OceanicMuseum_1F_Text_MustBePokemonWeDontKnow:
-	.string "うみは はてしなく ひろく\nどこまでも ふかい……\pきっと われわれが しらない ポケモンも\nいっぱい いるのだろうね"
+	.string "海は 果てしなく 広く\nどこまでも 深い……\pきっと 我々が 知らない ポケモンも\nいっぱい いるのだろうね"
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_OceanicMuseum_1F_Text_WantSeaPokemon:
-	.string "あたし うみの ポケモンが ほしいの\pだって ひんやりと してて\nだきしめたら きもちよさそう だもの"
+	.string "あたし 海の ポケモンが ほしいの\pだって ひんやりと してて\nだきしめたら 気持ちよさそう だもの"
 	.string ""
 	.string "$"
 
 SlateportCity_OceanicMuseum_1F_Text_RememberMeTakeThis:
-	.string "ひえー!!\nなんで おまえ ここに いるんだよ!?\pおれ? おれは カナシダ トンネルで\nおまえに コテンパンに された\lアクアだん だよ\pこれを やるから ゆるしてくれよ!"
+	.string "ひえー!!\n何で おまえ ここに いるんだよ!?\pおれ? おれは カナシダ トンネルで\nおまえに コテンパンに された\lアクア団 だよ\pこれを やるから 許してくれよ!"
 	.string ""
 	.string ""
 	.string ""
@@ -295,28 +295,28 @@ SlateportCity_OceanicMuseum_1F_Text_RememberMeTakeThis:
 	.string "$"
 
 SlateportCity_OceanicMuseum_1F_Text_HopeINeverSeeYouAgain:
-	.string "その わざマシン\nおれより おまえのほうが にあうぜ!\pじゃあな わはははー!"
+	.string "その 技マシン\nおれより おまえのほうが 似合うぜ!\pじゃあな わはははー!"
 	.string ""
 	.string "$"
 
 SlateportCity_OceanicMuseum_1F_Text_YouHaveToTakeThis:
-	.string "たのむから\nなんとかして うけとってくれよ!"
+	.string "頼むから\n何とかして 受け取ってくれよ!"
 	.string "$"
 
 SlateportCity_OceanicMuseum_1F_Text_WhirlpoolExperiment:
-	.string "ガラスの なかで あおい みずが\nくるくると まわって いる!\p「これは かぜの ちからで じんこうてきに\n うずしおを おこす じっけん です」"
+	.string "ガラスの 中で 青い 水が\nくるくると 回って いる!\p「これは 風の 力で 人工的に\n うずしおを 起こす 実験 です」"
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_OceanicMuseum_1F_Text_WaterfallExperiment:
-	.string "ガラスの なかで あかい ボールが\nうかんだり しずんだり している!\p「これは ボールの ふりょくを りようした\n たきのぼりの げんりの じっけん です」"
+	.string "ガラスの 中で 赤い ボールが\n浮かんだり 沈んだり している!\p「これは ボールの 浮力を 利用した\n 滝登りの 原理の 実験 です」"
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_OceanicMuseum_1F_Text_OceanSoilDisplay:
-	.string "うみの そこの つちの みほんだ!\p「かいていには ながい ねんげつを かけて\n せいぶつの しがいが ふりつもり\l ちそうが かたち づくられて いきます」\p「これらを ぶんせき することで\n とおい むかしの ことが わかるのです」"
+	.string "海の 底の 土の 見本だ!\p「海底には 長い 年月を かけて\n 生物の 死骸が 降り積もり\l 地層が 形 づくられて いきます」\p「これらを 分析 することで\n 遠い 昔の ことが 分かるのです」"
 	.string ""
 	.string ""
 	.string ""
@@ -324,7 +324,7 @@ SlateportCity_OceanicMuseum_1F_Text_OceanSoilDisplay:
 	.string "$"
 
 SlateportCity_OceanicMuseum_1F_Text_BeachSandDisplay:
-	.string "うみべの すなの みほんだ!\p「やまから かわを つたって きた いしは\n みずの なかで ころがる うちに\l くだかれたり けずれたり していきます」\p「それらが ちいさな つぶに なって\n うみべの すなが できて いくのです」"
+	.string "海辺の 砂の 見本だ!\p「山から 川を 伝って 来た 石は\n 水の 中で 転がる うちに\l 砕かれたり 削られたり していきます」\p「それらが 小さな 粒に なって\n 海辺の 砂が できて いくのです」"
 	.string ""
 	.string ""
 	.string ""
@@ -332,7 +332,7 @@ SlateportCity_OceanicMuseum_1F_Text_BeachSandDisplay:
 	.string "$"
 
 SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact1:
-	.string "「うみの まめちしき その1\n なぜ うみの みずは あおいの?」\p「ひかりには いくつもの いろが あって\n ほとんどの ひかりは みずに はいると\l その いろが なくなって いきます」\p「けれど あおい ひかり だけは\n そのままの いろで のこる ため\l うみは あおく みえるのです」"
+	.string "「海の 豆知識 その1\n なぜ 海の 水は 青いの?」\p「光には いくつもの 色が あって\n ほとんどの 光は 水に 入ると\l その 色が なくなって いきます」\p「けれど 青い 光 だけは\n そのままの 色で 残る ため\l 海は 青く 見えるのです」"
 	.string ""
 	.string ""
 	.string ""
@@ -342,7 +342,7 @@ SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact1:
 	.string "$"
 
 SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact2:
-	.string "「うみの まめちしき その2\n なぜ うみの みずは しょっぱいの?」\p「かいすい には いわから にじみでた\p しおの もとに なる\n ナトリウムイオン と えんそイオン\l という ぶっしつが おおく ふくまれ\l だから なめると しょっぱいのです」"
+	.string "「海の 豆知識 その2\n なぜ 海の 水は しょっぱいの?」\p「海水 には 岩から 滲み出た\p 塩の 元に なる\n ナトリウムイオン と 塩素イオン\l という 物質が 多く 含まれ\l だから 舐めると しょっぱいのです」"
 	.string ""
 	.string ""
 	.string ""
@@ -351,7 +351,7 @@ SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact2:
 	.string "$"
 
 SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact3:
-	.string "「うみの まめちしき その3\n うみと りくは どちらが ひろいの?」\p「だいたい うみが 70パーセントで\n りくが 30パーセント くらいです\p りくちに くらべて うみは\n その 2ばい いじょうも あるのです」"
+	.string "「海の 豆知識 その3\n 海と 陸は どちらが 広いの?」\p「だいたい 海が 70パーセントで\n 陸が 30パーセント くらいです\p 陸地に 比べて 海は\n その 2倍 以上も あるのです」"
 	.string ""
 	.string ""
 	.string ""
@@ -359,7 +359,7 @@ SlateportCity_OceanicMuseum_1F_Text_OceanicMinifact3:
 	.string "$"
 
 SlateportCity_OceanicMuseum_1F_Text_FossilDisplay:
-	.string "デコボコに なみうった かせきが ある!\p「うみの そこに たまった つちには\n かいすいが ながれる えいきょうで\l なみの ような もようが できます」\p「それが そのまま かせきに なったものを\n リップルマークと よんでいます」"
+	.string "デコボコに 波打った 化石が ある!\p「海の 底に 溜まった 土には\n 海水が 流れる 影響で\l 波の ような 模様が できます」\p「それが そのまま 化石に なったものを\n リップルマークと 呼んでいます」"
 	.string ""
 	.string ""
 	.string ""
@@ -367,6 +367,6 @@ SlateportCity_OceanicMuseum_1F_Text_FossilDisplay:
 	.string "$"
 
 SlateportCity_OceanicMuseum_1F_Text_DepthMeasuringMachine:
-	.string "まるい ドームの なかで なんだか\nよく わからない きかいが まわってる!\pなにかの ふかさを しらべるのかな?"
+	.string "丸い ドームの 中で 何だか\nよく 分からない 機械が 回ってる!\p何かの 深さを 調べるのかな?"
 	.string ""
 	.string "$"

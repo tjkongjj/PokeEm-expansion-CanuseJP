@@ -39,11 +39,11 @@ VerdanturfTown_Mart_EventScript_Lass::
 	end
 
 VerdanturfTown_Mart_Text_XSpecialIsCrucial:
-	.string "ポケモン しょうぶに\nスペシャルアップは かかせない!\pたたかいの ときだけ とはいえ\nわざの いりょくが あがるんだからな!$"
+	.string "ポケモン 勝負に\nスペシャルアップは 欠かせない!\p戦いの ときだけ とはいえ\n技の 威力が 上がるんだからな!$"
 
 VerdanturfTown_Mart_Text_NoStrategyGuidesForBattleTent:
-	.string "バトルテント ひっしょう\nこうりゃくぼん というのは\lうってない ですねえ……\pやはり じぶんで\nがんばらないと ダメなんですねえ$"
+	.string "バトルテント 必勝\n攻略本 というのは\l売ってない ですねえ……\pやはり 自分で\n頑張らないと ダメなんですねえ$"
 
 VerdanturfTown_Mart_Text_NestBallOnWeakenedPokemon:
-	.string "シダケでしか かえない ネストボール\nよわい ポケモンほど つかまえ やすくなるの$"
+	.string "シダケでしか 買えない ネストボール\n弱い ポケモンほど 捕まえ やすくなるの$"
 

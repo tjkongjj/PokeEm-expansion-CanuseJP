@@ -255,80 +255,80 @@ DewfordTown_Hall_EventScript_ReceivedSludgeBomb::
 	end
 
 DewfordTown_Hall_Text_CantImagineLifeWithoutTrend:
-	.string "いまの はやりって いったら やっぱり\n「{STR_VAR_1}」よね!\p「{STR_VAR_1}」の ない\nせいかつ なんか かんがえられない!$"
+	.string "今の 流行って 言ったら やっぱり\n「{STR_VAR_1}」よね!\p「{STR_VAR_1}」の ない\n生活 なんか 考えられない!$"
 
 DewfordTown_Hall_Text_GettingBoredOfTrend:
-	.string "いまの はやりって いったら やっぱり\n「{STR_VAR_1}」よね!\pでも もう そろそろ\nあきてきたなー\pあたらしい はやりでも さがそっかなー$"
+	.string "今の 流行って 言ったら やっぱり\n「{STR_VAR_1}」よね!\pでも もう そろそろ\nあきてきたなー\p新しい 流行でも 探そっかなー$"
 
 DewfordTown_Hall_Text_TeachingMonAboutTrend:
-	.string "わたしは ポケモンにも\n「{STR_VAR_1}」を\lおしえてるんだけど\pこれが なかなか\nたいへん なのよねー$"
+	.string "わたしは ポケモンにも\n「{STR_VAR_1}」を\l教えてるんだけど\pこれが なかなか\n大変 なのよねー$"
 
 DewfordTown_Hall_Text_DeepLinkBetweenXAndY:
-	.string "いま はやりの\n「{STR_VAR_1}」のことを\lしらべてるんだけど\p「{STR_VAR_1}」と\n「{STR_VAR_2}」ってのは\pふかい かんけいが あるって いうのは\nほんとうの ことなのかい?$"
+	.string "今 流行りの\n「{STR_VAR_1}」のことを\l調べてるんだけど\p「{STR_VAR_1}」と\n「{STR_VAR_2}」ってのは\p深い 関係が あるって 言うのは\n本当の ことなのかい?$"
 
 DewfordTown_Hall_Text_MyHunchWasRight:
-	.string "お!\nやっぱり そうなのか\pこれで おじさんも またいっぽ\nりゅうこうに ちかづいたぞ!$"
+	.string "お!\nやっぱり そうなのか\pこれで おじさんも また一歩\n流行に 近づいたぞ!$"
 
 DewfordTown_Hall_Text_NotEasyToKeepUp:
-	.string "なに!?\nそうなのか!?\pいやー おじさんが りゅうこうに\nついて いくのは たいへんだ!$"
+	.string "何!?\nそうなのか!?\pいやー おじさんが 流行に\nついて 行くのは 大変だ!$"
 
 DewfordTown_Hall_Text_TVShowAboutTrend:
-	.string "「{STR_VAR_1}」の\nテレビって いうのは\lやってないのかのう……$"
+	.string "「{STR_VAR_1}」の\nテレビって 言うのは\lやってないのかのう……$"
 
 DewfordTown_Hall_Text_IsTrendMorePopularAcrossSea:
-	.string "うみの むこうでは\pもっと 「{STR_VAR_1}」が\nはやってるのかな?$"
+	.string "海の 向こうでは\pもっと 「{STR_VAR_1}」が\n流行ってるのかな?$"
 
 DewfordTown_Hall_Text_CollectTrendMerchandise:
-	.string "ぼくは 「{STR_VAR_1}」の\nグッズを いっぱい あつめて いるんだ!\p「{STR_VAR_1}」にんぎょう\nとか\p「{STR_VAR_1}」ようふく\p「{STR_VAR_1}」の えほん\nなんかも もってるよ\pいいだろー!\nほしくても あげないよー$"
+	.string "ぼくは 「{STR_VAR_1}」の\nグッズを いっぱい 集めて いるんだ!\p「{STR_VAR_1}」人形\nとか\p「{STR_VAR_1}」洋服\p「{STR_VAR_1}」の 絵本\nなんかも 持ってるよ\pいいだろー!\n欲しくても あげないよー$"
 
 DewfordTown_Hall_Text_BooksAboutTrend:
-	.string "『よい「{STR_VAR_1}」と\n わるい「{STR_VAR_1}」』\p『「{STR_VAR_1}」と\n ポケモンの かんけい』\p『やくにたつ\n 「{STR_VAR_1}」』\p「{STR_VAR_1}」に\nついての ほんが ずらっと ならんでいる!$"
+	.string "『良い「{STR_VAR_1}」と\n 悪い「{STR_VAR_1}」』\p『「{STR_VAR_1}」と\n ポケモンの 関係』\p『役に立つ\n 「{STR_VAR_1}」』\p「{STR_VAR_1}」に\nついての 本が ずらっと 並んでいる!$"
 
 DewfordTown_Hall_Text_TrendsScream:
-	.string "『「{STR_VAR_1}」の\n さけび』\pという だいめい だ!$"
+	.string "『「{STR_VAR_1}」の\n 叫び』\pという 題名 だ!$"
 
 DewfordTown_Hall_Text_TrendsSmile:
-	.string "『「{STR_VAR_1}」の\n ほほえみ』\pという だいめい だ!$"
+	.string "『「{STR_VAR_1}」の\n 微笑み』\pという 題名 だ!$"
 
 DewfordTown_Hall_Text_LastTrend:
-	.string "『さいごの\n 「{STR_VAR_1}」』\pという だいめい だ!$"
+	.string "『最後の\n 「{STR_VAR_1}」』\pという 題名 だ!$"
 
 DewfordTown_Hall_Text_BirthOfTrend:
-	.string "『「{STR_VAR_1}」の\n たんじょう』\pという だいめい だ!$"
+	.string "『「{STR_VAR_1}」の\n 誕生』\pという 題名 だ!$"
 
 DewfordTown_Hall_Text_SawTrendCoolestThing:
-	.string "ぼく さいきん はやりの\p「{STR_VAR_1}」を\nみたんだ いいだろ!\pすごかったよ\nほんもの だぜ!$"
+	.string "ぼく 最近 流行りの\p「{STR_VAR_1}」を\n見たんだ いいだろ!\pすごかったよ\n本物 だぜ!$"
 
 DewfordTown_Hall_Text_AllegedTrendNotAuthentic:
-	.string "いや きみの みた\n「{STR_VAR_1}」は\lほんもの じゃないね!\pほんものは もっと\nキレが あるというか\lうつくしい というか……\pまあ とにかく\nもっと すごいんだよ!$"
+	.string "いや 君の 見た\n「{STR_VAR_1}」は\l本物 じゃないね!\p本物は もっと\nキレが あるというか\l美しい というか……\pまあ とにかく\nもっと 凄いんだよ!$"
 
 DewfordTown_Hall_Text_ComposedTrendThemeSong:
-	.string "ぼく さいきん はやってる\n「{STR_VAR_1}」の\lテーマ きょくを かんがえたんだ\lきいてくれよ!\p……\pおー!\n{STR_VAR_1} ー!\pすばらしい\n{STR_VAR_1} ーー!!$"
+	.string "ぼく 最近 流行ってる\n「{STR_VAR_1}」の\lテーマ 曲を 考えたんだ\l聞いてくれよ!\p……\pおー!\n{STR_VAR_1} ー!\pすばらしい\n{STR_VAR_1} ーー!!$"
 
 DewfordTown_Hall_Text_WorkOnYourSinging:
-	.string "……\pきみは\n「{STR_VAR_1}」 よりも\pうたの べんきょうを\nしたほうが いいね$"
+	.string "……\p君は\n「{STR_VAR_1}」 よりも\p歌の 勉強を\nしたほうが いいね$"
 
 DewfordTown_Hall_Text_OrganizeTrendParty:
-	.string "さっきの はなし\nなんだけどさ\pこんど この しまで\n「{STR_VAR_1}」\lパーティーを ひらこうぜ!$"
+	.string "さっきの 話\nなんだけどさ\p今度 この 島で\n「{STR_VAR_1}」\lパーティーを 開こうぜ!$"
 
 DewfordTown_Hall_Text_BrilliantIndeed:
-	.string "お いいね!!\pだれが いちばん\n「{STR_VAR_1}」が\lうまいかを きめるんだね!\pじゃあ きょうから\p「{STR_VAR_1}」\nざんまいだ!$"
+	.string "お いいね!!\p誰が 一番\n「{STR_VAR_1}」が\l上手いかを 決めるんだね!\pじゃあ 今日から\p「{STR_VAR_1}」\n三昧だ!$"
 
 DewfordTown_Hall_Text_TrendHasBecomePartOfLife:
-	.string "……そうだなぁ\p「{STR_VAR_1}」は もう\nりゅうこう じゃなくて\pせいかつの いちぶ\nという かんじかなぁ?$"
+	.string "……そうだなぁ\p「{STR_VAR_1}」は もう\n流行 じゃなくて\p生活の 一部\nという 感じかなぁ?$"
 
 DewfordTown_Hall_Text_TrendWeighsHeavilyOnMind:
-	.string "え?\nそんなに!?\pきみは ねても さめても\n「{STR_VAR_1}」 のこと\lばっかり かんがえてる からな\p「{STR_VAR_1} はかせ」\nだね まったく$"
+	.string "え?\nそんなに!?\p君は 寝ても 覚めても\n「{STR_VAR_1}」 のこと\lばっかり 考えてる からな\p「{STR_VAR_1} 博士」\nだね まったく$"
 
 DewfordTown_Hall_Text_IfWeTeamUpWellBeInvincible:
-	.string "ぼくと きみが\nコンビを くめば\p『{STR_VAR_1}』では\nもう むてきって ことだな!$"
+	.string "ぼくと きみが\nコンビを 組めば\p『{STR_VAR_1}』では\nもう 無敵って ことだな!$"
 
 DewfordTown_Hall_Text_WellBeTrendDuo:
-	.string "そのとおり!\p「{STR_VAR_1} コンビ」\nっていう かんじだね!\pハハハ!!$"
+	.string "その通り!\p「{STR_VAR_1} コンビ」\nっていう 感じだね!\pハハハ!!$"
 
 DewfordTown_Hall_Text_GiveYouSludgeBomb:
-	.string "さいきん ぼくの なかでは\n「ヘドロばくだん」が だいブーム なのさ!\pえー きみ\n「ヘドロばくだん」 しらないの?\pそれは かわいそうだな\nよし! ぼくが あげるよ!$"
+	.string "最近 僕の 中では\n「ヘドロばくだん」が 大ブーム なのさ!\pえー 君\n「ヘドロばくだん」 知らないの?\pそれは 可哀想だな\nよし! 僕が あげるよ!$"
 
 DewfordTown_Hall_Text_LoveSludgeBombButTrendInToo:
-	.string "「ヘドロばくだん」も いいけど\n「{STR_VAR_1}」って\lわざを つかえる\lポケモンも いいよね!$"
+	.string "「ヘドロばくだん」も いいけど\n「{STR_VAR_1}」って\l技を 使える\lポケモンも いいよね!$"
 

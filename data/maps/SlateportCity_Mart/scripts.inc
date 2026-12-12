@@ -33,8 +33,8 @@ SlateportCity_Mart_EventScript_Man::
 	end
 
 SlateportCity_Mart_Text_SomeItemsOnlyAtMart:
-	.string "たしかに いちば には\nいろんな ほりだしものが ある\pだが フレンドリィショップ じゃないと\nかえない ものも あるからな$"
+	.string "確かに 市場には\nいろんな 掘り出し物が ある\pだが フレンドリィショップ じゃないと\n買えない ものも あるからな$"
 
 SlateportCity_Mart_Text_GreatBallIsBetter:
-	.string "スーパーボールは モンスターボールよりも\nポケモンを つかまえやすい！\pこれなら あの てごわい ポケモンも……$"
+	.string "スーパーボールは モンスターボールよりも\nポケモンを 捕まえやすい!\pこれなら あの 手強い ポケモンも……$"
 

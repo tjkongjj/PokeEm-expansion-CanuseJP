@@ -154,59 +154,59 @@ SlateportCity_BattleTentCorridor_Movement_AttendantExit:
 @ Leftover text from when this was a Contest Hall in R/S
 @ Unused
 SlateportCity_ContestHall_Text_AdviceForContests:
-	.string "{JPN}コンテストの ナイスな じょうほう\nおしえて やるよ！\pある わざの つぎに\nとくていの わざで アピールすると\lすごく めだつ ときが あるんだ！\pうまくやれば かなり\nゆうりな アピールが できるよ！\pただ じゃまされちゃう ときも あるけどね$"
+	.string "{JPN}コンテストの ナイスな 情報\n教えて やるよ!\pある 技の 次に\n特定の 技で アピールすると\lすごく 目立つ ときが あるんだ!\pうまくやれば かなり\n有利な アピールが できるよ!\pただ 邪魔されちゃう ときも あるけどね$"
 
 @ Unused
 SlateportCity_ContestHall_Text_MyPapaIsContestJudge:
-	.string "{JPN}ぼくの おとうさん コンテストの\nしんさいんを やって いるんだ！\pぼくは おおきく なったら\nコンテストの しんさいん と\lジムリーダーと どっちに なろうかな？$"
+	.string "{JPN}ぼくの お父さん コンテストの\nしんさいんを やって いるんだ!\pぼくは 大きく なったら\nコンテストの しんさいん と\lジムリーダーと どっちに なろうかな?$"
 
 @ Unused
 SlateportCity_ContestHall_Text_ImLikeMajorlyCheesed:
-	.string "{JPN}どうして おれの ポケモンが\nゆうしょう できなかったのか\lちぃっとも わからねえ からよぉ\lしんさいんに もんく いったけどよぉ\pちぃっとも あいて してくれねぇのさ\nくやしいったら ありゃ しねぇぜ！\pおい おまえ！\nだまって これを うけとれよぉ！$"
+	.string "{JPN}どうして おれの ポケモンが\n優勝 できなかったのか\lちぃっとも 分からねえ からよぉ\l審査員に 文句 言ったけどよぉ\pちぃっとも 相手 してくれねぇのさ\n悔しいったら ありゃ しねぇぜ!\pおい おまえ!\n黙って これを 受け取れよぉ!$"
 
 @ Unused
 SlateportCity_ContestHall_Text_ExplainTorment:
-	.string "{JPN}わざマシン41は いちゃもん！\pあいてによぉ おなじ わざを つづけて\nださせねえように する わざ なんだよぉ！\pいっとくけどなぁ\nおれは いちゃもん つけてねぇぞ！$"
+	.string "{JPN}わざマシン41は いちゃもん!\p相手によぉ 同じ 技を 続けて\n出させねえように する 技 なんだよぉ!\p言っとくけどなぁ\nおれは いちゃもん つけてねぇぞ!$"
 
 @ Unused
 SlateportCity_ContestHall_Text_MCStepUpTakePartInContest:
-	.string "{JPN}しかい『あら！ なかなか すてきな\nポケモンを つれて いますね！\pぜひ！ コンテストに\nでて みて くださーい！\pきっと いいセン いきますよ！\nわたしの みる めは たしかですよ！$"
+	.string "{JPN}司会『あら! なかなか 素敵な\nポケモンを 連れて いますね!\pぜひ! コンテストに\n出て みて くださーい!\pきっと いいセン いきますよ!\nわたしの 見る 目は 確かですよ!$"
 
 @ Unused
 SlateportCity_ContestHall_Text_JudgeWouldntDoToMissContest:
-	.string "{JPN}しんさいん『やあ こんにちは！\nきみも トレーナーの ようだね！\pだったら ポケモンコンテストに\nでない ては ないよ！\pコンテストパスを シダケタウンで もらって\nいますぐ エントリーだ！$"
+	.string "{JPN}審査員『やあ こんにちは!\n君も トレーナーの ようだね!\pだったら ポケモンコンテストに\n出ない 手は ないよ!\pコンテストパスを シダケタウンで もらって\n今すぐ エントリーだ!$"
 
 @ Unused
 SlateportCity_ContestHall_Text_ItsAppealTime:
-	.string "{JPN}これから いよいよ アピールタイム！\nどの わざから みせようかな？$"
+	.string "{JPN}これから いよいよ アピールタイム!\nどの 技から 見せようかな?$"
 
 @ Unused
 SlateportCity_ContestHall_Text_DidntPayAttentionToAppeal:
-	.string "{JPN}オレの ポケモンの アピール\nあんまり みて もらえなかった……\pフッ…… あの しんさいん\nみる めが ないな！$"
+	.string "{JPN}オレの ポケモンの アピール\nあんまり 見て もらえなかった……\pフッ…… あの 審査員\n見る 目が ないな!$"
 
 @ Unused
 SlateportCity_ContestHall_Text_RewardWithSageAdvice:
-	.string "{JPN}おっ！ こんな ところまで あがってきて\nキミ けんきゅう ねっしんだね！\lじゃあ いいこと おしえて あげるよ\pだした わざが まわりに うけると\nかいじょうが エキサイト してくる！\pいちばん エキサイト したとき\nアピールしてた ポケモンには……\pいいことが あるかもな！$"
+	.string "{JPN}おっ! こんな ところまで 上がってきて\nキミ 研究 熱心だね!\lじゃあ いいこと 教えて あげるよ\p出した 技が 周りに 受けると\n会場が エキサイト してくる!\p一番 エキサイト したとき\nアピールしてた ポケモンには……\pいいことが あるかもな!$"
 
 @ Unused
 SlateportCity_ContestHall_Text_MoreFreakedOutThanMon:
-	.string "{JPN}だ だめだぁ！ ポケモンより\nじぶんの ほうが きんちょう してる！\lブルブル…… ドキドキ…$"
+	.string "{JPN}だ 駄目だぁ! ポケモンより\n自分の ほうが 緊張 してる!\lブルブル…… ドキドキ…$"
 
 @ Unused
 SlateportCity_ContestHall_Text_BattleAndContestAlike:
-	.string "{JPN}ポケモンしょうぶも コンテストも\nちがう ようで にて いるよね！\pだいじに そだてた ポケモンを\nしんらいして がんばる ところがさ！$"
+	.string "{JPN}ポケモン勝負も コンテストも\n違う ようで 似て いるよね!\p大事に 育てた ポケモンを\n信頼して 頑張る ところがさ!$"
 
 @ Unused
 SlateportCity_ContestHall_Text_MonLooksOnTopOfGame:
-	.string "{JPN}あの ポケモン ちょうし よさそうだろ!\p2じしんさで ちょうしが よくなった\nポケモンは あまり きんちょうしないで\lアピール できる ように なるみたいだな$"
+	.string "{JPN}あの ポケモン 調子 よさそうだろ!\p2次審査で 調子が よくなった\nポケモンは あまり 緊張しないで\lアピール できる ように なるみたいだな$"
 
 @ Unused
 SlateportCity_ContestHall_Text_MyMonBetterThanThatLot:
-	.string "{JPN}なんだあー このぐらい なら\nおれの ポケモンの ほうが\lだんぜん うえ だね!$"
+	.string "{JPN}なんだあー このぐらい なら\nおれの ポケモンの ほうが\l断然 上 だね!$"
 
 @ Unused
 SlateportCity_ContestHall_Text_GetUrgeToMoveWithMon:
-	.string "{JPN}げんきな アピールを みていると\nいっしょに からだを\lうごかしたく なって こないか?$"
+	.string "{JPN}元気な アピールを 見ていると\n一緒に 体を\l動かしたく なって こないか?$"
 
 @ Unused
 SlateportCity_ContestHall_Text_HyperRankStage:

@@ -380,29 +380,29 @@ SlateportCity_Harbor_EventScript_TradedScanner::
 	end
 
 SlateportCity_Harbor_Text_FerryServiceUnavailable:
-	.string "えっ? ふね ですか?\pもうしわけ ございません げんざい\nれんらくせんは ないんです……"
+	.string "えっ? 船 ですか?\p申し訳 ございません 現在\n連絡船は ないんです……"
 	.string ""
 	.string "$"
 
 SlateportCity_Harbor_Text_MayISeeYourTicket:
-	.string "れんらくせんを ごりよう ですね!\nチケットは おもち でしょうか?"
+	.string "連絡船を ご利用 ですね!\nチケットは お持ち でしょうか?"
 	.string "$"
 
 SlateportCity_Harbor_Text_YouMustHaveTicket:
-	.string "{PLAYER}は\nチケットを もっていない!\p……もうしわけ ありません!\pふねに のれるのは\nチケットの ある かた だけです"
+	.string "{PLAYER}は\nチケットを 持っていない!\p……申し訳 ありません!\p船に 乗れるのは\nチケットの ある 方 だけです"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_Harbor_Text_FlashedTicketWhereTo:
-	.string "{PLAYER}は\nふねのチケットを みせた!\pはい! けっこう です!\pいきさきは どちら でしょう?"
+	.string "{PLAYER}は\n船のチケットを 見せた!\pはい! 結構 です!\p行き先は どちら でしょう?"
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_Harbor_Text_SailAnotherTime:
-	.string "また ごりよう ください!$"
+	.string "また ご利用 ください!$"
 
 SlateportCity_Harbor_Text_LilycoveItIs:
 	.string "ミナモシティ ですね!$"
@@ -411,18 +411,18 @@ SlateportCity_Harbor_Text_BattleFrontierItIs:
 	.string "バトルフロンティア ですね!$"
 
 SlateportCity_Harbor_Text_PleaseBoardFerry:
-	.string "れんらくせんに のって おまちください$"
+	.string "連絡船に 乗って お待ちください$"
 
 SlateportCity_Harbor_Text_WhereWouldYouLikeToGo:
-	.string "いきさきは どちら でしょう?$"
+	.string "行き先は どちら でしょう?$"
 
 SlateportCity_Harbor_Text_LoveToGoDeepUnderwaterSomeday:
-	.string "うみの そこ かあ……\nいったい どんなふう なのかな?\pおれも いつか もぐってみたいぜ!"
+	.string "海の 底 かあ……\nいったい どんなふう なのかな?\pおれも いつか 潜ってみたいぜ!"
 	.string ""
 	.string "$"
 
 SlateportCity_Harbor_Text_AbnormalWeather:
-	.string "ふねを あんぜんに すすめる ためには\nてんきを りかいする ひつようが ある!\pそういえば てんきけんきゅうじょの\nひとが いってたけど\pさいきん かくちで いじょうきしょうが\nかんそく されている らしいな!\pきみも けんきゅうじょに いって\nはなしを きいてみると いいぞ!"
+	.string "船を 安全に 進める ためには\n天気を 理解する 必要が ある!\pそういえば 天気研究所の\n人が 言ってたけど\p最近 各地で 異常気象が\n観測 されている らしいな!\p君も 研究所に 行って\n話を 聞いてみると いいぞ!"
 	.string ""
 	.string ""
 	.string ""
@@ -432,19 +432,19 @@ SlateportCity_Harbor_Text_AbnormalWeather:
 	.string "$"
 
 SlateportCity_Harbor_Text_SubTooSmallForMe:
-	.string "ぼくも クスノキ かんちょうと いっしょに\nかいてい ちょうさに いきたかった!\pでも せんすいていの なかは せまいから\nぼくが のったら かんちょうが\lのれなく なっちゃうんだよね……"
+	.string "僕も クスノキ 館長と 一緒に\n海底 調査に 行きたかった!\pでも 潜水艇の 中は 狭いから\n僕が 乗ったら 館長が\l乗れなく なっちゃうんだよね……"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_Harbor_Text_SameThugsTriedToRobAtMuseum:
-	.string "クスノキ『あいつらは……\pいぜん はくぶつかんで\nデボンのにもつを うばおうと していた……"
+	.string "クスノキ『あいつらは……\p以前 博物館で\nデボンの荷物を 奪おうと していた……"
 	.string ""
 	.string "$"
 
 SlateportCity_Harbor_Text_ArchieYouAgainHideoutInLilycove:
-	.string "アオギリ『おや? また きみか……\pわざわざ ここまで おいかけて くるとは\nごくろうな ことだな……\pだが もう だれにも\nわれわれを とめられない\pとめられると おもうなら\nミナモの アジトまで くるかね?\lフフフ……"
+	.string "アオギリ『おや? また 君か……\pわざわざ ここまで 追いかけて くるとは\nご苦労な ことだな……\pだが もう 誰にも\n我々を 止められない\p止められると 思うなら\nミナモの アジトまで 来るかね?\lフフフ……"
 	.string ""
 	.string ""
 	.string ""
@@ -453,7 +453,7 @@ SlateportCity_Harbor_Text_ArchieYouAgainHideoutInLilycove:
 	.string "$"
 
 SlateportCity_Harbor_Text_CaptSternWhyStealMySubmarine:
-	.string "クスノキ『なぜ……\pアクアだんの れんちゅうが\nわたしの せんすいてい\l「かいえん 1ごう」を うばうのだろう?\pまさか かれらも\nかいていに ねむる ポケモンを……\pだが わたしが おいかけても\nあんな れんちゅうに かてる わけない……"
+	.string "クスノキ『なぜ……\pアクア団の 連中が\nわたしの 潜水艇\l「かいえん 1号」を 奪うのだろう?\pまさか 彼らも\n海底に 眠る ポケモンを……\pだが わたしが 追いかけても\nあんな 連中に 勝てる わけない……"
 	.string ""
 	.string ""
 	.string ""
@@ -463,7 +463,7 @@ SlateportCity_Harbor_Text_CaptSternWhyStealMySubmarine:
 	.string "$"
 
 SlateportCity_Harbor_Text_TeamAquaLeftNeedDive:
-	.string "クスノキ『ああ {PLAYER}{KUN}……\pそうか…… アクアだんは\nしゅっぱつ して しまったか……\pいや きにしなくて いいよ\nきみの せきにん では ないからね\pせんすいていを おいかけるのは\nふつうの ひとには むりな はなし だよ\pポケモンに ダイビング といって\nうみに もぐれる わざを おしえないと……\pトクサネに いけば\nダイビングを する ひとが おおいから\lおしえて もらえるかも しれないけどね"
+	.string "クスノキ『ああ {PLAYER}{KUN}……\pそうか…… アクア団は\n出発 して しまったか……\pいや 気にしなくて いいよ\n君の 責任 では ないからね\p潜水艇を 追いかけるのは\n普通の 人には 無理な 話 だよ\pポケモンに ダイビング といって\n海に 潜れる 技を 教えないと……\pトクサネに 行けば\nダイビングを する 人が 多いから\l教えて もらえるかも しれないけどね"
 	.string ""
 	.string ""
 	.string ""
@@ -477,7 +477,7 @@ SlateportCity_Harbor_Text_TeamAquaLeftNeedDive:
 	.string "$"
 
 SlateportCity_Harbor_Text_NeedDiveToCatchSub:
-	.string "クスノキ『せんすいていを おいかけるのは\nふつうの ひとには むりな はなし だよ\pポケモンに ダイビング といって\nうみに もぐれる わざを おしえないと……\pトクサネに いけば\nダイビングを する ひとが おおいから\lおしえて もらえるかも しれないけどね"
+	.string "クスノキ『潜水艇を 追いかけるのは\n普通の 人には 無理な 話 だよ\pポケモンに ダイビング といって\n海に 潜れる 技を 教えないと……\pトクサネに 行けば\nダイビングを する 人が 多いから\l教えて もらえるかも しれないけどね"
 	.string ""
 	.string ""
 	.string ""
@@ -486,13 +486,13 @@ SlateportCity_Harbor_Text_NeedDiveToCatchSub:
 	.string "$"
 
 SlateportCity_Harbor_Text_WontBeLongBeforeWeFinishFerry:
-	.string "クスノキ『そうだ! ハギろうじんが\nぞうせんじょに きてくれたんだ!\pよーし! これで れんらくせんが\nかんせい するのも もうすぐ だぞ!"
+	.string "クスノキ『そうだ! ハギ老人が\n造船所に 来てくれたんだ!\pよーし! これで 連絡船が\n完成 するのも もうすぐ だぞ!"
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_Harbor_Text_FinishedMakingFerry:
-	.string "クスノキ『{PLAYER}{KUN}!\pれんらくせん タイドリップごうが\nついに かんせい したんだ!\pきみの しりあいの ハギろうじんが\nてつだって くれたからだよ\pぜひ のってみてよ!"
+	.string "クスノキ『{PLAYER}{KUN}!\p連絡船 タイドリップ号が\nついに 完成 したんだ!\p君の 知り合いの ハギ老人が\n手伝って くれたからだよ\pぜひ 乗ってみてよ!"
 	.string ""
 	.string ""
 	.string ""
@@ -500,7 +500,7 @@ SlateportCity_Harbor_Text_FinishedMakingFerry:
 	.string "$"
 
 SlateportCity_Harbor_Text_WouldYouTradeScanner:
-	.string "クスノキ『おや?\n{PLAYER}{KUN}が もってる それは……\pたんちき だね!\nそれがあると ちょうさが はかどりそうだ\p{PLAYER}{KUN}! ぼくの もってる\nしんかいのキバか しんかいのウロコと\lたんちきを こうかん してくれないかな?"
+	.string "クスノキ『おや?\n{PLAYER}{KUN}が 持ってる それは……\p探知機 だね!\nそれがあると 調査が 捗りそうだ\p{PLAYER}{KUN}! 僕の 持ってる\nしんかいのキバか しんかいのウロコと\l探知機を 交換 してくれないかな?"
 	.string ""
 	.string ""
 	.string ""
@@ -509,7 +509,7 @@ SlateportCity_Harbor_Text_WouldYouTradeScanner:
 	.string "$"
 
 SlateportCity_Harbor_Text_IfYouWantToTradeLetMeKnow:
-	.string "クスノキ『そうかい?\n{PLAYER}{KUN}が もっていても\lつかいみちが ないと おもうけどな……\pまあ いいや\nたんちきを こうかん したくなったら\lまた はなしかけてよ!"
+	.string "クスノキ『そうかい?\n{PLAYER}{KUN}が 持っていても\l使い道が ないと 思うけどな……\pまあ いいや\n探知機を 交換 したくなったら\lまた 話しかけてよ!"
 	.string ""
 	.string ""
 	.string ""
@@ -526,9 +526,9 @@ SlateportCity_Harbor_Text_WhichOneDoYouWant:
 	.string "クスノキ『どっちに するんだい?$"
 
 SlateportCity_Harbor_Text_HandedScannerToStern:
-	.string "{PLAYER}は クスノキかんちょうに\nたんちきを わたした!"
+	.string "{PLAYER}は クスノキ館長に\n探知機を 渡した!"
 	.string "$"
 
 SlateportCity_Harbor_Text_ThisWillHelpResearch:
-	.string "クスノキ『{PLAYER}{KUN} ありがとう!\nこれで けんきゅうが はかどるよ"
+	.string "クスノキ『{PLAYER}{KUN} ありがとう!\nこれで 研究が 捗るよ"
 	.string "$"

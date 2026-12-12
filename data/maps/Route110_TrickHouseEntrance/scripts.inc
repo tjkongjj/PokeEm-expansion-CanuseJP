@@ -695,58 +695,58 @@ Route110_TrickHouseEntrance_EventScript_DoHidingSpotSparkle::
 	return
 
 Route110_TrickHouseEntrance_Text_YoureBeingWatched:
-	.string "だれかの しせんを かんじる…$"
+	.string "誰かの 視線を 感じる…$"
 
 Route110_TrickHouseEntrance_Text_ConcealedBeneathDesk:
-	.string "む むむ…!\pなぜ わがはいが つくえの したに\nかくれていると わかった? ……できる!$"
+	.string "む むむ…!\pなぜ わがはいが 机の 下に\n隠れていると 分かった? ……できる!$"
 
 Route110_TrickHouseEntrance_Text_ConcealedBehindTree:
-	.string "む むむ…!\pなぜ わがはいが きの うしろに\nかくれていると わかった? ……できる!$"
+	.string "む むむ…!\pなぜ わがはいが 木の 後ろに\n隠れていると 分かった? ……できる!$"
 
 Route110_TrickHouseEntrance_Text_ConcealedInDresser:
-	.string "む むむ…!\pなぜ わがはいが タンスの なかに\nかくれていると わかった? ……できる!$"
+	.string "む むむ…!\pなぜ わがはいが タンスの 中に\n隠れていると 分かった? ……できる!$"
 
 Route110_TrickHouseEntrance_Text_ConealedBeyondWindow:
-	.string "む むむ…!\pなぜ わがはいが まどの むこうに\nかくれていると わかった? ……できる!$"
+	.string "む むむ…!\pなぜ わがはいが 窓の 向こうに\n隠れていると 分かった? ……できる!$"
 
 Route110_TrickHouseEntrance_Text_ConcealedInPlanter:
-	.string "む むむ…!\pなぜ わがはいが うえきばちの なかに\nかくれていると わかった? ……できる!$"
+	.string "む むむ…!\pなぜ わがはいが 植木鉢の 中に\n隠れていると 分かった? ……できる!$"
 
 Route110_TrickHouseEntrance_Text_ConcealedInCupboard:
-	.string "む むむ…!\pなぜ わがはいが とだなの なかに\nかくれていると わかった? ……できる!$"
+	.string "む むむ…!\pなぜ わがはいが 戸棚の 中に\n隠れていると 分かった? ……できる!$"
 
 Route110_TrickHouseEntrance_Text_ConcealedBehindWindow:
-	.string "む むむ…!\pなぜ わがはいが まどの うらに\nかくれていると わかった? ……できる!$"
+	.string "む むむ…!\pなぜ わがはいが 窓の 裏に\n隠れていると 分かった? ……できる!$"
 
 Route110_TrickHouseEntrance_Text_ConcealedBeneathCushion:
-	.string "む むむ…!\pなぜ わがはいが ざぶとんの したに\nかくれていると わかった? ……できる!$"
+	.string "む むむ…!\pなぜ わがはいが 座布団の 下に\n隠れていると 分かった? ……できる!$"
 
 Route110_TrickHouseEntrance_Text_TheyCallMeTrickMaster:
-	.string "わがはい こそ!\pホウエンちほう さいだいの\nなぞの じんぶつ\lひと よんで……\pカラクリだいおう!\nわははは! はじめまして!$"
+	.string "わがはい こそ!\pホウエン地方 最大の\n謎の 人物\l人 呼んで……\pカラクリ大王!\nわははは! はじめまして!$"
 
 Route110_TrickHouseEntrance_Text_ComeToChallengeTrickHouse:
-	.string "あんた わがはいの カラクリやしきに\nちょうせんしに きたって\lわけだろう そうだろう!\lよしっ ちょうせんを みとめよう!\pそこの かけじくから はいって\nちょうせん するがいい!\lわがはいは おくの へやで まってるぞ!$"
+	.string "あんた わがはいの カラクリ屋敷に\n挑戦しに 来たって\l訳だろう そうだろう!\lよしっ 挑戦を 認めよう!\pそこの 掛け軸から 入って\n挑戦 するがいい!\lわがはいは 奥の 部屋で 待ってるぞ!$"
 
 Route110_TrickHouseEntrance_Text_ItsAScroll:
-	.string "かけじくだ!$"
+	.string "掛け軸だ!$"
 
 Route110_TrickHouseEntrance_Text_GoInHoleBehindScroll:
-	.string "かけじくの うらを のぞくと\nおおきい あなが あった!\pおくに すすんで みますか?$"
+	.string "掛け軸の 裏を 覗くと\n大きい 穴が あった!\p奥に 進んで みますか?$"
 
 Route110_TrickHouseEntrance_Text_LeavingOnJourneyNote:
-	.string "かけじくの うえに メモが はってある\p「たびに でます…… さがさないでね\nカラクリだいおう」$"
+	.string "掛け軸の 上に メモが 貼ってある\p「旅に 出ます…… 探さないでね\nカラクリ大王」$"
 
 Route110_TrickHouseEntrance_Text_NextTimeUseThisTrick:
-	.string "さて こんどの しかけは\nあんなことや こんなことを……\pうふふ われながら\nむずかしいぞ… むふふ$"
+	.string "さて 今度の 仕掛けは\nあんなことや こんなことを……\pうふふ 我ながら\n難しいぞ… むふふ$"
 
 Route110_TrickHouseEntrance_Text_InMidstOfDevisingNewChallenges:
-	.string "わっ なんだ! あんたか!\pいま まだ つぎの しかけを\nかんがえちゅう なんだよ!\pもっと わがはいに\nかんがえる じかんを\lあたえて くれたって いいだろ!\lもうちょっと したら また きてくれ!$"
+	.string "わっ 何だ! あんたか!\p今 まだ 次の 仕掛けを\n考え中 なんだよ!\pもっと わがはいに\n考える 時間を\l与えて くれたって いいだろ!\lもうちょっと したら また 来てくれ!$"
 
 Route110_TrickHouseEntrance_Text_YoureHereToAcceptReward:
-	.string "おお あんた! さては このあいだの\nほうびを とりに きたんだろう そうだろう!\lよしっ いま やろう!$"
+	.string "おお あんた! さては このあいだの\n褒美を 取りに 来たんだろう そうだろう!\lよしっ 今 やろう!$"
 
 Route110_TrickHouseEntrance_Text_DidYouNotComeToClaimReward:
-	.string "あれ? とりに きたんじゃ ないのか?$"
+	.string "あれ? 取りに 来たんじゃ ないのか?$"
 
 Route110_TrickHouseEntrance_Text_MechadollWhichTent:
 	.string "ワガハイ ハ からくりニンギョウ 5ゴウ!\nぷれぜんとヲ ウケトッテ クレナイト\lダイオウノ アトヲ オッテ イケナイヨ!\p「アカイてんと」ト「アオイてんと」\nフタツノ ウチ ドチラガ ホシイ?$"
@@ -758,13 +758,13 @@ Route110_TrickHouseEntrance_Text_PCFullAgain:
 	.string "エッ! マタ ぱそこんガ\nイッパイ ダッテ……? アンマリダ!$"
 
 Route110_TrickHousePuzzle_Text_FoundAScroll:
-	.string "{PLAYER}は まきものを みつけた!$"
+	.string "{PLAYER}は 巻物を 見つけた!$"
 
 Route110_TrickHousePuzzle_Text_MemorizedSecretCode:
-	.string "{PLAYER}は まきものに かいてある\nあいことばを おぼえた!$"
+	.string "{PLAYER}は 巻物に 書いてある\n合言葉を 覚えた!$"
 
 Route110_TrickHousePuzzle_Text_SecretCodeWrittenOnIt:
-	.string "あいことばが かいてある$"
+	.string "合言葉が 書いてある$"
 
 Route110_TrickHouseEntrance_Text_DoorLockedWriteSecretCodeHere:
-	.string "とびらには カギが かかっている!\p……よくみると とびらに もじが かいてある\n「ここに あいことばを かきつけよ」$"
+	.string "扉には カギが かかっている!\p……よく見ると 扉に 文字が 書いてある\n「ここに 合言葉を 書き付けよ」$"

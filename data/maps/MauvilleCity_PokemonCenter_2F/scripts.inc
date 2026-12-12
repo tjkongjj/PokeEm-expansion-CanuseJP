@@ -23,5 +23,5 @@ MauvilleCity_PokemonCenter_2F_EventScript_Youngster::
 	end
 
 MauvilleCity_PokemonCenter_2F_Text_Youngster:
-	.string "ここの コロシアムで\nつうしんたいせん できるの しってる?\pじぶんの せいせき って\nかべを みると わかるから\lまけてばかりだと はずかしくなっちゃう……$"
+	.string "ここの コロシアムで\n通信対戦 できるの 知ってる?\pじぶんの 成績 って\n壁を 見ると 分かるから\l負けてばかりだと はずかしくなっちゃう……$"
 

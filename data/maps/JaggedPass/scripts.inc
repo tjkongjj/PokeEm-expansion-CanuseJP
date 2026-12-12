@@ -148,112 +148,112 @@ JaggedPass_EventScript_Autumn::
 	end
 
 JaggedPass_Text_EricIntro:
-	.string "えんとつやまの デコボコさんどう\nまさに わたしが もとめていた やま!\lこの デコボコした ところが たまらん!"
+	.string "えんとつやまの デコボコさんどう\nまさに わたしが 求めていた 山!\lこの デコボコした ところが たまらん!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 JaggedPass_Text_EricDefeat:
-	.string "まけて くやしいぞ!$"
+	.string "負けて 悔しいぞ!$"
 
 JaggedPass_Text_EricPostBattle:
-	.string "たしかに ポケモンでは まけた……\pだが やまを あいする きもちなら\nわたしの ほうが まさっているだろ!"
+	.string "確かに ポケモンでは 負けた……\pだが 山を 愛する 気持ちなら\nわたしの ほうが 勝っているだろ!"
 	.string ""
 	.string "$"
 
 JaggedPass_Text_DianaIntro:
-	.string "ここは きがるに のぼって いけないもの\nちょっと ピクニックむき じゃないわ"
+	.string "ここは 気軽に 登って いけないもの\nちょっと ピクニック向き じゃないわ"
 	.string "$"
 
 JaggedPass_Text_DianaDefeat:
-	.string "あーん もう!\nしたが デコボコだから……"
+	.string "あーん もう!\n下が デコボコだから……"
 	.string "$"
 
 JaggedPass_Text_DianaPostBattle:
-	.string "こんな デコボコしたところ\nじてんしゃで じょうずに のぼっていく\lひとも いるのよ!"
+	.string "こんな デコボコしたところ\n自転車で 上手に 登っていく\l人も いるのよ!"
 	.string ""
 	.string "$"
 
 JaggedPass_Text_DianaRegister:
-	.string "また ここに くることって あるかな?\nそしたら わたしと しょうぶしてね!"
+	.string "また ここに 来ることって あるかな?\nそしたら わたしと 勝負してね!"
 	.string "$"
 
 JaggedPass_Text_DianaRematchIntro:
-	.string "どんな みちも ピクニックは たのしい!\nポケモンも いっしょ だしね!"
+	.string "どんな 道も ピクニックは 楽しい!\nポケモンも 一緒 だしね!"
 	.string "$"
 
 JaggedPass_Text_DianaRematchDefeat:
-	.string "まけたのは\nしたが デコボコだからよ!"
+	.string "負けたのは\n下が デコボコだからよ!"
 	.string "$"
 
 JaggedPass_Text_DianaPostRematch:
-	.string "まけたことは さっさと わすれて\nこの デコボコみちを たのしんじゃお!"
+	.string "負けたことは さっさと 忘れて\nこの デコボコ道を 楽しんじゃお!"
 	.string "$"
 
 JaggedPass_Text_EthanIntro:
-	.string "この デコボコさんどうは あるきにくい!\nポケモンを きたえるのに むいてるよ!"
+	.string "この デコボコさんどうは 歩きにくい!\nポケモンを きたえるのに 向いてるよ!"
 	.string "$"
 
 JaggedPass_Text_EthanDefeat:
-	.string "あしばを きにしてる うちに\nおわっちゃった かんじだ……"
+	.string "あしばを 気にしてる うちに\n終わっちゃった かんじだ……"
 	.string "$"
 
 JaggedPass_Text_EthanPostBattle:
-	.string "ぼくも ダートじてんしゃ もっていれば\nだんさを とびこえて いけるのにな"
+	.string "ぼくも ダート自転車 持っていれば\nだんさを 飛びこえて 行けるのにな"
 	.string "$"
 
 JaggedPass_Text_EthanRegister:
-	.string "もうちょっと デコボコに なれたら\nこんどこそ かつぞ!\lぼくを ポケナビに とうろく しといてよ"
+	.string "もうちょっと デコボコに なれたら\n今度こそ 勝つぞ!\lぼくを ポケナビに とうろく しといてよ"
 	.string ""
 	.string "$"
 
 JaggedPass_Text_EthanRematchIntro:
-	.string "デコボコに なれちゃったから\nちかごろだと うたいながら のぼるのさ!"
+	.string "デコボコに なれちゃったから\nちかごろだと 歌いながら 登るのさ!"
 	.string "$"
 
 JaggedPass_Text_EthanRematchDefeat:
-	.string "やっぱり デコボコだと\nたたかいにくいよ……"
+	.string "やっぱり デコボコだと\n戦いにくいよ……"
 	.string "$"
 
 JaggedPass_Text_EthanPostRematch:
-	.string "ぼくも キンセツで カゼノさんから\nダートじてんしゃ もらおうかな"
+	.string "ぼくも キンセツで カゼノさんから\nダート自転車 もらおうかな"
 	.string "$"
 
 JaggedPass_Text_GruntIntro:
-	.string "うわっ!? ……なんだ おまえ!\pオレが\n  こんな\l    ところで\lなにを\l  してるか\l    なんて\lおまえにゃ カンケー\lな い だ ろ が!"
+	.string "うわっ!? ……なんだ おまえ!\pオレが\n  こんな\l    ところで\l何を\l  してるか\l    なんて\lおまえにゃ カンケー\lな い だ ろ が!"
 	.string ""
 	.string ""
 	.string "$"
 
 JaggedPass_Text_GruntDefeat:
-	.string "うぐぐ……\pはやく\n  アジトに\l    にげこめば\l      よかった……"
+	.string "うぐぐ……\p早く\n  アジトに\l    逃げ込めば\l      よかった……"
 	.string ""
 	.string "$"
 
 JaggedPass_Text_GoWhereverYouWant:
-	.string "わかった わかった!\nキミが つよいのは みとめて やるよ!\pオレのことは きにせず\nすきな ところへ いきな!"
+	.string "分かった 分かった!\nキミが 強いのは 認めて やるよ!\pオレのことは 気にせず\n好きな ところへ 行きな!"
 	.string ""
 	.string ""
 	.string "$"
 
 JaggedPass_Text_BoulderShakingInResponseToEmblem:
-	.string "あ! マグマのしるしに はんのうして……\nおおきな いわが……\lブルブルと しんどう している!"
+	.string "あ! マグマのしるしに 反応して……\n大きな 岩が……\lブルブルと 振動 している!"
 	.string "$"
 
 JaggedPass_Text_JulioIntro:
-	.string "じてんしゃで いっきに\nおりて くると こわいぃぃ!"
+	.string "自転車で 一気に\n降りて 来ると 怖いぃぃ!"
 	.string "$"
 
 JaggedPass_Text_JulioDefeat:
 	.string "ガッタガタ$"
 
 JaggedPass_Text_JulioPostBattle:
-	.string "じてんしゃが おもいっきり\nバウンド して おしりが イタイ……"
+	.string "自転車が 思いっきり\nバウンド して お尻が イタイ……"
 	.string "$"
 
 JaggedPass_Text_AutumnIntro:
-	.string "まいにち ここを のぼっているわ\nパワーには じしん あるんだから!"
+	.string "毎日 ここを 登っているわ\nパワーには 自信 あるんだから!"
 	.string "$"
 
 JaggedPass_Text_AutumnDefeat:
@@ -261,5 +261,5 @@ JaggedPass_Text_AutumnDefeat:
 	.string "$"
 
 JaggedPass_Text_AutumnPostBattle:
-	.string "すこし のぼった ところにある\nおかしな でっぱりは なにかしら……?"
+	.string "少し 登った ところにある\nおかしな 出っ張りは 何かしら……?"
 	.string "$"

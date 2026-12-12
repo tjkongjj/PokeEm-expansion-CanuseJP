@@ -10,12 +10,12 @@ SlateportCity_SternsShipyard_2F_EventScript_Scientist2::
 	end
 
 SlateportCity_SternsShipyard_2F_Text_ShipDesignMoreLikeBuilding:
-	.string "おおきな ふねを つくる というのは\nのりものを つくる というよりも\lたてものを つくるのに にているんだよ"
+	.string "大きな 船を 作る というのは\n乗り物を 作る というよりも\l建物を 作るのに 似ているんだよ"
 	.string ""
 	.string "$"
 
 SlateportCity_SternsShipyard_2F_Text_FloatsBecauseBuoyancy:
-	.string "おもたい てつで できている ふねが\nうみに うくなんて ふしぎ だろう?\pあれは 「ふりょく」 という げんりを\nおうよう しているんだ"
+	.string "重たい 鉄で できている 船が\n海に 浮くなんて 不思議 だろう?\pあれは 「浮力」 という 原理を\n応用 しているんだ"
 	.string ""
 	.string ""
 	.string "$"

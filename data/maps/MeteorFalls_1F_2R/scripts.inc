@@ -61,122 +61,122 @@ MeteorFalls_1F_2R_EventScript_RematchJay::
 	end
 
 MeteorFalls_1F_2R_Text_NicolasIntro:
-	.string "ここは オレたち\nドラゴンつかいの しゅぎょうの ばしょ!\pチャンピオンも くる ばしょ といったら\nその すごさ わかるだろうか!?"
+	.string "ここは オレたち\nドラゴン使いの 修行の 場所!\pチャンピオンも 来る 場所 といったら\nその 凄さ 分かるだろうか!?"
 	.string ""
 	.string ""
 	.string "$"
 
 MeteorFalls_1F_2R_Text_NicolasDefeat:
-	.string "くっ!\nこれほど つよいとは……!"
+	.string "くっ!\nこれほど 強いとは……!"
 	.string "$"
 
 MeteorFalls_1F_2R_Text_NicolasPostBattle:
-	.string "まだまだ みちは ながく けわしい\pオレと オレの ポケモンが\nいちばんに なれるのは いつだろう……"
+	.string "まだまだ 道は 長く 険しい\pオレと オレの ポケモンが\n一番に なれるのは いつだろう……"
 	.string ""
 	.string "$"
 
 MeteorFalls_1F_2R_Text_NicolasRegister:
-	.string "きみの つよさを もっと しりたい\nポケナビに とうろく させてくれ!"
+	.string "君の 強さを もっと 知りたい\nポケナビに 登録 させてくれ!"
 	.string "$"
 
 MeteorFalls_1F_2R_Text_NicolasRematchIntro:
-	.string "あれから いちばん めざして\nかなり じぶんたちを きたえた……\pどれほど つよくなったか\nきみで たしかめさせて もらおうッ!"
+	.string "あれから 一番 目指して\nかなり 自分たちを 鍛えた……\pどれほど 強くなったか\n君で 確かめさせて もらおうッ!"
 	.string ""
 	.string ""
 	.string "$"
 
 MeteorFalls_1F_2R_Text_NicolasRematchDefeat:
-	.string "くっ!\nこれほど つよいとは……!"
+	.string "くっ!\nこれほど 強いとは……!"
 	.string "$"
 
 MeteorFalls_1F_2R_Text_NicolasPostRematch:
-	.string "あいかわらず ポケモンを きたえてるな\pきみが その つよさで あるかぎり\nオレも つよくなれるよ!"
+	.string "相変わらず ポケモンを 鍛えてるな\p君が その 強さで ある限り\nオレも 強くなれるよ!"
 	.string ""
 	.string ""
 	.string "$"
 
 MeteorFalls_1F_2R_Text_JohnIntro:
-	.string "ゲン『わしらは いつも ふうふで\nポケモンを しておるからのう\lしょうぶにも じしんが あるんじゃよ"
+	.string "ゲン『わしらは いつも 夫婦で\nポケモンを しておるからのう\l勝負にも 自信が あるんじゃよ"
 	.string ""
 	.string "$"
 
 MeteorFalls_1F_2R_Text_JohnDefeat:
-	.string "ゲン『おやおや\nまけたよ ばあさん"
+	.string "ゲン『おやおや\n負けたよ ばあさん"
 	.string "$"
 
 MeteorFalls_1F_2R_Text_JohnPostBattle:
-	.string "ゲン『けっこんして 50ねん……\nそういや いちども ばあさんに\lポケモンしょうぶで かってないのう"
+	.string "ゲン『結婚して 50年……\nそういや 一度も ばあさんに\lポケモン勝負で 勝ってないのう"
 	.string ""
 	.string ""
 	.string "$"
 
 MeteorFalls_1F_2R_Text_JohnNotEnoughMons:
-	.string "ゲン『おやおや\nわかい トレーナー じゃな!\pわしらと しょうぶ してくれるのなら\nポケモンを もっと つれてきなされ"
+	.string "ゲン『おやおや\n若い トレーナー じゃな!\pわしらと 勝負 してくれるのなら\nポケモンを もっと 連れてきなされ"
 	.string ""
 	.string "$"
 
 MeteorFalls_1F_2R_Text_JohnRegister:
-	.string "ゲン『わかい トレーナーさん……\nまた きかいが あれば\lわしらと たたかって くれんかのう"
+	.string "ゲン『若い トレーナーさん……\nまた 機会が あれば\lわしらと 戦って くれんかのう"
 	.string "$"
 
 MeteorFalls_1F_2R_Text_JayIntro:
-	.string "ハツ『けっこんして 50ねん……\nわたしら ふうふの きずなは\lどんな ものでも きれませんよ"
+	.string "ハツ『結婚して 50年……\nわたしら 夫婦の 絆は\lどんな ものも 切れませんよ"
 	.string ""
 	.string ""
 	.string "$"
 
 MeteorFalls_1F_2R_Text_JayDefeat:
-	.string "ハツ『おやおや\nまけましたよ じいさん"
+	.string "ハツ『おやおや\n負けましたよ じいさん"
 	.string "$"
 
 MeteorFalls_1F_2R_Text_JayPostBattle:
-	.string "ハツ『けっこんして 50ねん……\nふうふげんかに なるたび\lポケモンしょうぶを していましたねえ"
+	.string "ハツ『結婚して 50年……\n夫婦喧嘩に なるたび\lポケモン勝負を していましたねえ"
 	.string ""
 	.string "$"
 
 MeteorFalls_1F_2R_Text_JayNotEnoughMons:
-	.string "ハツ『おやおや\nわかい トレーナーさん ですねえ\pわしらと しょうぶ してくれるのなら\nポケモンを もっと つれておいで"
+	.string "ハツ『おやおや\n若い トレーナーさん ですねえ\pわしらと 勝負 してくれるのなら\nポケモンを もっと 連れておいで"
 	.string ""
 	.string ""
 	.string "$"
 
 MeteorFalls_1F_2R_Text_JohnRematchIntro:
-	.string "ゲン『わしらは いつも ふうふで\nポケモンを たのしんでおる からのう\lしょうぶにも じしんが あるんじゃよ"
+	.string "ゲン『わしらは いつも 夫婦で\nポケモンを 楽しんでおる からのう\l勝負にも 自信が あるんじゃよ"
 	.string ""
 	.string "$"
 
 MeteorFalls_1F_2R_Text_JohnRematchDefeat:
-	.string "ゲン『おやおや\nまけたよ ばあさん"
+	.string "ゲン『おやおや\n負けたよ ばあさん"
 	.string "$"
 
 MeteorFalls_1F_2R_Text_JohnPostRematch:
-	.string "ゲン『けっこんして 50ねん……\nそういや まいにち まいにち\lばあさんと しょうぶ していたのう"
+	.string "ゲン『結婚して 50年……\nそういや 毎日 毎日\lばあさんと 勝負 していたのう"
 	.string ""
 	.string "$"
 
 MeteorFalls_1F_2R_Text_JohnRematchNotEnoughMons:
-	.string "ゲン『おやおや\nわかい トレーナー じゃな!\pわしらと しょうぶ してくれるのなら\nポケモンを もっと つれてきなされ"
+	.string "ゲン『おやおや\n若い トレーナー じゃな!\pわしらと 勝負 してくれるのなら\nポケモンを もっと 連れてきなされ"
 	.string ""
 	.string "$"
 
 MeteorFalls_1F_2R_Text_JayRematchIntro:
-	.string "ハツ『けっこんして 50ねん……\nおたがいを ささえあってきた\lわたしら ふうふは つよいですよ"
+	.string "ハツ『結婚して 50年……\nお互いを 支え合ってきた\lわたしら 夫婦は 強いですよ"
 	.string ""
 	.string ""
 	.string "$"
 
 MeteorFalls_1F_2R_Text_JayRematchDefeat:
-	.string "ハツ『おやおや\nまけましたよ じいさん"
+	.string "ハツ『おやおや\n負けましたよ じいさん"
 	.string "$"
 
 MeteorFalls_1F_2R_Text_JayPostRematch:
-	.string "ハツ『けっこんして 50ねん……\nいろんなことが ありましたねえ\pこれからも じいさんと いっしょに\nたのしいことが つづくと いいですわねえ"
+	.string "ハツ『結婚して 50年……\nいろんなことが ありましたねえ\pこれからも じいさんと 一緒に\n楽しいことが 続くと いいですわねえ"
 	.string ""
 	.string ""
 	.string "$"
 
 MeteorFalls_1F_2R_Text_JayRematchNotEnoughMons:
-	.string "ハツ『おやおや\nわかい トレーナーさん ですねえ\pわしらと しょうぶ してくれるのなら\nポケモンを もっと つれておいで"
+	.string "ハツ『おやおや\n若い トレーナーさん ですねえ\pわしらと 勝負 してくれるのなら\nポケモンを もっと 連れておいで"
 	.string ""
 	.string ""
 	.string "$"

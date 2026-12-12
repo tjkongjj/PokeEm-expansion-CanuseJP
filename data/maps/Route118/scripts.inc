@@ -244,7 +244,7 @@ Route118_EventScript_Deandre::
 	end
 
 Route118_Text_StevenQuestions:
-	.string "ダイゴ『やあ {PLAYER}{KUN}！\pムロタウンの どうくつで あった\nダイゴだよ！\pあれから きみは どれだけ\nたくさんの ポケモンに であったかな？\pこの ひろい せかいには\nさまざまな ポケモンが いるんだ\pすきな タイプの ポケモン ばかりを\nそだてるのも いいだろう\pあるいは いろんな タイプの ポケモンを\nそだてるのも たのしい だろう……\pきみは ポケモン トレーナーとして\nどう かんがえてる？\pボクが きにする ことじゃない けどね\pじゃあ\nまた あえると いいね"
+	.string "ダイゴ『やあ {PLAYER}{KUN}!\pムロタウンの 洞窟で 会った\nダイゴだよ!\pあれから 君は どれだけ\nたくさんの ポケモンに 出会ったかな?\pこの 広い 世界には\nさまざまな ポケモンが いるんだ\p好きな タイプの ポケモン ばかりを\n育てるのも いいだろう\pあるいは いろんな タイプの ポケモンを\n育てるのも 楽しい だろう……\p君は ポケモン トレーナーとして\nどう 考えてる?\pボクが 気にする ことじゃない けどね\pじゃあ\nまた 会えると いいね"
 	.string ""
 	.string ""
 	.string ""
@@ -262,38 +262,38 @@ Route118_Text_StevenQuestions:
 	.string "$"
 
 Route118_Text_YouAgreeGoodRodIsGood:
-	.string "うむ！\nいいつりざおは ほんとうに いいよ！\pきみも そう おもうでしょ？"
+	.string "うむ!\nいいつりざおは 本当に いいよ!\p君も そう 思うでしょ?"
 	.string ""
 	.string "$"
 
 Route118_Text_IdenticalMindsTakeThis:
-	.string "うむ！\nきみとは きが あうよ！\pうむ！\nいいつりざおを あげよう！"
+	.string "うむ!\n君とは 気が 合うよ!\pうむ!\nいいつりざおを あげよう!"
 	.string ""
 	.string ""
 	.string "$"
 
 Route118_Text_TryYourLuckFishing:
-	.string "みずの ある ところなら\nどこでも つりを すると いいよ！"
+	.string "水の ある ところなら\nどこでも 釣りを すると いいよ!"
 	.string "$"
 
 Route118_Text_DontYouLikeToFish:
-	.string "つりは きらい かい？$"
+	.string "釣りは 嫌い かい?$"
 
 Route118_Text_TryCatchingMonWithGoodRod:
-	.string "いいつりざおで\nいろんな ポケモンを つると いいよ！"
+	.string "いいつりざおで\nいろんな ポケモンを 釣ると いいよ!"
 	.string "$"
 
 Route118_Text_CanCrossRiversWithSurf:
-	.string "ふねを もって いなくても\nなみのりを おぼえた ポケモンが いれば\lうみや かわを わたって いけちゃうの！\pポケモンって たのもしーい！"
+	.string "船を 持って いなくても\nなみのりを 覚えた ポケモンが いれば\l海や 川を わたって いけちゃうの!\pポケモンって たのもしーい!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 Route118_Text_RouteSignMauville:
-	.string "ここは 118ばん どうろ\n{LEFT_ARROW} キンセツシティ"
+	.string "ここは 118番 道路\n{LEFT_ARROW} キンセツシティ"
 	.string "$"
 
 Route118_Text_RouteSign119:
-	.string "ここは 118ばん どうろ\n{UP_ARROW} 119ばん どうろ"
+	.string "ここは 118番 道路\n{UP_ARROW} 119番 道路"
 	.string "$"

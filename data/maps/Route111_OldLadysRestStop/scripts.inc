@@ -30,19 +30,19 @@ Route111_OldLadysRestStop_EventScript_DeclineRest::
 
 Route111_OldLadysRestStop_Text_RestUpHere:
 	.string "あらあら あなたの ポケモン\n"
-	.string "つかれてるんじゃ ないかえ？\p"
-	.string "よかったら やすんで おいき！\n"
-	.string "そうだ それがいい！ そうしなさい！$"
+	.string "疲れてるんじゃ ないかえ?\p"
+	.string "良かったら 休んで おいき!\n"
+	.string "そうだ それがいい! そうしなさい!$"
 
 Route111_OldLadysRestStop_Text_TakeYourTimeRestUp:
 	.string "そうそう\n"
-	.string "ここで ゆっくり して おいき！$"
+	.string "ここで ゆっくり して おいき!$"
 
 Route111_OldLadysRestStop_Text_StillTiredTakeAnotherRest:
 	.string "あらあら\n"
-	.string "まだ つかれてるんじゃ ないかえ？\p"
-	.string "もういちど やすんで おいき！\n"
-	.string "そうだ それがいい！ そうしなさい！$"
+	.string "まだ 疲れてるんじゃ ないかえ?\p"
+	.string "もう一度 休んで おいき!\n"
+	.string "そうだ それがいい! そうしなさい!$"
 
 Route111_OldLadysRestStop_Text_DontNeedToBeShy:
-	.string "そうかね……\nほんとうに だいじょうぶ かえ?\lえんりょ しなくたって いいんだよ$"
+	.string "そうかね……\n本当に 大丈夫 かえ?\l遠慮 しなくたって いいんだよ$"

@@ -257,7 +257,7 @@ MauvilleCity_Gym_EventScript_GymStatue::
 	end
 
 MauvilleCity_Gym_Text_GymGuideAdvice:
-	.string "げんき しとぉや!!\nチャンピオンを めざす {PLAYER}!!\pキンセツシティの ジムリーダー テッセンは\nでんきタイプ ポケモンの つかいてだ!\pみずタイプの ポケモンで むかうと\nビリビリ しびれさせられるぞ!\pしかも スイッチで あけたり する\nけったいな とびらを\lジムに つくって しまったんだ!\pきばってこー な!"
+	.string "元気 しとぉや!!\nチャンピオンを 目指す {PLAYER}!!\pキンセツシティの ジムリーダー テッセンは\nでんきタイプ ポケモンの 使い手だ!\pみずタイプの ポケモンで 向かうと\nビリビリ しびれさせられるぞ!\pしかも スイッチで 開けたり する\nけったいな 扉を\lジムに 作って しまったんだ!\p気張ってこー な!"
 	.string ""
 	.string ""
 	.string ""
@@ -269,70 +269,70 @@ MauvilleCity_Gym_Text_GymGuideAdvice:
 	.string "$"
 
 MauvilleCity_Gym_Text_GymGuidePostVictory:
-	.string "こりゃ びっくり たまげたッ!\nきみの おかげで とびらは ひらかれた!"
+	.string "こりゃ びっくり たまげたッ!\n君の おかげで 扉は 開かれた!"
 	.string "$"
 
 MauvilleCity_Gym_Text_KirkIntro:
-	.string "しびれる オレの ハートが\nきみの やぼうを ふんさい するっ!"
+	.string "しびれる オレの ハートが\n君の 野望を 粉砕 するっ!"
 	.string "$"
 
 MauvilleCity_Gym_Text_KirkDefeat:
-	.string "しびれる たたかい だったぜ……$"
+	.string "しびれる 戦い だったぜ……$"
 
 MauvilleCity_Gym_Text_KirkPostBattle:
-	.string "ポケモンも ロックも ハートが すべて\nいぇーい!"
+	.string "ポケモンも ロックも ハートが 全て\nいぇーい!"
 	.string "$"
 
 MauvilleCity_Gym_Text_ShawnIntro:
-	.string "テッセンさんに きたえられた この オレが\nそう かんたんに まける はずがねえ!"
+	.string "テッセンさんに 鍛えられた この オレが\nそう 簡単に 負ける はずがねえ!"
 	.string "$"
 
 MauvilleCity_Gym_Text_ShawnDefeat:
 	.string "キュ キュイィィィン……$"
 
 MauvilleCity_Gym_Text_ShawnPostBattle:
-	.string "このジムの リーダー テッセンさんは\nきみの おやじが うまれる まえから\lポケモンと たたかってきた つわものさ!"
+	.string "このジムの リーダー テッセンさんは\n君の おやじが 生まれる 前から\lポケモンと 戦ってきた つわものさ!"
 	.string ""
 	.string "$"
 
 MauvilleCity_Gym_Text_BenIntro:
-	.string "この ポケモンジムは\nしかけが あって たのしいな!"
+	.string "この ポケモンジムは\n仕掛けが あって 楽しいな!"
 	.string "$"
 
 MauvilleCity_Gym_Text_BenDefeat:
-	.string "まけると たのしくないよ$"
+	.string "負けると 楽しくないよ$"
 
 MauvilleCity_Gym_Text_BenPostBattle:
-	.string "テッセンさんは スイッチを つかった\nしかけを つくるのが しゅみ なんだって!"
+	.string "テッセンさんは スイッチを 使った\n仕掛けを 作るのが しゅみ なんだって!"
 	.string "$"
 
 MauvilleCity_Gym_Text_VivianIntro:
-	.string "あたしの みりょくと\nポケモンの わざで しびれさせちゃう!"
+	.string "あたしの みりょくと\nポケモンの 技で しびれさせちゃう!"
 	.string "$"
 
 MauvilleCity_Gym_Text_VivianDefeat:
-	.string "あなたの つよさに しびれたわ!$"
+	.string "あなたの 強さに しびれたわ!$"
 
 MauvilleCity_Gym_Text_VivianPostBattle:
-	.string "この キンセツシティは\nテッセンさんが つくったって はなし\pあなたや わたしが\nうまれる まえからの トレーナーだもの\lきっと いろんな ことを しってるわ"
+	.string "この キンセツシティは\nテッセンさんが 作ったって 話\pあなたや わたしが\n生まれる 前からの トレーナーだもの\lきっと いろんな ことを 知ってるわ"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 MauvilleCity_Gym_Text_AngeloIntro:
-	.string "ぼく ひかるもの だーいすき なんだ!$"
+	.string "ぼく 光るもの だーいすき なんだ!$"
 
 MauvilleCity_Gym_Text_AngeloDefeat:
-	.string "ああ…\nめのまえが チカ チカ"
+	.string "ああ…\n目の前が チカ チカ"
 	.string "$"
 
 MauvilleCity_Gym_Text_AngeloPostBattle:
-	.string "キンセツジムも テッセンさんの おデコも\nピカピカ ひかってて うれしいな!"
+	.string "キンセツジムも テッセンさんの おデコも\nピカピカ 光ってて 嬉しいな!"
 	.string "$"
 
 MauvilleCity_Gym_Text_WattsonIntro:
-	.string "まちを かいぞうする けいかくは\nあきらめた わし じゃが\pいまは このジムの とびらの しかけを\nつくることに うちこんで おるのじゃ!\p……あれ? おまえさん\nなんで わしの まえに いるんじゃ?\pなにー! とびらの しかけを\nくぐりぬけて きたと いうのかっ!\pわっはははは! こりゃ おもしろい!\pならば この キンセツ ポケモン ジムの\nリーダー テッセンが\lポケモンで しびれさせて やるぞい!"
+	.string "町を 改造する 計画は\n諦めた わし じゃが\p今は このジムの 扉の 仕掛けを\n作ることに うちこんで おるのじゃ!\p……あれ? おまえさん\nなんで わしの 前に いるんじゃ?\p何ー! 扉の 仕掛けを\nくぐり抜けて 来たと いうのかっ!\pわっはははは! こりゃ 面白い!\pならば この キンセツ ポケモン ジムの\nリーダー テッセンが\lポケモンで しびれさせて やるぞい!"
 	.string ""
 	.string ""
 	.string ""
@@ -346,7 +346,7 @@ MauvilleCity_Gym_Text_WattsonIntro:
 	.string "$"
 
 MauvilleCity_Gym_Text_WattsonDefeat:
-	.string "わっはははは! わしの まけじゃ!\nおまえさんには しびれた わい\lこの バッジ もっていくが いいぞ!"
+	.string "わっはははは! わしの 負けじゃ!\nおまえさんには しびれた わい\lこの バッジ 持っていくが いいぞ!"
 	.string ""
 	.string "$"
 
@@ -355,7 +355,7 @@ MauvilleCity_Gym_Text_ReceivedDynamoBadge:
 	.string "$"
 
 MauvilleCity_Gym_Text_ExplainDynamoBadgeTakeThis:
-	.string "ダイナモバッジを もっておると\nひでんの いわくだきが\lつかえるように なるんじゃ!\pそれに おまえさんの ポケモン\nいっそう すばやく なるぞい!\pうむ……\nこれも もっていくが いいぞ!"
+	.string "ダイナモバッジを 持っておると\n秘伝の いわくだきが\l使えるように なるんじゃ!\pそれに おまえさんの ポケモン\nいっそう 素早く なるぞい!\pうむ……\nこれも 持っていくが いいぞ!"
 	.string ""
 	.string ""
 	.string ""
@@ -364,34 +364,34 @@ MauvilleCity_Gym_Text_ExplainDynamoBadgeTakeThis:
 	.string "$"
 
 MauvilleCity_Gym_Text_ExplainShockWave:
-	.string "その わざマシン34 には\nでんげきは が はいっておる!\pかならず めいちゅう する\nたのもしい わざ なんじゃよ!\p…… …… ……"
+	.string "その わざマシン34 には\nでんげきは が 入っておる!\p必ず 命中 する\n頼もしい 技 なんじゃよ!\p…… …… ……"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 MauvilleCity_Gym_Text_RegisteredWattson:
-	.string "ジムリーダー テッセンを\nポケナビに とうろく した!"
+	.string "ジムリーダー テッセンを\nポケナビに 登録 した!"
 	.string "$"
 
 MauvilleCity_Gym_Text_WattsonPostBattle:
-	.string "みどころの ある わかものの しゅつげん\nじつに たのもしい ことじゃ!"
+	.string "見どころの ある 若者の 出現\n実に 頼もしい ことじゃ!"
 	.string "$"
 
 MauvilleCity_Gym_Text_WattsonGoForthAndEndeavor:
-	.string "わっはははは!\nわかものよ もっともっと がんばるんじゃ!"
+	.string "わっはははは!\n若者よ もっともっと 頑張るんじゃ!"
 	.string "$"
 
 MauvilleCity_Gym_Text_GymStatue:
 	.string "キンセツシティ ポケモンジム$"
 
 MauvilleCity_Gym_Text_GymStatueCertified:
-	.string "キンセツシティ ポケモンジム\pテッセン にんてい トレーナー!\n{PLAYER}"
+	.string "キンセツシティ ポケモンジム\pテッセン 認定 トレーナー!\n{PLAYER}"
 	.string ""
 	.string "$"
 
 MauvilleCity_Gym_Text_WattsonPreRematch:
-	.string "テッセン『おーっと あらわれたな!\nわかっとる! わしと ポケモンの\lしょうぶを したいんじゃろう!?\pわっはははは!\pひばな バチバチ いわせて やるから\nかくご するんじゃぞ!"
+	.string "テッセン『おーっと 現れたな!\n分かっとる! わしと ポケモンの\l勝負を したいんじゃろう!?\pわっはははは!\p火花 バチバチ いわせて やるから\n覚悟 するんじゃぞ!"
 	.string ""
 	.string ""
 	.string ""
@@ -399,16 +399,16 @@ MauvilleCity_Gym_Text_WattsonPreRematch:
 	.string "$"
 
 MauvilleCity_Gym_Text_WattsonRematchDefeat:
-	.string "ふぅ バッテリーぎれ じゃ……$"
+	.string "ふぅ バッテリー切れ じゃ……$"
 
 MauvilleCity_Gym_Text_WattsonPostRematch:
-	.string "テッセン『わしゃ じゅうでんの しなおしだ\pたいせいを たてなおしたら\nまた きみの ちょうせんを うけるから\lしばらく してから きておくれ……"
+	.string "テッセン『わしゃ 充電の し直しだ\p体勢を 立て直したら\nまた 君の 挑戦を 受けるから\lしばらく してから 来ておくれ……"
 	.string ""
 	.string ""
 	.string "$"
 
 MauvilleCity_Gym_Text_WattsonRematchNeedTwoMons:
-	.string "テッセン『おーっと あらわれたな!\nわかっとる! わしと ポケモンの\lしょうぶを したいんじゃろう!?\pわっはははは!\p……ありゃ? たたかえる ポケモンを\n1ひきしか もっておらん ようだな\pすまんが 2ひき いじょうの\nポケモンを もって きておくれ!"
+	.string "テッセン『おーっと 現れたな!\n分かっとる! わしと ポケモンの\l勝負を したいんじゃろう!?\pわっはははは!\p……ありゃ? 戦える ポケモンを\n1匹しか 持っておらん ようだな\pすまんが 2匹 以上の\nポケモンを 持って 来ておくれ!"
 	.string ""
 	.string ""
 	.string ""

@@ -542,7 +542,7 @@ MtChimney_EventScript_SawyerRematch::
 	end
 
 MtChimney_Text_MeteoriteWillActivateVolcano:
-	.string "いんせきに ひめられた ちから\pこの そうちで ぞうふく すれば\nたちまちの うちに えんとつやまの\lかざん かつどうは かっぱつになる……\pその エネルギーが\nかこうの おくふかくに はたらきかけ\lそして ふふふ……"
+	.string "隕石に 秘められた 力\pこの 装置で 増幅 すれば\nたちまちの うちに えんとつやまの\l火山 活動は 活発になる……\pその エネルギーが\n火口の 奥深くに 働きかけ\lそして ふふふ……"
 	.string ""
 	.string ""
 	.string ""
@@ -551,7 +551,7 @@ MtChimney_Text_MeteoriteWillActivateVolcano:
 	.string "$"
 
 MtChimney_Text_MaxieIntro:
-	.string "マツブサ『ん? だれだ おまえは\p…… …… ……\n…… …… ……\pさいきん アクアだんの かつどうを\nじゃまする こどもがいる と\lアオギリの やつが ぼやいて いたが\lそれは おまえの ことか\p……ふん!\nわれわれ マグマだんの じゃまも\lしてくれようって わけだな!\pいいか? いきものは りくちに あがり\nしんかを くりかえしてきた\pそう だいちこそが すべてなのだ!\pだから われわれ マグマだんは\nだいちを ふやすことで\lひとと ポケモンの はってんを めざす!\pそのために ひつよう なのが\nこのやまに ねむる アイツ……\pおっと! そんなことまで\nおまえが しる ひつようは なかったな\pそんなことより\nわれわれの じゃまを したら どうなるか\lおまえに わからせて やろう!"
+	.string "マツブサ『ん? 誰だ おまえは\p…… …… ……\n…… …… ……\p最近 アクアだんの 活動を\n邪魔する 子供がいる と\lアオギリの 奴が ぼやいて いたが\lそれは おまえの ことか\p……ふん!\n我々 マグマだんの 邪魔も\lしてくれようって わけだな!\pいいか? 生き物は 陸地に 上がり\n進化を 繰り返してきた\pそう 大地こそが すべてなのだ!\pだから 我々 マグマだんは\n大地を 増やすことで\l人と ポケモンの 発展を 目指す!\pそのために 必要 なのが\nこの山に 眠る アイツ……\pおっと! そんなことまで\nおまえが 知る 必要は なかったな\pそんなことより\n我々の 邪魔を したら どうなるか\lおまえに 分からせて やろう!"
 	.string ""
 	.string ""
 	.string ""
@@ -579,11 +579,11 @@ MtChimney_Text_MaxieIntro:
 	.string "$"
 
 MtChimney_Text_MaxieDefeat:
-	.string "なに!?\pこの マツブサとも あろう ものが\nゆだん したか!?"
+	.string "何!?\pこの マツブサとも あろう ものが\n油断 したか!?"
 	.string "$"
 
 MtChimney_Text_MaxieYouHaventSeenLastOfMagma:
-	.string "マツブサ『まあ いい\nこのばは ひとまず あきらめよう……\pだが マグマだんの かつどうは\nこれで おわったわけでは ないのだ!\pふふふ……\pいんせきなど つかわなくとも\nあの たまが てにはいれば ふふふ……"
+	.string "マツブサ『まあ いい\nこの場は ひとまず 諦めよう……\pだが マグマだんの 活動は\nこれで 終わったわけでは ないのだ!\pふふふ……\p隕石など 使わなくとも\nあの 玉が 手に入れば ふふふ……"
 	.string ""
 	.string ""
 	.string ""
@@ -592,81 +592,81 @@ MtChimney_Text_MaxieYouHaventSeenLastOfMagma:
 	.string "$"
 
 MtChimney_Text_TabithaIntro:
-	.string "ウヒョヒョ!\pおまえ ここまで きたのか!\pだけど おそかったぜ\nりゅうせいのたきで みつけた\lいんせきは リーダーに わたしたからな!"
+	.string "ウヒョヒョ!\pおまえ ここまで 来たのか!\pだけど 遅かったぜ\nりゅうせいのたきで 見つけた\l隕石は リーダーに 渡したからな!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 MtChimney_Text_TabithaDefeat:
-	.string "ウヒョヒョ……\pオレが まけても リーダーが ちゃんと\nアイツを めざめさせて……"
+	.string "ウヒョヒョ……\pオレが 負けても リーダーが ちゃんと\nアイツを 目覚めさせて……"
 	.string ""
 	.string "$"
 
 MtChimney_Text_TabithaPostBattle:
-	.string "リーダー! はやく!\nいんせきの パワーを アイツに!\pウヒョヒョ……!"
+	.string "リーダー! 早く!\n隕石の パワーを アイツに!\pウヒョヒョ……!"
 	.string ""
 	.string "$"
 
 MtChimney_Text_Grunt2Intro:
-	.string "オレら マグマだんは\nみんなの ために がんばってるんだ!\pだって アイツの ちからで\nだいちが ふえれば みんなも\lすむところが ふえて うれしいだろ?"
+	.string "オレら マグマだんは\nみんなの ために 頑張ってるんだ!\pだって アイツの 力で\n大地が 増えれば みんなも\l住むところが 増えて 嬉しいだろ?"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 MtChimney_Text_Grunt2Defeat:
-	.string "あれー?\nオレ まけたのー!?"
+	.string "あれー?\nオレ 負けたのー!?"
 	.string "$"
 
 MtChimney_Text_Grunt2PostBattle:
-	.string "オレらの リーダーは\n「みんなが よろこぶ ことだ」って\lいってるんだ!\pなのに なんで みんな ジャマするんだ?"
+	.string "オレらの リーダーは\n「みんなが 喜ぶ ことだ」って\lいってるんだ!\pなのに なんで みんな ジャマするんだ?"
 	.string ""
 	.string ""
 	.string "$"
 
 MtChimney_Text_Grunt1Intro:
-	.string "りくちが ふえて くれたら\nおおきな マイホーム だって もてるわ!\pようがんの うえに ひっこし するのよ!"
+	.string "陸地が 増えて くれたら\n大きな マイホーム だって 持てるわ!\p溶岩の 上に 引っ越し するのよ!"
 	.string ""
 	.string "$"
 
 MtChimney_Text_Grunt1Defeat:
-	.string "わたしの マイホームの ゆめが……$"
+	.string "わたしの マイホームの 夢が……$"
 
 MtChimney_Text_Grunt1PostBattle:
-	.string "あんた なんか うみに プカプカ\nうかんで いれば いいのよ!"
+	.string "あんた なんか 海に プカプカ\n浮かんで いれば いいのよ!"
 	.string "$"
 
 MtChimney_Text_TeamAquaAlwaysMessingWithPlans:
-	.string "アクアだんの やつらめ……\nいちいち オレたちの じゃまを しやがって!"
+	.string "アクアだんの 奴らめ……\nいちいち オレたちの 邪魔を しやがって!"
 	.string "$"
 
 MtChimney_Text_MeteoritesPackAmazingPower:
-	.string "いんせきには すごい パワーが あるのだ!$"
+	.string "隕石には 凄い パワーが あるのだ!$"
 
 MtChimney_Text_YouBetterNotMessWithUs:
-	.string "オレたちの じゃまを するな!\pアイツを ふっかつ させるのは\nみんなの ために やってること なんだ!"
+	.string "オレたちの 邪魔を するな!\pアイツを 復活 させるのは\nみんなの ために やってること なんだ!"
 	.string ""
 	.string "$"
 
 MtChimney_Text_AquasNameSimilar:
-	.string "オレたちは マグマだん!\pやつらは アクアだん!\pにたような なまえを つけやがって\nいまいましい やつらだ!"
+	.string "オレたちは マグマだん!\p奴らは アクアだん!\p似たような 名前を 付けやがって\n忌々しい 奴らだ!"
 	.string ""
 	.string ""
 	.string "$"
 
 MtChimney_Text_DouseThemInFire:
-	.string "よーし!\nほのおを ぶっかけてやれー!!"
+	.string "よーし!\n炎を ぶっかけてやれー!!"
 	.string "$"
 
 MtChimney_Text_KeepMakingMoreLand:
-	.string "もっと もっと だいちを ふやすぜ!!$"
+	.string "もっと もっと 大地を 増やすぜ!!$"
 
 MtChimney_Text_Bufoh:
 	.string "ぶふぉー!!$"
 
 MtChimney_Text_ArchieGoStopTeamMagma:
-	.string "アオギリ『むむむ {PLAYER}!\nやっぱり ここにも あらわれたか!\pほら! マグマだんの れんちゅうが\nなにを たくらんで いるのか みてみろ!\pやつらは うばった いんせきの パワーを\nかざんに ながしこもうと しているんだ!\pそんなことを したら\nかざんが だいふんか するじゃないか!"
+	.string "アオギリ『むむむ {PLAYER}!\nやっぱり ここにも 現れたか!\pほら! マグマだんの 連中が\n何を 企んで いるのか 見てみろ!\p奴らは 奪った 隕石の パワーを\n火山に 流し込もうと しているんだ!\pそんなことを したら\n火山が 大噴火 するじゃないか!"
 	.string ""
 	.string ""
 	.string ""
@@ -676,14 +676,14 @@ MtChimney_Text_ArchieGoStopTeamMagma:
 	.string "$"
 
 MtChimney_Text_ArchieIHaveMyHandsFull:
-	.string "アオギリ『うーむ むむむ!\pマツブサの やつを とめに いきたいが\nさすがの おれも\l3にん どうじに あいてを していては\lてが はなせない!"
+	.string "アオギリ『うーむ むむむ!\pマツブサの 奴を 止めに 行きたいが\nさすがの おれも\l3人 同時に 相手を していては\l手が 離せない!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 MtChimney_Text_ArchieThankYou:
-	.string "アオギリ『{PLAYER}…… たすかったよ\nおまえの おかげで マグマだんの\lはかいかつどうを ふせぐことが できた\pだが おまえは……\nどちらの みかた なんだ……\pまあ いい\pわれわれは ひきつづき\nマグマだんを おいかけると しよう!\p{PLAYER} おまえとは また\nどこかで あうことに なりそうだな……"
+	.string "アオギリ『{PLAYER}…… 助かったよ\nおまえの おかげで マグマだんの\l破壊活動を 防ぐことが できた\pだが おまえは……\nどちらの 味方 なんだ……\pまあ いい\p我々は 引き続き\nマグマだんを 追いかけると しよう!\p{PLAYER} おまえとは また\nどこかで 会うことに なりそうだな……"
 	.string ""
 	.string ""
 	.string ""
@@ -695,15 +695,15 @@ MtChimney_Text_ArchieThankYou:
 	.string "$"
 
 MtChimney_Text_MagmaOutnumbersUs:
-	.string "くそう マグマだんが おおすぎる……\nこのままでは まずいぞ!"
+	.string "くそう マグマだんが 多すぎる……\nこのままでは まずいぞ!"
 	.string "$"
 
 MtChimney_Text_LessHabitatForWaterPokemon:
-	.string "だいちを ふやしたら\nみずポケモンが すむ ばしょが\lへってしまう じゃねーか!"
+	.string "大地を 増やしたら\nみずポケモンが 住む 場所が\l減ってしまう じゃねーか!"
 	.string "$"
 
 MtChimney_Text_MagmasNameSimilar:
-	.string "オレたちは アクアだん!\pやつらは マグマだん!\pまぎらわしい なまえを つけやがって\nしゃくにさわる やつらだ!"
+	.string "オレたちは アクアだん!\p奴らは マグマだん!\p紛らわしい 名前を 付けやがって\n癪に障る 奴らだ!"
 	.string ""
 	.string ""
 	.string "$"
@@ -712,7 +712,7 @@ MtChimney_Text_Bushaa:
 	.string "ぷしゃー!!$"
 
 MtChimney_Text_LavaCookiesJust200:
-	.string "えんとつやま めいぶつ\nフエンせんべい ひとつ 200えん!\lかって おいきよ"
+	.string "えんとつやま 名物\nフエンせんべい 一つ 200円!\l買って おいきよ"
 	.string ""
 	.string "$"
 
@@ -720,134 +720,134 @@ MtChimney_Text_ThankYouDear:
 	.string "どうも ありがとね$"
 
 MtChimney_Text_YouveNotGotTheMoney:
-	.string "おやまあ おかねが なくちゃ\nものは かえないよ"
+	.string "おやまあ お金が なくちゃ\nものは 買えないよ"
 	.string "$"
 
 MtChimney_Text_OhFineThen:
 	.string "あら そうかい$"
 
 MtChimney_Text_MeteoriteFittedOnMachine:
-	.string "なぞの そうちに\nいんせきが はめられている……\pなにかの エネルギーを\nためている さいちゅうの ようだ"
+	.string "謎の 装置に\n隕石が はめられている……\p何かの エネルギーを\n溜めている 最中の ようだ"
 	.string ""
 	.string ""
 	.string "$"
 
 MtChimney_Text_RemoveTheMeteorite:
-	.string "なぞの そうちに\nいんせきが はめられている……\pいんせきを とりますか?"
+	.string "謎の 装置に\n隕石が はめられている……\p隕石を 取りますか?"
 	.string ""
 	.string "$"
 
 MtChimney_Text_PlayerRemovedMeteorite:
-	.string "{PLAYER}は いんせきを\nそうちから とりはずした!"
+	.string "{PLAYER}は 隕石を\n装置から 取り外した!"
 	.string "$"
 
 MtChimney_Text_PlayerLeftMeteorite:
-	.string "{PLAYER}は いんせきを\nそのままに しておいた"
+	.string "{PLAYER}は 隕石を\nそのままに しておいた"
 	.string "$"
 
 MtChimney_Text_MachineMakesNoResponse:
-	.string "なぞの そうち……\nまったく はんのう しない……"
+	.string "謎の 装置……\nまったく 反応 しない……"
 	.string "$"
 
 MtChimney_Text_RouteSign:
-	.string "{DOWN_ARROW} デコボコさんどう\nとおりぬけると フエンタウン"
+	.string "{DOWN_ARROW} デコボコさんどう\n通り抜けると フエンタウン"
 	.string "$"
 
 MtChimney_Text_ShelbyIntro:
-	.string "おんせんに つかって\nリフレッシュ してきたからねえ\lいまの あたしゃあ つよいよ!"
+	.string "温泉に 浸かって\nリフレッシュ してきたからねえ\l今の あたしゃあ 強いよ!"
 	.string ""
 	.string "$"
 
 MtChimney_Text_ShelbyDefeat:
-	.string "おんや まぁ\nたいした もんだよ"
+	.string "おんや まぁ\n大した ものだよ"
 	.string "$"
 
 MtChimney_Text_ShelbyPostBattle:
-	.string "まけて しもうたら\nたつじん とは いえないねえ"
+	.string "負けて しもうたら\n達人 とは いえないねえ"
 	.string "$"
 
 MtChimney_Text_ShelbyRegister:
-	.string "マゴと たたかってる ようで たのしかった\nよかったら また あいてを しておくれ!"
+	.string "孫と 戦ってる ようで 楽しかった\nよかったら また 相手を しておくれ!"
 	.string ""
 	.string ""
 	.string "$"
 
 MtChimney_Text_ShelbyRematchIntro:
-	.string "ポケモンと こころを ひとつに できれば\nすばらしいことが できそうじゃの"
+	.string "ポケモンと 心を 一つに できれば\n素晴らしいことが できそうじゃの"
 	.string ""
 	.string "$"
 
 MtChimney_Text_ShelbyRematchDefeat:
-	.string "おんや まぁ\nたいした もんだよ"
+	.string "おんや まぁ\n大した ものだよ"
 	.string "$"
 
 MtChimney_Text_ShelbyPostRematch:
-	.string "おまえさんの こころと\nポケモンの こころは ひとつ なのかもな"
+	.string "おまえさんの 心と\nポケモンの 心は 一つ なのかもな"
 	.string "$"
 
 MtChimney_Text_MelissaIntro:
-	.string "なんだか もえあがってきて\nたたかいたくて たまらないのっ!"
+	.string "なんだか 燃え上がってきて\n戦いたくて たまらないのっ!"
 	.string "$"
 
 MtChimney_Text_MelissaDefeat:
-	.string "あつい たたかい だったわ$"
+	.string "熱い 戦い だったわ$"
 
 MtChimney_Text_MelissaPostBattle:
-	.string "えんとつやまの あつさが\nおんなを もえあがらせるの"
+	.string "えんとつやまの 熱さが\n女を 燃え上がらせるの"
 	.string "$"
 
 MtChimney_Text_SheilaIntro:
-	.string "せっかく えんとつやまに きたんだから\nここでも ポケモンを たたかわせたいの!"
+	.string "せっかく えんとつやまに 来たんだから\nここでも ポケモンを 戦わせたいの!"
 	.string "$"
 
 MtChimney_Text_SheilaDefeat:
-	.string "その たたかいかた\nまさに えんとつやま だいふんか!"
+	.string "その 戦い方\nまさに えんとつやま 大噴火!"
 	.string "$"
 
 MtChimney_Text_SheilaPostBattle:
-	.string "せっかく えんとつやまに きたんだから\nかんこう だけじゃ もったいないわ\pしょうぶも たのしみたいし\nおみやげに せんべい かわなきゃ!"
+	.string "せっかく えんとつやまに 来たんだから\n観光 だけじゃ もったいないわ\p勝負も 楽しみたいし\nお土産に せんべい 買わなきゃ!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 MtChimney_Text_ShirleyIntro:
-	.string "おんせんに はいったら\nちょうし バッチリ なのよね!\lぜったい かてるわ!"
+	.string "温泉に 入ったら\n調子 バッチリ なのよね!\l絶対 勝てるわ!"
 	.string ""
 	.string "$"
 
 MtChimney_Text_ShirleyDefeat:
-	.string "うーん ゆざめ しちゃう"
+	.string "うーん 湯冷め しちゃう"
 	.string "$"
 
 MtChimney_Text_ShirleyPostBattle:
-	.string "もういちど おんせんに はいらなきゃ!\nあなたも いっしょに はいる?\pなんてねっ!"
+	.string "もう一度 温泉に 入らなきゃ!\nあなたも 一緒に 入る?\pなんてねっ!"
 	.string ""
 	.string "$"
 
 MtChimney_Text_SawyerIntro:
-	.string "ここは いい やまだ!\nあっつい おねいさんたちが いっぱいだあ!"
+	.string "ここは いい 山だ!\nあっつい お姉さんたちが いっぱいだあ!"
 	.string "$"
 
 MtChimney_Text_SawyerDefeat:
-	.string "おおっ あんたも あついねぇ!$"
+	.string "おおっ あんたも 熱いねぇ!$"
 
 MtChimney_Text_SawyerPostBattle:
-	.string "いまから あつい おねいさんたちを つれて\nフエンおんせん でも いこうかな"
+	.string "今から 熱い お姉さんたちを 連れて\nフエン温泉 でも 行こうかな"
 	.string "$"
 
 MtChimney_Text_SawyerRegister:
-	.string "あつい トレーナーは すきだなあ!\nポケナビに とうろくしても いいかい"
+	.string "熱い トレーナーは 好きだなあ!\nポケナビに 登録しても いいかい"
 	.string "$"
 
 MtChimney_Text_SawyerRematchIntro:
-	.string "あっつい おねいさん たちに\nかこまれて しあわせな おれは まけんぜ!"
+	.string "あっつい お姉さん たちに\n囲まれて 幸せな おれは 負けんぜ!"
 	.string "$"
 
 MtChimney_Text_SawyerRematchDefeat:
-	.string "おおっ やっぱり\nあんたの ほうが あついねぇ!"
+	.string "おおっ やっぱり\nあんたの ほうが 熱いねぇ!"
 	.string "$"
 
 MtChimney_Text_SawyerPostRematch:
-	.string "しかし ほんとに あついや……\nふく いっぱい きすぎちゃった かな"
+	.string "しかし 本当に 熱いや……\n服 いっぱい 着すぎちゃった かな"
 	.string "$"

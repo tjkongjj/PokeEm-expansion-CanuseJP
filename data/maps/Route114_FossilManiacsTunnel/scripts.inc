@@ -54,14 +54,14 @@ Route114_FossilManiacsTunnel_EventScript_PlayerRevivedFossil::
 	end
 
 Route114_FossilManiacsTunnel_Text_LookInDesertForFossils:
-	.string "ぼく かせきマニア……\nかせき だいすき ナイスガイ さ……\pきみも カセキが ほしいの……?\pここで みつかる カセキは\nぜんぶ ぼくの ものだから あげないよ……\pどうしても ほしければ\nカセキの みつかりそうな\lいわや すなが おおい さばくでも\lさがして みなよ……$"
+	.string "僕 かせきマニア……\n化石 大好き ナイスガイ さ……\p君も カセキが 欲しいの……?\pここで 見つかる カセキは\n全部 僕の ものだから あげないよ……\pどうしても 欲しければ\nカセキの 見つかりそうな\l岩や 砂が 多い 砂漠でも\l探して みなよ……$"
 
 Route114_FossilManiacsTunnel_Text_DevonCorpRevivingFossils:
-	.string "きみも カセキを みつけたんだね……\nすてき…… うっとり しちゃうよ……\pきみ その カセキ どうするの……?\pきいた はなしでは デボンでは\nカセキを ポケモンに いきかえらせる\lけんきゅうを している そうだよ……\pぼくは カセキが すきだから\nそんなこと しないけどね……$"
+	.string "君も カセキを 見つけたんだね……\n素敵…… うっとり しちゃうよ……\p君 その カセキ どうするの……?\p聞いた 話では デボンでは\nカセキを ポケモンに 生き返らせる\l研究を している そうだよ……\p僕は カセキが 好きだから\nそんなこと しないけどね……$"
 
 Route114_FossilManiacsTunnel_Text_FossilsAreWonderful:
-	.string "カセキって……\nすてき…… うっとり しちゃうよ……$"
+	.string "カセキって……\n素敵…… うっとり しちゃうよ……$"
 
 Route114_FossilManiacsTunnel_Text_NotSafeThatWay:
-	.string "あ……\nそっちに いくと あぶないよ……\pほりまくって いたら\nカベが くずれて しまったんだ……\pしたに おおきな くうどうが\nあるみたい だけど……\lカセキも なさそう だから\lそのままに してあるんだ……$"
+	.string "あ……\nそっちに 行くと 危ないよ……\p掘りまくって いたら\nカベが 崩れて しまったんだ……\p下に 大きな 空洞が\nあるみたい だけど……\lカセキも なさそう だから\lそのままに してあるんだ……$"
 

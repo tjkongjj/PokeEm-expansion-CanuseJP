@@ -42,5 +42,5 @@ Route106_EventScript_Ned::
 	end
 
 Route106_Text_TrainerTips:
-	.string "おとくな　けいじばん!!\pポケモンを　うまく　つりあげる　コツは\nビックリ　したら　Aボタン!$"
+	.string "お得な　掲示板!!\pポケモンを　うまく　釣り上げる　コツは\nビックリ　したら　Aボタン!$"
 

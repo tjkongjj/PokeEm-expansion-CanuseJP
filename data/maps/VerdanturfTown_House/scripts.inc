@@ -10,8 +10,8 @@ VerdanturfTown_House_EventScript_Woman2::
 	end
 
 VerdanturfTown_House_Text_TrainersGatherAtPokemonLeague:
-	.string "とおく はなれた\nサイユウの おくちに ある という\lポケモン リーグ\pそこに あつまるのは\nすごうでの トレーナー ばかり ですって!$"
+	.string "遠く 離れた\nサイユウの 奥地に ある という\lポケモン リーグ\pそこに 集まるのは\n凄腕の トレーナー ばかり ですって!$"
 
 VerdanturfTown_House_Text_DefeatEliteFourInARow:
-	.string "ポケモン リーグは\nしてんのう 4にん つづけて\lしょうぶする という ルールらしいの!\pとちゅうで まけたら ひとりめ から\nやりなおし だなんて きびしいのね!$"
+	.string "ポケモン リーグは\n四天王 4人 続けて\l勝負する という ルールらしいの!\p途中で 負けたら 一人目 から\nやり直し だなんて 厳しいのね!$"
 

@@ -299,17 +299,17 @@ FallarborTown_BattleTentLobby_EventScript_ExitRules::
 	end
 
 FallarborTown_BattleTentLobby_Text_MakeThinkImJustKid:
-	.string "ふふふふふふ\pほんの こどもだと おもわせて\nみんなを ゆだん させて\lボクは ゆうしょう するのだ!$"
+	.string "ふふふふふふ\pほんの 子どもだと 思わせて\nみんなを ゆだん させて\lボクは ゆうしょう するのだ!$"
 
 FallarborTown_BattleTentLobby_Text_FallarborTentMyFavorite:
-	.string "バトルテントって まちに よって\nちょうせん できる ことが ちがうでしょ?\lあたしは だんぜん ハジツゲの\lバトルテントが すきなのよね!\pしんじてる ポケモンたちと かちぬくって\nすごく かっこいいじゃない?$"
+	.string "バトルテントって 町に よって\n挑戦 できる ことが 違うでしょ?\lあたしは 断然 ハジツゲの\lバトルテントが 好きなのよね!\p信じてる ポケモンたちと 勝ち抜くって\nすごく かっこいいじゃない?$"
 
 FallarborTown_BattleTentLobby_Text_CameToCampOut:
-	.string "テントというから キャンプ しにきたら…\pさいきんの テント というのは\nごうかな もん だなあ\lよし ついでに ちょうせん してみるか?$"
+	.string "テントというから キャンプ しに来たら…\p最近の テント というのは\n豪華な もん だなあ\lよし ついでに 挑戦 してみるか?$"
 
 FallarborTown_BattleTentLobby_Text_ScottLookingForSomeone:
-	.string "エニシダ『やあ {PLAYER}{KUN}\nきたんだね バトルテントに!\pどうも この ちほうは\nノンビリ した ひとが おおくてね\lもっと こう……\lかちたい パワーの ありまくりな\lひとを わたしは もとめて いるんだよ!\lそういう トレーナーが いれば すぐにでも\p……って いや なんでもないよ\nじゃ がんばってね!$"
+	.string "エニシダ『やあ {PLAYER}{KUN}\n来たんだね バトルテントに!\pどうも この 地方は\nノンビリ した 人が 多くてね\lもっと こう……\l勝ちたい パワーの ありまくりな\l人を わたしは 求めて いるんだよ!\lそういう トレーナーが いれば すぐにでも\p……って いや なんでもないよ\nじゃ 頑張ってね!$"
 
 FallarborTown_BattleTentLobby_Text_ScottMakeChallenge:
-	.string "エニシダ『わたし なんかに\nいつまでも かまって いないで\lさっそく チャレンジ\lして みたら どうだい?$"
+	.string "エニシダ『わたし なんかに\nいつまでも 構って いないで\l早速 チャレンジ\lして みたら どうだい?$"
 

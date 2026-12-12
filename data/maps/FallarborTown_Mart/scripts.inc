@@ -46,11 +46,11 @@ FallarborTown_Mart_EventScript_Skitty::
 	end
 
 FallarborTown_Mart_Text_DecidingSkittyEvolve:
-	.string "あたしの エネコにね\nつきのいしを つかってね……\pしんか させるか どうか\nすっごい まよってるのよぉ\pしんか させると つよくなるけど\nすがたかたち かわっちゃうし……$"
+	.string "あたしの エネコにね\nつきのいしを 使ってね……\p進化 させるか どうか\nすっごい 迷ってるのよぉ\p進化 させると 強くなるけど\n姿形 変わっちゃうし……$"
 
 FallarborTown_Mart_Text_Skitty:
 	.string "エネコ『みゃおう?$"
 
 FallarborTown_Mart_Text_SellNuggetIFound:
-	.string "ひろった きんのたま……\nやっぱり うるしか ないのかなあ?\lほかに つかいみちも ないからなあ……$"
+	.string "拾った きんのたま……\nやっぱり 売るしか ないのかなあ?\l他に 使い道も ないからなあ……$"
 

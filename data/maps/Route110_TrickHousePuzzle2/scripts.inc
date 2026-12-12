@@ -100,32 +100,32 @@ Route110_TrickHousePuzzle2_EventScript_Georgia::
 	end
 
 Route110_TrickHousePuzzle2_Text_WroteSecretCodeLockOpened:
-	.string "{PLAYER}は あいことばを\nとびらに かきつけた!\p「カラクリだいおう さま かしこい」\p…… …… ……\pかぎの はずれる おとがした!$"
+	.string "{PLAYER}は 合言葉を\n扉に 書き付けた!\p「カラクリ大王 さま かしこい」\p…… …… ……\p鍵の 外れる 音がした!$"
 
 Route110_TrickHousePuzzle2_Text_TedIntro:
 	.string "どの スイッチで\nどの あなが ふさがるんだ?$"
 
 Route110_TrickHousePuzzle2_Text_TedDefeat:
-	.string "しょうぶ してたら\nよけい わかんなくなった!$"
+	.string "勝負 してたら\nよけい わかんなくなった!$"
 
 Route110_TrickHousePuzzle2_Text_TedPostBattle:
-	.string "きみ ぼくの かわりに\nスイッチ ぜんぶ おしてきてよ!$"
+	.string "きみ ぼくの 代わりに\nスイッチ 全部 おしてきてよ!$"
 
 Route110_TrickHousePuzzle2_Text_PaulIntro:
-	.string "おっ! カラクリやしき\n2どめの チャレンジだね!$"
+	.string "おっ! カラクリ屋しき\n2度目の チャレンジだね!$"
 
 Route110_TrickHousePuzzle2_Text_PaulDefeat:
-	.string "ポケモンしょうぶも\nそんなに つよいの?$"
+	.string "ポケモン勝負も\nそんなに 強いの?$"
 
 Route110_TrickHousePuzzle2_Text_PaulPostBattle:
-	.string "カラクリだいおうが ひとりで\nこの しかけを つくってるんだって!$"
+	.string "カラクリ大王が 一人で\nこの 仕かけを 作ってるんだって!$"
 
 Route110_TrickHousePuzzle2_Text_GeorgiaIntro:
-	.string "いつか わたしの ジムを つくりたくて\nしかけを けんきゅうしてるの!$"
+	.string "いつか わたしの ジムを 作りたくて\n仕かけを 研究してるの!$"
 
 Route110_TrickHousePuzzle2_Text_GeorgiaDefeat:
-	.string "ポケモンしょうぶは\nけんきゅう ぶそく だったわーっ!$"
+	.string "ポケモン勝負は\n研究 不足 だったわーっ!$"
 
 Route110_TrickHousePuzzle2_Text_GeorgiaPostBattle:
-	.string "あなた つよいのね…\nジムリーダーに なれるんじゃない?$"
+	.string "あなた 強いのね…\nジムリーダーに なれるんじゃない?$"
 

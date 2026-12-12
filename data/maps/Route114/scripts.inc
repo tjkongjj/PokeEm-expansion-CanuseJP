@@ -174,23 +174,23 @@ Route114_EventScript_Kai::
 	end
 
 Route114_Text_AllMyMonDoesIsRoarTakeThis:
-	.string "わたしの ポケモン ほえてばかりで\nみんなが にげてしまって……\pあなた よかったら\nこの わざマシン もらってください$"
+	.string "わたしの ポケモン 吠えてばかりで\nみんなが 逃げてしまって……\pあなた よかったら\nこの わざマシン もらってください$"
 
 Route114_Text_ExplainRoar:
-	.string "わざマシン05の なかみは ほえる です\n"
-	.string "ほえると ポケモンも にげだすのです$"
+	.string "わざマシン05の 中身は ほえる です\n"
+	.string "吠えると ポケモンも 逃げ出すのです$"
 
 Route114_Text_Poochyena:
-	.string "ばうっ！！ ばばうっ！！$"
+	.string "ばうっ!! ばばうっ!!$"
 
 Route114_Text_MeteorFallsSign:
 	.string "ここは りゅうせいのたき\n"
-	.string "とおりぬけると カナズミシティ$"
+	.string "通り抜けると カナズミシティ$"
 
 Route114_Text_FossilManiacsHouseSign:
-	.string "「かせきマニアの いえ」\n"
-	.string "めずらしい かせき ください！$"
+	.string "「かせきマニアの 家」\n"
+	.string "珍しい 化石 ください!$"
 
 Route114_Text_LanettesHouse:
-	.string "「マユミの いえ」$"
+	.string "「マユミの 家」$"
 

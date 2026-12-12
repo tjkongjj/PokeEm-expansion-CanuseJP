@@ -477,49 +477,49 @@ Route109_EventScript_Elijah::
 	end
 
 DewfordTown_Text_BrineyLandedInSlateportDeliverGoods:
-	.string "ハギ『ほい! カイナに とうちゃく!\pたしか クスノキさんに\nデボンのにもつを とどけるんだったな!$"
+	.string "ハギ『ほい! カイナに 到着!\p確か クスノキさんに\nデボンの荷物を 届けるんだったな!$"
 
 Route109_Text_BrineySailToDewfordQuestion:
-	.string "ハギ『にもつを とどけないのかい?\pそれとも ムロに もどるのかね?$"
+	.string "ハギ『荷物を 届けないのかい?\pそれとも ムロに 戻るのかね?$"
 
 Route109_Text_BrineyDewfordItIs:
-	.string "ハギ『ムロタウン か\pよっしゃ! いくぞ ピーコちゃん!$"
+	.string "ハギ『ムロタウン か\pよっしゃ! 行くぞ ピーコちゃん!$"
 
 Route109_Text_BrineyDeliverDevonGoods:
-	.string "ハギ『では にもつを とどけておいで\nわしは ここに いるから$"
+	.string "ハギ『では 荷物を 届けておいで\nわしは ここに いるから$"
 
 DewfordTown_Text_BrineyLandedInSlateport:
-	.string "ハギ『ほい! カイナに とうちゃく!\pふねに のりたくなったら\nまた わしに こえを かけておくれ!$"
+	.string "ハギ『ほい! カイナに 到着!\p船に 乗りたくなったら\nまた わしに 声を かけておくれ!$"
 
 Route109_Text_BrineyWhereAreWeBound:
-	.string "ハギ『やあ! きみのため なら\nいつでも ふねを だそう!\pきみが いきたいのは どこ かな?$"
+	.string "ハギ『やあ! 君のため なら\nいつでも 船を 出そう!\p君が 行きたいのは どこ かな?$"
 
 Route109_Text_BrineyTellMeWhenYouNeedToSail:
-	.string "ハギ『ふねに のる ひつようが あるときは\nいつでも こえを かけておくれ$"
+	.string "ハギ『船に 乗る 必要が あるときは\nいつでも 声を かけておくれ$"
 
 Route109_Text_ChillAtMyPapasSpot:
-	.string "あつい トレーナーさんも\nあつくない トレーナーさんも\lおとうさんの おみせに よってってー!$"
+	.string "熱い トレーナーさんも\n熱くない トレーナーさんも\lお父さんの お店に よってってー!$"
 
 Route109_Text_LittleKidsDartAround:
-	.string "こどもって あちこち うごきまわるから\nめを はなせなくて たいへん!\pポケモンが いっしょ だから\nだいじょうぶ だと おもってるけど……$"
+	.string "子供って あちこち 動き回るから\n目を 離せなくて 大変!\pポケモンが 一緒 だから\n大丈夫 だと 思ってるけど……$"
 
 Route109_Text_SandCastleTakingLongTime:
-	.string "なかなか すなの おしろ できないね$"
+	.string "なかなか 砂の お城 できないね$"
 
 Route109_Text_YouCanHaveThis:
 	.string "{STR_VAR_1} これ あげる!$"
 
 Route109_Text_WereGoingToMakeBigCastle:
-	.string "すなはまの すなを ぜーんぶ あつめて\nおっきな おしろを つくるの\pそれで あたしたち\nおうさまと おうじょさまに なるの\p{STR_VAR_1}は\nけらいに してあげるね$"
+	.string "砂浜の 砂を ぜーんぶ 集めて\nおっきな お城を 作るの\pそれで あたしたち\n王さまと 王女さまに なるの\p{STR_VAR_1}は\n家来に してあげるね$"
 
 Route109_Text_ZigzagoonPicksUpLitter:
-	.string "この あたりの うみは きれいだがな\pそれでも たまに こうして すてられた\nゴミを ジグザグマに あつめてもらうよ\pよごれた みずは あめと なって\nかわに ながれこみ のみみずと なる……\pうみを よごすと\nけっきょく じぶんらが こまるからの$"
+	.string "この 辺りの 海は きれいだがな\pそれでも たまに こうして 捨てられた\nゴミを ジグザグマに 集めてもらうよ\p汚れた 水は 雨と なって\n川に 流れ込み 飲み水と なる……\p海を 汚すと\n結局 自分らが 困るからの$"
 
 Route109_Text_ZigzagoonCry:
 	.string "ジグザグマ『ぐぐ?$"
 
 Route109_Text_SeashoreHouseSign:
-	.string "「うみの いえ」\pすなはま といえば ポケモンしょうぶ!\nあつい トレーナー ここに つどえ!$"
+	.string "「海の 家」\p砂浜 といえば ポケモン勝負!\n熱い トレーナー ここに 集え!$"
 
 Route109_Text_TrainerTipsSign:
-	.string "おとくな けいじばん!!\pポケモンの レベルが おなじ でも\nつよさまで おなじとは かぎりません!\pそれに トレーナーが そだてた\nポケモンの ほうが つよくなると\lいわれて います!$"
+	.string "お得な 掲示板!!\pポケモンの レベルが 同じ でも\n強さまで 同じとは 限りません!\pそれに トレーナーが 育てた\nポケモンの ほうが 強くなると\l言われて います!$"

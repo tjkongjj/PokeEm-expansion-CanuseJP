@@ -248,53 +248,53 @@ Route110_TrickHouseEnd_Movement_TrickMasterSurprise:
 	step_end
 
 Route110_TrickHouseEnd_Text_YouveMadeItToMe:
-	.string "あっ!\nあんた ここまで こられたのか!\lうーむ…… できる!$"
+	.string "あっ!\nあんた ここまで 来られたのか!\lうーむ…… できる!$"
 
 Route110_TrickHouseEnd_Text_AllNightToPlantTrees:
-	.string "てつやで きを うえたのに……\pわがはいの つぎの つぎの つぎの つぎの\nつぎの つぎ くらいに すごい!$"
+	.string "徹夜で 木を 植えたのに……\pわがはいの 次の 次の 次の 次の\n次の 次 くらいに すごい!$"
 
 Route110_TrickHouseEnd_Text_AllNightToMakeMaze:
-	.string "てつやで めいろを つくったのに……\pわがはいの つぎの つぎの つぎの つぎの\nつぎ くらいに すごい!$"
+	.string "徹夜で 迷路を 作ったのに……\pわがはいの 次の 次の 次の 次の\n次 くらいに すごい!$"
 
 Route110_TrickHouseEnd_Text_AllNightToPreparePanels:
-	.string "てつやで ふすまを はりかえたのに……\pわがはいの つぎの つぎの つぎの つぎ\nくらいに すごい!$"
+	.string "徹夜で 襖を 張り替えたのに……\pわがはいの 次の 次の 次の 次\nくらいに すごい!$"
 
 Route110_TrickHouseEnd_Text_AllNightToShoveBoulders:
-	.string "てつやで いわを おして きたのに……\pわがはいの つぎの つぎの つぎ\nくらいに すごい!$"
+	.string "徹夜で 岩を 押して 来たのに……\pわがはいの 次の 次の 次\nくらいに すごい!$"
 
 Route110_TrickHouseEnd_Text_AllNightToMakeMechadolls:
-	.string "てつやで にんぎょう つくって\nてつやで クイズも かんがえたのに……\pわがはいの つぎの つぎ\nくらいに すごい!$"
+	.string "徹夜で 人形 作って\n徹夜で クイズも 考えたのに……\pわがはいの 次の 次\nくらいに すごい!$"
 
 Route110_TrickHouseEnd_Text_AllNightToInstallDoors:
-	.string "てつやで とびらを とりつけたのに……\pわがはいの つぎ\nくらいに すごい!$"
+	.string "徹夜で 扉を 取り付けたのに……\pわがはいの 次\nくらいに すごい!$"
 
 Route110_TrickHouseEnd_Text_AllNightSettingUpArrows:
-	.string "てつやで やじるしを ならべたのに……\pわがはいと おなじ くらい すごい!$"
+	.string "徹夜で 矢印を 並べたのに……\pわがはいと 同じ くらい すごい!$"
 
 Route110_TrickHouseEnd_Text_AllNightPolishingFloors:
-	.string "てつやで ゆかを みがいたのに……\pわがはい より すごい! のかも……$"
+	.string "徹夜で 床を 磨いたのに……\pわがはい より すごい! のかも……$"
 
 Route110_TrickHouseEnd_Text_FountainOfIdeasRunDry:
-	.string "ど どうしよう……\nもう カラクリの ネタが\lつきて しまった……\lまた ぜんこく かくちを まわって\lしかけを いろいろ かんがえて くるか……$"
+	.string "ど どうしよう……\nもう カラクリの ネタが\l尽きて しまった……\lまた 全国 各地を 回って\l仕掛けを 色々 考えて 来るか……$"
 
 Route110_TrickHouseEnd_Text_DefeatedMePreferWhichTent:
-	.string "みとめたくは ないんだが\nあんたには まけた……!\pまあ なんども きてくれた あたり\nよっぽど わがはいに\lみりょくを かんじたの だろうけどな\pそのことと わがはいが まけたこととは\nかんけいなし!\pそうだ! あんたと わがはいの\nゆうじょうを きねんして\lいいものを プレゼント しよう!\p「あかいテント」と「あおいテント」\nふたつ あるんだが どっちが ほしい?$"
+	.string "認めたくは ないんだが\nあんたには 負けた……!\pまあ 何度も 来てくれた あたり\nよっぽど わがはいに\l魅力を 感じたの だろうけどな\pそのことと わがはいが 負けたこととは\n関係なし!\pそうだ! あんたと わがはいの\n友情を 記念して\lいいものを プレゼント しよう!\p「あかいテント」と「あおいテント」\n二つ あるんだが どっちが 欲しい?$"
 
 Route110_TrickHouseEnd_Text_NoRoomInPC:
-	.string "なに パソコンに はいりきらない?\nそんなの わがはいが しるか!\p……と いいたい ところだけど\nわがはいは やさしいので あとで やろう!$"
+	.string "何 パソコンに 入り切らない?\nそんなの わがはいが 知るか!\p……と 言いたい ところだけど\nわがはいは 優しいので 後で やろう!$"
 
 Route110_TrickHouseEnd_Text_LeavingOnJourney:
-	.string "…… …… ……\pわがはいは これから\nあらたな しかけを もとめて\lたびに でる ことに する……\lあんたも いつか ここにきて\lまた あそんで いってくれ!\pそれでは さらば…!$"
+	.string "…… …… ……\pわがはいは これから\n新たな 仕掛けを 求めて\l旅に 出る ことに する……\lあんたも いつか ここに来て\lまた 遊んで いってくれ!\pそれでは さらば…!$"
 
 Route110_TrickHouseEnd_Text_YouHaveEarnedThisReward:
-	.string "よしっ あんたに\nほうびを やろう!$"
+	.string "よしっ あんたに\n褒美を やろう!$"
 
 Route110_TrickHouseEnd_Text_NoRoomForThis:
-	.string "なにっ もちきれない?\nそんなに なにを もちあるいてるんだ?\lまあ せっかく ここまで こられたんだし\lほうびは あとで やろう!$"
+	.string "何っ 持ち切れない?\nそんなに 何を 持ち歩いてるんだ?\lまあ せっかく ここまで 来られたんだし\l褒美は 後で やろう!$"
 
 Route110_TrickHouseEnd_Text_MakeNewTricksToStumpYou:
-	.string "なんだ とくいそうな かお してからに\nわがはいに かった きに なるのは\lまだ はやいわ!\lこのあとも また しかけを つくるから\lそれが おわってから わがはいを わらえ!\pそれでは じかいを おたのしみに!$"
+	.string "何だ 得意そうな 顔 してからに\nわがはいに 勝った 気 になるのは\lまだ 早いわ!\lこの後も また 仕掛けを 作るから\lそれが 終わってから わがはいを 笑え!\pそれでは 次回を お楽しみに!$"
 
 Route110_TrickHouseEnd_Text_YoureIgnoringMe:
-	.string "おいおい\nわがはいの ことは むし か!\lずいぶん さみしい じゃないか$"
+	.string "おいおい\nわがはいの ことは 無視 か!\l随分 寂しい じゃないか$"
 

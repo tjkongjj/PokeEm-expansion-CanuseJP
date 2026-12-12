@@ -42,15 +42,15 @@ FallarborTown_BattleTentCorridor_Movement_AttendantEnterDoor:
 @ Leftover text from when this was a Contest Hall in R/S
 @ Unused
 FallarborTown_ContestHall_Text_DoAllRightInPreliminary:
-	.string "{JPN}1じ しんさでは いいセン いくけど\nなぜか アピールで かてないんだ……\pじぶんの ポケモンばっかり みてると\nかてないって ことかなあ$"
+	.string "{JPN}1次 審査では いいセン いくけど\nなぜか アピールで 勝てないんだ……\p自分の ポケモンばっかり 見てると\n勝てないって ことかなあ$"
 
 @ Unused
 FallarborTown_ContestHall_Text_MonAllTheseRibbons:
-	.string "{JPN}みて! わたしの ポケモン\nこんなに リボンが いっぱい!\pあなたの ポケモンは リボン もらった?\nもらって いれば ポケナビで みられるわよ!$"
+	.string "{JPN}見て! わたしの ポケモン\nこんなに リボンが いっぱい!\pあなたの ポケモンは リボン もらった?\nもらって いれば ポケナビで 見られるわよ!$"
 
 @ Unused
 FallarborTown_ContestHall_Text_CantWinEverywhere:
-	.string "{JPN}ジムリーダーにも かてない……\pコンテストでも かてない……\pあっちのまち こっちのまちを\nいったり きたり だよ……$"
+	.string "{JPN}ジムリーダーにも 勝てない……\pコンテストでも 勝てない……\pあっちの町 こっちの町を\n行ったり 来たり だよ……$"
 
 @ Unused
 FallarborTown_ContestHall_Text_SuperRankStage:

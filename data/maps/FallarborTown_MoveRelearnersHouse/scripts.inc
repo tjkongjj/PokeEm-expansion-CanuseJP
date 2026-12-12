@@ -58,26 +58,26 @@ FallarborTown_MoveRelearnersHouse_EventScript_ComeBackWithHeartScale::
 	end
 
 FallarborTown_MoveRelearnersHouse_Text_ImTheMoveTutor:
-	.string "ぼく ポケモン わざマニア\pポケモンが せいちょうして おぼえていく\nわざを すべて しっていて\lポケモンに おしえることが できるんだ!\pぼくが いま あつめている\nハートのウロコを くれたら\lしってる わざを おしえてあげるよ!$"
+	.string "僕 ポケモン わざマニア\pポケモンが 成長して 覚えていく\n技を 全て 知っていて\lポケモンに 教えることが できるんだ!\p僕が 今 集めている\nハートのウロコを くれたら\l知ってる 技を 教えてあげるよ!$"
 
 FallarborTown_MoveRelearnersHouse_Text_ThatsAHeartScaleWantMeToTeachMove:
-	.string "おおっ!\nそれは まさしく ハートのウロコ!\pわざを おぼえさせたいんだね?$"
+	.string "おおっ!\nそれは まさしく ハートのウロコ!\p技を 覚えさせたいんだね?$"
 
 FallarborTown_MoveRelearnersHouse_Text_TutorWhichMon:
 	.string "どの ポケモンに するんだい?$"
 
 FallarborTown_MoveRelearnersHouse_Text_TeachWhichMove:
-	.string "どの わざに するんだい?$"
+	.string "どの 技に するんだい?$"
 
 FallarborTown_MoveRelearnersHouse_Text_DontHaveMoveToTeachPokemon:
-	.string "ごめんね……\pぼくが その ポケモンに\nおしえられる わざは ないみたいだよ$"
+	.string "ごめんね……\p僕が その ポケモンに\n教えられる 技は ないみたいだよ$"
 
 FallarborTown_MoveRelearnersHouse_Text_HandedOverHeartScale:
-	.string "{PLAYER}は おれいに\nハートのウロコを 1まい あげた!$"
+	.string "{PLAYER}は お礼に\nハートのウロコを 1枚 あげた!$"
 
 FallarborTown_MoveRelearnersHouse_Text_ComeBackWithHeartScale:
-	.string "おぼえさせたい わざが あったら\nハートのウロコを もってきてね!$"
+	.string "覚えさせたい 技が あったら\nハートのウロコを 持ってきてね!$"
 
 FallarborTown_MoveRelearnersHouse_Text_CantTeachEgg:
-	.string "えっ?\nタマゴに おしえられる わざは ないよ$"
+	.string "えっ?\nタマゴに 教えられる 技は ないよ$"
 

@@ -553,116 +553,116 @@ Route111_EventScript_TrainerHillSign::
 	end
 
 Route111_Text_BattleOurFamily:
-	.string "きみ! たびの とちゅう だろうけれど\pどうだ? ここは ひとつ\nわたしたち かぞく 4にんと\lポケモン しょうぶを してみないか?$"
+	.string "君! 旅の 途中 だろうけれど\pどうだ? ここは 一つ\nわたしたち 家族 4人と\lポケモン 勝負を してみないか?$"
 
 Route111_Text_IsThatSo:
-	.string "あっそ！\n"
-	.string "きが むいたら また おいで！$"
+	.string "あっそ!\n"
+	.string "気が 向いたら また おいで!$"
 
 Route111_Text_VictorIntro:
-	.string "いい どきょうだ！ きにいったぞ！$"
+	.string "いい 度胸だ! 気に入ったぞ!$"
 
 Route111_Text_VictorDefeat:
-	.string "たはーっ！\n"
-	.string "おもっていたより つよいんだね きみは！$"
+	.string "たはーっ!\n"
+	.string "思っていたより 強いんだね 君は!$"
 
 Route111_Text_VictorPostBattle:
-	.string "おーい！\n"
-	.string "なかなか つよい トレーナーが いたぞー！$"
+	.string "おーい!\n"
+	.string "なかなか 強い トレーナーが いたぞー!$"
 
 Route111_Text_VictoriaIntro:
-	.string "あれま！ いがいに わかいのね！\p"
-	.string "うちの しゅじんに かってしまう とは\n"
-	.string "なんと すごうでの トレーナー なの！\p"
-	.string "じゃあ こんどは わたしと しょうぶよ！$"
+	.string "あれま! 意外に 若いのね!\p"
+	.string "うちの 主人に 勝ってしまう とは\n"
+	.string "なんと 凄腕の トレーナー なの!\p"
+	.string "じゃあ 今度は わたしと 勝負よ!$"
 
 Route111_Text_VictoriaDefeat:
-	.string "んまーっ！\n"
-	.string "あなたって なんて つよいのかしら！$"
+	.string "んまーっ!\n"
+	.string "あなたって なんて 強いのかしら!$"
 
 Route111_Text_VictoriaPostBattle:
-	.string "つよいわよー！\n"
-	.string "このひと すっごく つよいわよー！$"
+	.string "強いわよー!\n"
+	.string "この人 すっごく 強いわよー!$"
 
 Route111_Text_ViviIntro:
-	.string "ママより つよいなんて すごーい！\p"
-	.string "{JPN}でも あたし だって つよいんだから！\n"
-	.string "ほんと なんだってば！$"
+	.string "ママより 強いなんて すごーい!\p"
+	.string "{JPN}でも あたし だって 強いんだから!\n"
+	.string "本当 なんだってば!$"
 
 Route111_Text_ViviDefeat:
-	.string "えっ もしかして まけちゃった……$"
+	.string "えっ もしかして 負けちゃった……$"
 
 Route111_Text_ViviPostBattle:
 	.string "くやしい……\p…… ぐっすん! おばあちゃーん!!$"
 
 Route111_Text_VickyIntro:
-	.string "こらーっ!\nわしの かわいい まごに なにすんじゃ!\pこうなったら わしが おまえさんを\nメタメタに してやるから かくごせぇ!$"
+	.string "こらーっ!\nわしの かわいい 孫に 何すんじゃ!\pこうなったら わしが おまえさんを\nメタメタに してやるから 覚悟せぇ!$"
 
 Route111_Text_VickyDefeat:
-	.string "フガッ! つよいのう……\nまごの いうことは ほんとう じゃった$"
+	.string "フガッ! 強いのう……\n孫の 言うことは 本当 じゃった$"
 
 Route111_Text_VickyPostBattle:
-	.string "あんた…… いそぎのたびで ないのなら\nうちに よっていって おくれ……$"
+	.string "あんた…… 急ぎの旅で ないのなら\nうちに 寄っていって おくれ……$"
 
 Route111_Text_ToughToKeepWinningUpTheRanks:
-	.string "もっと ポケモン きたえないと\n"
-	.string "かちぬくのは きびしそうだ\p"
-	.string "いままでの ジムリーダーより\n"
-	.string "はるかに つよいと きくからな\l"
-	.string "ポケモンリーグにいる してんのうは！$"
+	.string "もっと ポケモン 鍛えないと\n"
+	.string "勝ち抜くのは 厳しそうだ\p"
+	.string "今までの ジムリーダーより\n"
+	.string "遥かに 強いと 聞くからな\l"
+	.string "ポケモンリーグにいる 四天王は!$"
 
 Route111_Text_WinstrateFamilyDestroyedMe:
-	.string "カチヌキいっかに いどんだけれど\n4にん つづけての ポケモンしょうぶは\lきびしいよな…… ボロまけ したよ$"
+	.string "カチヌキ一家に 挑んだけれど\n4人 続けての ポケモン勝負は\l厳しいよな…… ボロ負け したよ$"
 
 Route111_Text_RouteSignMauville:
-	.string "ここは 111ばん どうろ\n"
+	.string "ここは 111番 道路\n"
 	.string "{DOWN_ARROW} キンセツシティ$"
 
 Route111_Text_WinstrateHouseSign:
-	.string "われら かぞくの こころは ひとつ\n"
-	.string "「カチヌキ ファミリーの いえ」$"
+	.string "我ら 家族の 心は 一つ\n"
+	.string "「カチヌキ ファミリーの 家」$"
 
 Route111_Text_RouteSign112:
-	.string "ここは 111ばん どうろ\n"
-	.string "{LEFT_ARROW} 112ばん どうろ$"
+	.string "ここは 111番 道路\n"
+	.string "{LEFT_ARROW} 112番 道路$"
 
 Route111_Text_RouteSign113:
-	.string "ここは 111ばん どうろ\n"
-	.string "{LEFT_ARROW} 113ばん どうろ$"
+	.string "ここは 111番 道路\n"
+	.string "{LEFT_ARROW} 113番 道路$"
 
 Route111_Text_OldLadysRestStopSign:
-	.string "「ケンコーばあさんの いえ」\n"
-	.string "つかれたと おもうなら よってらっしゃい！$"
+	.string "「ケンコーばあさんの 家」\n"
+	.string "疲れたと 思うなら 寄ってらっしゃい!$"
 
 Route111_Text_TrainerTipsSpAtkSpDef:
-	.string "おとくな けいじばん！！\p"
-	.string "ポケモンの つよさを あらわす ことばで\n"
-	.string "とくこう とは\l"
-	.string "とくしゅ こうげきりょく のこと！\p"
-	.string "とくぼう とは\n"
-	.string "とくしゅ ぼうぎょりょく のこと です！$"
+	.string "お得な 掲示板!!\p"
+	.string "ポケモンの 強さを 表す 言葉で\n"
+	.string "特攻 とは\l"
+	.string "特殊 攻撃力 のこと!\p"
+	.string "特防 とは\n"
+	.string "特殊 防御力 のこと です!$"
 
 Route111_Text_ShouldBeMirageTowerAroundHere:
-	.string "この あたりに すなで できた\nとうが たっている はず なんだが\pどうしたわけか\nみえるときと みえないときが あるのだ\pだから わたしは それを\nげんえいのとう と よんでいる……$"
+	.string "この 辺りに 砂で できた\n塔が 建っている はず なんだが\pどうしたわけか\n見えるときと 見えないときが あるのだ\pだから わたしは それを\n幻影の塔 と 呼んでいる……$"
 
 Route111_Text_MirageTowerClearlyVisible:
-	.string "みえるぞ! すなのとう が!\nげんえい と よばれた すなのとうが\nはっきりと みえる!\pしかし そのすがたは はかなくて\nいまにも くずれて しまいそうだ……\pうーん はいって みたいが\nこわくて ゆうきが でん!$"
+	.string "見えるぞ! 砂の塔 が!\n幻影 と 呼ばれた 砂の塔が\nはっきりと 見える!\pしかし その姿は 儚くて\n今にも 崩れて しまいそうだ……\pうーん 入って みたいが\n怖くて 勇気が 出ん!$"
 
 Route111_Text_ThatWasShockingSandRainedDown:
-	.string "はー びっくりした……\pいきなり すなが そらから\nバラバラと ふって きたんじゃ\pで なかは どうじゃった?\nやはり すなの オバケ とか でたか?$"
+	.string "はー びっくりした……\pいきなり 砂が 空から\nバラバラと 降って きたんじゃ\pで 中は どうじゃった?\nやはり 砂の オバケ とか 出たか?$"
 
 Route111_Text_MirageTowerHasntBeenSeenSince:
-	.string "あれから\nすなのとう は みえなく なった\pやはり げんえいのとう だったのか……$"
+	.string "あれから\n砂の塔 は 見えなく なった\pやはり 幻影の塔 だったのか……$"
 
 Route111_Text_MauvilleUncleToldMeToTakeRockSmash:
-	.string "しまった！\p"
-	.string "111ばんどうろに いくなら\n"
-	.string "いわくだきを もっていけ って\l"
-	.string "キンセツの おじさんに いわれてたんだ！\p"
-	.string "おじさん？ サイクルショップの\n"
-	.string "むかいがわの いえに すんでるよ$"
+	.string "しまった!\p"
+	.string "111番道路に 行くなら\n"
+	.string "いわくだきを 持っていけ って\l"
+	.string "キンセツの おじさんに 言われてたんだ!\p"
+	.string "おじさん? サイクルショップの\n"
+	.string "向かい側の 家に 住んでるよ$"
 
 Route111_Text_TrainerHillSign:
-	.string "{RIGHT_ARROW} トレーナーヒル いりぐち\n"
-	.string "かけあがれ！ あつき トレーナーたち！$"
+	.string "{RIGHT_ARROW} トレーナーヒル 入り口\n"
+	.string "駆け上がれ! 熱き トレーナーたち!$"
 

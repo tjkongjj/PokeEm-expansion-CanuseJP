@@ -896,19 +896,19 @@ Route110_TrickHousePuzzle5_Movement_MechadollShake:
 	step_end
 
 Route110_TrickHousePuzzle5_Text_WroteSecretCodeLockOpened:
-	.string "{PLAYER}は あいことばを\nとびらに かきつけた!\p「カラクリだいおう さま てんさい」\p…… …… ……\pかぎの はずれる おとがした!$"
+	.string "{PLAYER}は 合言葉を\n扉に 書き付けた!\p「カラクリ大王 さま てんさい」\p…… …… ……\p鍵の 外れる 音がした!$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll1Intro:
 	.string "カタカタ…\nワガハイ ハ からくりニンギョウ 1ゴウ!\pからくりニンギョウ 5ゴウノ トコロマデ\nツヅケテ くいずニ セイカイ スレバ\lあいことばニ タドリツケルゾ!$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz1:
-	.string "からくりニンギョウ 1ゴウ くいず!\pこのなかで 110ばんどうろに\nいない ポケモンは どれ?$"
+	.string "からくりニンギョウ 1ゴウ くいず!\pこの中で 110番道路に\nいない ポケモンは どれ?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz2:
-	.string "からくりニンギョウ 1ゴウ くいず!\pこのなかで みずタイプが はいってない\nポケモンは どれ?$"
+	.string "からくりニンギョウ 1ゴウ くいず!\pこの中で みずタイプが 入ってない\nポケモンは どれ?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll1Quiz3:
-	.string "からくりニンギョウ 1ゴウ くいず!\pこのなかで きゅうけつを\nつかえない ポケモンは どれ?$"
+	.string "からくりニンギョウ 1ゴウ くいず!\pこの中で きゅうけつを\n使えない ポケモンは どれ?$"
 
 Route110_TrickHousePuzzle5_Text_CorrectGoThrough:
 	.string "オメデトウ セイカイ デース!\nサキヘ ドウゾ!$"
@@ -926,46 +926,46 @@ Route110_TrickHousePuzzle5_Text_Mechadoll2Intro:
 	.string "カタカタ…\nワガハイ ハ からくりニンギョウ 2ゴウ!\l1ゴウノ くいずハ ヤサシスギルヨ!$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz1:
-	.string "からくりニンギョウ 2ゴウ くいず!\pミツルくんが パパから かしてもらった\nポケモンは なんだった?$"
+	.string "からくりニンギョウ 2ゴウ くいず!\pミツルくんが パパから 貸してもらった\nポケモンは 何だった?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz2:
-	.string "からくりニンギョウ 2ゴウ くいず!\pオダマキはかせを おいかけていた\nポケモンは なんだった?$"
+	.string "からくりニンギョウ 2ゴウ くいず!\pオダマキ博士を 追いかけていた\nポケモンは 何だった?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll2Quiz3:
-	.string "からくりニンギョウ 2ゴウ くいず!\pトウカのもりで アクアだんが\nたたかわせた ポケモンは なんだった?$"
+	.string "からくりニンギョウ 2ゴウ くいず!\pトウカの森で アクア団が\n戦わせた ポケモンは 何だった?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll3Intro:
 	.string "カタカタ…\nワガハイ ハ からくりニンギョウ 3ゴウ!\lオカネニハ ウルサイノダ!$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz1:
-	.string "からくりニンギョウ 3ゴウ くいず!\pハーバーメール 3つ かうのと\nやけどなおし 1つ かうのと\lどっちが たかい?$"
+	.string "からくりニンギョウ 3ゴウ くいず!\pハーバーメール 3つ 買うのと\nやけどなおし 1つ 買うのと\lどっちが 高い?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz2:
-	.string "からくりニンギョウ 3ゴウ くいず!\pスーパーボールを うって\nキズぐすりを かうと いくら のこる?$"
+	.string "からくりニンギョウ 3ゴウ くいず!\pスーパーボールを 売って\nキズぐすりを 買うと いくら 残る?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll3Quiz3:
-	.string "からくりニンギョウ 3ゴウ くいず!\pむしよけスプレーと サイコソーダを かうと\nいいキズぐすり より たかくなる?$"
+	.string "からくりニンギョウ 3ゴウ くいず!\pむしよけスプレーと サイコソーダを 買うと\nいいキズぐすり より 高くなる?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Intro:
 	.string "カタカタ…\nからくりニンギョウ 4ゴウ ヨーン!\lウツクシイ ワタシノ くいず イクワヨ!$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz1:
-	.string "からくりニンギョウ 4ゴウ くいずヨ!\pうみのいえには だんせいと じょせい\nどちらが おおい?$"
+	.string "からくりニンギョウ 4ゴウ くいずヨ!\pうみのいえには 男性と 女性\nどちらが 多い?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz2:
-	.string "からくりニンギョウ 4ゴウ くいずヨ!\pフエンタウンに いる\nおじいさんと おばあさん どっちがおおい?$"
+	.string "からくりニンギョウ 4ゴウ くいずヨ!\pフエンタウンに いる\nおじいさんと おばあさん どっちが多い?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll4Quiz3:
-	.string "からくりニンギョウ 4ゴウ くいずヨ!\pポケモン トレーナーズ スクールに\nおんなのこの せいとは なんにん いた?$"
+	.string "からくりニンギョウ 4ゴウ くいずヨ!\pポケモン トレーナーズ スクールに\n女の子の 生徒は 何人 いた?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll5Intro:
 	.string "カタカタ…\nワガハイ ハ からくりニンギョウ 5ゴウ!\lダイオウノ サイコウ ケッサク!$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll5Quiz1:
-	.string "からくりニンギョウ 5ゴウ くいず!\pカイナシティの だいすきクラブに\nポケモンは なんひき いた?$"
+	.string "からくりニンギョウ 5ゴウ くいず!\pカイナシティの だいすきクラブに\nポケモンは 何匹 いた?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll5Quiz2:
-	.string "からくりニンギョウ 5ゴウ くいず!\pヒワマキシティに ある ツリーハウス\nぜんぶで いくつ?$"
+	.string "からくりニンギョウ 5ゴウ くいず!\pヒワマキシティに ある ツリーハウス\n全部で いくつ?$"
 
 Route110_TrickHousePuzzle5_Text_Mechadoll5Quiz3:
-	.string "からくりニンギョウ 5ゴウ くいず!\pサイクリングロードの うえに\nトライアスリートは なんにん いた?$"
+	.string "からくりニンギョウ 5ゴウ くいず!\pサイクリングロードの 上に\nトライアスリートは 何人 いた?$"

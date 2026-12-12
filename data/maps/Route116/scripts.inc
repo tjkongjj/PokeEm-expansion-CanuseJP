@@ -349,7 +349,7 @@ Route116_EventScript_Johnson::
 	end
 
 Route116_Text_ScoundrelMadeOffWithPeeko:
-	.string "あああ なんという ことだ!\pピーコちゃんと さんぽを していたら\nいきなり おかしな やつが やってきて\pわしの かわいい ピーコちゃんが\nうばわれて しまったのじゃ!\pうおー! ピーコちゃーん!"
+	.string "あああ 何という ことだ!\pピーコちゃんと 散歩を していたら\nいきなり おかしな やつが やってきて\pわしの かわいい ピーコちゃんが\n奪われて しまったのじゃ!\pうおー! ピーコちゃーん!"
 	.string ""
 	.string ""
 	.string ""
@@ -357,11 +357,11 @@ Route116_Text_ScoundrelMadeOffWithPeeko:
 	.string "$"
 
 Route116_Text_WantToDigTunnel:
-	.string "ぬぉー!!\pトンネル ほりてー!!"
+	.string "ぬぉー!!\pトンネル 掘りてー!!"
 	.string "$"
 
 Route116_Text_DiggingTunnelWhenGoonOrderedMeOut:
-	.string "ぬぉー!!\nなんて ことだ!?\pどうぐも なにも つかわずに\nトンネルを ほっていたのに\lへんな おとこに おいだされた!\pあの トンネルには\nおおきな ものおとに はんのう して\lさわぎだす ポケモンが いる\pだから きかいを つかっての\nかいはつ こうじを やめたのに……\pへんに さわぎを おこされると\nポケモンが おびえないか しんぱいだ!"
+	.string "ぬぉー!!\n何て ことだ!?\p道具も 何も 使わずに\nトンネルを 掘っていたのに\l変な 男に 追い出された!\pあの トンネルには\n大きな 物音に 反応 して\l騒ぎ出す ポケモンが いる\pだから 機械を 使っての\n開発 工事を やめたのに……\p変に 騒ぎを 起こされると\nポケモンが 怯えないか 心配だ!"
 	.string ""
 	.string ""
 	.string ""
@@ -375,12 +375,12 @@ Route116_Text_DiggingTunnelWhenGoonOrderedMeOut:
 	.string "$"
 
 Route116_Text_GoonHightailedItOutOfTunnel:
-	.string "ぬぉー!!\pへんな おとこが とびだしていった!\nこれで トンネルを ほれるよ!"
+	.string "ぬぉー!!\p変な 男が 飛び出していった!\nこれで トンネルを 掘れるよ!"
 	.string ""
 	.string "$"
 
 Route116_Text_ThankYouTokenOfAppreciation:
-	.string "ああっ!\nきみは!!\pトウカのもりで たすけてくれた だけでなく\nぬすまれた にもつを とりかえし\lはたまた カイナへの とどけものを\lこころよく ひきうけてくれた ひと!!\pクスノキかんちょう から\n「にもつが とどいた」と\lれんらくが ありましたよ!\pどうも ありがとう なのです!\nかんしゃ かんげき あめ あられ なのです\pそんな すてきな トレーナーさんに\nグッド ニュース!\pさいきん わがしゃ では\nあたらしい モンスターボールの\lかいはつに せいこう したのです!\pかんしゃの きもちとして\nトレーナーさんにも プレゼント なのよね!"
+	.string "ああっ!\n君は!!\pトウカのもりで 助けてくれた だけでなく\n盗まれた 荷物を 取り返し\lはたまた カイナへの 届けものを\l快く 引き受けてくれた 人!!\pクスノキ館長 から\n「荷物が 届いた」と\l連絡が ありましたよ!\pどうも ありがとう なのです!\n感謝 感激 雨 あられ なのです\pそんな 素敵な トレーナーさんに\nグッド ニュース!\p最近 わが社 では\n新しい モンスターボールの\l開発に 成功 したのです!\p感謝の 気持ちとして\nトレーナーさんにも プレゼント なのよね!"
 	.string ""
 	.string ""
 	.string ""
@@ -400,67 +400,67 @@ Route116_Text_ThankYouTokenOfAppreciation:
 	.string "$"
 
 Route116_Text_NewBallAvailableAtMart:
-	.string "あたらしい モンスターボールは\nカナズミの フレンドリィ ショップで\lうってますからね!\pぜひ つかって みてください!\nではでは……"
+	.string "新しい モンスターボールは\nカナズミの フレンドリィ ショップで\l売ってますからね!\pぜひ 使って みてください!\nではでは……"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 Route116_Text_BagIsJamPacked:
-	.string "どうぐ いっぱいで\nリピートボール あげられないね"
+	.string "道具 いっぱいで\nリピートボール あげられないね"
 	.string "$"
 
 Route116_Text_TokenOfAppreciation:
-	.string "にもつを とどけてくれた ことへの\nかんしゃの きもちとして\lトレーナーさん にも あたらしい\lモンスターボールを プレゼント なのよね!"
+	.string "荷物を 届けてくれた ことへの\n感謝の 気持ちとして\lトレーナーさん にも 新しい\lモンスターボールを プレゼント なのよね!"
 	.string ""
 	.string ""
 	.string "$"
 
 Route116_Text_CanYouHelpMeFindGlasses:
-	.string "メガネを おとしたんだ……\nきみも さがすの てつだってよ"
+	.string "メガネを 落としたんだ……\n君も 探すの 手伝ってよ"
 	.string "$"
 
 Route116_Text_MayISeeThoseGlasses:
-	.string "その メガネ……?\nちょっと みせてよ!"
+	.string "その メガネ……?\nちょっと 見せてよ!"
 	.string "$"
 
 Route116_Text_NotWhatImLookingForMaybeTheyArentHere:
-	.string "うーむ……\nこれは くろいメガネ だね\lぼくが さがしているのと ちがうなあ……\pここには ぼくの メガネ ないのかなあ"
+	.string "うーむ……\nこれは 黒いメガネ だね\l僕が 探しているのと 違うなあ……\pここには 僕の メガネ ないのかなあ"
 	.string ""
 	.string ""
 	.string "$"
 
 Route116_Text_CantFindGlassesNotHere:
-	.string "うーむ……\nどうにも メガネが みつからないんだ\lここには ぼくの メガネ ないのかなあ"
+	.string "うーむ……\nどうにも メガネが 見つからないんだ\lここには 僕の メガネ ないのかなあ"
 	.string ""
 	.string "$"
 
 Route116_Text_NotWhatImLookingFor:
-	.string "うーむ……\nこれは くろいメガネ だね\lぼくが さがしているのと ちがうなあ……"
+	.string "うーむ……\nこれは 黒いメガネ だね\l僕が 探しているのと 違うなあ……"
 	.string ""
 	.string "$"
 
 Route116_Text_RouteSignRustboro:
-	.string "ここは 116ばん どうろ\n{LEFT_ARROW} カナズミシティ"
+	.string "ここは 116番 道路\n{LEFT_ARROW} カナズミシティ"
 	.string "$"
 
 Route116_Text_RusturfTunnelSign:
-	.string "カナズミと シダケを むすぶ\n「カナシダ トンネル」\pかいつう こうじは ちゅうしに なりました"
+	.string "カナズミと シダケを 結ぶ\n「カナシダ トンネル」\p開通 工事は 中止に なりました"
 	.string ""
 	.string "$"
 
 Route116_Text_TunnelersRestHouse:
-	.string "トンネルこうじ さぎょういん つめしょ$"
+	.string "トンネル工事 作業員 詰め所$"
 
 Route116_Text_TrainerTipsBToStopEvolution:
-	.string "おとくな けいじばん!\pポケモンが しんか しそうなとき\nBボタンを おすと\lびっくりして しんかを やめます!\pこれを しんかキャンセルと いいます"
+	.string "お得な 掲示板!\pポケモンが 進化 しそうなとき\nBボタンを 押すと\lびっくりして 進化を やめます!\pこれを 進化キャンセルと 言います"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 Route116_Text_TrainerTipsBagHasPockets:
-	.string "おとくな けいじばん!!\pバッグには いくつかの ポケットが あり\nいれる どうぐの しゅるい によって\lそれぞれの ポケットに\lオートで ぶんるい されます\pまさに トレーナーの ひつじゅひん です!"
+	.string "お得な 掲示板!!\pバッグには いくつかの ポケットが あり\n入れる 道具の 種類 によって\lそれぞれの ポケットに\lオートで 分類 されます\pまさに トレーナーの 必需品 です!"
 	.string ""
 	.string ""
 	.string ""

@@ -16,7 +16,7 @@ LavaridgeTown_House_EventScript_Zigzagoon::
 	end
 
 LavaridgeTown_House_Text_WifeWarmingEggInHotSprings:
-	.string "おんせんで タマゴを あたためている\nばあさんから きいたんじゃが……\pそだてやに ポケモンを\n2ひき いっしょに あずけたらの\lなんと タマゴが みつかったそうじゃ!!$"
+	.string "温泉で タマゴを 温めている\nばあさんから 聞いたんじゃが……\p育て屋に ポケモンを\n2匹 一緒に 預けたらの\lなんと タマゴが 見つかったそうじゃ!!$"
 
 LavaridgeTown_House_Text_Zigzagoon:
 	.string "ジグザグマ『ぷしゅー!$"

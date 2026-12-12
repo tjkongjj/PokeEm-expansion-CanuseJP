@@ -232,23 +232,23 @@ MeteorFalls_1F_1R_EventScript_MetCozmo::
 	end
 
 MeteorFalls_1F_1R_Text_WithThisMeteorite:
-	.string "ウヒョヒョ……!\pこの いんせきが あれば\nえんとつやまの アイツが……"
+	.string "ウヒョヒョ……!\pこの 隕石が あれば\nえんとつやまの アイツが……"
 	.string ""
 	.string "$"
 
 MeteorFalls_1F_1R_Text_DontExpectMercyFromMagma:
-	.string "ウヒョ?\pだれだか しらないが\nマグマだんの ジャマを するきなら\lようしゃ しないぜ!"
+	.string "ウヒョ?\p誰だか 知らないが\nマグマだんの ジャマを する気なら\l容赦 しないぜ!"
 	.string ""
 	.string ""
 	.string "$"
 
 MeteorFalls_1F_1R_Text_HoldItRightThereMagma:
-	.string "まてっ! マグマだん!\pせかいを おまえらの おもいどおりに\nできるなんて おおまちがいだ!"
+	.string "待てっ! マグマだん!\p世界を おまえらの 思いどおりに\nできるなんて 大間違いだ!"
 	.string ""
 	.string "$"
 
 MeteorFalls_1F_1R_Text_BeSeeingYouTeamAqua:
-	.string "ウヒョヒョ……!\nアクアだん まで やってきたのかよ!\pいちいち あいてを してやるのも\nめんどうだな……\pまあ いいや!\nいんせきは てに いれたし\lさっさと えんとつやまに いくか!\pウヒョヒョ!\nあばよ! まぬけな アクアだん!"
+	.string "ウヒョヒョ……!\nアクアだん まで やって来たのかよ!\pいちいち 相手を してやるのも\n面倒だな……\pまあ いいや!\n隕石は 手に 入れたし\lさっさと えんとつやまに 行くか!\pウヒョヒョ!\nあばよ! 間抜けな アクアだん!"
 	.string ""
 	.string ""
 	.string ""
@@ -259,7 +259,7 @@ MeteorFalls_1F_1R_Text_BeSeeingYouTeamAqua:
 	.string "$"
 
 MeteorFalls_1F_1R_Text_ArchieSeenYouBefore:
-	.string "アオギリ『おまえとは たしか……\nカイナの はくぶつかんでも あったが\pそうか {PLAYER}と いうのか\pあのときは マグマだんの したっぱだと\nおもったんだが\lふん……\lおかしな やつだな……\pマグマだん というのは\nりくちをふやす などと いっては\lはかいかつどうを くりかえす\lきけんな しゅうだんだ!\pうみを あいする われわれ アクアだんの\nしゅくてき なのだよ!"
+	.string "アオギリ『おまえとは 確か……\nカイナの 博物館でも 会ったが\pそうか {PLAYER}と いうのか\pあのときは マグマだんの 下っ端だと\n思ったんだが\lふん……\lおかしな 奴だな……\pマグマだん というのは\n陸地を増やす などと いっては\l破壊活動を 繰り返す\l危険な 集団だ!\p海を 愛する 我々 アクアだんの\n宿敵 なのだよ!"
 	.string ""
 	.string ""
 	.string ""
@@ -274,22 +274,22 @@ MeteorFalls_1F_1R_Text_ArchieSeenYouBefore:
 	.string "$"
 
 MeteorFalls_1F_1R_Text_BossWeShouldChaseMagma:
-	.string "アオギリさま\nマグマだんを おいかけないと……"
+	.string "アオギリ様\nマグマだんを 追いかけないと……"
 	.string "$"
 
 MeteorFalls_1F_1R_Text_ArchieYesNoTellingWhatMagmaWillDo:
-	.string "アオギリ『そうだな!\pマグマだんの やつら えんとつやまで\nなにを しでかすか わからない!"
+	.string "アオギリ『そうだな!\pマグマだんの 奴ら えんとつやまで\n何を しでかすか 分からない!"
 	.string ""
 	.string ""
 	.string "$"
 
 MeteorFalls_1F_1R_Text_ArchieFarewell:
-	.string "アオギリ『{PLAYER}…… おまえも\nマグマだんには ようじん するんだな\pでは さらばだ!"
+	.string "アオギリ『{PLAYER}…… おまえも\nマグマだんには 用心 するんだな\pでは さらばだ!"
 	.string ""
 	.string "$"
 
 MeteorFalls_1F_1R_Text_MeetProfCozmo:
-	.string "ぼく ソライシ……\pマグマだんに たのまれて\nここまで あんない してきたんだけど\lだまされて\lいんせき とられちゃったよ……\pおまけに アクアだん っていう\nにたような れんちゅうまで あらわれて\lもう なにが なんだか……\pそれにしても マグマだんは\nいんせき なんか もっていって\lえんとつやまで\lなにする つもり なんだろう……?"
+	.string "僕 ソライシ……\pマグマだんに 頼まれて\nここまで 案内 してきたんだけど\l騙されて\l隕石 取られちゃったよ……\pおまけに アクアだん っていう\n似たような 連中まで 現れて\lもう 何が 何だか……\pそれにしても マグマだんは\n隕石 なんか 持っていって\lえんとつやまで\l何する つもり なんだろう……?"
 	.string ""
 	.string ""
 	.string ""
@@ -304,6 +304,6 @@ MeteorFalls_1F_1R_Text_MeetProfCozmo:
 	.string "$"
 
 MeteorFalls_1F_1R_Text_WhatsTeamMagmaDoingAtMtChimney:
-	.string "ソライシ『それにしても マグマだんは\nいんせき なんか もっていって\lえんとつやまで\lなにする つもり なんだろう……?"
+	.string "ソライシ『それにしても マグマだんは\n隕石 なんか 持っていって\lえんとつやまで\l何する つもり なんだろう……?"
 	.string ""
 	.string "$"

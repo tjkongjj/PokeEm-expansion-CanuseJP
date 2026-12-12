@@ -29,11 +29,11 @@ LavaridgeTown_PokemonCenter_1F_EventScript_Gentleman::
 	end
 
 LavaridgeTown_PokemonCenter_1F_Text_TrainersPokemonSpendTimeTogether:
-	.string "ポケモンと いっしょに あるいていると\nなんだか ポケモンが なついてくれるような\lそんな きが するのよね$"
+	.string "ポケモンと 一緒に 歩いていると\nなんだか ポケモンが 懐いてくれるような\lそんな 気が するのよね$"
 
 LavaridgeTown_PokemonCenter_1F_Text_HotSpringCanInvigorate:
-	.string "おんせんに はいる だけで\nげんきに なるなんて ふしぎだなー!\lポケモンも いれて あげたいなー$"
+	.string "温泉に 入る だけで\n元気に なるなんて ふしぎだなー!\lポケモンも 入れて あげたいなー$"
 
 LavaridgeTown_PokemonCenter_1F_Text_TrainersShouldRestToo:
-	.string "ほっほっほ! おわかいの\nここから おんせんに いけますぞ!\pポケモンが ここで やすむのなら\nひとも おんせんで ゆっくり しませんと!$"
+	.string "ほっほっほ! お若いの\nここから 温泉に 行けますぞ!\pポケモンが ここで 休むのなら\n人も 温泉で ゆっくり しませんと!$"
 

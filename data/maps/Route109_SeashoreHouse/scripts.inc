@@ -102,66 +102,66 @@ Route109_SeashoreHouse_EventScript_TrainersNotCompleted::
 	end
 
 Route109_SeashoreHouse_Text_SeashoreHouseIntro:
-	.string "わし うみのいえ の オヤジ!\nひとよんで うみサン!\pとにかく あつい ポケモンしょうぶを\nみることが だいすき なんだよねー!\pキミもねー あつーい ハートで\nここに いる トレーナーぜんいんに\lかてたら いいものを あげるよー$"
+	.string "わし 海の家 の オヤジ!\n人呼んで うみサン!\pとにかく 熱い ポケモン勝負を\n見ることが 大好き なんだよねー!\pキミもねー 熱ーい ハートで\nここに いる トレーナー全員に\l勝てたら いいものを あげるよー$"
 
 Route109_SeashoreHouse_Text_ShowMeSomeHotMatches:
-	.string "あつーい しょうぶ みせてくれー!\pそのためだけに わし\nこの うみのいえを やってるんだねー!$"
+	.string "熱ーい 勝負 見せてくれー!\pそのためだけに わし\nこの 海の家を やってるんだねー!$"
 
 Route109_SeashoreHouse_Text_TakeTheseSodaPopBottles:
-	.string "きみ すごいねー!\nあつい ポケモンしょうぶ だったー\lわし だいまんぞく だよー!\pこれは あつい しょうぶを みせてくれた\nきみへの おれい だよー\pサイコソーダ はんダース もっていきなよー$"
+	.string "君 すごいねー!\n熱い ポケモン勝負 だったー\lわし 大満足 だよー!\pこれは 熱い 勝負を 見せてくれた\n君への お礼 だよー\pサイコソーダ 半ダース 持っていきなよー$"
 
 Route109_SeashoreHouse_Text_BagFull:
-	.string "と おもったけど バッグ いっぱいかー\nじゃあ あずかっておくよー$"
+	.string "と 思ったけど バッグ いっぱいかー\nじゃあ 預かっておくよー$"
 
 Route109_SeashoreHouse_Text_WantToBuySodaPop:
-	.string "ポケモンも だいすき サイコソーダ\n"
-	.string "いっぽん 300えん だよー\l"
-	.string "かって いきなよー！$"
+	.string "ポケモンも 大好き サイコソーダ\n"
+	.string "1本 300円 だよー\l"
+	.string "買って いきなよー!$"
 
 Route109_SeashoreHouse_Text_HereYouGo:
 	.string "はいよー$"
 
 Route109_SeashoreHouse_Text_NotEnoughMoney:
-	.string "おかねが ないよー$"
+	.string "お金が ないよー$"
 
 Route109_SeashoreHouse_Text_ThatsTooBad:
-	.string "それは ざんねん だねー$"
+	.string "それは 残念 だねー$"
 
 Route109_SeashoreHouse_Text_DwayneIntro:
-	.string "この うみのいえで いちばん\n"
-	.string "あつい ポケモンしょうぶが できるのは\l"
-	.string "この オレさま だぜ！！$"
+	.string "この 海の家で 一番\n"
+	.string "熱い ポケモン勝負が できるのは\l"
+	.string "この オレさま だぜ!!$"
 
 Route109_SeashoreHouse_Text_DwayneDefeated:
-	.string "たしかに あつい しょうぶ だった\n"
-	.string "まけて なっとく って かんじ だぜ！$"
+	.string "確かに 熱い 勝負 だった\n"
+	.string "負けて 納得 って 感じ だぜ!$"
 
 Route109_SeashoreHouse_Text_DwaynePostBattle:
-	.string "オレは カイナに くるたびに\n"
-	.string "ここで あつい しょうぶと\l"
-	.string "つめたい サイコソーダを たのしむんだ！$"
+	.string "オレは カイナに 来るたびに\n"
+	.string "ここで 熱い 勝負と\l"
+	.string "冷たい サイコソーダを 楽しむんだ!$"
 
 Route109_SeashoreHouse_Text_JohannaIntro:
-	.string "たいくつな しょうぶ なんて ムダ！\p"
-	.string "もえあがるような しょうぶ こそ\n"
-	.string "トレーナーと ポケモンを きたえるのよ！$"
+	.string "退屈な 勝負 なんて ムダ!\p"
+	.string "燃え上がるような 勝負 こそ\n"
+	.string "トレーナーと ポケモンを 鍛えるのよ!$"
 
 Route109_SeashoreHouse_Text_JohannaDefeated:
-	.string "あつい じゃない！$"
+	.string "熱い じゃない!$"
 
 Route109_SeashoreHouse_Text_JohannaPostBattle:
-	.string "あーあ のどが かわいちゃった\n"
-	.string "サイコソーダ のもうかな？$"
+	.string "あーあ のどが 渇いちゃった\n"
+	.string "サイコソーダ 飲もうかな?$"
 
 Route109_SeashoreHouse_Text_SimonIntro:
 	.string "ぼくの ポケモンの すごいところ\n"
-	.string "みせちゃうけど なかないでよ！$"
+	.string "見せちゃうけど 泣かないでよ!$"
 
 Route109_SeashoreHouse_Text_SimonDefeated:
-	.string "……まけたけど なかないぞ$"
+	.string "……負けたけど 泣かないぞ$"
 
 Route109_SeashoreHouse_Text_SimonPostBattle:
-	.string "ポケモンが ぼくを のせて\n"
-	.string "みずの うえを すすむ わざを つかえたら\l"
-	.string "うきわも いらなくなるのに$"
+	.string "ポケモンが ぼくを 乗せて\n"
+	.string "水の 上を 進む 技を 使えたら\l"
+	.string "浮き輪も いらなくなるのに$"
 

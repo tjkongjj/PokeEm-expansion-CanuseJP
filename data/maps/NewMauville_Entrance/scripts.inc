@@ -47,13 +47,13 @@ NewMauville_Entrance_EventScript_DontOpenDoor::
 	end
 
 NewMauville_Entrance_Text_DoorIsLocked:
-	.string "とびらは しまっている$"
+	.string "扉は 閉まっている$"
 
 NewMauville_Entrance_Text_UseBasementKey:
-	.string "ちかのカギを つかいますか？$"
+	.string "ちかのカギを 使いますか?$"
 
 NewMauville_Entrance_Text_UsedBasementKey:
 	.string "{PLAYER}は\n"
-	.string "ちかのカギを つかった！\p"
-	.string "とびらは ひらいた！$"
+	.string "ちかのカギを 使った!\p"
+	.string "扉は 開いた!$"
 

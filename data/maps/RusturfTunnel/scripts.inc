@@ -417,50 +417,50 @@ RusturfTunnel_EventScript_Mike::
 	end
 
 RusturfTunnel_Text_ComeAndGetSome:
-	.string "くるのか?\nくるなら こいよ!$"
+	.string "来るのか?\n来るなら 来いよ!$"
 
 RusturfTunnel_Text_Peeko:
 	.string "ピーコちゃん『ピ ピひょー!$"
 
 RusturfTunnel_Text_GruntIntro:
-	.string "えーい くっそー!\pうばった ポケモンは\nなんの やくにも たたないし\pいいところへ にげこめたと おもったのに\nこの トンネル いきどまり じゃねーか!\pやい! おまえ!\nおれと しょうぶ するんだな!?$"
+	.string "えーい くっそー!\p奪った ポケモンは\n何の 役にも 立たないし\pいいところへ 逃げ込めたと 思ったのに\nこの トンネル 行き止まり じゃねーか!\pやい! おまえ!\n俺と 勝負 するんだな!?$"
 
 RusturfTunnel_Text_GruntDefeat:
-	.string "む むぐぐー!\nおれの あくじも いきどまりかっ!$"
+	.string "む むぐぐー!\n俺の 悪事も 行き止まりかっ!$"
 
 RusturfTunnel_Text_GruntTakePackage:
-	.string "おかしいなあ……\pリーダーの はなしでは なにかの にもつを\nデボンから ぬすんでくる っていう\lらくな しごと だった はずなのに……\pちぇっ!\nこんなもん かえして やらあ!$"
+	.string "おかしいなあ……\pリーダーの 話では 何かの 荷物を\nデボンから 盗んでくる っていう\l楽な 仕事 だった はずなのに……\pちぇっ!\nこんなもん 返して やらあ!$"
 
 RusturfTunnel_Text_PeekoGladToSeeYouSafe:
-	.string "ピーコちゃん! ぶじで よかった!$"
+	.string "ピーコちゃん! 無事で よかった!$"
 
 RusturfTunnel_Text_ThankYouLetsGoHomePeeko:
-	.string "あんたは ピーコちゃんの\nいのちの おんじん じゃよ!\pわしは ハギと いうのじゃが\nきみは……?\p…… …… ……\n…… …… ……\pそうか {PLAYER}{KUN}と いうのか!\nほんとうに ありがとうよ!\pこれからさき こまった ことが あったら\nえんりょなく わしに いっとくれ!\pいつもは トウカのもりの ちかくに ある\nはまべの こやに いるからの!\pさあ ピーコちゃん\nわしらの おうちに かえろうな!\pピーコちゃん『ピひょーっ!!$"
+	.string "あんたは ピーコちゃんの\n命の 恩人 じゃよ!\pわしは ハギと いうのじゃが\n君は……?\p…… …… ……\n…… …… ……\pそうか {PLAYER}{KUN}と いうのか!\n本当に ありがとうよ!\pこれから先 困った ことが あったら\n遠慮なく わしに 言っとくれ!\pいつもは トウカのもりの 近くに ある\n浜辺の 小屋に いるからの!\pさあ ピーコちゃん\nわしらの おうちに 帰ろうな!\pピーコちゃん『ピひょーっ!!$"
 
 RusturfTunnel_Text_WhyCantTheyKeepDigging:
-	.string "……\pどうして これいじょう ほれない……\nこの いわが かたすぎるのか?\pこのさきの シダケタウンという ところに\nあいする かのじょが いるのに……\pカナズミと シダケを トンネルで むすべば\nまいにち かのじょに あいに いける\pそれなのに……\nおれは どうすれば いいんだ……$"
+	.string "……\pどうして これ以上 掘れない……\nこの 岩が 硬すぎるのか?\pこの先の シダケタウンという ところに\n愛する 彼女が いるのに……\pカナズミと シダケを トンネルで 結べば\n毎日 彼女に 会いに 行ける\pそれなのに……\n俺は どうすれば いいんだ……$"
 
 RusturfTunnel_Text_ToGetToVerdanturf:
-	.string "カナズミから シダケに いこうと すると\nムロから カイナと キンセツを とおって\lいかなきゃ ならないんだ……$"
+	.string "カナズミから シダケに 行こうと すると\nムロから カイナと キンセツを 通って\l行かなきゃ ならないんだ……$"
 
 RusturfTunnel_Text_YouShatteredBoulderTakeHM:
-	.string "なんと! きみが この いわを\nくだいて くれたんだね\pかんしゃの しるし として\nこの ひでんマシンを うけとってくれ$"
+	.string "何と! 君が この 岩を\n砕いて くれたんだね\p感謝の 印 として\nこの 秘伝マシンを 受け取ってくれ$"
 
 RusturfTunnel_Text_ExplainStrength:
-	.string "そいつには かいりきが はいっている\nちからもちの ポケモンに おぼえさせれば\lおおきな いわを うごかせるよ$"
+	.string "そいつには かいりきが 入っている\n力持ちの ポケモンに 覚えさせれば\l大きな 岩を 動かせるよ$"
 
 RusturfTunnel_Text_WandaReunion:
-	.string "ミチルさん!\nこれから いつでも あえます!\pミチル『よかった…… です\pさあ わたしの いえで\nゆっくり やすんで ください$"
+	.string "ミチルさん!\nこれから いつでも 会えます!\pミチル『よかった…… です\pさあ わたしの 家で\nゆっくり 休んで ください$"
 
 RusturfTunnel_Text_BoyfriendOnOtherSideOfRock:
-	.string "この いわの むこうに……\nわたしの かれが いるの\pかれ…… わたしに あうため だけに\nトンネルを ほってるわけ じゃないわ\pみんなの ために\nてを きずつけながらも がんばってるの$"
+	.string "この 岩の 向こうに……\nわたしの 彼が いるの\p彼…… わたしに 会うため だけに\nトンネルを 掘ってるわけ じゃないわ\pみんなの ために\n手を 傷つけながらも 頑張ってるの$"
 
 RusturfTunnel_Text_MikeIntro:
-	.string "おとこが やまに いるから やまおとこ!\pなのに ポケモンが やまに いても\nやまポケモンと いわないのは なぜだ?$"
+	.string "男が 山に いるから 山男!\pなのに ポケモンが 山に いても\n山ポケモンと 言わないのは なぜだ?$"
 
 RusturfTunnel_Text_MikeDefeat:
-	.string "ポケモン……\nちから つきた……$"
+	.string "ポケモン……\n力 尽きた……$"
 
 RusturfTunnel_Text_MikePostBattle:
-	.string "ここって ポケモンを まもるため\nかいはつ こうじを やめたんだろ?\lそれって いい はなし だよな$"
+	.string "ここって ポケモンを 守るため\n開発 工事を やめたんだろ?\lそれって いい 話 だよな$"
 

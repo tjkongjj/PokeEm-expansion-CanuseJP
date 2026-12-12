@@ -52,26 +52,26 @@ FallarborTown_EventScript_MoveTutorSign::
 	end
 
 FallarborTown_Text_ShadyCharactersCozmosHome:
-	.string "なんだ なんだ!?\pソライシはかせの いえに\nあやしげな じんぶつが\lではいり しておった ようだが……$"
+	.string "なんだ なんだ!?\pソライシ博士の 家に\n怪しげな 人物が\l出入り しておった ようだが……$"
 
 FallarborTown_Text_RegionKnownForMeteors:
-	.string "ここいら いったいは\nむかしから いんせきが おおくてな\pりゅうせいのたきも いんせきが おちて\nできたとか そう いわれておる$"
+	.string "ここいら 一帯は\n昔から 隕石が 多くてな\pりゅうせいのたきも 隕石が 落ちて\nできたとか そう 言われておる$"
 
 FallarborTown_Text_MyPreciousAzurill:
-	.string "ほら! みてちょうだい!\nわたしの たいせつな ルリリ!\pツヤツヤの ナデナデの フカフカよ!$"
+	.string "ほら! 見てちょうだい!\nわたしの 大切な ルリリ!\pツヤツヤの ナデナデの フカフカよ!$"
 
 FallarborTown_Text_Azurill:
 	.string "ルリリ『るーりーるー$"
 
 FallarborTown_Text_HaveYouChallengedFlannery:
-	.string "フエンタウンの ジムリーダー\nアスナとは たたかったかね?\pあのこの おじいさんは すごかったよ\nなんでも ポケモンリーグの\lしてんのう だった らしいからね\pきっと アスナも これから\nすばらしい トレーナーに なるだろうね$"
+	.string "フエンタウンの ジムリーダー\nアスナとは 戦ったかね?\pあの子の おじいさんは すごかったよ\nなんでも ポケモンリーグの\l四天王 だった らしいからね\pきっと アスナも これから\n素晴らしい トレーナーに なるだろうね$"
 
 FallarborTown_Text_BattleTentSign:
-	.string "バトルテント ハジツゲタウン かいじょう\nつどえ! さいきょう チーム$"
+	.string "バトルテント ハジツゲタウン 会場\n集え! 最強 チーム$"
 
 FallarborTown_Text_TownSign:
-	.string "ここは ハジツゲ タウン\nちいさな はたけが ある のうそん$"
+	.string "ここは ハジツゲ タウン\n小さな 畑が ある 農村$"
 
 FallarborTown_Text_MoveTutorSign:
-	.string "「わざおしえマニアの いえ」\nポケモンの わざ おしえます!$"
+	.string "「わざおしえマニアの 家」\nポケモンの 技 教えます!$"
 

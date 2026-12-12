@@ -107,35 +107,35 @@ Route112_EventScript_Shayla::
 	end
 
 Route112_Text_LeaderGoingToAwakenThing:
-	.string "なあ おい リーダーは ほんとうに\nアイツを めざめさせる つもりか?"
+	.string "なあ おい リーダーは 本当に\nアイツを 目覚めさせる つもりか?"
 	.string "$"
 
 Route112_Text_YeahWeNeedMeteorite:
-	.string "そうらしいな…… だが そのためには\nいんせきが ひつよう なんだってよ"
+	.string "そうらしいな…… だが そのためには\n隕石が 必要 なんだってよ"
 	.string "$"
 
 Route112_Text_OhThatsWhyCrewWentToFallarbor:
-	.string "ははーん それで さっき\nなかまが ハジツゲに むかったのか"
+	.string "ははーん それで さっき\n仲間が ハジツゲに 向かったのか"
 	.string "$"
 
 Route112_Text_CantLetAnyonePassUntilTheyreBack:
-	.string "ああ かれらが もどってくる までは\nだれも ここを とおすな! ってよ"
+	.string "ああ 彼らが 戻ってくる までは\n誰も ここを 通すな! ってよ"
 	.string "$"
 
 Route112_Text_NotEasyToGetBackToLavaridge:
-	.string "うーむ…… キンセツに いきたいのだが……\nこの だんさを おりてしまうと\lフエンに もどるのは たいへん だよな……"
+	.string "うーむ…… キンセツに 行きたいのだが……\nこの 段差を 降りてしまうと\lフエンに 戻るのは 大変 だよな……"
 	.string ""
 	.string "$"
 
 Route112_Text_MtChimneyCableCarSign:
-	.string "「えんとつやま ロープウェイ のりば」\n{UP_ARROW} このさき すぐ!"
+	.string "「えんとつやま ロープウェイ 乗り場」\n{UP_ARROW} この先 すぐ!"
 	.string "$"
 
 Route112_Text_MtChimneySign:
-	.string "「えんとつやま」\pフエンタウンや ちょうじょう へは\nロープウェイを ごりよう ください"
+	.string "「えんとつやま」\pフエンタウンや 頂上 へは\nロープウェイを ご利用 ください"
 	.string ""
 	.string "$"
 
 Route112_Text_RouteSignLavaridge:
-	.string "ここは 112ばん どうろ\n{LEFT_ARROW} フエンタウン"
+	.string "ここは 112番道路\n{LEFT_ARROW} フエンタウン"
 	.string "$"

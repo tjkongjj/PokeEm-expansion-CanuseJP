@@ -246,12 +246,12 @@ NewMauville_Inside_EventScript_DefeatedVoltorb3::
 	end
 
 NewMauville_Inside_Text_GeneratorRadiatingHeat:
-	.string "はつでんそうちに ちかづいた だけで\n"
-	.string "ねっきが つたわってくる！\p"
-	.string "はやく とめたほうが よさそうだ$"
+	.string "発電装置に 近づいた だけで\n"
+	.string "熱気が 伝わってくる!\p"
+	.string "早く 止めたほうが よさそうだ$"
 
 NewMauville_Inside_Text_GeneratorQuietedDown:
-	.string "はつでんそうちは しずかに なった$"
+	.string "発電装置は 静かに なった$"
 
 NewMauville_Inside_Text_SteppedOnSwitchGeneratorStopped:
-	.string "{PLAYER}は\nスイッチを ふんだ!\p……ポチッとな!\p…… …… ……\n…… …… ……\pはつでんそうち は\nとまった ようだ$"
+	.string "{PLAYER}は\nスイッチを 踏んだ!\p……ポチッとな!\p…… …… ……\n…… …… ……\p発電装置 は\n止まった ようだ$"
