@@ -19,7 +19,7 @@ LilycoveCity_House2_EventScript_ReceivedRest::
 	end
 
 LilycoveCity_House2_Text_NotAwakeYetHaveThis:
-	.string "むにゃむにゃ……\pぼく ねぼけて いるから\nこれを あげる……$"
+	.string "むにゃむにゃ……\p僕 寝ぼけて いるから\nこれを あげる……$"
 
 LilycoveCity_House2_Text_SleepIsEssential:
-	.string "むにゃむにゃ……\pねる こは そだつ……\nねむって たいりょく かいふく……$"
+	.string "むにゃむにゃ……\p寝る 子は 育つ……\n眠って 体力 回復……$"

@@ -139,28 +139,28 @@ LilycoveCity_DepartmentStore_1F_EventScript_FloorNamesSign::
 	end
 
 LilycoveCity_DepartmentStore_1F_Text_WelcomeToDeptStore:
-	.string "いらっしゃいませ！\nミナモ デパート です$"
+	.string "いらっしゃいませ!\nミナモ デパート です$"
 
 LilycoveCity_DepartmentStore_1F_Text_IBuyAllSortsOfThings:
-	.string "デパートに くると たのしくなって\nいろんな ものを かっちゃうのよ$"
+	.string "デパートに 来ると 楽しくなって\nいろんな ものを 買っちゃうのよ$"
 
 LilycoveCity_DepartmentStore_1F_Text_MomBuyingMeFurniture:
-	.string "きょうは すてきな かぐを\nおかあさんに かって もらうの$"
+	.string "今日は すてきな 家具を\nおかあさんに 買って もらうの$"
 
 LilycoveCity_DepartmentStore_1F_Text_BuyingSomethingForAzumarill:
-	.string "コンテストで ゆうしょうした ごほうびに\nマリルリに なにか かって あげるんだよ！$"
+	.string "コンテストで 優勝した ご褒美に\nマリルリに 何か 買って あげるんだよ!$"
 
 LilycoveCity_DepartmentStore_1F_Text_Azumarill:
-	.string "マリルリ『まりりるぅー！$"
+	.string "マリルリ『まりりるぅー!$"
 
 LilycoveCity_DepartmentStore_1F_Text_FloorNamesSign:
-	.string "1かい …… サービス カウンター\n       ちゅうせん かいじょう\p2かい …… トレーナーズ ゾーン\p3かい …… バトル コレクション\p4かい …… わざマシン コーナー\p5かい …… ぬいぐるみ フロアー\pおくじょう …… いこいの ひろば$"
+	.string "1階 …… サービス カウンター\n       抽選 会場\p2階 …… トレーナーズ ゾーン\p3階 …… バトル コレクション\p4階 …… わざマシン コーナー\p5階 …… ぬいぐるみ フロアー\p屋上 …… 憩いの 広場$"
 
 @ Unused
 LilycoveCity_DepartmentStore_1F_Text_WirelessCommIsFun:
-	.string "{JPN}むせん つうしん って\nたのしい よね！\pいままで できなかった ことが\nできるようになる きが するの！\pむせんで こうかん できなかった\nともだちも ブーッと できたり！\pなんだか とっても\nわくわく しちゃう！$"
+	.string "{JPN}無線 通信って\n楽しい よね!\p今まで できなかった ことが\nできるようになる 気が するの!\p無線で 交換 できなかった\n友達も ブーッと できたり!\pなんだか とっても\nわくわく しちゃう!$"
 
 @ Unused
 LilycoveCity_DepartmentStore_1F_Text_SpreadWordAboutWirelessComm:
-	.string "{JPN}むせん つうしんの たのしさを\nたくさんの ひとに つたえたいなー$"
+	.string "{JPN}無線 通信の 楽しさを\nたくさんの 人に 伝えたいなー$"
 

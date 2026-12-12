@@ -54,8 +54,8 @@ FortreeCity_DecorationShop_PokemartDecor_Chairs:
 	pokemartlistend
 
 FortreeCity_DecorationShop_Text_MerchandiseSentToPC:
-	.string "ここで かった ものは\nパソコンに とどけられる!\pなんと すばらしい! ついでに わしも\nいえまで とどけて くれないものか$"
+	.string "ここで 買った ものは\nパソコンに 届けられる!\pなんと 素晴らしい! ついでに わしも\n家まで 届けて くれないものか$"
 
 FortreeCity_DecorationShop_Text_BuyingDeskForDolls:
-	.string "すてきな つくえを かって そのうえに\nかわいい ぬいぐるみを ならべるんだ!\pそうしないと ひみつきちに おくとき\nつちで よごれたり トゲが ささって\lぬいぐるみが かわいそう だもん!$"
+	.string "すてきな つくえを 買って その上に\nかわいい ぬいぐるみを ならべるんだ!\pそうしないと ひみつきちに おくとき\n土で よごれたり トゲが ささって\lぬいぐるみが かわいそう だもん!$"
 

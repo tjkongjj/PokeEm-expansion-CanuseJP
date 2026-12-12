@@ -38,11 +38,11 @@ FortreeCity_Mart_EventScript_Boy::
 	end
 
 FortreeCity_Mart_Text_SuperRepelBetter:
-	.string "シルバースプレーは\nききめ ながもち! こうか ばつぐん!\pつまり むしよけスプレー よりも\nすごい ってことね!$"
+	.string "シルバースプレーは\n効き目 長持ち! 効果 抜群!\pつまり むしよけスプレー よりも\nすごい ってことね!$"
 
 FortreeCity_Mart_Text_StockUpOnItems:
-	.string "もしも ってことが あるかも しれないし\nどうぐは おおめに かうように してるのよ$"
+	.string "もしも ってことが あるかも しれないし\n道具は 多めに 買うように してるのよ$"
 
 FortreeCity_Mart_Text_RareCandyMakesMonGrow:
-	.string "ふしぎなアメを あげると\nポケモン いっきに そだって\lレベルが あがっちゃうんだ!$"
+	.string "ふしぎなアメを あげると\nポケモン 一気に 育って\lレベルが 上がっちゃうんだ!$"
 

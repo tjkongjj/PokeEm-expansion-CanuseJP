@@ -69,44 +69,44 @@ Route119_WeatherInstitute_1F_EventScript_Grunt4::
 	end
 
 Route119_WeatherInstitute_1F_Text_Grunt1Intro:
-	.string "リーダーが ここでの けんきゅうに\nきょうみを もったらしくて\lおれらを よこしたんだ! ジャマするな!"
+	.string "リーダーが ここでの 研究に\n興味を 持ったらしくて\lおれらを よこしたんだ! ジャマするな!"
 	.string ""
 	.string ""
 	.string "$"
 
 Route119_WeatherInstitute_1F_Text_Grunt1Defeat:
-	.string "くそー\nこどもに まけた……"
+	.string "くそー\n子供に 負けた……"
 	.string "$"
 
 Route119_WeatherInstitute_1F_Text_Grunt1PostBattle:
-	.string "リーダーは なんでも しっている……\pしかし なにを かんがえて いるのか\nしたっぱの おれらには さっぱりだ"
+	.string "リーダーは 何でも 知っている……\pしかし 何を 考えて いるのか\n下っ端の おれらには さっぱりだ"
 	.string ""
 	.string "$"
 
 Route119_WeatherInstitute_1F_Text_Grunt4Intro:
-	.string "あら?\nどうして ここに こどもが いるのかしら?"
+	.string "あら?\nどうして ここに 子供が いるのかしら?"
 	.string "$"
 
 Route119_WeatherInstitute_1F_Text_Grunt4Defeat:
-	.string "あらー\nまけちゃったー!?"
+	.string "あらー\n負けちゃったー!?"
 	.string "$"
 
 Route119_WeatherInstitute_1F_Text_Grunt4PostBattle:
-	.string "あらら……\nこどもに まけたら おこられちゃう……\pベッドで ねてようかしら?"
+	.string "あらら……\n子供に 負けたら 怒られちゃう……\pベッドで 寝てようかしら?"
 	.string ""
 	.string "$"
 
 Route119_WeatherInstitute_1F_Text_EveryoneWentUpstairs:
-	.string "ぼくが ベッドで ねてる あいだに\nみんな 2かいに いっちゃったよ"
+	.string "ぼくが ベッドで 寝てる 間に\nみんな 2階に 行っちゃったよ"
 	.string "$"
 
 Route119_WeatherInstitute_1F_Text_WowYoureStrong:
-	.string "{STR_VAR_1} つよいんだね!\pぼくも {STR_VAR_1} みたいな\nポケモントレーナーに なりたいや!"
+	.string "{STR_VAR_1} 強いんだね!\pぼくも {STR_VAR_1} みたいな\nポケモントレーナーに なりたいや!"
 	.string ""
 	.string "$"
 
 Route119_WeatherInstitute_1F_Text_ProfStudyingRain:
-	.string "はかせは あめが だいすき なのです\pですが あめが ふりつづくと\nこまってしまう ひとも いるわけです\pそこで はかせは\nこの あめを なにかに つかえないか\lけんきゅう なさっているのです"
+	.string "博士は 雨が 大好き なのです\pですが 雨が 降り続くと\n困ってしまう 人も いるわけです\pそこで 博士は\nこの 雨を 何かに 使えないか\l研究 なさっているのです"
 	.string ""
 	.string ""
 	.string ""
@@ -114,7 +114,7 @@ Route119_WeatherInstitute_1F_Text_ProfStudyingRain:
 	.string "$"
 
 Route119_WeatherInstitute_1F_Text_NoticingAbnormalWeather:
-	.string "この けんきゅうじょの 2かいでは\nホウエンちほうの てんきの\lうつりかわりを しらべています\pさいきん また あちこちで\nいちじてきな ひでりや おおあめが\lかんそく されている ようですが……"
+	.string "この 研究所の 2階では\nホウエン地方の 天気の\l移り変わりを 調べています\p最近 また あちこちで\n一時的な 日照りや 大雨が\l観測 されている ようですが……"
 	.string ""
 	.string ""
 	.string ""
@@ -122,11 +122,11 @@ Route119_WeatherInstitute_1F_Text_NoticingAbnormalWeather:
 	.string "$"
 
 Route119_WeatherInstitute_1F_Text_WhatWereAquasUpTo:
-	.string "やあ!\nあなたの おかげで たすかりましたよ!\lそれにしても……\pアクアだんの れんちゅうは\nなにを するつもり だったのでしょう?"
+	.string "やあ!\nあなたの おかげで 助かりましたよ!\lそれにしても……\pアクア団の 連中は\n何を するつもり だったのでしょう?"
 	.string ""
 	.string ""
 	.string "$"
 
 Route119_WeatherInstitute_1F_Text_TakeRestInBed:
-	.string "ベッドが ある……\nやすんでいこう"
+	.string "ベッドが ある……\n休んでいこう"
 	.string "$"

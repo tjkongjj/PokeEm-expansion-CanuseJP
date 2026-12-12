@@ -66,29 +66,29 @@ LilycoveCity_CoveLilyMotel_2F_EventScript_MetScott::
 	end
 
 LilycoveCity_CoveLilyMotel_2F_Text_ShowMeCompletedDex:
-	.string "ぼくは ゲーム デザイナー\pへー\nポケモンずかん あつめてるの?\pぜんぶ あつめるの\nたいへん だけど がんばって!\pもし ぜんぶ あつめたら おしえてよ!$"
+	.string "僕は ゲーム デザイナー\pへー\nポケモン図鑑 集めてるの?\p全部 集めるの\n大変 だけど 頑張って!\pもし 全部 集めたら 教えてよ!$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_FilledPokedexGiveYouThis:
-	.string "すごいなー!\nいやー すごいよ きみ!!\pこの ポケモンずかん\nぜんぶ あつまって いるんだね!\lそれだけ ポケモンを あいしてるんだね!\pかんどう しました!\nきみを ひょうしょう させてもらいますね!$"
+	.string "すごいなー!\nいやー すごいよ 君!!\pこの ポケモン図鑑\n全部 集まって いるんだね!\lそれだけ ポケモンを 愛してるんだね!\p感動 しました!\n君を 表彰 させてもらいますね!$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_ImTheProgrammer:
-	.string "おれさま?\pプログラマーだよ! こっちの\nスロットは どんなのか たのしみだな!$"
+	.string "おれさま?\pプログラマーだよ! こっちの\nスロットは どんなのか 楽しみだな!$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_ImTheGraphicArtist:
-	.string "おれ グラフィッカー!\nホウエンの ポケモンは おもしろいね$"
+	.string "おれ グラフィッカー!\nホウエンの ポケモンは 面白いね$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_GirlsAreCute:
-	.string "うきわガール かわいい でしょ!\nうきわガールと しょうぶ なんて……\pくー! たまらんー!\pふたごちゃん かわいい でしょ!\nふたごちゃんと 2たい2 なんて……\pくー! たまらんー!$"
+	.string "うきわガール かわいい でしょ!\nうきわガールと 勝負 なんて……\pくー! たまらんー!\pふたごちゃん かわいい でしょ!\nふたごちゃんと 2対2 なんて……\pくー! たまらんー!$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_SeaBreezeTicklesHeart:
-	.string "なんだか しおかぜが こころを くすぐって\nきもち いいですね!$"
+	.string "なんだか 潮風が 心を くすぐって\n気持ち いいですね!$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_NeverLeaveWithoutGameBoy:
-	.string "いつ どこで たいせんや しょうぶを\nいどまれるか わからないからな\lゲームボーイ アドバンスは てばなせないよ!$"
+	.string "いつ どこで たいせんや しょうぶを\nいどまれるか 分からないからな\lゲームボーイ アドバンスは てばなせないよ!$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_SnoozingPreferBattles:
-	.string "エニシダ『…… ……\n…… …… ……ズ\p…… …… ……!\nあ ああ {PLAYER}{KUN}\lごめんごめん ひるね してたんだ\pポケモンコンテスト ってのが\nどんな ものか みに きたんだ\lなかなか おもしろそう だけど……\pまあ わたしは やっぱり\nじゅんすいに たたかって つよい\lトレーナーが すき だけどね\pうん {PLAYER}{KUN}は\nジムに コンテストに バトルテント\lなんでも たのしんで くれよ!$"
+	.string "エニシダ『…… ……\n…… …… ……ズ\p…… …… ……!\nあ ああ {PLAYER}{KUN}\lごめんごめん 昼寝 してたんだ\pポケモンコンテスト ってのが\nどんな ものか 見に 来たんだ\lなかなか 面白そう だけど……\pまあ わたしは やっぱり\n純粋に 戦って 強い\lトレーナーが 好き だけどね\pうん {PLAYER}{KUN}は\nジムに コンテストに バトルテント\l何でも 楽しんで くれよ!$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_ContestsDoTakeStrategy:
-	.string "エニシダ『コンテストに かつための\nせんりゃくを ねるのも\lつよい トレーナーに なるための\lほうほうの ひとつでは あるね$"
+	.string "エニシダ『コンテストに 勝つための\n戦略を 練るのも\l強い トレーナーに なるための\l方法の 一つでは あるね$"
 

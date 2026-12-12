@@ -476,7 +476,7 @@ Route119_EventScript_ScottWonAtFortreeGymCall::
 	end
 
 Route119_Text_MayIntro:
-	.string "ハルカ『{PLAYER}{KUN}!\nどこに いたのよ? さがしたわ!\pどれくらい つよく なったのか\nちょっと ためして あげる!\pポケモンの じゅんびは……\nいいに きまってるよね! それっ!"
+	.string "ハルカ『{PLAYER}{KUN}!\nどこに いたのよ? 探したわ!\pどれくらい 強く なったのか\nちょっと 試して あげる!\pポケモンの 準備は……\nいいに 決まってるよね! それっ!"
 	.string ""
 	.string ""
 	.string ""
@@ -484,18 +484,18 @@ Route119_Text_MayIntro:
 	.string "$"
 
 Route119_Text_MayDefeat:
-	.string "あっちゃー!\n{PLAYER}{KUN} つよい じゃない!\pポケモン そだってなくて\nこまってるかも って しんぱい してたのに"
+	.string "あっちゃー!\n{PLAYER}{KUN} 強い じゃない!\pポケモン 育ってなくて\n困ってるかも って 心配 してたのに"
 	.string ""
 	.string ""
 	.string "$"
 
 Route119_Text_MayPresentForYou:
-	.string "ハルカ『ぜんぜん だいじょうぶ!\nその ちょうしで がんばってね!\pこれは あたし からの プレゼントよ!"
+	.string "ハルカ『全然 大丈夫!\nその 調子で 頑張ってね!\pこれは あたし からの プレゼントよ!"
 	.string ""
 	.string "$"
 
 Route119_Text_MayExplainFly:
-	.string "ハルカ『そらをとぶを つかえば\nいちど いった まちなら いっしゅんで\lとんでいく ことが できるの!\pでも そらをとぶを つかうには\nヒワマキの ジムバッジが いるのよ\lこれ だいじだから わすれないでね!\pたまには そらをとぶで\nミシロに かえるのも いいんじゃない?\p{PLAYER}{KUN}の おかあさん\nしんぱい してるかも しれないし……\pじゃあ\nまた どこかで あおうね!"
+	.string "ハルカ『そらをとぶを 使えば\n一度 行った 町なら 一瞬で\l飛んでいく ことが できるの!\pでも そらをとぶを 使うには\nヒワマキの ジムバッジが いるのよ\lこれ 大事だから 忘れないでね!\pたまには そらをとぶで\nミシロに 帰るのも いいんじゃない?\p{PLAYER}{KUN}の お母さん\n心配 してるかも しれないし……\pじゃあ\nまた どこかで 会おうね!"
 	.string ""
 	.string ""
 	.string ""
@@ -508,7 +508,7 @@ Route119_Text_MayExplainFly:
 	.string "$"
 
 Route119_Text_BrendanIntro:
-	.string "ユウキ『{PLAYER}!\nここで ポケモン さがしてたのか?\pどれくらい つよく なったか\nためして やるよ\pさあ!\nしょうぶ しょうぶ だぜ!"
+	.string "ユウキ『{PLAYER}!\nここで ポケモン 探してたのか?\pどれくらい 強く なったか\n試して やるよ\pさあ!\n勝負 勝負 だぜ!"
 	.string ""
 	.string ""
 	.string ""
@@ -516,17 +516,17 @@ Route119_Text_BrendanIntro:
 	.string "$"
 
 Route119_Text_BrendanDefeat:
-	.string "ふうん……\nけっこう つよく なってるんだな"
+	.string "ふうん……\nけっこう 強く なってるんだな"
 	.string "$"
 
 Route119_Text_BrendanIllGiveYouThis:
-	.string "ユウキ『それなら どこで ポケモン\nさがしても だいじょうぶ だな\pこれ やるから つかってみろよ!"
+	.string "ユウキ『それなら どこで ポケモン\n探しても 大丈夫 だな\pこれ やるから 使ってみろよ!"
 	.string ""
 	.string ""
 	.string "$"
 
 Route119_Text_BrendanExplainFly:
-	.string "ユウキ『そらをとぶを つかえば\nいちど いった まちなら\lいっしゅんで とんでいける\pもっとも ヒワマキの\nジムバッジが ひつよう だけど……\pじゃ オレ さきにいくよ"
+	.string "ユウキ『そらをとぶを 使えば\n一度 行った 町なら\l一瞬で 飛んでいける\pもっとも ヒワマキの\nジムバッジが 必要 だけど……\pじゃ オレ 先に行くよ"
 	.string ""
 	.string ""
 	.string ""
@@ -534,7 +534,7 @@ Route119_Text_BrendanExplainFly:
 	.string "$"
 
 Route119_Text_ScottWayToGoBeSeeingYou:
-	.string "エニシダ『うふふ!\nやるねえ {PLAYER}{KUN}……!\pいま じてんしゃに のった トレーナーと\nすれちがったん だけどさ\lきみ あのトレーナーに かったんだろ?\lわかるよー!\pだって あのコ まっかな かおして\nすっごく くやしそう だったからね!\pそれにしても きみとは\nいろいろな ところで あうね!\lこの あとは ヒワマキジムに いくのかな?\pジムせんも きたい してるよ!\nじゃ また あおうね!"
+	.string "エニシダ『うふふ!\nやるねえ {PLAYER}{KUN}……!\p今 自転車に 乗った トレーナーと\nすれ違ったん だけどさ\l君 あのトレーナーに 勝ったんだろ?\l分かるよー!\pだって あのコ 真っ赤な 顔して\nすっごく 悔しそう だったからね!\pそれにしても 君とは\nいろいろな ところで 会うね!\lこの 後は ヒワマキジムに 行くのかな?\pジム戦も 期待 してるよ!\nじゃ また 会おうね!"
 	.string ""
 	.string ""
 	.string ""
@@ -549,7 +549,7 @@ Route119_Text_ScottWayToGoBeSeeingYou:
 
 
 Route119_Text_ScottYouWonAtFortreeGym:
-	.string "{JPN}…… …… ……\n…… …… …… ピッ!\pエニシダ『やあどうも\n{PLAYER}{KUN} わたしだよ!\pおもった とおり!\nヒワマキジム でも きみは かったね!\pきみの その つよさ もしかしたら……\nわたしの もとめている トレーナーは\lほんとうに きみかも しれないな!\pうん きみのこと これからも\nかげながら おうえん しているから!\lじゃ がんばってよ!\p…… …… ……\n…… …… …… ツー"
+	.string "{JPN}…… …… ……\n…… …… …… ピッ!\pエニシダ『やあどうも\n{PLAYER}{KUN} わたしだよ!\p思った 通り!\nヒワマキジム でも 君は 勝ったね!\p君の その 強さ もしかしたら……\nわたしの 求めている トレーナーは\l本当に 君かも しれないな!\pうん 君のこと これからも\n陰ながら 応援 しているから!\lじゃ 頑張ってよ!\p…… …… ……\n…… …… …… ツー"
 	.string ""
 	.string ""
 	.string ""
@@ -564,17 +564,17 @@ Route119_Text_ScottYouWonAtFortreeGym:
 	.string "$"
 
 Route119_Text_StayAwayFromWeatherInstitute:
-	.string "オレたち ここで みはりを しているのさ\pおい おまえ! あぶないから\nてんき けんきゅうじょ には ちかづくなよ"
+	.string "オレたち ここで 見張りを しているのさ\pおい おまえ! 危ないから\n天気 研究所 には 近づくなよ"
 	.string ""
 	.string "$"
 
 Route119_Text_DontGoNearWeatherInstitute:
-	.string "みはりって いがいと ヒマだなあ……\pおい おまえ! おねがいだから\nてんき けんきゅうじょ には ちかづくなよ"
+	.string "見張りって 意外と ヒマだなあ……\pおい おまえ! お願いだから\n天気 研究所 には 近づくなよ"
 	.string ""
 	.string "$"
 
 Route119_Text_ThoughtFlyByCatchingBirdMons:
-	.string "とりポケモンを たくさん あつめて\nそれに つかまれば\lそらを とべると おもって いたんだ\pそしたらさ 「そらをとぶ」っていう\nひでんわざが あるんだってね!?\pもっと はやく しりたかったよ……"
+	.string "鳥ポケモンを たくさん 集めて\nそれに つかまれば\l空を 飛べると 思って いたんだ\pそしたらさ 「そらをとぶ」っていう\n秘伝技が あるんだってね!?\pもっと 早く 知りたかったよ……"
 	.string ""
 	.string ""
 	.string ""
@@ -583,25 +583,25 @@ Route119_Text_ThoughtFlyByCatchingBirdMons:
 	.string "$"
 
 Route119_Text_TallGrassSnaresBikeTires:
-	.string "まいったぜ……\pながい くさが タイヤに からまるから\nじてんしゃに のれないよ……"
+	.string "参ったぜ……\p長い 草が タイヤに 絡まるから\n自転車に 乗れないよ……"
 	.string ""
 	.string ""
 	.string "$"
 
 Route119_Text_CanYourMonMakeSecretBase:
-	.string "きみの ポケモン\nひみつのちから つかって\lおおきな くさの かたまりに\lひみつきちを つくれるかい?"
+	.string "きみの ポケモン\nひみつのちから 使って\l大きな 草の かたまりに\lひみつきちを 作れるかい?"
 	.string ""
 	.string "$"
 
 Route119_Text_RouteSignFortree:
-	.string "ここは 119ばん どうろ\n{RIGHT_ARROW} ヒワマキシティ"
+	.string "ここは 119番 道路\n{RIGHT_ARROW} ヒワマキシティ"
 	.string "$"
 
 Route119_Text_WeatherInstitute:
-	.string "「てんき けんきゅうじょ」$"
+	.string "「天気 研究所」$"
 
 Route119_Text_TrainerTipsDecoration:
-	.string "おとくな けいじばん!!\pひみつきち には グッズを\n16こ まで おけます!\pすきな グッズを えらんで\nあなただけの おきにいりの\lひみつきち を つくりましょう!"
+	.string "お得な 掲示板!!\pひみつきち には グッズを\n16個 まで 置けます!\p好きな グッズを 選んで\nあなただけの お気に入りの\lひみつきち を 作りましょう!"
 	.string ""
 	.string ""
 	.string ""

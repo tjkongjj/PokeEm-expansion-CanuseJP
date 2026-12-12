@@ -10,8 +10,8 @@ LilycoveCity_House4_EventScript_Man2::
 	end
 
 LilycoveCity_House4_Text_MysteriesAtBottomOfSea:
-	.string "この ほしの さいだいの なぞ\nそれは かいていに あると おもうんだ！\p……というのは\nだれかが いってた ことなんだけど$"
+	.string "この 星の 最大の 謎\nそれは 海底に あると 思うんだ!\p……というのは\n誰かが 言ってた ことなんだけど$"
 
 LilycoveCity_House4_Text_UnderwaterTrenchMossdeepSootopolis:
-	.string "そういや トクサネと ルネの あいだには\nふかい ふかい かいこうが ある\p……そんな はなしも\nだれかが いってた ことなんだけど$"
+	.string "そういや トクサネと ルネの 間には\n深い 深い 海溝が ある\p……そんな 話も\n誰かが 言ってた ことなんだけど$"
 

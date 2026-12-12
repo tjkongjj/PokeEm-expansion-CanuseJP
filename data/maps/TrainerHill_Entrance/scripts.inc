@@ -287,95 +287,95 @@ TrainerHill_Entrance_Pokemart_Expanded:
 	pokemartlistend
 
 TrainerHill_Entrance_Text_StillGettingReady:
-	.string "ここは さまざまな トレーナーさんとの\n"
-	.string "タッグバトルが たのしめる\l"
+	.string "ここは 様々な トレーナーさんとの\n"
+	.string "タッグバトルが 楽しめる\l"
 	.string "トレーナーヒルです!\p"
-	.string "ただいま じゅんびちゅうですので\n"
-	.string "また おこしくださいませ!$"
+	.string "ただ今 準備中ですので\n"
+	.string "また お越しくださいませ!$"
 
 TrainerHill_Entrance_Text_WelcomeToTrainerHill:
-	.string "ようこそ いらっしゃいました!\pここは さまざまな トレーナーさんとの\nタッグバトルが たのしめる\lトレーナーヒルです!$"
+	.string "ようこそ いらっしゃいました!\pここは 様々な トレーナーさんとの\nタッグバトルが 楽しめる\lトレーナーヒルです!$"
 
 TrainerHill_Entrance_Text_SaveGameBeforeEnter:
-	.string "はじめて ごりようになる\nトレーナーさん ですね\pごりように なるまえに レポートを\nおかきくださいませ$"
+	.string "初めて ご利用になる\nトレーナーさん ですね\pご利用に なる前に レポートを\nお書きくださいませ$"
 
 TrainerHill_Entrance_Text_TrainersUpToFloorX:
-	.string "ただいま あつまっている\nトレーナーさんは ……\p{STR_VAR_1}かい までの ようですね$"
+	.string "ただ今 集まっている\nトレーナーさんは ……\p{STR_VAR_1}階 までの ようですね$"
 
 TrainerHill_Entrance_Text_TrainersInEveryRoom:
-	.string "ただいま あつまっている\nトレーナーさんは ……\pすべての へやに トレーナーさんが\nあつまっている みたいですね!$"
+	.string "ただ今 集まっている\nトレーナーさんは ……\p全ての 部屋に トレーナーさんが\n集まっている みたいですね!$"
 
 TrainerHill_Entrance_Text_LikeToChallengeTrainers:
-	.string "トレーナーさんたちと\nしょうぶ しますか?$"
+	.string "トレーナーさんたちと\n勝負 しますか?$"
 
 TrainerHill_Entrance_Text_TimeProgessGetSetGo:
-	.string "それでは じかんを はかりますので\nがんばってくださいね!\pいちについて…………………\pようい……\pドン!!$"
+	.string "それでは 時間を 計りますので\n頑張ってくださいね!\p位置について…………………\p用意……\pドン!!$"
 
 TrainerHill_Entrance_Text_PleaseVisitUsAgain:
-	.string "また おこしくださいね!$"
+	.string "また お越しくださいね!$"
 
 TrainerHill_Entrance_Text_TooBadTremendousEffort:
-	.string "ざんねん でしたね!\pとっても いい しょうぶ\nだったと おもいます\pまた きてくださいね!$"
+	.string "残念 でしたね!\pとっても いい 勝負\nだったと 思います\pまた 来てくださいね!$"
 
 TrainerHill_Entrance_Text_HopeYouGiveItYourBest:
-	.string "がんばってくださいね!$"
+	.string "頑張ってくださいね!$"
 
 TrainerHill_Entrance_Text_MovedReceptionHereForSwitch:
-	.string "トレーナーさんたちが いれかわって\nあぶないので\pこちらに いどう させて\nいただきました!\pごめんなさい!$"
+	.string "トレーナーさんたちが 入れ替わって\n危ないので\pこちらに 移動 させて\nいただきました!\pごめんなさい!$"
 
 TrainerHill_Entrance_Text_ThankYouForPlaying:
-	.string "おつかれさまでした!$"
+	.string "お疲れさまでした!$"
 
 TrainerHill_Entrance_Text_ExplainTrainerHill:
-	.string "ここ トレーナーヒルでは\nタイムアタックという きょうぎが\lおこなわれます\pはやい じかんは タイムボードに\nのりますので ともだちと じかんを\lくらべて みてください\pうけつけから おくじょうにいる\nオーナーに はなしかけるまでの\lじかんが はかられます\pまた トレーナーとの しょうぶで\nかっても けいけんちや おかねの\lやりとりは おこなわれません$"
+	.string "ここ トレーナーヒルでは\nタイムアタックという 競技が\l行われます\p速い 時間は タイムボードに\n載りますので 友だちと 時間を\l比べて みてください\p受付から 屋上にいる\nオーナーに 話しかけるまでの\l時間が 計られます\pまた トレーナーとの 勝負で\n勝っても 経験値や お金の\lやり取りは 行われません$"
 
 @ Unused
 TrainerHill_Entrance_Text_NeedAtLeastTwoPokemon:
-	.string "{JPN}おや?\nてもちが 1ぴきしか いないようですね\pてもちを 2ひき いじょうに してから\nまたおこし くださいませ$"
+	.string "{JPN}おや?\n手持ちが 1匹しか いないようですね\p手持ちを 2匹 以上に してから\nまたお越し くださいませ$"
 
 TrainerHill_Roof_Text_YouFinallyCameBravo:
-	.string "ムム!\pついに きたね!\nきてしまったね!\pンー わかっているさー!\nなんで きみが こんなところまで\lひとりで きてしまったのか!\pここの オーナーである\nこの わたくしと……\pタッグを くみにきたんだろー!\nワオ!\p……あ\nちがうの?\pいや きみの たたかい みせてもらったよ\nじつに すばらしかった! ブラボー!$"
+	.string "ムム!\pついに 来たね!\n来てしまったね!\pンー 分かっているさー!\n何で 君が こんなところまで\l一人で 来てしまったのか!\pここの オーナーである\nこの わたくしと……\pタッグを 組みにきたんだろー!\nワオ!\p……あ\n違うの?\pいや 君の 戦い 見せてもらったよ\n実に 素晴らしかった! ブラボー!$"
 
 TrainerHill_Roof_Text_HaveTheMostMarvelousGift:
-	.string "そんな すばらしい キミには\nこれを プレゼントだー!$"
+	.string "そんな 素晴らしい キミには\nこれを プレゼントだー!$"
 
 TrainerHill_Roof_Text_FullUpBeBackLaterForThis:
-	.string "もちものが いっぱいだねー\nあとで とりにきてー!$"
+	.string "持ち物が いっぱいだねー\n後で 取りにきてー!$"
 
 TrainerHill_Roof_Text_GotHereMarvelouslyQuickly:
-	.string "オー! もしかして すごく はやく\nここまで きたんじゃないー!?\pこの わたくしに あうために そんなに\nがんばって くれたんだねー!\pうれしすぎるから うけつけの\nタイムボードに きろく しておくぜー!$"
+	.string "オー! もしかして すごく 速く\nここまで 来たんじゃないー!?\pこの わたくしに 会うために そんなに\n頑張って くれたんだねー!\p嬉しすぎるから 受付の\nタイムボードに 記録 しておくぜー!$"
 
 TrainerHill_Roof_Text_YouWerentVeryQuick:
-	.string "オー……\nでも あんまり はやく なかったねー$"
+	.string "オー……\nでも あんまり 速く なかったねー$"
 
 TrainerHill_Roof_Text_ArriveZippierNextTime:
-	.string "つぎは もっと はやく このわたくしに\nあいにきてくれると いいかもね!\pそしたら こんどこそ\nタッグを くもうなー!\pじゃあ またな! アミーゴ!$"
+	.string "次は もっと 速く このわたくしに\n会いにきてくれると いいかもね!\pそしたら 今度こそ\nタッグを 組もうなー!\pじゃあ またな! アミーゴ!$"
 
 @ Unused
 TrainerHill_Roof_Text_BuiltTrainerHillToFindPartner:
-	.string "{JPN}このわたくしと タッグを くんでくれる\nパートナーを みつけるため\pこの トレーナーヒルを\nつくったんだぜい!$"
+	.string "{JPN}このわたくしと タッグを 組んでくれる\nパートナーを 見つけるため\pこの トレーナーヒルを\n作ったんだぜい!$"
 
 TrainerHill_Entrance_Text_ChallengeTime:
-	.string "{STR_VAR_1}ふん {STR_VAR_2}びょう {STR_VAR_3}$"
+	.string "{STR_VAR_1}分 {STR_VAR_2}秒 {STR_VAR_3}$"
 
 TrainerHill_Entrance_Text_WhatSortOfTrainersAreAhead:
-	.string "どんな くみあわせの トレーナーが\nまっているのか!\pどんな やつがきても\nおれが たおしてみせるぜ!$"
+	.string "どんな 組み合わせの トレーナーが\n待っているのか!\pどんな やつが来ても\nおれが 倒してみせるぜ!$"
 
 TrainerHill_Entrance_Text_CantWaitToTestTheWaters:
 	.string "この トレーナーヒルには あちこちから\n"
-	.string "つよい トレーナーが あつまるそうだ!\p"
-	.string "はやく うでだめしを したいぜ!\p"
-	.string "どんな やつが たちはだかっても\n"
-	.string "おれが たおしてみせるぜ!$"
+	.string "強い トレーナーが 集まるそうだ!\p"
+	.string "早く 腕試しを したいぜ!\p"
+	.string "どんな やつが 立ちはだかっても\n"
+	.string "おれが 倒してみせるぜ!$"
 
 TrainerHill_Entrance_Text_FriendsTryingToReachTimeBoardTop:
-	.string "あそこに タイムボードが\nあるでしょ?\pわたしは ともだちと どっちがはやく\nいちばん うえまで いけるか\lタイムを きそってるのよ!$"
+	.string "あそこに タイムボードが\nあるでしょ?\pわたしは 友だちと どっちが速く\n一番 上まで 行けるか\lタイムを きそってるのよ!$"
 
 TrainerHill_Entrance_Text_DoYouKnowWhenTheyOpen:
 	.string "ここが いつ オープンするか\n"
-	.string "しってる?\p"
-	.string "いちばん さいしょの チャレンジャーに\n"
-	.string "なりたくて ここで まってるの!$"
+	.string "知ってる?\p"
+	.string "一番 最初の チャレンジャーに\n"
+	.string "なりたくて ここで 待ってるの!$"
 
 TrainerHill_Elevator_Text_ReturnToReception:
-	.string "うけつけに もどりますか?$"
+	.string "受付に 戻りますか?$"

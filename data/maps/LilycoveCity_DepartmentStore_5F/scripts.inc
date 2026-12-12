@@ -142,13 +142,13 @@ LilycoveCity_DepartmentStore_5F_EventScript_LittleGirl::
 	end
 
 LilycoveCity_DepartmentStore_5F_Text_PlaceFullOfCuteDolls:
-	.string "すてきな ぬいぐるみが いっぱい なのねー\nこどものぶん だけじゃ なくて\lあたしのぶんも かおうかしら オホホホホ!$"
+	.string "素敵な ぬいぐるみが いっぱい なのねー\n子どもの分 だけじゃ なくて\lあたしの分も 買おうかしら オホホホホ!$"
 
 LilycoveCity_DepartmentStore_5F_Text_GettingDollInsteadOfPokemon:
-	.string "あたし まだ ポケモン そだてられないから\nかわいい ぬいぐるみ かってもらうの$"
+	.string "あたし まだ ポケモン 育てられないから\nかわいい ぬいぐるみ 買ってもらうの$"
 
 LilycoveCity_DepartmentStore_5F_Text_SellManyCuteMatsHere:
-	.string "かわいい マットが たくさん うってるの!\nどれを かおうかな……\lぜーんぶ かっちゃおうかな……$"
+	.string "かわいい マットが たくさん 売ってるの!\nどれを 買おうかな……\lぜーんぶ 買っちゃおうかな……$"
 
 LilycoveCity_DepartmentStore_5F_Text_ClosedRooftopForWeather:
-	.string "いまは てんきが あれてるから\nおくじょうに でられない みたい……$"
+	.string "今は 天気が 荒れてるから\n屋上に 出られない みたい……$"

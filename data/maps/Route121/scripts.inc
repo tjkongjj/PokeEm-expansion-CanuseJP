@@ -169,19 +169,19 @@ Route121_EventScript_RematchCristin::
 	end
 
 Route121_Text_OkayMoveOutToMtPyre:
-	.string "よし!\nおれたちも おくりびやまに むかうぞ!"
+	.string "よし!\nおれたちも おくりびやまに 向かうぞ!"
 	.string "$"
 
 Route121_Text_AheadLoomsMtPyre:
-	.string "このさきに あるのは おくりびやま……\pじゅみょうを おえた ポケモンたちの\nたましいが まつられる ところ……"
+	.string "この先に あるのは おくりびやま……\p寿命を 終えた ポケモンたちの\n魂が 祀られる ところ……"
 	.string ""
 	.string "$"
 
 Route121_Text_MtPyrePierSign:
-	.string "おくりびやま さんばし\p……ながい あいだ つかわれて いないのか\nもじが きえそうに なっている"
+	.string "おくりびやま 桟橋\p……長い 間 使われて いないのか\n文字が 消えそうに なっている"
 	.string ""
 	.string "$"
 
 Route121_Text_SafariZoneSign:
-	.string "めずらしい ポケモン たくさん!\n「サファリゾーン」"
+	.string "珍しい ポケモン たくさん!\n「サファリゾーン」"
 	.string "$"

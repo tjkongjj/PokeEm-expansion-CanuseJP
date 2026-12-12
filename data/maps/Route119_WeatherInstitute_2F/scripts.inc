@@ -204,33 +204,33 @@ Route119_WeatherInstitute_2F_EventScript_WeatherScientist::
 	end
 
 Route119_WeatherInstitute_2F_Text_Grunt2Intro:
-	.string "この けんきゅうじょで うみだされた\nポケモンは てんきと かんけいある って\lきいたから いただきに きたのさ!"
+	.string "この 研究所で 生み出された\nポケモンは 天気と 関係ある って\l聞いたから いただきに 来たのさ!"
 	.string ""
 	.string "$"
 
 Route119_WeatherInstitute_2F_Text_Grunt2Defeat:
-	.string "こんな こどもに じゃま されるのか!?$"
+	.string "こんな 子供に 邪魔 されるのか!?$"
 
 Route119_WeatherInstitute_2F_Text_Grunt2PostBattle:
-	.string "ここで うみだされた ポケモンが\nもし てんきを じゆうに あやつれるなら\lぜったい アクアだんに ひつよう だぜ!"
+	.string "ここで 生み出された ポケモンが\nもし 天気を 自由に 操れるなら\l絶対 アクア団に 必要 だぜ!"
 	.string ""
 	.string "$"
 
 Route119_WeatherInstitute_2F_Text_Grunt3Intro:
-	.string "おれたち アクアだん!\nめずらしい ものが ある ところなら\lどこにでも あらわれる!"
+	.string "おれたち アクア団!\n珍しい ものが ある ところなら\lどこにでも 現れる!"
 	.string ""
 	.string "$"
 
 Route119_WeatherInstitute_2F_Text_Grunt3Defeat:
-	.string "こいつは まいった!$"
+	.string "こいつは 参った!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt3PostBattle:
-	.string "アクアだんの りそうを しらないくせに\nじゃま するんじゃ ないよ!"
+	.string "アクア団の 理想を 知らないくせに\n邪魔 するんじゃ ないよ!"
 	.string ""
 	.string "$"
 
 Route119_WeatherInstitute_2F_Text_Grunt5Intro:
-	.string "あなたも てんきに かんけいのある\nポケモンを さがしに きたの?\pだめよ!\nあたしたちが さきに いただくんだから!"
+	.string "あなたも 天気に 関係のある\nポケモンを 探しに 来たの?\pだめよ!\nあたしたちが 先に いただくんだから!"
 	.string ""
 	.string ""
 	.string "$"
@@ -239,13 +239,13 @@ Route119_WeatherInstitute_2F_Text_Grunt5Defeat:
 	.string "んもー ポケモンがー$"
 
 Route119_WeatherInstitute_2F_Text_Grunt5PostBattle:
-	.string "ふん いいさ!\pあたしたちが ほんとうに ほしいのは\nもっと ほかに…… イヒヒヒ"
+	.string "ふん いいさ!\pあたしたちが 本当に 欲しいのは\nもっと 他に…… イヒヒヒ"
 	.string ""
 	.string ""
 	.string "$"
 
 Route119_WeatherInstitute_2F_Text_ShellyIntro:
-	.string "オーッホッホ!\pわれわれ アクアだんの\nじゃまを しようと いうの!?\pもう こわいものしらず といおうか\nただの おろかものと いおうか……\pかわいすぎて にくらしく なっちゃう!\nやっつけて あげるわね!"
+	.string "オーッホッホ!\p我々 アクア団の\n邪魔を しようと いうの!?\pもう 怖いもの知らず といおうか\nただの 愚か者と いおうか……\pかわいすぎて 憎らしく なっちゃう!\nやっつけて あげるわね!"
 	.string ""
 	.string ""
 	.string ""
@@ -254,56 +254,56 @@ Route119_WeatherInstitute_2F_Text_ShellyIntro:
 	.string "$"
 
 Route119_WeatherInstitute_2F_Text_ShellyDefeat:
-	.string "オーッホッホ!\nつよくて にくらしく なっちゃうわ!"
+	.string "オーッホッホ!\n強くて 憎らしく なっちゃうわ!"
 	.string "$"
 
 Route119_WeatherInstitute_2F_Text_ShellyPostBattle:
-	.string "マグマだん だけでも めざわり なのに\nあなた どうして わたしたちの まわりを\lチョロチョロ かぎまわって いるの!"
+	.string "マグマ団 だけでも 目障り なのに\nあなた どうして わたしたちの 周りを\lチョロチョロ 嗅ぎ回って いるの!"
 	.string ""
 	.string ""
 	.string "$"
 
 Route119_WeatherInstitute_2F_Text_TeamMagmaJustPassedBy:
-	.string "たいへんです!\pたったいま マグマだんの れんちゅうが\nてんきけんきゅうじょを つうかして\lおくりびやま ほうめんに\lむかって いきました!"
+	.string "大変です!\pたった今 マグマ団の 連中が\n天気研究所を 通過して\lおくりびやま 方面に\l向かって 行きました!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 Route119_WeatherInstitute_2F_Text_WeHaveToHurryToMtPyre:
-	.string "なんですって!\pえーい こうしちゃ いられない\nわれわれも おくりびやまに いそぐわよ!\pオーッホッホ!\nマグマだんめ まってなさーい!"
+	.string "何ですって!\pえーい こうしちゃ いられない\n我々も おくりびやまに 急ぐわよ!\pオーッホッホ!\nマグマ団め 待ってなさーい!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 Route119_WeatherInstitute_2F_Text_ThanksPleaseTakePokemon:
-	.string "ありがとうよ\nきみの おかげで たすかったよ\pおれいと いっては なんだが\nこの ポケモンを もらって おくれ"
+	.string "ありがとうよ\n君の おかげで 助かったよ\pお礼と いっては 何だが\nこの ポケモンを もらって おくれ"
 	.string ""
 	.string ""
 	.string "$"
 
 @ Unused
 Route119_WeatherInstitute_2F_Text_NoRoomForPokemon:
-	.string "{JPN}あら? それいじょう\nポケモンを もてないようだよ"
+	.string "{JPN}あら? それ以上\nポケモンを 持てないようだよ"
 	.string "$"
 
 Route119_WeatherInstitute_2F_Text_PlayerReceivedCastform:
 	.string "{PLAYER}は\nポワルンを もらった!$"
 
 Route119_WeatherInstitute_2F_Text_PokemonChangesWithWeather:
-	.string "そいつは そのときの てんきに よって\nすがたを かえる ポケモン なんだよ\pけんきゅうじょ には たくさん いるから\nえんりょせずに もらって おくれよ"
+	.string "そいつは そのときの 天気に よって\n姿を 変える ポケモン なんだよ\p研究所 には たくさん いるから\n遠慮せずに もらって おくれよ"
 	.string ""
 	.string ""
 	.string "$"
 
 Route119_WeatherInstitute_2F_Text_ChangingWeatherRidiculous:
-	.string "わたしも ながい あいだ\nあめの けんきゅうを してるが\lてんきを じゆうじざいに かえるだなんて\lにんげんには むりな はなし だよ"
+	.string "わたしも 長い 間\n雨の 研究を してるが\l天気を 自由自在に 変えるだなんて\l人間には 無理な 話 だよ"
 	.string ""
 	.string "$"
 
 Route119_WeatherInstitute_2F_Text_GroudonWeather:
-	.string "わたしは ホウエンちほうの てんきを\nかんそく しています\pげんざい {STR_VAR_1}で\nひでりが はっせい しています!\pということは\n{STR_VAR_1}の どこかに……?"
+	.string "わたしは ホウエン地方の 天気を\n観測 しています\p現在 {STR_VAR_1}で\n日照りが 発生 しています!\pということは\n{STR_VAR_1}の どこかに……?"
 	.string ""
 	.string ""
 	.string ""
@@ -311,7 +311,7 @@ Route119_WeatherInstitute_2F_Text_GroudonWeather:
 	.string "$"
 
 Route119_WeatherInstitute_2F_Text_KyogreWeather:
-	.string "わたしは ホウエンちほうの てんきを\nかんそく しています\pげんざい {STR_VAR_1}で\nはげしい おおあめが ふっています!\pということは\n{STR_VAR_1}の どこかに……?"
+	.string "わたしは ホウエン地方の 天気を\n観測 しています\p現在 {STR_VAR_1}で\n激しい 大雨が 降っています!\pということは\n{STR_VAR_1}の どこかに……?"
 	.string ""
 	.string ""
 	.string ""
@@ -319,4 +319,4 @@ Route119_WeatherInstitute_2F_Text_KyogreWeather:
 	.string "$"
 
 Route119_WeatherInstitute_2F_Text_NoAbnormalWeather:
-	.string "いじょう きしょうは\nもう かんそく されなく なりました\pたまに あめが ふっても\nそれは めぐみのあめと いえるでしょう!$"
+	.string "異常 気象は\nもう 観測 されなく なりました\pたまに 雨が 降っても\nそれは 恵みの雨と 言えるでしょう!$"

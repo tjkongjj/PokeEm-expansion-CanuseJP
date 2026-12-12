@@ -20,10 +20,10 @@ FortreeCity_House5_EventScript_Zigzagoon::
 	end
 
 FortreeCity_House5_Text_TreeHousesAreGreat:
-	.string "ヒワマキの ツリーハウスって さいこう!\nポケモンと いっしょに くらすなら\lいちばんの まちだと おもっているわ!$"
+	.string "ヒワマキの ツリーハウスって 最高!\nポケモンと 一緒に 暮らすなら\l一番の 町だと 思っているわ!$"
 
 FortreeCity_House5_Text_AdaptedToNature:
-	.string "ポケモンも ひとも\nしぜんに あわせて くらしてきたからな\pいまさら じぶんらの つごうに\nしぜんを あわせなくて いいんだよ$"
+	.string "ポケモンも 人も\n自然に 合わせて 暮らしてきたからな\p今さら 自分らの 都合に\n自然を 合わせなくて いいんだよ$"
 
 FortreeCity_House5_Text_Zigzagoon:
 	.string "ジグザグマ『ぶふう!!$"

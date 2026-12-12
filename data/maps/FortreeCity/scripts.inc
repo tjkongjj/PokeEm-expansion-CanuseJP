@@ -88,7 +88,7 @@ FortreeCity_Movement_KecleonFlee:
 	step_end
 
 FortreeCity_Text_SawGiganticPokemonInSky:
-	.string "だれも しんじて くれないけど\nおおきな ポケモンが からだを くねらせ\lそらを とんでいるのを みたんだ……\pそいつは 131ばん すいどうの ほうへ\nとんでいったよ……\p……ところで\nなんか きみ コゲくさいね\pかざんに でも いってきた?"
+	.string "誰も 信じて くれないけど\n大きな ポケモンが 体を くねらせ\l空を 飛んでいるのを 見たんだ……\pそいつは 131番 水道の 方へ\n飛んでいったよ……\p……ところで\nなんか 君 コゲくさいね\p火山に でも 行ってきた?"
 	.string ""
 	.string ""
 	.string ""
@@ -97,23 +97,23 @@ FortreeCity_Text_SawGiganticPokemonInSky:
 	.string "$"
 
 FortreeCity_Text_SomethingBlockingGym:
-	.string "ポケモンジムに いきたいのに\nなにかが みちを ふさいでいるのよ!\pせっかく 120ばん どうろで\nポケモン そだてて きたのに!"
+	.string "ポケモンジムに 行きたいのに\n何かが 道を 塞いでいるのよ!\pせっかく 120番 道路で\nポケモン 育てて 来たのに!"
 	.string ""
 	.string ""
 	.string "$"
 
 FortreeCity_Text_ThisTimeIllBeatWinona:
-	.string "あたしの じまんの ポケモンで\nこんどこそ ナギさんに かってみせるわ!"
+	.string "あたしの 自慢の ポケモンで\n今度こそ ナギさんに 勝ってみせるわ!"
 	.string "$"
 
 FortreeCity_Text_TreesGrowByDrinkingRainwater:
-	.string "あめが じめんに すいこまれて\nその みずを すって きがそだつ……\pみずと つちが りょうほう あるから\nこの ヒワマキシティも あるのよね"
+	.string "雨が 地面に 吸い込まれて\nその 水を 吸って 木が育つ……\p水と 土が 両方 あるから\nこの ヒワマキシティも あるのよね"
 	.string ""
 	.string ""
 	.string "$"
 
 FortreeCity_Text_EveryoneHealthyAndLively:
-	.string "このまちは きのうえに\nいえを たてて くらしている……\pそのせいか みんな げんきで\nイキイキと している のですよ\pわしも このまちに きてから\n30ねんほど わかがえった きぶんです"
+	.string "この町は 木の上に\n家を 建てて 暮らしている……\pそのせいか みんな 元気で\nイキイキと している のですよ\pわしも この町に 来てから\n30年ほど 若返った 気分です"
 	.string ""
 	.string ""
 	.string ""
@@ -121,35 +121,35 @@ FortreeCity_Text_EveryoneHealthyAndLively:
 	.string "$"
 
 FortreeCity_Text_BugPokemonComeThroughWindow:
-	.string "きのうえで くらすのは いいんだけど\pときどき まどの そとから\nむしポケモンが はいって きたりして\lびっくり しちゃうんだよね"
+	.string "木の上で 暮らすのは いいんだけど\pときどき 窓の 外から\n虫ポケモンが 入って きたりして\lびっくり しちゃうんだよね"
 	.string ""
 	.string ""
 	.string "$"
 
 FortreeCity_Text_PokemonThatEvolveWhenTraded:
-	.string "ともだちと こうかんを すると\nしんか する ポケモンが いるんだって!"
+	.string "友だちと 交換を すると\n進化 する ポケモンが いるんだって!"
 	.string "$"
 
 FortreeCity_Text_SomethingUnseeable:
-	.string "みえない なにかが いるようだ$"
+	.string "見えない 何かが いるようだ$"
 
 FortreeCity_Text_UnseeableUseDevonScope:
-	.string "みえない なにかが いるようだ\pデボンスコープを つかいますか?"
+	.string "見えない 何かが いるようだ\pデボンスコープを 使いますか?"
 	.string "$"
 
 FortreeCity_Text_UsedDevonScopePokemonFled:
-	.string "{PLAYER}は\nデボンスコープを つかった!\pとうめいに なっていた\nポケモンの すがたが まるわかりだ!\pポケモンは\nおどろいて にげだした!"
+	.string "{PLAYER}は\nデボンスコープを 使った!\p透明に なっていた\nポケモンの 姿が 丸分かりだ!\pポケモンは\n驚いて 逃げ出した!"
 	.string ""
 	.string ""
 	.string "$"
 
 FortreeCity_Text_CitySign:
-	.string "ここは ヒワマキ シティ\nきの うえで しぜんと たわむれる まち"
+	.string "ここは ヒワマキ シティ\n木の 上で 自然と たわむれる 町"
 	.string ""
 	.string "$"
 
 FortreeCity_Text_GymSign:
-	.string "ヒワマキ シティ ポケモンジム\nリーダー ナギ\lせかいに はばたく とりつかい!"
+	.string "ヒワマキ シティ ポケモンジム\nリーダー ナギ\l世界に 羽ばたく 鳥使い!"
 	.string ""
 	.string ""
 	.string "$"

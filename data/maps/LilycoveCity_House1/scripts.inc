@@ -16,7 +16,7 @@ LilycoveCity_House1_EventScript_Kecleon::
 	end
 
 LilycoveCity_House1_Text_PokemonPartnersNotTools:
-	.string "ポケモンは にんげんの パートナーであって\nけっして にんげんの どうぐ じゃないよ\pそこを かんちがい しておる\nにんげんも たまに いるんだよ……$"
+	.string "ポケモンは 人間の パートナーであって\n決して 人間の 道具 じゃないよ\pそこを 勘違い しておる\n人間も たまに いるんだよ……$"
 
 LilycoveCity_House1_Text_Kecleon:
 	.string "カクレオン『るろろ……?$"

@@ -356,7 +356,7 @@ Route120_EventScript_Callie::
 	end
 
 Route120_Text_StevenGreeting:
-	.string "ダイゴ『ん? {PLAYER}{KUN}か\nひさしぶり だね\pここに みえない なにかが いるよね?\pで みえない なにかに むかって\nこの どうぐを つかうと……\pちがうな…… せつめい するよりも\nじっさいに つかった ほうが たのしそうだ\p{PLAYER}{KUN} きみの ポケモン\nたたかう じゅんびは できて いるのかい?"
+	.string "ダイゴ『ん? {PLAYER}{KUN}か\n久しぶり だね\pここに 見えない 何かが いるよね?\pで 見えない 何かに 向かって\nこの 道具を 使うと……\p違うな…… 説明 するよりも\n実際に 使った 方が 楽しそうだ\p{PLAYER}{KUN} 君の ポケモン\n戦う 準備は できて いるのかい?"
 	.string ""
 	.string ""
 	.string ""
@@ -369,25 +369,25 @@ Route120_Text_StevenGreeting:
 	.string "$"
 
 Route120_Text_StevenIllWaitHere:
-	.string "ダイゴ『そう?\pボクは ここで まっているから\nじゅんびを すると いいよ"
+	.string "ダイゴ『そう?\pボクは ここで 待っているから\n準備を すると いいよ"
 	.string "$"
 
 Route120_Text_StevenReadyForBattle:
-	.string "ダイゴ『{PLAYER}{KUN} きみの ポケモン\nたたかう じゅんびは できて いるのかい?"
+	.string "ダイゴ『{PLAYER}{KUN} 君の ポケモン\n戦う 準備は できて いるのかい?"
 	.string "$"
 
 Route120_Text_StevenShowMeYourPower:
-	.string "ダイゴ『{PLAYER}{KUN}\nきみの トレーナー としての\lじつりょく みせてもらうよ!"
+	.string "ダイゴ『{PLAYER}{KUN}\n君の トレーナー としての\l実力 見せてもらうよ!"
 	.string "$"
 
 Route120_Text_StevenUsedDevonScope:
-	.string "ダイゴは\nデボンスコープを つかった!\pとうめいに なっていた\nポケモンの すがたが まるわかりだ!\pポケモンは\nおどろいて おそいかかってきた!"
+	.string "ダイゴは\nデボンスコープを 使った!\p透明に なっていた\nポケモンの 姿が 丸分かりだ!\pポケモンは\n驚いて 襲いかかってきた!"
 	.string ""
 	.string ""
 	.string "$"
 
 Route120_Text_StevenGiveDevonScope:
-	.string "ダイゴ『なるほど\nきみの たたかいかた おもしろいね\pはじめて ムロで であった ときよりも\nポケモンも そだっているし……\pそうだね\nこの デボンスコープは きみに あげよう\pほかにも すがたを かくしている\nポケモンは いるかも しれないから"
+	.string "ダイゴ『なるほど\n君の 戦い方 面白いね\p初めて ムロで 出会った ときよりも\nポケモンも 育っているし……\pそうだね\nこの デボンスコープは 君に あげよう\p他にも 姿を 隠している\nポケモンは いるかも しれないから"
 	.string ""
 	.string ""
 	.string ""
@@ -397,29 +397,29 @@ Route120_Text_StevenGiveDevonScope:
 	.string "$"
 
 Route120_Text_StevenGoodbye:
-	.string "ダイゴ『{PLAYER}{KUN}\pボクは がんばっている\nトレーナーと ポケモンが すきだから\pきみのこと いいと おもうよ\pじゃあ\nまた どこかで あおう!"
+	.string "ダイゴ『{PLAYER}{KUN}\pボクは 頑張っている\nトレーナーと ポケモンが 好きだから\p君のこと いいと 思うよ\pじゃあ\nまた どこかで 会おう!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 Kecleon_Text_SomethingUnseeable:
-	.string "みえない なにかが いるようだ$"
+	.string "見えない 何かが いるようだ$"
 
 Kecleon_Text_WantToUseDevonScope:
-	.string "みえない なにかが いるようだ\pデボンスコープを つかいますか?"
+	.string "見えない 何かが いるようだ\pデボンスコープを 使いますか?"
 	.string "$"
 
 Kecleon_Text_UseDevonScopeMonAttacked:
-	.string "{PLAYER}は\nデボンスコープを つかった!\pとうめいに なっていた\nポケモンの すがたが まるわかりだ!\pポケモンは\nおどろいて おそいかかってきた!"
+	.string "{PLAYER}は\nデボンスコープを 使った!\p透明に なっていた\nポケモンの 姿が 丸分かりだ!\pポケモンは\n驚いて 襲いかかってきた!"
 	.string ""
 	.string ""
 	.string "$"
 
 Route120_Text_RouteSignFortree:
-	.string "ここは 120ばん どうろ\n{LEFT_ARROW} ヒワマキシティ"
+	.string "ここは 120番 道路\n{LEFT_ARROW} ヒワマキシティ"
 	.string "$"
 
 Route120_Text_RouteSign121:
-	.string "{RIGHT_ARROW} 121ばん どうろ\n{LEFT_ARROW} 120ばん どうろ"
+	.string "{RIGHT_ARROW} 121番 道路\n{LEFT_ARROW} 120番 道路"
 	.string "$"

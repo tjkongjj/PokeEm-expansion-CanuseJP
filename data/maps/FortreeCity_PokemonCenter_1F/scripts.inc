@@ -28,11 +28,11 @@ FortreeCity_PokemonCenter_1F_EventScript_Boy::
 	end
 
 FortreeCity_PokemonCenter_1F_Text_GoToSafariZone:
-	.string "きみぃ\nポケモンずかん つくっておるのか?\pふむぅ 121ばん どうろの\nサファリゾーンに いっては どうかな?$"
+	.string "君ぃ\nポケモン図鑑 作っておるのか?\pふむぅ 121番 道路の\nサファリゾーンに 行っては どうかな?$"
 
 FortreeCity_PokemonCenter_1F_Text_RecordCornerIsNeat:
-	.string "レコードコーナー つかってるかい?\pレコードって きろくの ことだろ\nきろくが いろいろ まざるって……\pよく わかんないけど すごいよな!\nワクワク しちゃうよ!$"
+	.string "レコードコーナー 使ってるかい?\pレコードって 記録の ことだろ\n記録が いろいろ 混ざるって……\pよく わかんないけど すごいよな!\nワクワク しちゃうよ!$"
 
 FortreeCity_PokemonCenter_1F_Text_DoYouKnowAboutPokenav:
-	.string "おっ ポケナビ もってるな!\nおれと おんなじ だ\pポケナビの エントリーコール つかうと\nもういちど しょうぶ したがってる\lトレーナーが わかったり\lいつでも はなしが できるってのが\lすぐれもの だよな! さすが デボンだぜ!$"
+	.string "おっ ポケナビ 持ってるな!\nおれと おんなじ だ\pポケナビの エントリーコール 使うと\nもう一度 勝負 したがってる\lトレーナーが わかったり\lいつでも 話が できるってのが\l優れもの だよな! さすが デボンだぜ!$"
 

@@ -67,37 +67,37 @@ LilycoveCity_MoveDeletersHouse_EventScript_LastMonWithSurf::
 	end
 
 LilycoveCity_MoveDeletersHouse_Text_ICanMakeMonForgetMove:
-	.string "えーと……\nそうじゃ わし わすれじいさん\pポケモンの わざを\nわすれさせる ことが できるんじゃ!\pわざを わすれ させるかね?$"
+	.string "えーと……\nそうじゃ わし わすれじいさん\pポケモンの 技を\n忘れさせる ことが できるんじゃ!\p技を 忘れ させるかね?$"
 
 LilycoveCity_MoveDeletersHouse_Text_WhichMonShouldForget:
-	.string "どの ポケモンに するんじゃ？$"
+	.string "どの ポケモンに するんじゃ?$"
 
 LilycoveCity_MoveDeletersHouse_Text_WhichMoveShouldBeForgotten:
-	.string "どの わざを\n"
-	.string "わすれ させるんじゃ？$"
+	.string "どの 技を\n"
+	.string "忘れ させるんじゃ?$"
 
 LilycoveCity_MoveDeletersHouse_Text_MonOnlyKnowsOneMove:
-	.string "{STR_VAR_1}は わざを 1つしか\nもってない ようじゃ……$"
+	.string "{STR_VAR_1}は 技を 1つしか\n持ってない ようじゃ……$"
 
 LilycoveCity_MoveDeletersHouse_Text_MonsMoveShouldBeForgotten:
-	.string "むむ！\n"
-	.string "{STR_VAR_1}の {STR_VAR_2}じゃな？$"
+	.string "むむ!\n"
+	.string "{STR_VAR_1}の {STR_VAR_2}じゃな?$"
 
 LilycoveCity_MoveDeletersHouse_Text_MonHasForgottenMove:
-	.string "だいせいこう じゃ！\p"
+	.string "大成功 じゃ!\p"
 	.string "{STR_VAR_1}は {STR_VAR_2}を\n"
-	.string "わすれた ようじゃ！$"
+	.string "忘れた ようじゃ!$"
 
 LilycoveCity_MoveDeletersHouse_Text_ComeAgain:
-	.string "わすれさせたい わざが あったら\n"
-	.string "また くるのじゃぞ！$"
+	.string "忘れさせたい 技が あったら\n"
+	.string "また 来るのじゃぞ!$"
 
 LilycoveCity_MoveDeletersHouse_Text_EggCantForgetMoves:
-	.string "{JPN}なぬ！？ タマゴは\n"
-	.string "わざを おぼえていない ようじゃが{0xB0}{0xB0}？$"
+	.string "{JPN}なぬ!? タマゴは\n"
+	.string "技を 覚えていない ようじゃが{0xB0}{0xB0}?$"
 
 LilycoveCity_MoveDeletersHouse_Text_CantForgetSurf:
-	.string "むむ！\p"
+	.string "むむ!\p"
 	.string "{STR_VAR_1}は なみのりを\n"
-	.string "わすれたくない ようじゃ！$"
+	.string "忘れたくない ようじゃ!$"
 

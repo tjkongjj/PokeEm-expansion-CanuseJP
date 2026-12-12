@@ -63,11 +63,11 @@ LilycoveCity_DepartmentStore_2F_Pokemart2:
 	pokemartlistend
 
 LilycoveCity_DepartmentStore_2F_Text_LearnToUseItemsProperly:
-	.string "どうぐの きほんは うまく つかいこなすこと\nこれ いちばん だいじ なのヨ$"
+	.string "道具の 基本は うまく 使いこなすこと\nこれ 一番 大事 なのヨ$"
 
 LilycoveCity_DepartmentStore_2F_Text_GoodGiftForHusband:
-	.string "いえで まってる ダンナの\nおみやげ なんだけど どれが いいかしら?$"
+	.string "家で 待ってる ダンナの\nお土産 なんだけど どれが いいかしら?$"
 
 LilycoveCity_DepartmentStore_2F_Text_StockUpOnItems:
-	.string "これから とおい ところへ\nたびに いくからな\lここで どっさり どうぐを かっておくのさ$"
+	.string "これから 遠い ところへ\n旅に 行くからな\lここで どっさり 道具を 買っておくのさ$"
 

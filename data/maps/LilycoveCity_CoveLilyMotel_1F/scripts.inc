@@ -74,23 +74,23 @@ LilycoveCity_CoveLilyMotel_1F_Movement_OwnerReturn:
 	step_end
 
 LilycoveCity_CoveLilyMotel_1F_Text_GuestsDoubledByMascot:
-	.string "ほほう ポケモンの みりょくで\nおきゃくさまが ばいぞう したって!?\pそうかあ うちも かわいい ポケモンを\nりょかんの マスコットに すれば\pもっと たくさんの おきゃくさまが\nとまりに きてくれるように なるかな?$"
+	.string "ほほう ポケモンの 魅力で\nお客さまが 倍増 したって!?\pそうかあ うちも かわいい ポケモンを\n旅館の マスコットに すれば\pもっと たくさんの お客さまが\n泊まりに 来てくれるように なるかな?$"
 
 LilycoveCity_CoveLilyMotel_1F_Text_NoGuestsWithTeamAqua:
-	.string "あ ごめん ごめん!\nテレビに むちゅう だったもんで!\pアクアだん とかいう れんちゅうが\nまちに やってきた おかげで\lかんこうきゃくも さっぱり なんだよね$"
+	.string "あ ごめん ごめん!\nテレビに 夢中 だったもんで!\pアクア団 とかいう 連中が\n町に やってきた おかげで\l観光客も さっぱり なんだよね$"
 
 LilycoveCity_CoveLilyMotel_1F_Text_CantSeeTheTV:
-	.string "あー ちょっと じゃま しないで!\nテレビが みえない じゃないか!$"
+	.string "あー ちょっと 邪魔 しないで!\nテレビが 見えない じゃないか!$"
 
 LilycoveCity_CoveLilyMotel_1F_Text_MonFoundLostItem:
-	.string "なんと! なくした どうぐを\nポケモンが ひろって きたって!?\pそうかあ うちも そんな\nかしこい ポケモンが いてくれれば\pおきゃくさまの なくした ものも\nすぐに みつかるのになぁ……$"
+	.string "なんと! なくした 道具を\nポケモンが 拾って 来たって!?\pそうかあ うちも そんな\n賢い ポケモンが いてくれれば\pお客さまの なくした ものも\nすぐに 見つかるのになぁ……$"
 
 LilycoveCity_CoveLilyMotel_1F_Text_HeardAquaHideoutBusted:
-	.string "あ ごめん ごめん!\nテレビに むちゅう だったもんで!\pそういえば だれかが アクアだんの\nアジトを かいめつ させた らしいね!\pおかげで さっき だんたいさん からの\nしゅくはく よやくが はいったよ!\pたしか…… ゲームなんとか っていう\nかいしゃ だったかな……$"
+	.string "あ ごめん ごめん!\nテレビに 夢中 だったもんで!\pそういえば 誰かが アクア団の\nアジトを 壊滅 させた らしいね!\pおかげで さっき 団体さん からの\n宿泊 予約が 入ったよ!\pたしか…… ゲームなんとか っていう\n会社 だったかな……$"
 
 LilycoveCity_CoveLilyMotel_1F_Text_HouseSittingMonCaughtBurglar:
-	.string "なんと! しのびこんだ どろぼうを\nるすばんの ポケモンが つかまえたって!?\pそうかあ うちも ガードマンの かわりに\nつよい ポケモンが いてくれれば\pおきゃくさまの あんぜんを\nまもることが できそうだなぁ……$"
+	.string "なんと! 忍び込んだ 泥棒を\n留守番の ポケモンが 捕まえたって!?\pそうかあ うちも ガードマンの 代わりに\n強い ポケモンが いてくれれば\pお客さまの 安全を\n守ることが できそうだなぁ……$"
 
 LilycoveCity_CoveLilyMotel_1F_Text_BetterGetWorkingOnGuestsDinner:
-	.string "あ ごめん ごめん!\nテレビに むちゅう だったもんで!\pそういえば さっき\nだんたいさん が とうちゃく したよ!\pゲームフリークって いうから\nゲームの かいしゃの ひとたち かなぁ?\lああ ごはんの じゅんびを しなくちゃ……$"
+	.string "あ ごめん ごめん!\nテレビに 夢中 だったもんで!\pそういえば さっき\n団体さん が 到着 したよ!\pゲームフリークって 言うから\nゲームの 会社の 人たち かなぁ?\lああ ご飯の 準備を しなくちゃ……$"
 

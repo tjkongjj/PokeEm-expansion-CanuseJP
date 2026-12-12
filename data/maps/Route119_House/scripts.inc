@@ -16,7 +16,7 @@ Route119_House_EventScript_Wingull::
 	end
 
 Route119_House_Text_RumorAboutCaveOfOrigin:
-	.string "どこかに めざめのほこら とよばれる\nどうくつが あるんですって!\pポケモンの たましいが よみがえる ところ\nという うわさ だけど\lそんなこと ほんとうに あるのかしら?"
+	.string "どこかに めざめのほこら と呼ばれる\n洞窟が あるんですって!\pポケモンの 魂が 蘇る ところ\nという 噂 だけど\lそんなこと 本当に あるのかしら?"
 	.string ""
 	.string ""
 	.string ""

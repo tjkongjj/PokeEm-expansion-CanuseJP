@@ -50,11 +50,11 @@ LilycoveCity_DepartmentStore_4F_Pokemart_DefenseTMs:
 	pokemartlistend
 
 LilycoveCity_DepartmentStore_4F_Text_AttackOrDefenseTM:
-	.string "うむむ……\pこうげきの わざ か……\nまもりの わざ か……\pどの わざマシンを\nポケモンに おぼえさせるか なやむ……$"
+	.string "うむむ……\p攻撃の 技 か……\n守りの 技 か……\pどの わざマシンを\nポケモンに 覚えさせるか 悩む……$"
 
 LilycoveCity_DepartmentStore_4F_Text_FiftyDifferentTMs:
-	.string "わざマシンって たくさん あるのね!\pなにかの カタログには\nぜんぶで 50しゅるい って\lかいて あったわ$"
+	.string "わざマシンって たくさん あるのね!\p何かの カタログには\n全部で 50種類 って\l書いて あったわ$"
 
 LilycoveCity_DepartmentStore_4F_Text_PokemonOnlyHaveFourMoves:
-	.string "わざマシン ぜんぶ ほしいけど\nポケモン 4つしか わざ おぼえないもんな$"
+	.string "わざマシン 全部 欲しいけど\nポケモン 4つしか 技 覚えないもんな$"
 

@@ -185,25 +185,25 @@ LilycoveCity_DepartmentStoreRooftop_EventScript_ExitVendingMachine::
 	end
 
 LilycoveCity_DepartmentStoreRooftop_Text_SetDatesForClearOutSales:
-	.string "ほりだしものいち……\nいつ やるのか きまって ないのかな?\pテレビ みてても\nぜんぜん コマーシャル ないんだよね$"
+	.string "掘り出し物市……\nいつ やるのか 決まって ないのかな?\pテレビ 見てても\n全然 コマーシャル ないんだよね$"
 
 LilycoveCity_DepartmentStoreRooftop_Text_BeenWaitingForClearOutSale:
-	.string "まちに まった ほりだしものいち!\nここでしか かえないもの ばかり!\lよーし たくさん かっちゃうぞお!$"
+	.string "待ちに 待った 掘り出し物市!\nここでしか 買えないもの ばかり!\lよーし たくさん 買っちゃうぞお!$"
 
 LilycoveCity_DepartmentStoreRooftop_Text_BoneDryThirsty:
-	.string "ああ のどが かわいたなあ$"
+	.string "ああ 喉が 渇いたなあ$"
 
 LilycoveCity_DepartmentStoreRooftop_Text_WhichDrinkWouldYouLike:
-	.string "じどう はんばいき がある!\nほしい のみもの は……$"
+	.string "自動 販売機が ある!\n欲しい 飲み物は……$"
 
 LilycoveCity_DepartmentStoreRooftop_Text_CanOfDrinkDroppedDown:
-	.string "ガゴン!\p{STR_VAR_1}が でてきた!$"
+	.string "ガゴン!\p{STR_VAR_1}が 出てきた!$"
 
 LilycoveCity_DepartmentStoreRooftop_Text_ExtraCanOfDrinkDroppedDown:
-	.string "ガゴン!\pあたりだ! もういっぽん\n{STR_VAR_1}が でてきた!$"
+	.string "ガゴン!\p当たりだ! もう一本\n{STR_VAR_1}が 出てきた!$"
 
 LilycoveCity_DepartmentStoreRooftop_Text_NotEnoughMoney:
-	.string "おかねが たりない!$"
+	.string "お金が 足りない!$"
 
 LilycoveCity_DepartmentStoreRooftop_Text_DecidedAgainstBuyingDrink:
 	.string "……やっぱり やめた!$"

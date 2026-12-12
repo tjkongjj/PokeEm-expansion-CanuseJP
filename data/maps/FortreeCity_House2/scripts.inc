@@ -42,23 +42,23 @@ FortreeCity_House2_EventScript_WrongGuess::
 	end
 
 FortreeCity_House2_Text_HiddenPowersArousedByNature:
-	.string "ひとも ポケモンも\nしぜんの なかで くらすことで\lもともとの パワーが めざめる……$"
+	.string "人も ポケモンも\n自然の 中で 暮らすことで\lもともとの パワーが 目覚める……$"
 
 FortreeCity_House2_Text_CoinInWhichHand:
-	.string "おぬしの パワーが めざめているか\nたしかめると するかの……\pどれ…… わしの みぎてと ひだりて\nどちらに コインが はいっておるか\lちょっかんで えらんで みなさい$"
+	.string "おぬしの パワーが 目覚めているか\n確かめると するかの……\pどれ…… わしの 右手と 左手\nどちらに コインが 入っておるか\l直感で 選んで みなさい$"
 
 FortreeCity_House2_Text_CorrectTryAgainWhichHand:
-	.string "おお! せいかい じゃ!\pつぎは みぎてと ひだりて\nどちらに コインが はいっておるか\lちょっかんで えらんで みなさい$"
+	.string "おお! 正解 じゃ!\p次は 右手と 左手\nどちらに コインが 入っておるか\l直感で 選んで みなさい$"
 
 FortreeCity_House2_Text_CorrectTryAgainWhichHand2:
-	.string "おお! せいかい じゃ!\pつぎは みぎてと ひだりて\nどちらに コインが はいっておるか\lちょっかんで えらんで みなさい$"
+	.string "おお! 正解 じゃ!\p次は 右手と 左手\nどちらに コインが 入っておるか\l直感で 選んで みなさい$"
 
 FortreeCity_House2_Text_YourHiddenPowerHasAwoken:
-	.string "おお! みごと じゃ!\nおぬしの パワーは めざめているの!\pこれを あげるから\nおぬしの ポケモンも パワーを\lめざめさせて やると ええぞ!$"
+	.string "おお! 見事 じゃ!\nおぬしの パワーは 目覚めているの!\pこれを あげるから\nおぬしの ポケモンも パワーを\l目覚めさせて やると ええぞ!$"
 
 FortreeCity_House2_Text_ExplainHiddenPower:
-	.string "めざめるパワーは ポケモンによって\nいりょくが かわる わざ なんじゃよ!$"
+	.string "めざめるパワーは ポケモンによって\n威力が 変わる 技 なんじゃよ!$"
 
 FortreeCity_House2_Text_YouGuessedWrong:
-	.string "ざんねん……\nはずれ じゃ……$"
+	.string "残念……\n外れ じゃ……$"
 

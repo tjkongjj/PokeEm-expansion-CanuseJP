@@ -135,7 +135,7 @@ FortreeCity_Gym_EventScript_GymStatue::
 	end
 
 FortreeCity_Gym_Text_GymGuideAdvice:
-	.string "げんき しとぉや!!\nチャンピオンを めざす {PLAYER}!!\pヒワマキシティ ジムの リーダー ナギは\nひこうタイプ ポケモンの つかいてだ!\pこの かいてんとびら だらけの\nジムの おくで\pかのじょは あらたな チャレンジャーが\nはばたこうと するのを まっている!\pじゃ きばってこォー!!"
+	.string "元気 しとぉや!!\nチャンピオンを 目指す {PLAYER}!!\pヒワマキシティ ジムの リーダー ナギは\nひこうタイプ ポケモンの 使い手だ!\pこの 回転扉 だらけの\nジムの 奥で\p彼女は 新たな チャレンジャーが\n羽ばたこうと するのを 待っている!\pじゃ 気張ってこォー!!"
 	.string ""
 	.string ""
 	.string ""
@@ -146,94 +146,94 @@ FortreeCity_Gym_Text_GymGuideAdvice:
 	.string "$"
 
 FortreeCity_Gym_Text_GymGuidePostVictory:
-	.string "えんやっと きみは はばたいたッ!"
+	.string "えんやっと 君は 羽ばたいたッ!"
 	.string "$"
 
 FortreeCity_Gym_Text_JaredIntro:
-	.string "かれいな とりポケモンの たたかいを\nみせて やるぜっ!"
+	.string "華麗な 鳥ポケモンの 戦いを\n見せて やるぜっ!"
 	.string "$"
 
 FortreeCity_Gym_Text_JaredDefeat:
-	.string "きみ…… つよいんだな……"
+	.string "君…… 強いんだな……"
 	.string "$"
 
 FortreeCity_Gym_Text_JaredPostBattle:
-	.string "トレーナーは あたまの かいてんも\nはやく なければ つとまらないぜ!\pきみは リーダーの ところまで\nちゃんと たどりつく ことが できるかい?"
+	.string "トレーナーは 頭の 回転も\n速く なければ 務まらないぜ!\p君は リーダーの ところまで\nちゃんと たどり着く ことが できるかい?"
 	.string ""
 	.string ""
 	.string "$"
 
 FortreeCity_Gym_Text_EdwardoIntro:
-	.string "とりポケモンを あいする ものは\nこの ジムを もくひょうと している!\pヒワマキ ジムの いちいん として\nまける わけには いかないんだ!"
+	.string "鳥ポケモンを 愛する ものは\nこの ジムを 目標と している!\pヒワマキ ジムの 一員 として\n負ける わけには いかないんだ!"
 	.string ""
 	.string ""
 	.string "$"
 
 FortreeCity_Gym_Text_EdwardoDefeat:
-	.string "オレには にが おもすぎたか……!"
+	.string "オレには 荷が 重すぎたか……!"
 	.string "$"
 
 FortreeCity_Gym_Text_EdwardoPostBattle:
-	.string "せかいは ひろい\nつよい トレーナーは たくさん いる\pオレも ここで しゅぎょうを つづけて\nつよくなって みせるよ!"
+	.string "世界は 広い\n強い トレーナーは たくさん いる\pオレも ここで 修行を 続けて\n強くなって みせるよ!"
 	.string ""
 	.string ""
 	.string "$"
 
 FortreeCity_Gym_Text_FlintIntro:
-	.string "ジムリーダーの ナギさんの\nてを わずらわせるまでも ない!\pきみの あいては オレで じゅうぶん!"
+	.string "ジムリーダーの ナギさんの\n手を わずらわせるまでも ない!\pきみの 相手は オレで 十分!"
 	.string ""
 	.string "$"
 
 FortreeCity_Gym_Text_FlintDefeat:
-	.string "ナギさん…… まけました……!"
+	.string "ナギさん…… 負けました……!"
 	.string "$"
 
 FortreeCity_Gym_Text_FlintPostBattle:
-	.string "ナギさんは かわいくて つよい……\nほんと さいこうの リーダーだよ!\p……ポッ"
+	.string "ナギさんは かわいくて 強い……\nほんと 最高の リーダーだよ!\p……ポッ"
 	.string ""
 	.string "$"
 
 FortreeCity_Gym_Text_AshleyIntro:
-	.string "ナギさんの おしえを うけた あたし!\nそう かんたんに たおされないわ!"
+	.string "ナギさんの 教えを 受けた あたし!\nそう 簡単に 倒されないわ!"
 	.string "$"
 
 FortreeCity_Gym_Text_AshleyDefeat:
-	.string "たおされ ちゃった……$"
+	.string "倒され ちゃった……$"
 
 FortreeCity_Gym_Text_AshleyPostBattle:
-	.string "ナギさんが いてくれるから\nヒワマキの ひとは あんしんして くらせるの"
+	.string "ナギさんが いてくれるから\nヒワマキの 人は 安心して 暮らせるの"
 	.string "$"
 
 FortreeCity_Gym_Text_HumbertoIntro:
-	.string "ナギさまが たたかわれる ときの\nあの りりしい おかお……\pおまえ なんかにゃ みせられないぜ!"
+	.string "ナギさまが 戦われる ときの\nあの 凛々しい お顔……\pおまえ なんかにゃ 見せられないぜ!"
 	.string ""
 	.string ""
 	.string "$"
 
 FortreeCity_Gym_Text_HumbertoDefeat:
-	.string "うう!\nおれでは とめられ なかった"
+	.string "うう!\nおれでは 止められ なかった"
 	.string "$"
 
 FortreeCity_Gym_Text_HumbertoPostBattle:
-	.string "ナギさまに みとれて\nボロまけ しないように\lちゅういするんだな!"
+	.string "ナギさまに 見とれて\nボロ負け しないように\l注意するんだな!"
 	.string ""
 	.string "$"
 
 FortreeCity_Gym_Text_DariusIntro:
-	.string "ひこうタイプ って いっても\nいろんな ポケモンが いるんだぜ!\lおまえ それ わかってる?"
+	.string "ひこうタイプ って 言っても\nいろんな ポケモンが いるんだぜ!\lおまえ それ 分かってる?"
 	.string ""
 	.string "$"
 
 FortreeCity_Gym_Text_DariusDefeat:
-	.string "なかなか わかってるな!$"
+	.string "なかなか 分かってるな!$"
 
 FortreeCity_Gym_Text_DariusPostBattle:
-	.string "ぼくは まけたけど\nナギ リーダーの ポケモンは\lほんと てごわいぞ!"
+	.string "僕は 負けたけど\nナギ リーダーの ポケモンは\lほんと 手強いぞ!"
 	.string ""
 	.string "$"
 
 FortreeCity_Gym_Text_WinonaIntro:
-	.string "わたしは この ヒワマキ ジムで\nリーダーを している ナギ……\pとりポケモンと こころを かよわし\nいっしょに おおぞらを まい……\pどんな くるしい しょうぶも\nゆうがに かってみせる……\pさあ わたしと ポケモンが おりなす\nかれいな まいを みせましょう!"
+	.string "わたしは この ヒワマキ ジムで\nリーダーを している ナギ……\p鳥ポケモンと 心を 通わし\n一緒に 大空を 舞い……\pどんな 苦しい 勝負も\n優雅に 勝ってみせる……\pさあ わたしと ポケモンが 織りなす\n華麗な 舞いを 見せましょう!"
 	.string ""
 	.string ""
 	.string ""
@@ -243,7 +243,7 @@ FortreeCity_Gym_Text_WinonaIntro:
 	.string "$"
 
 FortreeCity_Gym_Text_WinonaDefeat:
-	.string "わたしより かれいに\nポケモンを たたかわせる ひと……\lはじめて であいました……\pその じつりょくを みとめ\nこの ジムバッジを おわたしします!"
+	.string "わたしより 華麗に\nポケモンを 戦わせる 人……\l初めて 会いました……\pその 実力を 認め\nこの ジムバッジを お渡しします!"
 	.string ""
 	.string ""
 	.string ""
@@ -254,7 +254,7 @@ FortreeCity_Gym_Text_ReceivedFeatherBadge:
 	.string "$"
 
 FortreeCity_Gym_Text_ExplainFeatherBadgeTakeThis:
-	.string "フェザーバッジを つけてると\nひとから もらった ポケモンでも\lレベル70までの ポケモンなら\lいうことを すなおに きいてくれます!\pひでんわざの そらをとぶ を\nつかえる ようにも なります!\pそして これを\nあなたに プレゼント します"
+	.string "フェザーバッジを 付けてると\n人から もらった ポケモンでも\lレベル70までの ポケモンなら\l言うことを 素直に 聞いてくれます!\p秘伝技の そらをとぶ を\n使える ようにも なります!\pそして これを\nあなたに プレゼント します"
 	.string ""
 	.string ""
 	.string ""
@@ -263,29 +263,29 @@ FortreeCity_Gym_Text_ExplainFeatherBadgeTakeThis:
 	.string "$"
 
 FortreeCity_Gym_Text_ExplainAerialAce:
-	.string "わざマシン40の なかみは\nつばめがえし!\pその すばやさ……\nどんな ポケモンでも\lよけることは できないでしょう!\p…… …… ……"
+	.string "技マシン40の 中身は\nつばめがえし!\pその 素早さ……\nどんな ポケモンでも\l避けることは できないでしょう!\p…… …… ……"
 	.string ""
 	.string ""
 	.string "$"
 
 FortreeCity_Gym_Text_RegisteredWinona:
-	.string "ジムリーダー ナギを\nポケナビに とうろく した!"
+	.string "ジムリーダー ナギを\nポケナビに 登録 した!"
 	.string "$"
 
 FortreeCity_Gym_Text_WinonaPostBattle:
-	.string "あなたには まけました けど\pわたしは これからも\nとりポケモンに こだわって いきます"
+	.string "あなたには 負けました けど\pわたしは これからも\n鳥ポケモンに こだわって いきます"
 	.string "$"
 
 FortreeCity_Gym_Text_GymStatue:
 	.string "ヒワマキシティ ポケモンジム$"
 
 FortreeCity_Gym_Text_GymStatueCertified:
-	.string "ヒワマキシティ ポケモンジム\pナギ にんてい トレーナー!\n{PLAYER}"
+	.string "ヒワマキシティ ポケモンジム\pナギ 認定 トレーナー!\n{PLAYER}"
 	.string ""
 	.string "$"
 
 FortreeCity_Gym_Text_WinonaPreRematch:
-	.string "ナギ『ひとは ちじょうに いる かぎり\nいんりょくから のがれることは できない\pでも ぜんりょくで はばたけば\nそらを とぶことは できるのです\pチャンピオンにまで のぼりつめた\nあなたの じつりょく\lもういちど みせて いただきますわ!"
+	.string "ナギ『人は 地上に いる 限り\n引力から 逃れることは できない\pでも 全力で 羽ばたけば\n空を 飛ぶことは できるのです\pチャンピオンにまで 上り詰めた\nあなたの 実力\lもう一度 見せて いただきますわ!"
 	.string ""
 	.string ""
 	.string ""
@@ -295,17 +295,17 @@ FortreeCity_Gym_Text_WinonaPreRematch:
 	.string "$"
 
 FortreeCity_Gym_Text_WinonaRematchDefeat:
-	.string "やはり とどかなかった……$"
+	.string "やはり 届かなかった……$"
 
 FortreeCity_Gym_Text_WinonaPostRematch:
-	.string "ナギ『たとえ しょうぶに まけても\nこころの つばさが おれて いなければ\lなんどでも うかび あがれる……\pわたしは そう しんじて いますよ!"
+	.string "ナギ『たとえ 勝負に 負けても\n心の 翼が 折れて いなければ\l何度でも 浮かび 上がれる……\pわたしは そう 信じて いますよ!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 FortreeCity_Gym_Text_WinonaRematchNeedTwoMons:
-	.string "ナギ『ひとは ちじょうに いる かぎり\nいんりょくから のがれることは できない\pでも ぜんりょくで はばたけば\nそらを とぶことは できるのです\pチャンピオンにまで のぼりつめた\nあなたの じつりょく\lもういちど みせて いただきますわ!\n……あら? たたかえる ポケモンを\n1ひきしか もっていませんね\pせめて 2ひき いじょうの\nポケモンを もって また きてください"
+	.string "ナギ『人は 地上に いる 限り\n引力から 逃れることは できない\pでも 全力で 羽ばたけば\n空を 飛ぶことは できるのです\pチャンピオンにまで 上り詰めた\nあなたの 実力\lもう一度 見せて いただきますわ!\n……あら? 戦える ポケモンを\n1匹しか 持っていませんね\pせめて 2匹 以上の\nポケモンを 持って また 来てください"
 	.string ""
 	.string ""
 	.string ""

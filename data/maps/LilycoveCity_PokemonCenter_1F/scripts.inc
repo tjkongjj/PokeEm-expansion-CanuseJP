@@ -49,11 +49,11 @@ LilycoveCity_PokemonCenter_1F_EventScript_ManiacBadTeamGone::
 	end
 
 LilycoveCity_PokemonCenter_1F_Text_HowManyKindsOfPokemon:
-	.string "この せかいには\nどれだけの ポケモンが いるのかな?\pいつのひか うみを こえて\nとおい くにの ひとと\lポケモン こうかん したいなあ！$"
+	.string "この 世界には\nどれだけの ポケモンが いるのかな?\pいつの日か 海を こえて\n遠い 国の 人と\lポケモン 交換 したいなあ!$"
 
 LilycoveCity_PokemonCenter_1F_Text_HeardAboutRottenScoundrels:
-	.string "ちかごろ ひとの ポケモンを うばったり\nいんせきを よこどり したりする\lろくでもない やつらが いるらしいな！$"
+	.string "近ごろ 人の ポケモンを 奪ったり\n隕石を 横取り したりする\lろくでもない 奴らが いるらしいな!$"
 
 LilycoveCity_PokemonCenter_1F_Text_HaventSeenRottenScoundrels:
-	.string "ひとの ポケモンを うばったり\nいんせきを よこどり していた\lろくでもない やつら……\pちかごろ すがたを みなくなったよ$"
+	.string "人の ポケモンを 奪ったり\n隕石を 横取り していた\lろくでもない 奴ら……\p近ごろ 姿を 見なくなったよ$"
 

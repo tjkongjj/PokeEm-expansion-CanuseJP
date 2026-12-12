@@ -41,22 +41,22 @@ FortreeCity_House1_EventScript_Zigzagoon::
 	end
 
 FortreeCity_House1_Text_YouWillTradeWontYou:
-	.string "{JPN}うぉー!\nどうしても {STR_VAR_1}が ほしーっ!\l……と\lこころの さけびを きかれて しまった!\pきいた からには\nきみの {STR_VAR_1}と ボクの {STR_VAR_2}を\lもちろん こうかん するでしょ!$"
+	.string "{JPN}うぉー!\nどうしても {STR_VAR_1}が ほしーっ!\l……と\l心の 叫びを 聞かれて しまった!\p聞いた からには\nきみの {STR_VAR_1}と ボクの {STR_VAR_2}を\lもちろん 交換 するでしょ!$"
 
 FortreeCity_House1_Text_MonYouTakeCare:
-	.string "{JPN}おー やったー!\p{STR_VAR_1} よくきたなー!\n{STR_VAR_2} げんきで やれよー!$"
+	.string "{JPN}おー やったー!\p{STR_VAR_1} よく来たなー!\n{STR_VAR_2} 元気で やれよー!$"
 
 FortreeCity_House1_Text_ThisIsntAMon:
 	.string "いやソレ\n{STR_VAR_1}じゃないでしょ$"
 
 FortreeCity_House1_Text_YouWontTradeMe:
-	.string "え こうかん しないの?\nこころの さけびを きいたくせに……$"
+	.string "え 交換 しないの?\n心の 叫びを 聞いたくせに……$"
 
 FortreeCity_House1_Text_GoingToMakeVolbeatStrong:
-	.string "よし いまから\nバルビートを つよく するぞー!\lプラスルも つよく してやってよ!$"
+	.string "よし 今から\nバルビートを 強く するぞー!\lプラスルも 強く してやってよ!$"
 
 FortreeCity_House1_Text_TradingMemoriesWithOthers:
-	.string "ひとと ポケモンを こうかん する……\pつまりは それぞれの\nおもいでを こうかん しているのじゃな$"
+	.string "人と ポケモンを 交換 する……\pつまりは それぞれの\n思い出を 交換 しているのじゃな$"
 
 FortreeCity_House1_Text_Zigzagoon:
 	.string "ジグザグマ『グモモォ?$"

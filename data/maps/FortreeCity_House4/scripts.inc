@@ -63,19 +63,19 @@ FortreeCity_House4_EventScript_Wingull::
 	end
 
 FortreeCity_House4_Text_BringsWorldCloserTogether:
-	.string "ポケモンと いることで\nなかの いい ともだちが ふえていく……\pこうして せかいは つながって いくのね!\nすてきだわ!$"
+	.string "ポケモンと いることで\n仲の いい 友だちが 増えていく……\pこうして 世界は つながって いくのね!\n素敵だわ!$"
 
 FortreeCity_House4_Text_GoBirdPokemon:
-	.string "それっ!\nゆけっ とりポケモン$"
+	.string "それっ!\nゆけっ 鳥ポケモン$"
 
 FortreeCity_House4_Text_AskedWingullToRunErrand:
-	.string "えへへ キャモメに\nちょっと おつかいを たのんだのさ$"
+	.string "えへへ キャモメに\nちょっと お使いを たのんだのさ$"
 
 FortreeCity_House4_Text_WelcomeWingullTakeMentalHerb:
-	.string "よーし!\nおかえり キャモメ!\pあれえ? なに もってるんだ?\pメンタルハーブ かあ……\nどこかで ひろったんだな\pでも ぼく トレーナーじゃ ないからな\nきみに あげるよ!$"
+	.string "よーし!\nお帰り キャモメ!\pあれえ? 何 持ってるんだ?\pメンタルハーブ かあ……\nどこかで ひろったんだな\pでも ぼく トレーナーじゃ ないからな\nきみに あげるよ!$"
 
 FortreeCity_House4_Text_FriendsFarAwayThanksToWingull:
-	.string "キャモメの おかげで\nとおくの ともだちとも なかよし なのさ!$"
+	.string "キャモメの おかげで\n遠くの 友だちとも 仲良し なのさ!$"
 
 FortreeCity_House4_Text_Wingull:
 	.string "キャモメ『ぴひょー!$"

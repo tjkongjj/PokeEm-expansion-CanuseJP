@@ -55,11 +55,11 @@ LilycoveCity_DepartmentStore_3F_EventScript_Woman::
 	end
 
 LilycoveCity_DepartmentStore_3F_Text_ItemsBestForTougheningPokemon:
-	.string "てっとりばやく ポケモンを つよくするなら\nどうぐを あたえるのが いちばん!\pタウリンなら こうげきりょく アップ!\nリゾチウムなら とくこう アップ だぜ!$"
+	.string "手っ取り早く ポケモンを 強くするなら\n道具を 与えるのが 一番!\pタウリンなら 攻撃力 アップ!\nリゾチウムなら 特攻 アップ だぜ!$"
 
 LilycoveCity_DepartmentStore_3F_Text_WantMoreEndurance:
-	.string "じょうぶな ポケモンに\nなって ほしいからね\pブロムヘキシンで ぼうぎょりょくを あげるか\nキトサンで とくぼうを あげるか\lいま かんがえている ところ なんだ$"
+	.string "丈夫な ポケモンに\nなって 欲しいからね\pブロムヘキシンで 防御力を 上げるか\nキトサンで 特防を 上げるか\l今 考えている ところ なんだ$"
 
 LilycoveCity_DepartmentStore_3F_Text_GaveCarbosToSpeedUpMon:
-	.string "ポケモンにね\nインドメタシンを あげたら\lすばやさが あがったの!$"
+	.string "ポケモンにね\nインドメタシンを あげたら\l素早さが 上がったの!$"
 

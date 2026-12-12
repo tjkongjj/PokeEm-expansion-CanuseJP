@@ -88,7 +88,7 @@ ContestShop_Text_Confirm:
 	.string "{JPN}{STR_VAR_1}を\n1つ 10BPで 交換する？$"
 
 ContestShop_Text_Received:
-	.string "{JPN}{PLAYER}は\n{STR_VAR_1}を てにいれた！$"
+	.string "{JPN}{PLAYER}は\n{STR_VAR_1}を 手に入れた!$"
 
 ContestShop_Text_NotEnoughBP:
 	.string "{JPN}BPが 足りない みたいだね。$"
@@ -1102,7 +1102,7 @@ LilycoveCity_ContestLobby_Text_ReceivedARibbon:
 	.string "{JPN}{PLAYER}は リボンを もらった!$"
 
 LilycoveCity_ContestLobby_Text_PutTheRibbonOnMon:
-	.string "{JPN}{PLAYER}は リボンを\n{STR_VAR_1}に つけて あげた!$"
+	.string "{JPN}{PLAYER}は リボンを\n{STR_VAR_1}に 付けて あげた!$"
 
 LilycoveCity_ContestLobby_Text_OkaySeeYou:
 	.string "{JPN}それじゃね!$"

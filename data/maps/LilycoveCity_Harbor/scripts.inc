@@ -535,42 +535,42 @@ LilycoveCity_Harbor_Movement_SailorBoardWithBrineyEast:
 	step_end
 
 LilycoveCity_Harbor_Text_FerryUnavailable:
-	.string "えっ? ふね ですか?\pもうしわけ ございません げんざい\nれんらくせんは ないんです……$"
+	.string "えっ? 船 ですか?\p申し訳 ございません 現在\n連絡船は ないんです……$"
 
 LilycoveCity_Harbor_Text_MayISeeYourTicket:
-	.string "れんらくせんを ごりよう ですね!\n"
-	.string "チケットは おもち でしょうか?$"
+	.string "連絡船を ご利用 ですね!\n"
+	.string "チケットは お持ち でしょうか?$"
 
 LilycoveCity_Harbor_Text_NoTicket:
-	.string "{PLAYER}は\nチケットを もっていない!\p……もうしわけ ありません!\pふねに のれるのは\nチケットの ある かた だけです$"
+	.string "{PLAYER}は\nチケットを 持っていない!\p……申し訳 ありません!\p船に 乗れるのは\nチケットの ある 方 だけです$"
 
 LilycoveCity_Harbor_Text_FlashTicketWhereTo:
 	.string "{PLAYER}は\n"
-	.string "ふねのチケットを みせた!\p"
-	.string "はい！ けっこう です！\p"
-	.string "いきさきは どちら でしょう？$"
+	.string "船のチケットを 見せた!\p"
+	.string "はい! 結構 です!\p"
+	.string "行き先は どちら でしょう?$"
 
 LilycoveCity_Harbor_Text_SailAnotherTime:
-	.string "また ごりよう ください！$"
+	.string "また ご利用 ください!$"
 
 LilycoveCity_Harbor_Text_SlateportItIs:
-	.string "カイナシティ ですね！$"
+	.string "カイナシティ ですね!$"
 
 LilycoveCity_Harbor_Text_BattleFrontierItIs:
-	.string "バトルフロンティア ですね！$"
+	.string "バトルフロンティア ですね!$"
 
 LilycoveCity_Harbor_Text_PleaseBoard:
-	.string "れんらくせんに のって おまちください$"
+	.string "連絡船に 乗って お待ちください$"
 
 LilycoveCity_Harbor_Text_WhereWouldYouLikeToGo:
-	.string "いきさきは どちら でしょう？$"
+	.string "行き先は どちら でしょう?$"
 
 LilycoveCity_Harbor_Text_SailorFerryUnavailable:
-	.string "れんらくせんが かんせい しないと\nふなのり というものは ヒマだぜ……\pカイナの ぞうせんじょの れんちゅう\nしゃかりきに がんばって くれよな$"
+	.string "連絡船が 完成 しないと\n船乗り というものは ヒマだぜ……\pカイナの 造船所の 連中\nしゃかりきに 頑張って くれよな$"
 
 LilycoveCity_Harbor_Text_SailorFerryAvailable:
-	.string "やっと れんらくせん タイドリップごうが\n"
-	.string "うんこう するように なったんだ！\p"
-	.string "カイナの ぞうせんじょの みんな\n"
-	.string "たいへん だったろうな\l"
-	.string "これからは おれが いそがしくなるぞ！$"
+	.string "やっと 連絡船 タイドリップ号が\n"
+	.string "運航 するように なったんだ!\p"
+	.string "カイナの 造船所の みんな\n"
+	.string "大変 だったろうな\l"
+	.string "これからは おれが 忙しくなるぞ!$"

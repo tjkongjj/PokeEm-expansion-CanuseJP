@@ -10,8 +10,8 @@ FortreeCity_House3_EventScript_SchoolKidM::
 	end
 
 FortreeCity_House3_Text_MetStevenHadAmazingPokemon:
-	.string "ポケモンずかんで\nおもいだした ことが あるよ\pめずらしい いしを さがしてるとき\nダイゴって トレーナーと であったけど\lあいつの ポケモン すごいね!\pめずらしい だけでなく\nおそろしいほど きたえられてた!\pもしかしたら この まちの\nジムリーダーよりも つよいかも……$"
+	.string "ポケモン図鑑で\n思い出した ことが あるよ\p珍しい 石を 探してるとき\nダイゴって トレーナーと 出会ったけど\lあいつの ポケモン すごいね!\p珍しい だけでなく\n恐ろしいほど 鍛えられてた!\pもしかしたら この 町の\nジムリーダーよりも 強いかも……$"
 
 FortreeCity_House3_Text_OhYouHavePokedex:
-	.string "きみの もっている それ なに?\p…… …… ……\pへー ポケモンずかん っていうんだ?\nすごいねえ!$"
+	.string "きみの 持っている それ 何?\p…… …… ……\pへー ポケモン図鑑 っていうんだ?\nすごいねえ!$"
 
