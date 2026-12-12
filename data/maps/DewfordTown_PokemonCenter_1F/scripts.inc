@@ -25,11 +25,11 @@ DewfordTown_PokemonCenter_1F_EventScript_Man::
 	end
 
 DewfordTown_PokemonCenter_1F_Text_StoneCavern:
-	.string "まちの はずれの いしのどうくつ には\n"
-	.string "めずらしい いしが あるって きいたわ$"
+	.string "町の 外れの いしのどうくつ には\n"
+	.string "珍しい 石が あるって 聞いたわ$"
 
 DewfordTown_PokemonCenter_1F_Text_FaintedMonCanUseHM:
-	.string "つかれて たたかうことの できない\n"
-	.string "ポケモンだって ひでんと いわれる\l"
-	.string "わざは つかうことが できるよ！$"
+	.string "疲れて 戦うことの できない\n"
+	.string "ポケモンだって 秘伝と 言われる\l"
+	.string "技は 使うことが できるよ!$"
 

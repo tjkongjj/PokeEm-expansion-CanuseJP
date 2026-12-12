@@ -283,115 +283,115 @@ DewfordTown_Gym_EventScript_GymStatue::
 	end
 
 DewfordTown_Gym_Text_GymGuideAdvice:
-	.string "げんき しとぉや!!\n"
-	.string "{JPN}チャンピオンを めざす {PLAYER}!!\p"
+	.string "元気 しとぉや!!\n"
+	.string "{JPN}チャンピオンを 目指す {PLAYER}!!\p"
 	.string "{JPN}ムロタウン ジムの リーダー トウキは\n"
-	.string "{JPN}かくとうタイプ ポケモンの つかいてだ!\p"
-	.string "{JPN}ノーマルタイプで むかうと\n"
-	.string "{JPN}きびしぃー いちげきを くらうから\l"
-	.string "{JPN}きを つけたほうが いいぞ!\p"
-	.string "{JPN}しかも! この ジムの なかは\n"
-	.string "{JPN}うみのそこ みたいに くらいんだ!\p"
-	.string "{JPN}でも! トレーナーを ひとり たおすごとに\n"
-	.string "{JPN}だんだん あかるく なって いくぞ!\p"
-	.string "{JPN}じゃ きばってこォー!!$"
+	.string "{JPN}かくとうタイプ ポケモンの 使い手だ!\p"
+	.string "{JPN}ノーマルタイプで 向かうと\n"
+	.string "{JPN}厳しぃー 一撃を 食らうから\l"
+	.string "{JPN}気を 付けたほうが いいぞ!\p"
+	.string "{JPN}しかも! この ジムの 中は\n"
+	.string "{JPN}海の底 みたいに 暗いんだ!\p"
+	.string "{JPN}でも! トレーナーを 一人 倒すごとに\n"
+	.string "{JPN}だんだん 明るく なって いくぞ!\p"
+	.string "{JPN}じゃ 気張ってこォー!!$"
 
 DewfordTown_Gym_Text_GymGuidePostVictory:
-	.string "うおォ! ずいぶん あかるく なったな!\p"
-	.string "{JPN}きみの みらいも あかるいぞ!$"
+	.string "うおォ! 随分 明るく なったな!\p"
+	.string "{JPN}君の 未来も 明るいぞ!$"
 
 DewfordTown_Gym_Text_TakaoIntro:
-	.string "ちから こそ せいぎっ!\n"
+	.string "力 こそ 正義っ!\n"
 	.string "{JPN}ドリャーッ!!$"
 
 DewfordTown_Gym_Text_TakaoDefeat:
-	.string "ちからぶそく だった……!$"
+	.string "力不足 だった……!$"
 
 DewfordTown_Gym_Text_TakaoPostBattle:
-	.string "じゅう よく ごうを せいす!\n"
-	.string "{JPN}みごとな たたかいぶり だった!$"
+	.string "柔 よく 剛を 制す!\n"
+	.string "{JPN}見事な 戦いぶり だった!$"
 
 DewfordTown_Gym_Text_JocelynIntro:
-	.string "トウキさまと たたかうまでも ないわ!\n"
-	.string "{JPN}わたしが たおして あげる!$"
+	.string "トウキさまと 戦うまでも ないわ!\n"
+	.string "{JPN}わたしが 倒して あげる!$"
 
 DewfordTown_Gym_Text_JocelynDefeat:
 	.string "まさか……\n"
-	.string "{JPN}こんなに かんたんに やられるなんて$"
+	.string "{JPN}こんなに 簡単に やられるなんて$"
 
 DewfordTown_Gym_Text_JocelynPostBattle:
-	.string "この まけを むだに しないため\n"
-	.string "{JPN}もっと とっくん する!\p"
+	.string "この 負けを 無駄に しないため\n"
+	.string "{JPN}もっと 特訓 する!\p"
 	.string "{JPN}そして いつかは ジムリーダーに……\p"
 	.string "{JPN}いえ ポケモンリーグの\n"
 	.string "{JPN}チャンピオンに なるわよ!$"
 
 DewfordTown_Gym_Text_LauraIntro:
-	.string "あたしを あまく みない ことね!\n"
-	.string "{JPN}ないても しらないわよ!$"
+	.string "あたしを 甘く 見ない ことね!\n"
+	.string "{JPN}泣いても 知らないわよ!$"
 
 DewfordTown_Gym_Text_LauraDefeat:
 	.string "わぁーーーん!\n"
-	.string "{JPN}まけたーーーっ!$"
+	.string "{JPN}負けたーーーっ!$"
 
 DewfordTown_Gym_Text_LauraPostBattle:
-	.string "くらやみの なかで たたかうことで\n"
-	.string "{JPN}こころを きたえるの\p"
-	.string "{JPN}でも まっくら だから\n"
-	.string "{JPN}トウキさまの おかおを みられない……$"
+	.string "暗闇の 中で 戦うことで\n"
+	.string "{JPN}心を 鍛えるの\p"
+	.string "{JPN}でも 真っ暗 だから\n"
+	.string "{JPN}トウキさまの お顔を 見られない……$"
 
 DewfordTown_Gym_Text_LilithIntro:
 	.string "うふふ……!\n"
-	.string "{JPN}くらくて まよっているの かな?$"
+	.string "{JPN}暗くて 迷っているの かな?$"
 
 DewfordTown_Gym_Text_LilithDefeat:
-	.string "なによ もう\n"
-	.string "{JPN}しらない!$"
+	.string "何よ もう\n"
+	.string "{JPN}知らない!$"
 
 DewfordTown_Gym_Text_LilithPostBattle:
-	.string "あなた なんて このまま まよって\n"
-	.string "{JPN}いりぐちに もどっちゃえば いーのよ!$"
+	.string "あなた なんて このまま 迷って\n"
+	.string "{JPN}入り口に 戻っちゃえば いーのよ!$"
 
 DewfordTown_Gym_Text_BrendenIntro:
-	.string "うみの おとこの いじを\n"
-	.string "{JPN}みせつけて やるぜぃ!$"
+	.string "海の 男の 意地を\n"
+	.string "{JPN}見せつけて やるぜぃ!$"
 
 DewfordTown_Gym_Text_BrendenDefeat:
 	.string "どうしたぃ!\n"
-	.string "{JPN}おれと した ことが……$"
+	.string "{JPN}俺と した ことが……$"
 
 DewfordTown_Gym_Text_BrendenPostBattle:
 	.string "おう! あんたなら\n"
-	.string "{JPN}ジムリーダーに いどむに ふさわしいぜぃ!$"
+	.string "{JPN}ジムリーダーに 挑むに 相応しいぜぃ!$"
 
 DewfordTown_Gym_Text_CristianIntro:
-	.string "ここを とおる なら\n"
-	.string "{JPN}この わしを たおしてから じゃ!$"
+	.string "ここを 通る なら\n"
+	.string "{JPN}この わしを 倒してから じゃ!$"
 
 DewfordTown_Gym_Text_CristianDefeat:
 	.string "むうーん!\n"
-	.string "{JPN}すごく つよい……!$"
+	.string "{JPN}凄く 強い……!$"
 
 DewfordTown_Gym_Text_CristianPostBattle:
-	.string "わしの まけじゃ!\n"
-	.string "{JPN}がんばって バッジ とってこいよ!$"
+	.string "わしの 負けじゃ!\n"
+	.string "{JPN}頑張って バッジ 取ってこいよ!$"
 
 DewfordTown_Gym_Text_BrawlyIntro:
 	.string "ボクは ムロ ポケモンジム\n"
 	.string "{JPN}リーダーの トウキ!\p"
-	.string "{JPN}この あたりの\n"
-	.string "{JPN}はげしい なみに もまれ……\p"
-	.string "{JPN}くらい どうくつで\n"
-	.string "{JPN}しゅぎょう して いるのさ!\p"
-	.string "{JPN}ボクに ちょうせん しよう という\n"
-	.string "{JPN}キミの じつりょく……\l"
-	.string "{JPN}どれほどの ものか みせて もらうよ!$"
+	.string "{JPN}この 辺りの\n"
+	.string "{JPN}激しい 波に 揉まれ……\p"
+	.string "{JPN}暗い 洞窟で\n"
+	.string "{JPN}修行 して いるのさ!\p"
+	.string "{JPN}ボクに 挑戦 しよう という\n"
+	.string "{JPN}キミの 実力……\l"
+	.string "{JPN}どれほどの ものか 見せて もらうよ!$"
 
 DewfordTown_Gym_Text_BrawlyDefeat:
-	.string "ううーん よそう していたより\n"
+	.string "ううーん 予想 していたより\n"
 	.string "{JPN}キミは ビッグウェーブ!\p"
-	.string "{JPN}わかった!\n"
-	.string "{JPN}この バッジを もっていきな!$"
+	.string "{JPN}分かった!\n"
+	.string "{JPN}この バッジを 持っていきな!$"
 
 DewfordTown_Gym_Text_ReceivedKnuckleBadge:
 	.string "{PLAYER}は トウキから\n"
@@ -400,61 +400,61 @@ DewfordTown_Gym_Text_ReceivedKnuckleBadge:
 DewfordTown_Gym_Text_KnuckleBadgeInfoTakeThis:
 	.string "ナックルバッジには\n"
 	.string "{JPN}レベル30までの ポケモンなら\l"
-	.string "{JPN}ひとから もらった ポケモンでも\l"
-	.string "{JPN}すなおに する こうかが ある!\p"
-	.string "{JPN}それに たたかって いなくても\n"
-	.string "{JPN}ひでんわざの フラッシュを つかえる!\p"
+	.string "{JPN}人から もらった ポケモンでも\l"
+	.string "{JPN}素直に する 効果が ある!\p"
+	.string "{JPN}それに 戦って いなくても\n"
+	.string "{JPN}秘伝技の フラッシュを 使える!\p"
 	.string "{JPN}この わざマシン\n"
-	.string "{JPN}よかったら つかいな!$"
+	.string "{JPN}良かったら 使いな!$"
 
 DewfordTown_Gym_Text_ExplainBulkUp:
 	.string "その わざマシン08 には\n"
-	.string "{JPN}ビルドアップが はいっている!\p"
-	.string "{JPN}こうげきりょくと ぼうぎょりょくを\n"
-	.string "{JPN}あげる わざ なのさ!\p"
+	.string "{JPN}ビルドアップが 入っている!\p"
+	.string "{JPN}攻撃力と 防御力を\n"
+	.string "{JPN}上げる 技 なのさ!\p"
 	.string "{JPN}…… …… ……$"
 
 DewfordTown_Gym_Text_RegisteredBrawly:
 	.string "ジムリーダー トウキを\n"
-	.string "{JPN}ポケナビに とうろく した!$"
+	.string "{JPN}ポケナビに 登録 した!$"
 
 DewfordTown_Gym_Text_BrawlyPostBattle:
-	.string "キミの さいのうは\n"
-	.string "{JPN}いつのひか おおきな なみと なって\p"
-	.string "{JPN}ポケモン トレーナーたちの あいだに\n"
-	.string "{JPN}おどろきの あらしを まきおこすだろう!$"
+	.string "キミの 才能は\n"
+	.string "{JPN}いつの日か 大きな 波と なって\p"
+	.string "{JPN}ポケモン トレーナーたちの 間に\n"
+	.string "{JPN}驚きの 嵐を 巻き起こすだろう!$"
 
 DewfordTown_Gym_Text_GymStatue:
 	.string "ムロタウン ポケモンジム$"
 
 DewfordTown_Gym_Text_GymStatueCertified:
 	.string "ムロタウン ポケモンジム\p"
-	.string "{JPN}トウキ にんてい トレーナー!\n"
+	.string "{JPN}トウキ 認定 トレーナー!\n"
 	.string "{JPN}{PLAYER}$"
 
 DewfordTown_Gym_Text_BrawlyPreRematch:
-	.string "トウキ『なみというのは いちど ひいても\n"
-	.string "{JPN}いつか かならず はまべに もどってくる\p"
+	.string "トウキ『波というのは 一度 引いても\n"
+	.string "{JPN}いつか 必ず 浜辺に 戻ってくる\p"
 	.string "{JPN}キミほどの ビッグウェーブだ\n"
-	.string "{JPN}きっと また くると おもっていたよ!\p"
-	.string "{JPN}さあ どれほど たかさを ましたのか\n"
-	.string "{JPN}ボクに みせてくれ!$"
+	.string "{JPN}きっと また 来ると 思っていたよ!\p"
+	.string "{JPN}さあ どれほど 高さを 増したのか\n"
+	.string "{JPN}ボクに 見せてくれ!$"
 
 DewfordTown_Gym_Text_BrawlyRematchDefeat:
 	.string "わーおっ!\n"
-	.string "{JPN}キミに のみこまれそうだ!$"
+	.string "{JPN}キミに 飲み込まれそうだ!$"
 
 DewfordTown_Gym_Text_BrawlyPostRematch:
-	.string "トウキ『やっぱり ポケモン しょうぶは\n"
-	.string "{JPN}そこが みえないほど ふかく ひろい!\l"
-	.string "{JPN}まるで ホウエンの うみの ようだね!$"
+	.string "トウキ『やっぱり ポケモン 勝負は\n"
+	.string "{JPN}底が 見えないほど 深く 広い!\l"
+	.string "{JPN}まるで ホウエンの 海の ようだね!$"
 
 DewfordTown_Gym_Text_BrawlyRematchNeedTwoMons:
-	.string "トウキ『なみというのは いちど ひいても\n"
-	.string "{JPN}いつか かならず はまべに もどってくる\p"
+	.string "トウキ『波というのは 一度 引いても\n"
+	.string "{JPN}いつか 必ず 浜辺に 戻ってくる\p"
 	.string "{JPN}キミほどの ビッグウェーブだ\n"
-	.string "{JPN}きっと また くると おもっていたよ!\p"
-	.string "{JPN}……あれ? たたかえる ポケモンを\n"
-	.string "{JPN}1ひきしか もっていないんだね\p"
-	.string "{JPN}すまないけど 2ひき いじょうの\n"
-	.string "{JPN}ポケモンを もって また きてくれよ$"
+	.string "{JPN}きっと また 来ると 思っていたよ!\p"
+	.string "{JPN}……あれ? 戦える ポケモンを\n"
+	.string "{JPN}1匹しか 持っていないんだね\p"
+	.string "{JPN}済まないけど 2匹 以上の\n"
+	.string "{JPN}ポケモンを 持って また 来てくれよ$"

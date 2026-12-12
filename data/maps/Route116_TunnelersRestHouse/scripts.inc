@@ -28,26 +28,26 @@ Route116_TunnelersRestHouse_EventScript_TunnelOpened::
 	end
 
 Route116_TunnelersRestHouse_Text_WeHadToStopBoring:
-	.string "あの カナシダトンネル……\pはじめは たくさんの にんげんと\nさいしんの キカイで ほりすすんでいた\pだが そのまま ほりすすむと\nあたりの ポケモンに\lあくえいきょうを あたえる らしくてね\pで おれら どうしようもなく\nここで ぼんやりと しているわけさ$"
+	.string "あの カナシダトンネル……\p初めは たくさんの 人間と\n最新の キカイで 掘り進んでいた\pだが そのまま 掘り進むと\n辺りの ポケモンに\l悪影響を 与える らしくてね\pで 俺ら どうしようもなく\nここで ぼんやりと しているわけさ$"
 
 Route116_TunnelersRestHouse_Text_ManDiggingHisWayToVerdanturf:
-	.string "どうしても シダケに いきたい\n"
-	.string "やつが じぶんの ちから だけで\l"
-	.string "トンネルを ほっているよ\p"
-	.string "にんげんの ちからで すこしずつ ほれば\n"
-	.string "ポケモンを おどろかせなくて すむし\l"
-	.string "まわりの しぜんにも わるい えいきょうを\l"
-	.string "あたえないで すむって いってな$"	
+	.string "どうしても シダケに 行きたい\n"
+	.string "やつが 自分の 力 だけで\l"
+	.string "トンネルを 掘っているよ\p"
+	.string "人間の 力で 少しずつ 掘れば\n"
+	.string "ポケモンを 驚かせなくて 済むし\l"
+	.string "周りの 自然にも 悪い 影響を\l"
+	.string "与えないで 済むって 言ってな$"	
 
 Route116_TunnelersRestHouse_Text_GetToVerdanturfWithoutTunnel:
-	.string "トンネルを つかわずに ここから\n"
-	.string "シダケに いくなら うみを わたり\l"
+	.string "トンネルを 使わずに ここから\n"
+	.string "シダケに 行くなら 海を 渡り\l"
 	.string "ムロから カイナ そして\l"
-	.string "キンセツを とおって いくしか ないな！$"
+	.string "キンセツを 通って 行くしか ないな!$"
 
 Route116_TunnelersRestHouse_Text_TunnelHasGoneThrough:
-	.string "なんでも シダケ までの\n"
-	.string "トンネルが つうじた らしいぞ！\p"
-	.string "ねがい つづければ\n"
-	.string "いつかは かなう って ことなんだな！$"
+	.string "何でも シダケ までの\n"
+	.string "トンネルが 通じた らしいぞ!\p"
+	.string "願い 続ければ\n"
+	.string "いつかは 叶う って ことなんだな!$"
 

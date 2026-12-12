@@ -628,79 +628,79 @@ DewfordTown_EventScript_PhraseNotTrendyEnough::
 	end
 
 DewfordTown_Text_TinyIslandCommunity:
-	.string "ムロタウンって ちいさな しま だから\nなにかが はやりだすと\lみんな すぐに まねを するのよね$"
+	.string "ムロタウンって 小さな 島 だから\n何かが 流行りだすと\lみんな すぐに 真似を するのよね$"
 
 DewfordTown_Text_TownSign:
-	.string "ここは ムロ タウン\nあおい うみに うかぶ ちいさな しま$"
+	.string "ここは ムロ タウン\n青い 海に 浮かぶ 小さな 島$"
 
 DewfordTown_Text_GymSign:
 	.string "ムロ タウン ポケモンジム\nリーダー トウキ\lかくとう ビッグウェーブ!$"
 
 DewfordTown_Text_HallSign:
-	.string "「ムロの しゅうかいじょ」\nみんなの じょうほう こうかんの ばしょ$"
+	.string "「ムロの 集会所」\nみんなの 情報 交換の 場所$"
 
 Route104_Text_LandedInDewfordDeliverLetter:
-	.string "ハギ『ほい! ムロに とうちゃく!\pたしか ダイゴとやらに\nてがみを とどけるんだったな!$"
+	.string "ハギ『ほい! ムロに 到着!\p確か ダイゴとやらに\n手紙を 届けるんだったな!$"
 
 DewfordTown_Text_SetSailBackToPetalburg:
-	.string "ハギ『てがみは とどけたのかい?\pそれとも トウカに もどるのかね?$"
+	.string "ハギ『手紙は 届けたのかい?\pそれとも トウカに 戻るのかね?$"
 
 DewfordTown_Text_PetalburgWereSettingSail2:
-	.string "ハギ『では トウカに もどると しよう!\pよっしゃ! いくぞ ピーコちゃん!$"
+	.string "ハギ『では トウカに 戻ると しよう!\pよっしゃ! 行くぞ ピーコちゃん!$"
 
 DewfordTown_Text_GoDeliverIllBeWaiting:
-	.string "ハギ『では てがみを とどけておいで\nわしは ここで まっておるから$"
+	.string "ハギ『では 手紙を 届けておいで\nわしは ここで 待っておるから$"
 
 DewfordTown_Text_BrineyLandedInDewford:
-	.string "ハギ『ほい! ムロタウンに とうちゃく!\pふねに のりたくなったら\nまた わしに こえを かけておくれ!$"
+	.string "ハギ『ほい! ムロタウンに 到着!\p船に 乗りたくなったら\nまた わしに 声を かけておくれ!$"
 
 DewfordTown_Text_WhereAreWeBound:
-	.string "ハギ『やあ! きみのため なら\nいつでも ふねを だそう!\pきみが いきたいのは どこ かな?$"
+	.string "ハギ『やあ! 君のため なら\nいつでも 船を 出そう!\p君が 行きたいのは どこ かな?$"
 
 DewfordTown_Text_PetalburgWereSettingSail:
-	.string "ハギ『トウカシティ か\pよっしゃ! いくぞ ピーコちゃん!$"
+	.string "ハギ『トウカシティ か\pよっしゃ! 行くぞ ピーコちゃん!$"
 
 DewfordTown_Text_SlateportWereSettingSail:
-	.string "ハギ『カイナシティ か\pよっしゃ! いくぞ ピーコちゃん!$"
+	.string "ハギ『カイナシティ か\pよっしゃ! 行くぞ ピーコちゃん!$"
 
 DewfordTown_Text_JustTellMeWhenYouNeedToSetSail:
-	.string "ハギ『ふねに のる ひつようが あるときは\nいつでも こえを かけておくれ$"
+	.string "ハギ『船に 乗る 必要が あるときは\nいつでも 声を かけておくれ$"
 
 DewfordTown_Text_GettingItchToFish:
-	.string "このへんは つりの めいしょ なんだ\nきみも つりが したくなった?$"
+	.string "この辺は 釣りの 名所 なんだ\n君も 釣りが したくなった?$"
 
 DewfordTown_Text_GiveYouOneOfMyRods:
-	.string "うんうん うれしいな\nわたしの つりざお わけてあげよう!$"
+	.string "うんうん 嬉しいな\nわたしの つりざお 分けてあげよう!$"
 
 DewfordTown_Text_ThrowInFishingAdvice:
-	.string "よーしっ だいサービス!\nつりの コツも せつめい しておくよ!\pまずは すいめんに むかって\nつりざおを つかう!\pそして きもちを しゅうちゅう させ……\nひいてる ひいてる!! となったら\lすばやく つりざおを ひくんだ!\pすぐに ひきあげられる ときも あるけど\nおおものは なんども タイミングを\lあわせる ひつようが あるんだよ!$"
+	.string "よーしっ 大サービス!\n釣りの コツも 説明 しておくよ!\pまずは 水面に 向かって\nつりざおを 使う!\pそして 気持ちを 集中 させ……\n引いてる 引いてる!! となったら\l素早く つりざおを 引くんだ!\pすぐに 引き上げられる ときも あるけど\n大物は 何度も タイミングを\l合わせる 必要が あるんだよ!$"
 
 DewfordTown_Text_ThatsTooBadThen:
-	.string "あらら……\nそれは ざんねん$"
+	.string "あらら……\nそれは 残念$"
 
 DewfordTown_Text_HowsYourFishing:
-	.string "よっ!\nつりの ちょうしは どう?$"
+	.string "よっ!\n釣りの 調子は どう?$"
 
 DewfordTown_Text_GreatHaulInSomeBigOnes:
-	.string "そうか! そりゃ すごい!\nおおものを つりあげて くれよ!$"
+	.string "そうか! そりゃ 凄い!\n大物を 釣り上げて くれよ!$"
 
 DewfordTown_Text_FishingAdvice:
-	.string "なんだよ ガッカリ しないでよ!\nつりの コツを おしえて あげるから!\pまずは すいめんに むかって\nつりざおを つかう!\pそして きもちを しゅうちゅう させ……\nひいてる ひいてる!! となったら\lすばやく つりざおを ひくんだ!\pすぐに ひきあげられる ときも あるけど\nおおものは なんども タイミングを\lあわせる ひつようが あるんだよ!$"
+	.string "なんだよ ガッカリ しないでよ!\n釣りの コツを 教えて あげるから!\pまずは 水面に 向かって\nつりざおを 使う!\pそして 気持ちを 集中 させ……\n引いてる 引いてる!! となったら\l素早く つりざおを 引くんだ!\pすぐに 引き上げられる ときも あるけど\n大物は 何度も タイミングを\l合わせる 必要が あるんだよ!$"
 
 DewfordTown_Text_XIsTheBiggestHappeningThingRight:
-	.string "ぼく はやってる ものが すきで\nいつも チェック してるんだ\pねぇ 『{STR_VAR_1}』って\nしってるかい?\pもちろん しってるよね!\pだって いま\n『{STR_VAR_1}』が\lだいりゅうこう してるからね!\pきみの まわりでも\n『{STR_VAR_1}』が\lはやってる だろ?$"
+	.string "ぼく 流行ってる ものが 好きで\nいつも チェック してるんだ\pねぇ 『{STR_VAR_1}』って\n知ってるかい?\pもちろん 知ってるよね!\pだって 今\n『{STR_VAR_1}』が\l大流行 してるからね!\pきみの まわりでも\n『{STR_VAR_1}』が\l流行ってる だろ?$"
 
 DewfordTown_Text_TellMeWhatsNewAndIn:
-	.string "え?\nはやって ないの!?\pじゃあ いま なにが はやってるか\nきかせてよ!$"
+	.string "え?\n流行って ないの!?\pじゃあ 今 何が 流行ってるか\n聞かせてよ!$"
 
 DewfordTown_Text_OfCourseIKnowAboutThat:
-	.string "え? 『{STR_VAR_2}』?\p……\p…あ! あぁ!\nしってる しってるよ!\pもっ もちろん しってるさ!\n『{STR_VAR_2}』 だろ?\pいいよね!\n『{STR_VAR_2}』 って!\pいま すごく はやってる よね\nぼくが しらないはず ないじゃ ないか!\p『{STR_VAR_1}』 なんて\nもう じだいおくれ\pいまは 『{STR_VAR_2}』の\nじだい だね!$"
+	.string "え? 『{STR_VAR_2}』?\p……\p…あ! あぁ!\n知ってる 知ってるよ!\pもっ もちろん 知ってるさ!\n『{STR_VAR_2}』 だろ?\pいいよね!\n『{STR_VAR_2}』 って!\p今 すごく 流行ってる よね\nぼくが 知らないはず ないじゃ ないか!\p『{STR_VAR_1}』 なんて\nもう 時代おくれ\p今は 『{STR_VAR_2}』の\n時代 だね!$"
 
 DewfordTown_Text_XHuhIThinkYIsCool:
-	.string "ふーん\n『{STR_VAR_2}』 か…\pでも ぼくは\n『{STR_VAR_1}』 のほうが\lいいと おもうけどね$"
+	.string "ふーん\n『{STR_VAR_2}』 か…\pでも ぼくは\n『{STR_VAR_1}』 のほうが\lいいと 思うけどね$"
 
 DewfordTown_Text_HearOfAnyTrendsComeShareWithMe:
-	.string "じゃあ あたらしい りゅうこうが あったら\nまた きかせて くれよ!$"
+	.string "じゃあ 新しい 流行が あったら\nまた 聞かせて くれよ!$"
 
 DewfordTown_Text_YeahDefinitionOfInRightNow:
-	.string "そうだろ!\pやっぱり いまは\n『{STR_VAR_1}』 だよね!$"
+	.string "そうだろ!\pやっぱり 今は\n『{STR_VAR_1}』 だよね!$"

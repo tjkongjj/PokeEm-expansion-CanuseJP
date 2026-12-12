@@ -80,20 +80,20 @@ GraniteCave_StevensRoom_Movement_StevenExitSouth:
 	step_end
 
 GraniteCave_StevensRoom_Text_ImStevenLetterForMe:
-	.string "ボクの なまえは ダイゴ\pめずらしい いしに きょうみが あって\nあちこち たび してるんだよ\pえっ?\nボクに てがみ……?$"
+	.string "ボクの 名前は ダイゴ\p珍しい 石に 興味が あって\nあちこち 旅 してるんだよ\pえっ?\nボクに 手紙……?$"
 
 GraniteCave_StevensRoom_Text_ThankYouTakeThis:
-	.string "ダイゴ『うん ありがとう\pわざわざ とどけて くれたんだ\nなにか おれいを させてもらうよ\pそうだね\nこの わざマシンを あげよう\pはがねのつばさ といって\nボクの おきにいりの わざ だから$"
+	.string "ダイゴ『うん ありがとう\pわざわざ 届けて くれたんだ\n何か お礼を させてもらうよ\pそうだね\nこの わざマシンを あげよう\pはがねのつばさ といって\nボクの お気に入りの わざ だから$"
 
 GraniteCave_StevensRoom_Text_CouldBecomeChampionLetsRegister:
-	.string "ダイゴ『きみの ポケモン\nなかなか いい かんじ だね\pしゅぎょうを つづければ\nいつかは ポケモンリーグの\lチャンピオンに だって なれる\lボクは そう おもうな\pそうだ!\nせっかく きみと しりあえたんだ\lおたがい ポケナビに\lなまえを とうろく しておこう!\p…… …… ……$"
+	.string "ダイゴ『君の ポケモン\nなかなか いい 感じ だね\p修行を 続ければ\nいつかは ポケモンリーグの\lチャンピオンに だって なれる\lボクは そう 思うな\pそうだ!\nせっかく 君と 知り合えたんだ\lお互い ポケナビに\l名前を 登録 しておこう!\p…… …… ……$"
 
 GraniteCave_StevensRoom_Text_RegisteredSteven:
-	.string "ダイゴを\nポケナビに とうろく した!$"
+	.string "ダイゴを\nポケナビに 登録 した!$"
 
 GraniteCave_StevensRoom_Text_IveGotToHurryAlong:
-	.string "……じゃあ\nボクは さきを いそぐから$"
+	.string "……じゃあ\nボクは 先を 急ぐから$"
 
 GraniteCave_StevensRoom_Text_OhBagIsFull:
-	.string "バッグが いっぱい なのか……\nじゃあ しかたないね$"
+	.string "バッグが いっぱい なのか……\nじゃあ 仕方ないね$"
 

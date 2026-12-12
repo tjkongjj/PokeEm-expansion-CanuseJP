@@ -20,10 +20,10 @@ DewfordTown_House1_EventScript_Zigzagoon::
 	end
 
 DewfordTown_House1_Text_LotToBeSaidForLivingOnIsland:
-	.string "こういう ちいさな しまで\nポケモンと かぞく なかよく くらすのも\lなかなか いい もんですよ$"
+	.string "こういう 小さな 島で\nポケモンと 家族 仲良く 暮らすのも\lなかなか いい ものですよ$"
 
 DewfordTown_House1_Text_LifeGoesSlowlyOnIsland:
-	.string "わたしは カイナシティ という\nおおきな みなとまち から\lおよめさんに きたのよ\pのんびりとした しま だけれど\nきれいな うみに かこまれて いれば\lそれだけで しあわせ なんだね$"
+	.string "わたしは カイナシティ という\n大きな 港町 から\lお嫁さんに 来たのよ\pのんびりとした 島 だけれど\n綺麗な 海に 囲まれて いれば\lそれだけで 幸せ なんだね$"
 
 DewfordTown_House1_Text_Zigzagoon:
 	.string "ジグザグマ『ぐぐう!$"
