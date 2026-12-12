@@ -2897,7 +2897,13 @@ static void Detail_RefreshDescriptionWindow(void)
     u32 windowHeightPx = GetWindowAttribute(windowId, WINDOW_HEIGHT) * 8;
     u32 availableHeight = (windowHeightPx > 2 + 1) ? windowHeightPx - 2 - 1 : 1;
 
-    u32 lineHeight = GetFontAttribute(descFont, FONTATTR_MAX_LETTER_HEIGHT) + GetFontAttribute(descFont, FONTATTR_LINE_SPACING);
+    // FONT_SMALL_NARROWER's Latin glyphs are 8px tall, but Japanese/kanji
+    // glyphs drawn with it are 12px tall, so the default 8px line pitch
+    // makes description lines overlap. Add 4px for a 12px pitch; the
+    // longest descriptions wrap to 5 lines, which still fits the window
+    // (2 + 4 * 12 + 12 = 62 <= 64).
+    u32 lineSpacing = 4;
+    u32 lineHeight = GetFontAttribute(descFont, FONTATTR_MAX_LETTER_HEIGHT) + lineSpacing;
     lineHeight = max(lineHeight, 1);
 
     u32 maxLines = availableHeight / lineHeight;
@@ -2911,7 +2917,7 @@ static void Detail_RefreshDescriptionWindow(void)
 
     if (descriptionBuffer[0] != EOS)
     {
-        AddTextPrinterParameterized4(windowId, descFont, 4, 2, 0, 0,
+        AddTextPrinterParameterized4(windowId, descFont, 4, 2, 0, lineSpacing,
                                      sTextColor_BattleInfo_Default, TEXT_SKIP_DRAW, descriptionBuffer);
     }
 
