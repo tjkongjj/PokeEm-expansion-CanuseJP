@@ -32,16 +32,16 @@ SootopolisCity_House6_EventScript_NoRoomForWailmerDoll::
 	end
 
 SootopolisCity_House6_Text_FirstGuestInWhileTakeDoll:
-	.string "わー ひさしぶりの おきゃくさん!\pなんだか うれしいから\nホエルコの おおきい ぬいぐるみ あげる!$"
+	.string "わー 久しぶりの お客さん!\p何だか 嬉しいから\nホエルコの 大きい ぬいぐるみ あげる!$"
 
 SootopolisCity_House6_Text_TakeGoodCareOfIt:
-	.string "だいじに してね!$"
+	.string "大事に してね!$"
 
 SootopolisCity_House6_Text_IllHoldItForYou:
-	.string "ほしいけど いまは ダメ?\nじゃあ あずかっておいて あげるね$"
+	.string "欲しいけど 今は ダメ?\nじゃあ 預かっておいて あげるね$"
 
 SootopolisCity_House6_Text_DontWantThisDoll:
-	.string "そうなの?\nぬいぐるみ ほしくないの?$"
+	.string "そうなの?\nぬいぐるみ 欲しくないの?$"
 
 SootopolisCity_House6_Text_LovePlushDolls:
-	.string "あたし ぬいぐるみ だいすき!$"
+	.string "あたし ぬいぐるみ 大好き!$"

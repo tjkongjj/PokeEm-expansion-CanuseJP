@@ -59,10 +59,10 @@ EverGrandeCity_GlaciasRoom_EventScript_Defeated::
 	end
 
 EverGrandeCity_GlaciasRoom_Text_IntroSpeech:
-	.string "ようこそ\nしてんのうの プリムと いいます\pこおりの わざを きわめたくて\nはるか ホウエンまで やって きました\pですが ここに ちょうせんに くるのは\nやわな トレーナーと ポケモンばかり……\pあなたは どう?\pほんきを だしても だいじょうぶ だと\nうれしいの ですが……!!$"
+	.string "ようこそ\n四天王の プリムと 言います\p氷の 技を 極めたくて\nはるか ホウエンまで やって 来ました\pですが ここに 挑戦に 来るのは\nやわな トレーナーと ポケモンばかり……\pあなたは どう?\p本気を 出しても 大丈夫 だと\n嬉しいの ですが……!!$"
 
 EverGrandeCity_GlaciasRoom_Text_Defeat:
-	.string "あなたと ポケモンの\nたましいの あつさ!\pそれは なによりも あつく\nわたくしの こおりの わざが\lつうじる ものでは なかったのですね$"
+	.string "あなたと ポケモンの\n魂の 熱さ!\pそれは 何よりも 熱く\nわたくしの 氷の 技が\l通じる ものでは なかったのですね$"
 
 EverGrandeCity_GlaciasRoom_Text_PostBattleSpeech:
-	.string "つぎに すすみなさい\pそこで ポケモン リーグの\nほんとうの おそろしさ たしかめなさい$"
+	.string "次に 進みなさい\pそこで ポケモン リーグの\n本当の 恐ろしさ 確かめなさい$"

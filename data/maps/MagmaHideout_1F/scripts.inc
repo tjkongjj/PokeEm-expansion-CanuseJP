@@ -17,23 +17,23 @@ MagmaHideout_1F_EventScript_Grunt2::
 	end
 
 MagmaHideout_1F_Text_Grunt1Intro:
-	.string "マグマだんは ごうれいが かかったとき\nはやく せいれつした じゅんばんで\lじゅうような ばしょの\lけいびを まかせて もらえるんだぜ!\pオレが こんな すみっこに いるのは\nちこく ばっかり してるからさ!"
+	.string "マグマだんは 号令が かかったとき\n早く 整列した 順番で\l重要な 場所の\l警備を 任せて もらえるんだぜ!\pオレが こんな 隅っこに いるのは\n遅刻 ばっかり してるからさ!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 MagmaHideout_1F_Text_Grunt1Defeat:
-	.string "トレーニングにも ちこくする オレだ!\nわれながら よわいぜ……"
+	.string "トレーニングにも 遅刻する オレだ!\n我ながら 弱いぜ……"
 	.string ""
 	.string "$"
 
 MagmaHideout_1F_Text_Grunt1PostBattle:
-	.string "わかったよ こんどから もうすこし\nがんばって みるよ……"
+	.string "分かったよ 今度から もう少し\n頑張って みるよ……"
 	.string "$"
 
 MagmaHideout_1F_Text_Grunt2Intro:
-	.string "リーダーに いわれた とおり\nえんとつやまを どんどん ほっていたら\lとんでもねえモンが でちまった!\pなにが でたかって?\pふははは!\nオレを たおせたら おしえて やるよ!"
+	.string "リーダーに 言われた とおり\nえんとつやまを どんどん 掘っていたら\lとんでもねえモンが 出ちまった!\p何が 出たかって?\pふははは!\nオレを 倒せたら 教えて やるよ!"
 	.string ""
 	.string ""
 	.string ""
@@ -42,11 +42,11 @@ MagmaHideout_1F_Text_Grunt2Intro:
 	.string "$"
 
 MagmaHideout_1F_Text_Grunt2Defeat:
-	.string "むぐぅ…… たおされちまった!"
+	.string "むぐぅ…… 倒されちまった!"
 	.string "$"
 
 MagmaHideout_1F_Text_Grunt2PostBattle:
-	.string "やっぱり おしえるの やーめた!\nどうせ おくまで いけば わかることさ!\pおまえも あとに おたのしみを\nのこして おいたほうが いいだろ?"
+	.string "やっぱり 教えるの やーめた!\nどうせ 奥まで 行けば 分かることさ!\pおまえも 後に お楽しみを\n残して おいたほうが いいだろ?"
 	.string ""
 	.string ""
 	.string "$"

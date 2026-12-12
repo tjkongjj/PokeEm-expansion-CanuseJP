@@ -22,7 +22,7 @@ MagmaHideout_2F_1R_EventScript_Grunt5::
 	end
 
 MagmaHideout_2F_1R_Text_Grunt14Intro:
-	.string "むむむ!\pここに はいって これるのは\nマグマだんの メンバー だけのはず!\pなのに あなたは\nマグマだんの ふくを きていない……\pえーい あやしい やつめ!\nわたしと しょうぶ しなさい!"
+	.string "むむむ!\pここに 入って これるのは\nマグマだんの メンバー だけのはず!\pなのに あなたは\nマグマだんの 服を 着ていない……\pえーい 怪しい やつめ!\nわたしと 勝負 しなさい!"
 	.string ""
 	.string ""
 	.string ""
@@ -35,40 +35,40 @@ MagmaHideout_2F_1R_Text_Grunt14Defeat:
 	.string "$"
 
 MagmaHideout_2F_1R_Text_Grunt14PostBattle:
-	.string "さむがりの ひとは\nマグマだんに はいると いいわよ"
+	.string "寒がりの 人は\nマグマだんに 入ると いいわよ"
 	.string "$"
 
 MagmaHideout_2F_1R_Text_Grunt3Intro:
-	.string "こらこら!\pオレの めのまえを だまって\nすどおり させる わけには いかねーぞ!"
+	.string "こらこら!\pオレの 目の前を 黙って\n素通り させる わけには いかねーぞ!"
 	.string ""
 	.string "$"
 
 MagmaHideout_2F_1R_Text_Grunt3Defeat:
-	.string "うはっ! まけましたっ!"
+	.string "うはっ! 負けましたっ!"
 	.string "$"
 
 MagmaHideout_2F_1R_Text_Grunt3PostBattle:
-	.string "こんなことなら すどおり していって\nもらうほうが よかったかも……"
+	.string "こんなことなら 素通り していって\nもらうほうが よかったかも……"
 	.string "$"
 
 MagmaHideout_2F_1R_Text_Grunt4Intro:
-	.string "やや! あやしい やつめ!"
+	.string "やや! 怪しい やつめ!"
 	.string "$"
 
 MagmaHideout_2F_1R_Text_Grunt4Defeat:
 	.string "ぬおお……$"
 
 MagmaHideout_2F_1R_Text_Grunt4PostBattle:
-	.string "しょうぶに まけたのに\nまだ ここを ぐるぐる まわる\lひつようが あるんだろうか?"
+	.string "勝負に 負けたのに\nまだ ここを ぐるぐる 回る\l必要が あるんだろうか?"
 	.string ""
 	.string "$"
 
 MagmaHideout_2F_1R_Text_Grunt5Intro:
-	.string "むむ! あやしい やつめ!"
+	.string "むむ! 怪しい やつめ!"
 	.string "$"
 
 MagmaHideout_2F_1R_Text_Grunt5Defeat:
 	.string "うぬぬ……$"
 
 MagmaHideout_2F_1R_Text_Grunt5PostBattle:
-	.string "オレ ほんとは ポケモンしょうぶ\nあんまり とくいじゃ ないんだよね$"
+	.string "オレ 本当は ポケモン勝負\nあんまり 得意じゃ ないんだよね$"

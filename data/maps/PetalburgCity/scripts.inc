@@ -715,7 +715,7 @@ PetalburgCity_Text_ThisIsPetalburgGym:
 	.string "ほら ここが トウカシティの ジムさ!$"
 
 PetalburgCity_Text_ThisIsGymSign:
-	.string "これが ジムの かんばん だから\nかたちを よく おぼえておくと いいね!"
+	.string "これが ジムの 看板 だから\n形を よく 覚えておくと いいね!"
 	.string "$"
 
 PetalburgCity_Text_WaterReflection:

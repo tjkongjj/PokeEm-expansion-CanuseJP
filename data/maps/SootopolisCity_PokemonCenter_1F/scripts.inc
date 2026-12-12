@@ -44,13 +44,13 @@ SootopolisCity_PokemonCenter_1F_EventScript_WomanNoLegendaries::
 	end
 
 SootopolisCity_PokemonCenter_1F_Text_WallaceToughestInHoenn:
-	.string "この まちの ジムリーダーは\nホウエンちほう でも いちばんと\lうわさの じつりょくしゃ ミクリに\pポケモン しょうぶの てほどきを した\nじんぶつが やっているのだ\pしかし そんな ミクリの ししょうよりも\nつよいと いわれる してんのう……\lその つよさは どれほどの ものだろう$"
+	.string "この 町の ジムリーダーは\nホウエン地方 でも 一番と\l噂の 実力者 ミクリに\pポケモン 勝負の 手ほどきを した\n人物が やっているのだ\pしかし そんな ミクリの 師匠よりも\n強いと 言われる 四天王……\lその 強さは どれほどの ものだろう$"
 
 SootopolisCity_PokemonCenter_1F_Text_EveryoneTakenRefuge:
-	.string "この まちの みんなが みんな\nいえに とじこもって でてこないんです!\pそう いってる わたしも\nここから でたくないんです……$"
+	.string "この 町の みんなが みんな\n家に 閉じこもって 出てこないんです!\pそう 言ってる わたしも\nここから 出たくないんです……$"
 
 SootopolisCity_PokemonCenter_1F_Text_AlwaysBeFriendsWithPokemon:
-	.string "どんな ときでも\nどんな ことが あっても\lあたし ポケモンと ともだちで いるわ\pだって ポケモンと いっしょだと\nすごく たのしいもの!$"
+	.string "どんな ときでも\nどんな ことが あっても\lあたし ポケモンと 友達で いるわ\pだって ポケモンと 一緒だと\nすごく 楽しいもの!$"
 
 SootopolisCity_PokemonCenter_1F_Text_ArentPokemonOurFriends:
-	.string "ポケモンって\nあたしたちの ともだちじゃ…… ないの?\pどうして\nあんなふうに あばれて いるの?$"
+	.string "ポケモンって\nあたしたちの 友達じゃ…… ないの?\pどうして\nあんな風に 暴れて いるの?$"

@@ -27,46 +27,46 @@ VictoryRoad_B1F_EventScript_Halle::
 	end
 
 VictoryRoad_B1F_Text_SamuelIntro:
-	.string "ポケモンリーグに ちかづいていると おもうと\nなんだか ドキドキ してきたよ……$"
+	.string "ポケモンリーグに 近づいていると 思うと\nなんだか ドキドキ してきたよ……$"
 
 VictoryRoad_B1F_Text_SamuelDefeat:
-	.string "なにも できなかった……$"
+	.string "何も できなかった……$"
 
 VictoryRoad_B1F_Text_SamuelPostBattle:
-	.string "ポケモンリーグが とおのいたよ……\nなんだか がっかり するな……$"
+	.string "ポケモンリーグが 遠のいたよ……\nなんだか がっかり するな……$"
 
 VictoryRoad_B1F_Text_ShannonIntro:
-	.string "ポケモンリーグで かちぬくには\nポケモンへの しんらいが ひつよう なの$"
+	.string "ポケモンリーグで 勝ち抜くには\nポケモンへの 信頼が 必要 なの$"
 
 VictoryRoad_B1F_Text_ShannonDefeat:
-	.string "しんらい かんけい バッチリね!$"
+	.string "信頼 関係 バッチリね!$"
 
 VictoryRoad_B1F_Text_ShannonPostBattle:
-	.string "いつも いっしょに いることで\nポケモンと トレーナーとの あいだに\lしんらい かんけいが できるの$"
+	.string "いつも 一緒に いることで\nポケモンと トレーナーとの 間に\l信頼 関係が できるの$"
 
 VictoryRoad_B1F_Text_MichelleIntro:
-	.string "ここは ゴール じゃないの\nポケモンリーグへの つうかてん よ!$"
+	.string "ここは ゴール じゃないの\nポケモンリーグへの 通過点 よ!$"
 
 VictoryRoad_B1F_Text_MichelleDefeat:
-	.string "その ちょうし!$"
+	.string "その 調子!$"
 
 VictoryRoad_B1F_Text_MichellePostBattle:
-	.string "あなたなら だいじょうぶよ きっと!\nポケモンも やるき まんまん だしね!$"
+	.string "あなたなら 大丈夫よ きっと!\nポケモンも やる気 満々 だしね!$"
 
 VictoryRoad_B1F_Text_MitchellIntro:
-	.string "わたしの ポケモンは すばらしいですよ!$"
+	.string "わたしの ポケモンは 素晴らしいですよ!$"
 
 VictoryRoad_B1F_Text_MitchellDefeat:
-	.string "あなた みたいな かた\nはじめて です$"
+	.string "あなた みたいな 方\n初めて です$"
 
 VictoryRoad_B1F_Text_MitchellPostBattle:
-	.string "あなたと あなたの ポケモンが\nいっしょに いるだけで\lすごい パワーを かんじます$"
+	.string "あなたと あなたの ポケモンが\n一緒に いるだけで\lすごい パワーを 感じます$"
 
 VictoryRoad_B1F_Text_HalleIntro:
-	.string "オーケイ そんなに かまえないで!\nリラックス して いきましょ!$"
+	.string "オーケイ そんなに 構えないで!\nリラックス して 行きましょ!$"
 
 VictoryRoad_B1F_Text_HalleDefeat:
 	.string "ワンダフル!$"
 
 VictoryRoad_B1F_Text_HallePostBattle:
-	.string "チャンピオンロード だって\nいままでの みちのりと かわらないわ\lのこりも エンジョイしてね$"
+	.string "チャンピオンロード だって\n今までの 道のりと 変わらないわ\l残りも エンジョイしてね$"

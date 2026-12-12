@@ -10,7 +10,7 @@ SootopolisCity_House5_EventScript_Girl::
 	end
 
 SootopolisCity_House5_Text_SootopolisMtPyreConnection:
-	.string "この ルネシティと おくりびやまは\nなにかの かんけいが あるらしい……\pむかし いた けんきゅうじょで\nそんなことを ともだちと しらべていたよ$"
+	.string "この ルネシティと おくりびやまは\n何かの 関係が あるらしい……\p昔 いた 研究所で\nそんなことを 友達と 調べていたよ$"
 
 SootopolisCity_House5_Text_BrotherUsedToStudySea:
-	.string "おにいちゃん\nむかし うみの けんきゅうを してたんだ$"
+	.string "お兄ちゃん\nむかし 海の けんきゅうを してたんだ$"

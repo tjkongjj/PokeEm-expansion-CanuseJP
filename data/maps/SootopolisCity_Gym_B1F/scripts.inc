@@ -52,91 +52,91 @@ SootopolisCity_Gym_B1F_EventScript_Daphne::
 	end
 
 SootopolisCity_Gym_B1F_Text_AndreaIntro:
-	.string "ジムリーダー アダンさまに おしえてもらった\nかれいな テクニックを みせたげる!$"
+	.string "ジムリーダー アダンさまに 教えてもらった\n華麗な テクニックを 見せたげる!$"
 
 SootopolisCity_Gym_B1F_Text_AndreaDefeat:
 	.string "アダンさま ごめんね……$"
 
 SootopolisCity_Gym_B1F_Text_AndreaPostBattle:
-	.string "すべての ゆかに ヒビを いれると\nなにかが おこるわよ$"
+	.string "すべての 床に ヒビを 入れると\n何かが 起こるわよ$"
 
 SootopolisCity_Gym_B1F_Text_CrissyIntro:
-	.string "せっかく ここまで これたのに\nあたしに まけるから\lアダンさまに あえないわね!$"
+	.string "せっかく ここまで 来れたのに\nあたしに 負けるから\lアダンさまに 会えないわね!$"
 
 SootopolisCity_Gym_B1F_Text_CrissyDefeat:
-	.string "つよい じゃない!!\nかわいい みために だまされたわ$"
+	.string "強い じゃない!!\nかわいい 見た目に 騙されたわ$"
 
 SootopolisCity_Gym_B1F_Text_CrissyPostBattle:
-	.string "あなたなら アダンさまと たたかっても\nいちげきで やられなくて すむかもね$"
+	.string "あなたなら アダンさまと 戦っても\n一撃で やられなくて 済むかもね$"
 
 SootopolisCity_Gym_B1F_Text_DaphneIntro:
-	.string "アダンさまの たたかう すがた……\pその うつくしさに こころ うばわれ\nわたくしも ポケモンを はじめましてよ$"
+	.string "アダンさまの 戦う 姿……\pその 美しさに 心 奪われ\nわたくしも ポケモンを 始めましてよ$"
 
 SootopolisCity_Gym_B1F_Text_DaphneDefeat:
-	.string "たたかう すがたの\nうつくしさで まけましたわ……$"
+	.string "戦う 姿の\n美しさで 負けましたわ……$"
 
 SootopolisCity_Gym_B1F_Text_DaphnePostBattle:
-	.string "あなたさまの たたかう すがたも\nすばらしくってよ\pああっ……!\nポケモンに であえて よかったですわ$"
+	.string "あなたさまの 戦う 姿も\n素晴らしくってよ\pああっ……!\nポケモンに 出会えて 良かったですわ$"
 
 SootopolisCity_Gym_B1F_Text_ConnieIntro:
-	.string "おねえさんが しょうぶの きびしさ\nいろいろと おしえて あげちゃおっかな$"
+	.string "お姉さんが 勝負の 厳しさ\n色々と 教えて あげちゃおっかな$"
 
 SootopolisCity_Gym_B1F_Text_ConnieDefeat:
-	.string "なんだ\nつよいんだ$"
+	.string "何だ\n強いんだ$"
 
 SootopolisCity_Gym_B1F_Text_ConniePostBattle:
-	.string "いいこと おしえて あげるね\pアダンさまに あいたいのなら\nすべての ゆかを 1かいずつ\lあるいて いけば いいの$"
+	.string "良いこと 教えて あげるね\pアダンさまに 会いたいのなら\nすべての 床を 1回ずつ\l歩いて いけば いいの$"
 
 SootopolisCity_Gym_B1F_Text_BridgetIntro:
-	.string "ホウエンちほうで いちばん\nレベルの たかい ポケモンジム……\pそれが ここ ルネジムよ!$"
+	.string "ホウエン地方で 一番\nレベルの 高い ポケモンジム……\pそれが ここ ルネジムよ!$"
 
 SootopolisCity_Gym_B1F_Text_BridgetDefeat:
-	.string "なんて レベルの たかい……$"
+	.string "何て レベルの 高い……$"
 
 SootopolisCity_Gym_B1F_Text_BridgetPostBattle:
-	.string "レベルの たかい ジムに いることに\nまんぞく しないで\lほかにも しゅぎょうに いくほうが\lつよくなれそうだし なにより たのしそうね$"
+	.string "レベルの 高い ジムに いることに\n満足 しないで\l他にも 修行に 行くほうが\l強くなれそうだし 何より 楽しそうね$"
 
 SootopolisCity_Gym_B1F_Text_OliviaIntro:
-	.string "アダンさまと いっしょに\nポケモンを きたえて いるの\pかんたんに たおせると おもわないでね$"
+	.string "アダンさまと 一緒に\nポケモンを 鍛えて いるの\p簡単に 倒せると 思わないでね$"
 
 SootopolisCity_Gym_B1F_Text_OliviaDefeat:
-	.string "たおされちゃった……$"
+	.string "倒されちゃった……$"
 
 SootopolisCity_Gym_B1F_Text_OliviaPostBattle:
-	.string "あなた みどころ あると おもうの\nいっしょに ここで ポケモン きたえない?$"
+	.string "あなた 見どころ あると 思うの\n一緒に ここで ポケモン 鍛えない?$"
 
 SootopolisCity_Gym_B1F_Text_TiffanyIntro:
-	.string "こおりの うえでの ひとふでがき\pそれが できる トレーナーは\nエレガントに うつくしいのよ!$"
+	.string "氷の 上での 一筆書き\pそれが 出来る トレーナーは\nエレガントに 美しいのよ!$"
 
 SootopolisCity_Gym_B1F_Text_TiffanyDefeat:
 	.string "ちょっとー!?$"
 
 SootopolisCity_Gym_B1F_Text_TiffanyPostBattle:
-	.string "あたりまえ だけど\nポケモンの つよさに\lおとなも こどもも かんけい ないよ$"
+	.string "当たり前 だけど\nポケモンの 強さに\l大人も 子供も 関係 ないよ$"
 
 SootopolisCity_Gym_B1F_Text_BethanyIntro:
-	.string "ポケモンと いっしょに いると\nじかんが あっ というまに すぎるのよ!$"
+	.string "ポケモンと 一緒に いると\n時間が あっ という間に 過ぎるのよ!$"
 
 SootopolisCity_Gym_B1F_Text_BethanyDefeat:
 	.string "あっ!$"
 
 SootopolisCity_Gym_B1F_Text_BethanyPostBattle:
-	.string "まけた しょうぶも\nあっ というまに わすれたい……$"
+	.string "負けた 勝負も\nあっ という間に 忘れたい……$"
 
 SootopolisCity_Gym_B1F_Text_AnnikaIntro:
-	.string "すっごく めずらしい ポケモンちゃんで\nたたかって あげても いいわよー!$"
+	.string "すっごく 珍しい ポケモンちゃんで\n戦って あげても いいわよー!$"
 
 SootopolisCity_Gym_B1F_Text_AnnikaDefeat:
-	.string "ちょっと!\nポケモンちゃんも ちゃんと みてくれた?$"
+	.string "ちょっと!\nポケモンちゃんも ちゃんと 見てくれた?$"
 
 SootopolisCity_Gym_B1F_Text_AnnikaPostBattle:
-	.string "わたしが このジムに いるのは\nアダンさんが わたしの ポケモンちゃんを\lほめて くれたから なのよぉ\pあーあ ダンナに であうまえに\nアダンさんに であっていれば いまごろは…$"
+	.string "わたしが このジムに いるのは\nアダンさんが わたしの ポケモンちゃんを\l褒めて くれたから なのよぉ\pあーあ ダンナに 出会う前に\nアダンさんに 出会っていれば 今頃は…$"
 
 SootopolisCity_Gym_B1F_Text_BriannaIntro:
-	.string "うふふ……\nその ひっしな おかおが ステキよ$"
+	.string "うふふ……\nその 必死な お顔が ステキよ$"
 
 SootopolisCity_Gym_B1F_Text_BriannaDefeat:
-	.string "あら\nてかげん しすぎて しまいましたわ……$"
+	.string "あら\n手加減 しすぎて しまいましたわ……$"
 
 SootopolisCity_Gym_B1F_Text_BriannaPostBattle:
-	.string "あなたでは アダンさまには\nきっと はが たちませんわよ うふふ……$"
+	.string "あなたでは アダンさまには\nきっと 歯が 立ちませんわよ うふふ……$"

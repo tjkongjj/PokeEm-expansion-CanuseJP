@@ -53,13 +53,13 @@ SootopolisCity_Mart_EventScript_GentlemanNoLegendaries::
 	end
 
 SootopolisCity_Mart_Text_PPUpIsGreat:
-	.string "ポイントアップは すごいぞ!\pなんたって ポケモンの\nパワーポイントを ふやせるからな!$"
+	.string "ポイントアップは 凄いぞ!\p何たって ポケモンの\nパワーポイントを 増やせるからな!$"
 
 SootopolisCity_Mart_Text_TooScaryOutside:
-	.string "いったい なにが おこってるんだ!?\pものすごく きになる けど\nこわくて そとに でられないよ!$"
+	.string "一体 何が 起こってるんだ!?\pものすごく 気になる けど\n怖くて 外に 出られないよ!$"
 
 SootopolisCity_Mart_Text_FullRestoreItemOfDreams:
-	.string "かいふくのくすり ごぞんじ ですか?\pポケモンの たいりょく ぜんかい!\nじょうたい いじょうも すべて かいふく!\lまさに ゆめのような どうぐ なのです$"
+	.string "かいふくのくすり ご存じ ですか?\pポケモンの 体力 全快!\n状態 異常も すべて 回復!\lまさに 夢のような 道具 なのです$"
 
 SootopolisCity_Mart_Text_DidSomethingAwaken:
-	.string "この てんき……\nなにかが めざめたのか……?$"
+	.string "この 天気……\n何かが 目覚めたのか……?$"

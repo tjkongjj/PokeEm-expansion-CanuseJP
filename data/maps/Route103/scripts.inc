@@ -343,7 +343,7 @@ Route103_Text_BrendanTimeToHeadBack:
 
 Route103_Text_ShouldHaveBroughtPotion:
 	.string "ぼくの ポケモン もう へろへろ……\n"
-	.string "{JPN}キズぐすり もってくれば よかった……$"
+	.string "{JPN}キズぐすり 持ってくれば よかった……$"
 
 Route103_Text_ShortcutToOldale:
 	.string "ここから 海を 渡っていけば\n"

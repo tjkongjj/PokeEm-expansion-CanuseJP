@@ -44,8 +44,8 @@ OldaleTown_PokemonCenter_1F_Text_PokemonCentersAreGreat:
 	.string "ポケモンセンターって すごいよな!\pポケモン なんびき あずけても\nお金が かからないから\lどんな ときでも あんしん だよね!$"
 
 OldaleTown_PokemonCenter_1F_Text_WirelessClubNotAvailable:
-	.string "2かいの ポケモン ワイヤレス クラブは\nつい さいきん できたの\pでも まだ\nちょうせいちゅう ですって$"
+	.string "2階の ポケモン ワイヤレス クラブは\nつい 最近 できたの\pでも まだ\n調整中 ですって$"
 
 OldaleTown_PokemonCenter_1F_Text_TradedInWirelessClub:
-	.string "2かいの ポケモン ワイヤレス クラブは\nつい さいきん できたの\pあたし さっそく\nポケモンこうかん しちゃった!$"
+	.string "2階の ポケモン ワイヤレス クラブは\nつい 最近 できたの\pあたし 早速\nポケモン交換 しちゃった!$"
 

@@ -65,10 +65,10 @@ EverGrandeCity_SidneysRoom_EventScript_Defeated::
 	end
 
 EverGrandeCity_SidneysRoom_Text_IntroSpeech:
-	.string "ようこそ チャレンジャー!\nおれは してんのうの カゲツ\pうーん いい かお してるな\nなかなか たのしませて くれそうだぞ!\lいいぞ! いい かんじだぞ!\pよーし! おれと おまえ とで\nポケモン リーグでしか できない\lたたかいを たのしむと しようぜ!!$"
+	.string "ようこそ チャレンジャー!\nおれは 四天王の カゲツ\pうーん いい 顔 してるな\nなかなか 楽しませて くれそうだぞ!\lいいぞ! いい 感じだぞ!\pよーし! おれと おまえ とで\nポケモン リーグでしか できない\l戦いを 楽しむと しようぜ!!$"
 
 EverGrandeCity_SidneysRoom_Text_Defeat:
-	.string "おやおや まけちまったよ\nまっ たのしんだから いいんだけどよ$"
+	.string "おやおや 負けちまったよ\nまっ 楽しんだから いいんだけどよ$"
 
 EverGrandeCity_SidneysRoom_Text_PostBattleSpeech:
-	.string "まけた おれから ひとこと\pおまえなら もっと さきに すすめるぜ\nさあ つぎの へやに いって\lたたかいを たのしんで きなよ!$"
+	.string "負けた おれから 一言\pおまえなら もっと 先に 進めるぜ\nさあ 次の 部屋に 行って\l戦いを 楽しんで 来なよ!$"

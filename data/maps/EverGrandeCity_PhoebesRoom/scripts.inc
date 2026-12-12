@@ -59,10 +59,10 @@ EverGrandeCity_PhoebesRoom_EventScript_Defeated::
 	end
 
 EverGrandeCity_PhoebesRoom_Text_IntroSpeech:
-	.string "アハハ!\pアタシ してんのうの フヨウ\pおくりびやまで しゅぎょう するうちに\nゴーストタイプの ポケモンと きもちを\lかよわせる ことが できるように なったの\pそう アタシと ポケモンの きずな\nとっても つよいんだ!\pそんな アタシの ポケモンたちに\nダメージを あたえる ことが できるか\lためして ごらんよ!$"
+	.string "アハハ!\pアタシ 四天王の フヨウ\pおくりびやまで 修行 するうちに\nゴーストタイプの ポケモンと 気持ちを\l通わせる ことが できるように なったの\pそう アタシと ポケモンの 絆\nとっても 強いんだ!\pそんな アタシの ポケモンたちに\nダメージを 与える ことが できるか\l試して ごらんよ!$"
 
 EverGrandeCity_PhoebesRoom_Text_Defeat:
-	.string "あーあ\nまけちゃった$"
+	.string "あーあ\n負けちゃった$"
 
 EverGrandeCity_PhoebesRoom_Text_PostBattleSpeech:
-	.string "あなたと ポケモンとの あいだにも\nたしかな きずなが あったのね\pそれが わからなかった\nアタシが まけたのは とうぜん\pウン あなたたちの きずなが\nどこまで つうじるか みてみたいな\lつぎの へやに すすみなよ$"
+	.string "あなたと ポケモンとの 間にも\n確かな 絆が あったのね\pそれが 分からなかった\nアタシが 負けたのは 当然\pウン あなたたちの 絆が\nどこまで 通じるか 見てみたいな\l次の 部屋に 進みなよ$"

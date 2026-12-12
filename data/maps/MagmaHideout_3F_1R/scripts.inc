@@ -12,19 +12,19 @@ MagmaHideout_3F_1R_EventScript_Grunt16::
 	end
 
 MagmaHideout_3F_1R_Text_Grunt9Intro:
-	.string "なんで オレは こんなところの\nたんとう なんだよ!\pひだりのみみ が あつい じゃねーか!"
+	.string "何で オレは こんなところの\n担当 なんだよ!\p左の耳 が 熱い じゃねーか!"
 	.string ""
 	.string "$"
 
 MagmaHideout_3F_1R_Text_Grunt9Defeat:
-	.string "あつくて ヘロヘロ……$"
+	.string "熱くて ヘロヘロ……$"
 
 MagmaHideout_3F_1R_Text_Grunt9PostBattle:
-	.string "こんな マグマだらけの かざんの なかで\nフードを かぶってる オレたち へん?"
+	.string "こんな マグマだらけの 火山の 中で\nフードを かぶってる オレたち 変?"
 	.string "$"
 
 MagmaHideout_3F_1R_Text_Grunt16Intro:
-	.string "アタシたちは リーダーが めざしている\nすばらしい もくてきを\lじつげん するために あつまったの!\pアクアだん だろうが\nとおりすがりの おこさま だろうが\lじゃまを するなら ゆるさないわ!"
+	.string "アタシたちは リーダーが 目指している\n素晴らしい 目的を\l実現 するために 集まったの!\pアクアだん だろうが\n通りすがりの お子さま だろうが\l邪魔を するなら 許さないわ!"
 	.string ""
 	.string ""
 	.string ""
@@ -32,11 +32,11 @@ MagmaHideout_3F_1R_Text_Grunt16Intro:
 	.string "$"
 
 MagmaHideout_3F_1R_Text_Grunt16Defeat:
-	.string "ひえー あなどれない ひと!"
+	.string "ひえー 侮れない 人!"
 	.string "$"
 
 MagmaHideout_3F_1R_Text_Grunt16PostBattle:
-	.string "いい? ただしいのは マグマだんよ!\nアクアだんの いうことなんか\lうそ ばっかりだから しんじちゃ ダメよ!"
+	.string "いい? 正しいのは マグマだんよ!\nアクアだんの 言うことなんか\l嘘 ばっかりだから 信じちゃ ダメよ!"
 	.string ""
 	.string ""
 	.string "$"

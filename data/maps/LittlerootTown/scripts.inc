@@ -961,10 +961,10 @@ LittlerootTown_Text_CanUsePCToStoreItems:
 	.string "{JPN}科学の 力って 痺れるーっ!$"
 
 LittlerootTown_Text_BirchSpendsDaysInLab:
-	.string "ずーっと けんきゅうしつに こもって\n"
+	.string "ずーっと 研究室に こもって\n"
 	.string "{JPN}しらべものを しているかと 思えば\l"
 	.string "{JPN}とつぜん 野山に とびだしていく……\p"
-	.string "{JPN}オダマキはかせって いったい\n"
+	.string "{JPN}オダマキ博士って 一体\n"
 	.string "{JPN}いつ うちに 帰っているんだろう?$"
 
 LittlerootTown_Text_IfYouGoInGrassPokemonWillJumpOut:

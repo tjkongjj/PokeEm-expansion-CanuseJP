@@ -22,56 +22,56 @@ MagmaHideout_2F_2R_EventScript_Grunt8::
 	end
 
 MagmaHideout_2F_2R_Text_Grunt15Intro:
-	.string "あなたに うらみは ないけど\nこれも めいれい だからね!"
+	.string "あなたに 恨みは ないけど\nこれも 命令 だからね!"
 	.string "$"
 
 MagmaHideout_2F_2R_Text_Grunt15Defeat:
-	.string "わたしは まけたけど……$"
+	.string "わたしは 負けたけど……$"
 
 MagmaHideout_2F_2R_Text_Grunt15PostBattle:
-	.string "とんでもないものを ほりだした!\nあいいろのたまも てにいれた!\pあとは リーダーが……\nふふふ…… ふはははは!"
+	.string "とんでもないものを 掘り出した!\nあいいろのたまも 手に入れた!\p後は リーダーが……\nふふふ…… ふはははは!"
 	.string ""
 	.string ""
 	.string "$"
 
 MagmaHideout_2F_2R_Text_Grunt6Intro:
-	.string "オレって あつがり なんだよ\nもしかして アクアだんに はいったほうが\lよかったのかな?"
+	.string "オレって 暑がり なんだよ\nもしかして アクアだんに 入ったほうが\lよかったのかな?"
 	.string "$"
 
 MagmaHideout_2F_2R_Text_Grunt6Defeat:
-	.string "やっぱり オレ\nマグマだんには むいてないかも……"
+	.string "やっぱり オレ\nマグマだんには 向いてないかも……"
 	.string "$"
 
 MagmaHideout_2F_2R_Text_Grunt6PostBattle:
-	.string "こんなところに いると\nうみが こいしく なったり しないか?"
+	.string "こんなところに いると\n海が 恋しく なったり しないか?"
 	.string "$"
 
 MagmaHideout_2F_2R_Text_Grunt7Intro:
-	.string "ときどき じひびきが きこえるんだよ\pそれって かざんの しんどう かな?\nそれとも グラ……\pおっとっと なんでもないよ!"
+	.string "時々 地響きが 聞こえるんだよ\pそれって 火山の 振動 かな?\nそれとも グラ……\pおっとっと 何でもないよ!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 MagmaHideout_2F_2R_Text_Grunt7Defeat:
-	.string "うーむ\nかざんのように あついな きみは!"
+	.string "うーむ\n火山のように 熱いな 君は!"
 	.string "$"
 
 MagmaHideout_2F_2R_Text_Grunt7PostBattle:
-	.string "オレは たまたま おまえに まけたが\nマグマだんの もくてきは\lまもなく たっせい されるのさ!"
+	.string "オレは たまたま おまえに 負けたが\nマグマだんの 目的は\lまもなく 達成 されるのさ!"
 	.string ""
 	.string ""
 	.string "$"
 
 MagmaHideout_2F_2R_Text_Grunt8Intro:
-	.string "マグマのしるしを どこかに おとした\nって おおさわぎ してるやつが いたけど\p……あ! もしかして\nそれ ひろったの おまえ?"
+	.string "マグマのしるしを どこかに 落とした\nって 大騒ぎ してるやつが いたけど\p……あ! もしかして\nそれ 拾ったの おまえ?"
 	.string ""
 	.string ""
 	.string "$"
 
 MagmaHideout_2F_2R_Text_Grunt8Defeat:
-	.string "うーん なんて やつだ……$"
+	.string "うーん 何て やつだ……$"
 
 MagmaHideout_2F_2R_Text_Grunt8PostBattle:
-	.string "なんか…… オレたちの けいかく\nしっぱい するような きが してきたよ"
+	.string "何か…… オレたちの 計画\n失敗 するような 気が してきたよ"
 	.string "$"

@@ -27,7 +27,7 @@ EverGrandeCity_Text_EnteringVictoryRoad:
 	.string "これより チャンピオン ロード$"
 
 EverGrandeCity_Text_EnteringPokemonLeague:
-	.string "これより ポケモン リーグ\nしょうめん ゲート$"
+	.string "これより ポケモン リーグ\n正面 ゲート$"
 
 EverGrandeCity_Text_CitySign:
-	.string "ここは サイユウ シティ\nはなと うみと ポケモンの らくえん$"
+	.string "ここは サイユウ シティ\n花と 海と ポケモンの 楽園$"

@@ -40,7 +40,7 @@ RustboroCity_House1_Text_DoesntLookLikeMonToMe:
 	.string "えー どう見ても {STR_VAR_1}に\n見えないんだけど……$"
 
 RustboroCity_House1_Text_YouDontWantToThatsOkay:
-	.string "あ いやなら いいけど……\nせっかく かわいい ポケモンなのに$"
+	.string "あ 嫌なら いいけど……\nせっかく かわいい ポケモンなのに$"
 
 RustboroCity_House1_Text_AnyPokemonCanBeCute:
 	.string "大事に 育てると\nどんな ポケモンも すごく かわいいよねー$"
