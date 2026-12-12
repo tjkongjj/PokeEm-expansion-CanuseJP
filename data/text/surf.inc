@@ -1,11 +1,11 @@
 gText_WantToUseSurf::
-	.string "みずは ふかい あおに そまっている……\n"
-	.string "{JPN}なみのりを つかいますか?$"
+	.string "水は 深い 青に 染まっている……\n"
+	.string "{JPN}なみのりを 使いますか?$"
 
 gText_PlayerUsedSurf::
 	.string "{STR_VAR_1}は\n"
-	.string "{JPN}なみのりを つかった!$"
+	.string "{JPN}なみのりを 使った!$"
 
 Text_CurrentTooFast::
-	.string "みずの ながれが はやい!\n"
+	.string "水の 流れが 速い!\n"
 	.string "{JPN}なみのりは できない みたい…$"

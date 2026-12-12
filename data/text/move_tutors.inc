@@ -11,7 +11,7 @@ MoveTutor_Text_SwaggerDeclined:
 
 MoveTutor_Text_SwaggerWhichMon:
 	.string "{JPN}おう!\n"
-	.string "{JPN}どの ポケモンが いばりたいんだ?$"
+	.string "{JPN}どの ポケモンが 威張りたいんだ?$"
 
 MoveTutor_Text_SwaggerTaught:
 	.string "今度っから いばる 代わりに\n"
@@ -146,7 +146,7 @@ MoveTutor_Text_DynamicPunchTeach:
 
 MoveTutor_Text_DynamicPunchDeclined:
 	.string "ちきしょー おまえまで\n"
-	.string "{JPN}オレを ばかに するかっ!?\l"
+	.string "{JPN}オレを 馬鹿に するかっ!?\l"
 	.string "{JPN}ボカ ボカ!$"
 
 MoveTutor_Text_DynamicPunchWhichMon:

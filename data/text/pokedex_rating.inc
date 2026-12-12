@@ -1,77 +1,77 @@
 gBirchDexRatingText_AreYouCurious::
-	.string "オダマキ『おお {PLAYER}{KUN}!\pポケモンずかんの ようすを\nみせて くれるのかい?$"
+	.string "オダマキ『おお {PLAYER}{KUN}!\pポケモン図鑑の 様子を\n見せて くれるのかい?$"
 
 gBirchDexRatingText_Cancel::
-	.string "うん? みせるほど\nポケモンを つかまえて いないのか$"
+	.string "うん? 見せるほど\nポケモンを 捕まえて いないのか$"
 
 gBirchDexRatingText_SoYouveSeenAndCaught::
-	.string "ふむふむ……\pみつけた ポケモン {STR_VAR_1}\nつかまえた ポケモン {STR_VAR_2} か……$"
+	.string "ふむふむ……\p見つけた ポケモン {STR_VAR_1}\n捕まえた ポケモン {STR_VAR_2} か……$"
 
 gBirchDexRatingText_LessThan10::
-	.string "{JPN}もっと くさむらに はいって\nポケモンを さがしてみると いいな!$"
+	.string "{JPN}もっと 草むらに 入って\nポケモンを 探してみると いいな!$"
 
 gBirchDexRatingText_LessThan20::
-	.string "{JPN}ちょうしが でてきた みたいだね\nでも これからが たいへん なんだぞ!$"
+	.string "{JPN}調子が 出て来た みたいだね\nでも これからが 大変 なんだぞ!$"
 
 gBirchDexRatingText_LessThan30::
-	.string "{JPN}きまった ばしょでしか みつからない\nポケモンは しつこく さがすしか ないぞ!$"
+	.string "{JPN}決まった 場所でしか 見つからない\nポケモンは しつこく 探すしか ないぞ!$"
 
 gBirchDexRatingText_LessThan40::
-	.string "{JPN}ボリュームは まだまだ だけど\nすこしは ポケモンずかん らしく なったぞ$"
+	.string "{JPN}ボリュームは まだまだ だけど\n少しは ポケモン図鑑 らしく なったぞ$"
 
 gBirchDexRatingText_LessThan50::
-	.string "{JPN}なかなか いい かんじ だな!\nこの ちょうしで がんばって くれよ$"
+	.string "{JPN}なかなか いい 感じ だな!\nこの 調子で 頑張って くれよ$"
 
 gBirchDexRatingText_LessThan60::
-	.string "{JPN}つりざおは つかって いるかな?\nうみにも ポケモンは たくさん いるからな$"
+	.string "{JPN}釣り竿は 使って いるかな?\n海にも ポケモンは たくさん いるからな$"
 
 gBirchDexRatingText_LessThan70::
-	.string "{JPN}ポケモンを つかまえる だけでなく\nしんか させるのは どうだい?$"
+	.string "{JPN}ポケモンを 捕まえる だけでなく\n進化 させるのは どうだい?$"
 
 gBirchDexRatingText_LessThan80::
-	.string "{JPN}すばらしい ポケモンずかんに なりそうだ\nそんな よかんが して たまらないね!$"
+	.string "{JPN}素晴らしい ポケモン図鑑に なりそうだ\nそんな 予感が して たまらないね!$"
 
 gBirchDexRatingText_LessThan90::
-	.string "{JPN}ここまで あつめるとは……\nきみの さいのうは たいした ものだよ!$"
+	.string "{JPN}ここまで 集めるとは……\n君の 才能は たいした ものだよ!$"
 
 gBirchDexRatingText_LessThan100::
-	.string "{JPN}サファリゾーンには いったかい?\nあそこでしか つかまえられない\lポケモンも いるって はなし だぞ!$"
+	.string "{JPN}サファリゾーンには 入ったかい?\nあそこでしか 捕まえられない\lポケモンも いるって 話 だぞ!$"
 
 gBirchDexRatingText_LessThan110::
-	.string "{JPN}とうとう 100しゅるい こえたのか!\nポケモンずかん として みごとな もんだね!$"
+	.string "{JPN}とうとう 100種類 超えたのか!\nポケモン図鑑 として 見事な もんだね!$"
 
 gBirchDexRatingText_LessThan120::
-	.string "{JPN}……そういえば いわくだきを つかうことで\nみつかる ポケモンも いたっけ$"
+	.string "{JPN}……そういえば いわくだきを 使うことで\n見つかる ポケモンも いたっけ$"
 
 gBirchDexRatingText_LessThan130::
-	.string "{JPN}ポケモンこうかん すれば\nもっと あつまるかも しれないな$"
+	.string "{JPN}ポケモン交換 すれば\nもっと 集まるかも しれないな$"
 
 gBirchDexRatingText_LessThan140::
-	.string "{JPN}なんでも なついていると\nしんか する ポケモンも いるそうだよ!$"
+	.string "{JPN}なんでも 懐いていると\n進化 する ポケモンも いるそうだよ!$"
 
 gBirchDexRatingText_LessThan150::
-	.string "{JPN}ホウエンちほう には こんなにも\nおおくの ポケモンが いたのか……$"
+	.string "{JPN}ホウエン地方 には こんなにも\n多くの ポケモンが いたのか……$"
 
 gBirchDexRatingText_LessThan160::
-	.string "{JPN}ときどき たいりょうはっせい する\nポケモンが いるらしい\lその チャンスを のがさないようにな!$"
+	.string "{JPN}時々 大量発生 する\nポケモンが いるらしい\lその チャンスを 逃さないようにな!$"
 
 gBirchDexRatingText_LessThan170::
-	.string "{JPN}きみの ずかんを みれば\nホウエンちほうの ポケモンの\lすべてが わかるようだ!$"
+	.string "{JPN}君の 図鑑を 見れば\nホウエン地方の ポケモンの\l全てが わかるようだ!$"
 
 gBirchDexRatingText_LessThan180::
-	.string "{JPN}きみは ポケモンはかせ としても\nゆうしゅう なんだな$"
+	.string "{JPN}君は ポケモン博士 としても\n優秀 なんだな$"
 
 gBirchDexRatingText_LessThan190::
-	.string "{JPN}ここまで ずかんが できたら\nもはや プロフェッショナル だぞ!$"
+	.string "{JPN}ここまで 図鑑が できたら\nもはや プロフェッショナル だぞ!$"
 
 gBirchDexRatingText_LessThan200::
-	.string "{JPN}いよいよ かんせいに ちかづいた!\nそんな よかんが してきたよ!$"
+	.string "{JPN}いよいよ 完成に 近づいた!\nそんな 予感が して来たよ!$"
 
 gBirchDexRatingText_DexCompleted::
-	.string "{JPN}おめでとう!!\nポケモンずかんの かんせい だよ!!$"
+	.string "{JPN}おめでとう!!\nポケモン図鑑の 完成 だよ!!$"
 
 gBirchDexRatingText_OnANationwideBasis::
-	.string "ふむふむ ぜんこくてき には……\pみつけた ポケモン {STR_VAR_1}\nつかまえた ポケモン {STR_VAR_2} だね$"
+	.string "ふむふむ 全国的 には……\p見つけた ポケモン {STR_VAR_1}\n捕まえた ポケモン {STR_VAR_2} だね$"
 
 @ FRLG
 

@@ -33,8 +33,8 @@ gText_Birch_AndYouAre::
 	.string "ところで キミは……?$"
 
 gText_Birch_BoyOrGirl::
-	.string "おとこのこ?\n"
-	.string "{JPN}それとも おんなのこ?$"
+	.string "男の子?\n"
+	.string "{JPN}それとも 女の子?$"
 
 gText_Birch_WhatsYourName::
 	.string "名前も おしえてくれるかい!$"

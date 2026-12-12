@@ -41,7 +41,7 @@ gText_PkmnSentToPCAfterCatch::
 
 gText_PlayerObtainedTheMon::
 	.string "{JPN}{PLAYER}は {STR_VAR_1}を\n"
-	.string "{JPN}てにいれた!$"
+	.string "{JPN}手に入れた!$"
 
 gText_NoMoreRoomForPokemon::
 	.string "ポケモンを 持ちきれません!\p"
@@ -50,4 +50,4 @@ gText_NoMoreRoomForPokemon::
 
 gText_NicknameThisPokemon::
 	.string "{STR_VAR_1}に\n"
-	.string "{JPN}ニックネームを つけますか?$"
+	.string "{JPN}ニックネームを 付けますか?$"

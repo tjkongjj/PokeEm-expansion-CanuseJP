@@ -1,46 +1,46 @@
 Questionnaire_Text_FillOut::
-	.string "アンケートようの メモようしが ある\n"
-	.string "{JPN}アンケートに なにか かきますか?$"
+	.string "アンケート用の メモ用紙が ある\n"
+	.string "{JPN}アンケートに 何か 書きますか?$"
 
 Questionnaire_Text_ThankYou::
-	.string "アンケートに ごきょうりょく\n"
+	.string "アンケートに ご協力\n"
 	.string "{JPN}いただき ありがとう ございます!\p"
-	.string "{JPN}この アンケートは こんごの\n"
-	.string "{JPN}さんこうに させて いただきます!$"
+	.string "{JPN}この アンケートは 今後の\n"
+	.string "{JPN}参考に させて いただきます!$"
 
 Questionnaire_Text_YouKnowThoseWordsGift::
-	.string "…… おきゃくさま!\n"
-	.string "{JPN}そのことばを しってるの ですか!\p"
+	.string "…… お客様!\n"
+	.string "{JPN}その言葉を 知ってるの ですか!\p"
 	.string "{JPN}ということは ふしぎなおくりもの を\n"
-	.string "{JPN}しって いらっしゃるの ですね!\p"
+	.string "{JPN}知って いらっしゃるの ですね!\p"
 	.string "{JPN}これからは あなたにも\n"
 	.string "{JPN}ふしぎなおくりもの が\l"
-	.string "{JPN}とどくように なるでしょう!$"
+	.string "{JPN}届くように なるでしょう!$"
 
 Questionnaire_Text_YouCanAccessMysteryGift::
-	.string "レポートをかくと ふしぎなおくりもの が\n"
-	.string "{JPN}つかえるように なります$"
+	.string "レポートを書くと ふしぎなおくりもの が\n"
+	.string "{JPN}使えるように なります$"
 
 Questionnaire_Text_YouKnowThoseWordsEvent::
-	.string "…… おきゃくさま!\n"
-	.string "{JPN}そのことばを しってるの ですか!\p"
+	.string "…… お客様!\n"
+	.string "{JPN}その言葉を 知ってるの ですか!\p"
 	.string "{JPN}ということは ふしぎなできごと を\n"
-	.string "{JPN}しって いらっしゃるの ですね!$"
+	.string "{JPN}知って いらっしゃるの ですね!$"
 
 Questionnaire_Text_YouCanAccessMysteryEvent::
-	.string "レポートをかくと ふしぎなできごと が\n"
-	.string "{JPN}つかえるように なります$"
+	.string "レポートを書くと ふしぎなできごと が\n"
+	.string "{JPN}使えるように なります$"
 
 MysteryGift_Text_TheresATicketForYou::
-	.string "ふしぎなできごと を ごりよう\n"
+	.string "ふしぎなできごと を ご利用\n"
 	.string "{JPN}いただき ありがとう ございます!\l"
 	.string "{JPN}{PLAYER}さま ですね\p"
-	.string "{JPN}あなたさま あてに\n"
+	.string "{JPN}あなたさま 宛てに\n"
 	.string "{JPN}この チケットが\l"
-	.string "{JPN}おくられて きました$"
+	.string "{JPN}送られて 来ました$"
 
 MysteryGift_Text_TryUsingItAtLilycovePort::
-	.string "ミナモシティの ふなつきば で\n"
-	.string "{JPN}つかえる ようですね\p"
-	.string "{JPN}ぜひ ごりよう してみては\n"
+	.string "ミナモシティの 船着き場 で\n"
+	.string "{JPN}使える ようですね\p"
+	.string "{JPN}ぜひ ご利用 してみては\n"
 	.string "{JPN}いかがでしょうか?$"

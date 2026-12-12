@@ -1,52 +1,52 @@
 ShoalCave_LowTideEntranceRoom_Text_AreYouPlanningOnGoingInThere:
-	.string "このさきに すすむのかね?\p"
+	.string "この先に 進むのかね?\p"
 	.string "{JPN}もし よかったら\n"
 	.string "{JPN}あさせのしおと あさせのかいがらを\l"
-	.string "{JPN}あつめてきて くれないか\p"
-	.string "{JPN}ざいりょうが あつまったら\n"
-	.string "{JPN}わたしが いいもの つくるんだがね$"
+	.string "{JPN}集めて来て くれないか\p"
+	.string "{JPN}材料が 集まったら\n"
+	.string "{JPN}わたしが いいもの 作るんだがね$"
 
 ShoalCave_LowTideEntranceRoom_Text_BringMe4ShoalSaltAndShells:
 	.string "あさせのしおと あさせのかいがら\n"
 	.string "{JPN}それぞれ 4つ あれば\l"
-	.string "{JPN}かいがらのすずが つくれるんだが……\p"
-	.string "{JPN}かいがらのすずの ざいりょう なら\n"
-	.string "{JPN}まいにち とれるよ$"
+	.string "{JPN}かいがらのすずが 作れるんだが……\p"
+	.string "{JPN}かいがらのすずの 材料 なら\n"
+	.string "{JPN}毎日 取れるよ$"
 
 ShoalCave_LowTideEntranceRoom_Text_WouldYouLikeShellBell:
 	.string "お! あさせのしおと あさせのかいがら!\n"
-	.string "{JPN}りょうも じゅうぶんだ!\p"
+	.string "{JPN}量も 十分だ!\p"
 	.string "{JPN}これで かいがらのすず\n"
-	.string "{JPN}つくっても いいかね?$"
+	.string "{JPN}作っても いいかね?$"
 
 ShoalCave_LowTideEntranceRoom_Text_MakeShellBellRightAway:
 	.string "かいがらのすず\n"
-	.string "{JPN}さっそく つくらせて もらうよ\p"
+	.string "{JPN}さっそく 作らせて もらうよ\p"
 	.string "{JPN}…… …… ……\n"
 	.string "{JPN}…… …… ……\p"
 	.string "{JPN}よし できたっ!$"
 
 ShoalCave_LowTideEntranceRoom_Text_ExplainShellBell:
-	.string "ポケモンに もたせてあげると よろこぶよ\p"
-	.string "{JPN}なんたって かいがらのすずの ねいろは\n"
-	.string "{JPN}てんか いっぴん だからね\p"
-	.string "{JPN}かいがらのすずの ざいりょう なら\n"
-	.string "{JPN}まいにち とれるから\l"
-	.string "{JPN}そろえば また つくらせて もらうよ$"
+	.string "ポケモンに 持たせてあげると 喜ぶよ\p"
+	.string "{JPN}なんたって かいがらのすずの 音色は\n"
+	.string "{JPN}天下 一品 だからね\p"
+	.string "{JPN}かいがらのすずの 材料 なら\n"
+	.string "{JPN}毎日 取れるから\l"
+	.string "{JPN}揃えば また 作らせて もらうよ$"
 
 ShoalCave_LowTideEntranceRoom_Text_WantedToMakeShellBell:
 	.string "そうかね……\n"
-	.string "{JPN}かいがらのすず つくりたかった……$"
+	.string "{JPN}かいがらのすず 作りたかった……$"
 
 ShoalCave_LowTideEntranceRoom_Text_NoSpaceInYourBag:
-	.string "つくっても バッグが いっぱいで\n"
-	.string "{JPN}もてない ようだね……\p"
-	.string "{JPN}せいりして また くると いいよ$"
+	.string "作っても バッグが いっぱいで\n"
+	.string "{JPN}持てない ようだね……\p"
+	.string "{JPN}整理して また 来ると いいよ$"
 
 ShoalCave_Text_WasShoalSaltNowNothing:
-	.string "あさせのしおを とった あと……\n"
-	.string "{JPN}いまは なにも ない……$"
+	.string "あさせのしおを 取った 後……\n"
+	.string "{JPN}今は 何も ない……$"
 
 ShoalCave_Text_WasShoallShellNowNothing:
-	.string "あさせのかいがらを みつけた あと……\n"
-	.string "{JPN}いまは なにも ない……$"
+	.string "あさせのかいがらを 見つけた 後……\n"
+	.string "{JPN}今は 何も ない……$"

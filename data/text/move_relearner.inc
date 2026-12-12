@@ -66,4 +66,4 @@ MoveRelearner_Text_WhichXmoveShouldTeach:
 	.string "どの {STR_VAR_3} にするんだい?$"
 
 MoveRelearner_Text_ThankYouComeAgain:
-	.string "また おいで！$"
+	.string "また おいで!$"

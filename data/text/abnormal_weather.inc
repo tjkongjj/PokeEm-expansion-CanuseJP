@@ -1,5 +1,5 @@
 gText_AbnormalWeatherEnded_Rain::
-	.string "おおあめは おさまったようだ……$"
+	.string "大雨は 収まったようだ……$"
 
 gText_AbnormalWeatherEnded_Sun::
-	.string "ひでりは おさまったようだ……$"
+	.string "日照りは 収まったようだ……$"

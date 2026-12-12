@@ -1,5 +1,5 @@
 gText_ObtainedTheItem::
-	.string "{STR_VAR_2}を てにいれた!$"
+	.string "{STR_VAR_2}を 手に入れた!$"
 
 gText_TheBagIsFull::
 	.string "バッグが いっぱいだ!$"
@@ -21,7 +21,7 @@ gText_PlayerPutItemInBag::
 	.string "{JPN}バッグに しまった!$"
 
 gText_ObtainedTheDecor::
-	.string "{STR_VAR_2}を てにいれた!$"
+	.string "{STR_VAR_2}を 手に入れた!$"
 
 gText_NoRoomLeftForAnother::
 	.string "ざんねん! {STR_VAR_2}を\n"
@@ -32,7 +32,7 @@ gText_TheDecorWasTransferredToThePC::
 	.string "{JPN}パソコンに 転送された!$"
 
 gText_ObtainedTheItems::
-	.string "{STR_VAR_1}と {STR_VAR_2}を てにいれた!$"
+	.string "{STR_VAR_1}と {STR_VAR_2}を 手に入れた!$"
 
 gText_PlayerFoundItems::
 	.string "{PLAYER}は {STR_VAR_1}と {STR_VAR_2}を 見つけた!$"
