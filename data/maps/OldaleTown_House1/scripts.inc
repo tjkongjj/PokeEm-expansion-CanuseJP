@@ -6,5 +6,5 @@ OldaleTown_House1_EventScript_Woman::
 	end
 
 OldaleTown_House1_Text_LeftPokemonGoesOutFirst:
-	.string "ポケモン勝負の 時\nポケモンの リストの 左に いる\lポケモンが 飛び出して 戦うの\pだから 連れ歩く ポケモンが 増えてきたら\nポケモンの 順番を 変えると\l勝負が 有利に なるかも!$"
+	.string "ポケモン勝負の 時\nポケモンの リストの 左上に いる\lポケモンが 飛び出して 戦うの\pだから 連れ歩く ポケモンが 増えてきたら\nポケモンの 順番を 変えると\l勝負が 有利に なるかも!$"
 

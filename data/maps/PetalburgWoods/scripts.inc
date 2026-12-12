@@ -447,7 +447,7 @@ PetalburgWoods_Text_MiracleSeedExplanation:
 	.string "$"
 
 PetalburgWoods_Text_TrainerTipsExperience:
-	.string "お得な 掲示板!!\p勝負の 時\n一度 でも 顔を出した ポケモンは\l経験値が もらえます!\p弱い ポケモンを リストの 左にして\n勝負の時 すぐに 交代!\lこれで 弱い ポケモンも 育ちます!"
+	.string "お得な 掲示板!!\p勝負の 時\n一度 でも 顔を出した ポケモンは\l経験値が もらえます!\p弱い ポケモンを リストの 左上にして\n勝負の時 すぐに 交代!\lこれで 弱い ポケモンも 育ちます!"
 	.string ""
 	.string ""
 	.string ""
