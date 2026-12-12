@@ -250,61 +250,61 @@ SSTidalCorridor_Movement_SailorReturn:
 	step_end
 
 SSTidalCorridor_Text_ScottBattleFrontierInvite:
-	.string "エニシダ『やあ やあ やあ\n{PLAYER}{KUN} {PLAYER}{KUN}!\pわたしは ようじが あって\nもう ふねを おりるんだけど\lあえて よかったよ!\pリーグチャンピオン おめでとう!\nそんな きみを しょうたい したい\lところが ある!\pそれは…… バトルフロンティア だ!\pどんな ところかって?\nとにかく きてみれば わかるよ\pこのふねの せんちょうには\nはなしを しておいた から……\lつぎから ふねに のるときは\lバトルフロンティアに いける はずだよ!\pじゃあね {PLAYER}{KUN}\nバトルフロンティアで まっているよ!$"
+	.string "エニシダ『やあ やあ やあ\n{PLAYER}{KUN} {PLAYER}{KUN}!\pわたしは 用事が あって\nもう 船を 降りるんだけど\l会えて よかったよ!\pリーグチャンピオン おめでとう!\nそんな 君を 招待 したい\lところが ある!\pそれは…… バトルフロンティア だ!\pどんな ところかって?\nとにかく 来てみれば 分かるよ\pこの船の 船長には\n話を しておいた から……\l次から 船に 乗るときは\lバトルフロンティアに 行ける はずだよ!\pじゃあね {PLAYER}{KUN}\nバトルフロンティアで 待っているよ!$"
 
 SSTidal_Text_FastCurrentsHopeYouEnjoyVoyage:
-	.string "かいりゅうを ものともせず すすむ\n"
-	.string "れんらくせんを どうぞ ごらんください$"
+	.string "海流を ものともせず 進む\n"
+	.string "連絡船を どうぞ ご覧ください$"
 
 SSTidal_Text_HopeYouEnjoyVoyage:
-	.string "それでは れんらくせんに よる\n"
-	.string "ふなたびを おたのしみ ください$"
+	.string "それでは 連絡船に よる\n"
+	.string "船旅を お楽しみ ください$"
 
 SSTidal_Text_MadeLandInSlateport:
-	.string "おつかれさまです ただいま\n"
-	.string "カイナシティに とうちゃく しました$"
+	.string "お疲れさまです ただ今\n"
+	.string "カイナシティに 到着 しました$"
 
 SSTidal_Text_MadeLandInLilycove:
-	.string "おつかれさまです ただいま\n"
-	.string "ミナモシティに とうちゃく しました$"
+	.string "お疲れさまです ただ今\n"
+	.string "ミナモシティに 到着 しました$"
 
 SSTidalCorridor_Text_CanRestInCabin2:
-	.string "とうちゃくまで まだまだ だな\p"
-	.string "じぶんの へやに もどって やすんでいなよ\n"
-	.string "たしか きみの へやは\l"
-	.string "2ごうしつ だったな\p"
-	.string "あの へやの ベッドは\n"
-	.string "ふかふか していて きもちいいぞ！$"
+	.string "到着まで まだまだ だな\p"
+	.string "自分の 部屋に 戻って 休んでいなよ\n"
+	.string "たしか 君の 部屋は\l"
+	.string "2号室 だったな\p"
+	.string "あの 部屋の ベッドは\n"
+	.string "ふかふか していて 気持ちいいぞ!$"
 
 SSTidalCorridor_Text_WeveArrived:
-	.string "とうちゃく したぞ！$"
+	.string "到着 したぞ!$"
 
 SSTidalCorridor_Text_VisitOtherCabins:
-	.string "ふなたびに あきちゃって\n"
-	.string "きゃくしつで ポケモンで しょうぶを\l"
-	.string "したがっている トレーナーも いるぞ！$"
+	.string "船旅に 飽きちゃって\n"
+	.string "客室で ポケモンで 勝負を\l"
+	.string "したがっている トレーナーも いるぞ!$"
 
 SSTidalCorridor_Text_EnjoyYourCruise:
-	.string "まっ ふなたびを たのしんでくれよ$"
+	.string "まっ 船旅を 楽しんでくれよ$"
 
 SSTidalCorridor_Text_HorizonSpreadsBeyondPorthole:
-	.string "まどの むこうに\n"
-	.string "すいへいせんが ひろがっている！$"
+	.string "窓の 向こうに\n"
+	.string "水平線が 広がっている!$"
 
 SSTidalCorridor_Text_BrineyWelcomeAboard:
-	.string "ハギ『ようこそ! {PLAYER}{KUN}!\pわしが この タイドリップごうの\nめいよ せんちょう ハギ じゃよ!\pいやぁ いちどは いんたい したが\nこんな すごい ふねを みてしまうと\lふなのりの ちが さわぐのう!!$"
+	.string "ハギ『ようこそ! {PLAYER}{KUN}!\pわしが この タイドリップ号の\n名誉 船長 ハギ じゃよ!\pいやぁ 一度は 引退 したが\nこんな すごい 船を 見てしまうと\l船乗りの 血が 騒ぐのう!!$"
 
 SSTidalCorridor_Text_Peeko:
 	.string "ピーコ『ピひょ ピひょひょ……!$"
 
 SSTidalCorridor_Text_Cabin1:
-	.string "1ごうしつ$"
+	.string "1号室$"
 
 SSTidalCorridor_Text_Cabin2:
-	.string "2ごうしつ$"
+	.string "2号室$"
 
 SSTidalCorridor_Text_Cabin3:
-	.string "3ごうしつ$"
+	.string "3号室$"
 
 SSTidalCorridor_Text_Cabin4:
-	.string "4ごうしつ$"
+	.string "4号室$"

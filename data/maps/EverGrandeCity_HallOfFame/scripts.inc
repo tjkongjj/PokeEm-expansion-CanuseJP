@@ -80,7 +80,7 @@ EverGrandeCity_HallOfFame_Movement_WalkIntoHallOfFame2:
 	step_end
 
 EverGrandeCity_HallOfFame_Text_HereWeHonorLeagueChampions:
-	.string "ミクリ『ここは……\pはげしい たたかいを かちぬいた\nポケモンを きろくする ばしょ\pリーグ チャンピオンの\nえいこうを たたえる ための へやさ!$"
+	.string "ミクリ『ここは……\p激しい 戦いを 勝ち抜いた\nポケモンを 記録する 場所\pリーグ チャンピオンの\n栄光を 称える ための 部屋さ!$"
 
 EverGrandeCity_HallOfFame_Text_LetsRecordYouAndYourPartnersNames:
-	.string "ミクリ『さあ! ポケモン リーグを\nかちぬいた きみの なまえと\pともに たたかった きみの パートナーを\nこの マシンに きろく するのだ!$"
+	.string "ミクリ『さあ! ポケモン リーグを\n勝ち抜いた 君の 名前と\p共に 戦った 君の パートナーを\nこの マシンに 記録 するのだ!$"

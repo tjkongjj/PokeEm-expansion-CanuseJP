@@ -120,10 +120,10 @@ EverGrandeCity_PokemonLeague_1F_Movement_RightGuardOutOfWay:
 	step_end
 
 EverGrandeCity_PokemonLeague_1F_Text_MustHaveAllGymBadges:
-	.string "これより さきは\nすべての ジムバッジを あつめた\lトレーナーだけが すすめます!\pトレーナーよ! きみの ジムバッジ\nかくにん させてください$"
+	.string "これより 先は\nすべての ジムバッジを 集めた\lトレーナーだけが 進めます!\pトレーナーよ! 君の ジムバッジ\n確認 させてください$"
 
 EverGrandeCity_PokemonLeague_1F_Text_HaventObtainedAllBadges:
-	.string "きみは まだ\nすべての ジムバッジを もっていない!\pポケモン リーグを めざすなら\nでなおして きなさい$"
+	.string "君は まだ\nすべての ジムバッジを 持っていない!\pポケモン リーグを 目指すなら\n出直して 来なさい$"
 
 EverGrandeCity_PokemonLeague_1F_Text_GoForth:
-	.string "トレーナーよ! おのれと\nポケモンを しんじて すすみたまえ!$"
+	.string "トレーナーよ! 己と\nポケモンを 信じて 進みたまえ!$"

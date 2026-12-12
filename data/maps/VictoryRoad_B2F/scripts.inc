@@ -32,55 +32,55 @@ VictoryRoad_B2F_EventScript_Dianne::
 	end
 
 VictoryRoad_B2F_Text_VitoIntro:
-	.string "かぞく ぜんいんで\nポケモンの しゅぎょうを してたんだ!\lだれにも まけないぜ!$"
+	.string "家族 全員で\nポケモンの 修行を してたんだ!\l誰にも 負けないぜ!$"
 
 VictoryRoad_B2F_Text_VitoDefeat:
-	.string "おれの かぞく より つよい!?\nそんなことって あるのか!?$"
+	.string "おれの 家族 より 強い!?\nそんなことって あるのか!?$"
 
 VictoryRoad_B2F_Text_VitoPostBattle:
-	.string "かぞくの だれよりも つよかった おれ……\nいままで だれにも まけなかった おれ……\pだけど じしん なくしちゃったよ\nいえに かえろうかなあ$"
+	.string "家族の 誰よりも 強かった おれ……\n今まで 誰にも 負けなかった おれ……\pだけど 自信 無くしちゃったよ\n家に 帰ろうかなあ$"
 
 VictoryRoad_B2F_Text_OwenIntro:
-	.string "つよい こどもが いるって ウワサだ!\nそれって きみの ことかい?$"
+	.string "強い 子供が いるって ウワサだ!\nそれって 君の ことかい?$"
 
 VictoryRoad_B2F_Text_OwenDefeat:
-	.string "たしかに つよい!$"
+	.string "たしかに 強い!$"
 
 VictoryRoad_B2F_Text_OwenPostBattle:
-	.string "おれが きいた ウワサだと\nその つよい こども ってのは\lトウカ しゅっしん らしいな!$"
+	.string "おれが 聞いた ウワサだと\nその 強い 子供 ってのは\lトウカ 出身 らしいな!$"
 
 VictoryRoad_B2F_Text_CarolineIntro:
-	.string "そろそろ へばって きたかな?$"
+	.string "そろそろ へばって 来たかな?$"
 
 VictoryRoad_B2F_Text_CarolineDefeat:
-	.string "ぜんぜん へばってないわ!$"
+	.string "全然 へばってないわ!$"
 
 VictoryRoad_B2F_Text_CarolinePostBattle:
-	.string "この チャンピオンロードも\nポケモンリーグも ながちょうば!\lたいりょくには ちゅうい してね!$"
+	.string "この チャンピオンロードも\nポケモンリーグも 長丁場!\l体力には 注意 してね!$"
 
 VictoryRoad_B2F_Text_JulieIntro:
-	.string "ジムバッジを たくさん もってるからって\nゆだん しないでよ\lうえには うえが いるんだから!$"
+	.string "ジムバッジを たくさん 持ってるからって\n油断 しないでよ\l上には 上が いるんだから!$"
 
 VictoryRoad_B2F_Text_JulieDefeat:
-	.string "あなたの ほうが うえね!$"
+	.string "あなたの ほうが 上ね!$"
 
 VictoryRoad_B2F_Text_JuliePostBattle:
-	.string "じぶんの あつめた ジムバッジを みて\nいままでの トレーナーを おもいだすのよ$"
+	.string "自分の 集めた ジムバッジを 見て\n今までの トレーナーを 思い出すのよ$"
 
 VictoryRoad_B2F_Text_FelixIntro:
-	.string "ここまで きて\nきんちょう して おなかが いたいんです!$"
+	.string "ここまで 来て\n緊張 して お腹が 痛いんです!$"
 
 VictoryRoad_B2F_Text_FelixDefeat:
-	.string "ああ\n……いたい$"
+	.string "ああ\n……痛い$"
 
 VictoryRoad_B2F_Text_FelixPostBattle:
-	.string "もうすぐ ポケモンリーグと おもうと\nきんちょう して きんちょう して!\lみため ごまかすのが せいいっぱい です$"
+	.string "もうすぐ ポケモンリーグと 思うと\n緊張 して 緊張 して!\l見た目 ごまかすのが 精一杯 です$"
 
 VictoryRoad_B2F_Text_DianneIntro:
-	.string "エリート ちゅうの エリートが あつまる\nこの どうくつは どうかしら?$"
+	.string "エリート 中の エリートが 集まる\nこの 洞窟は どうかしら?$"
 
 VictoryRoad_B2F_Text_DianneDefeat:
-	.string "ぜんぜん どうじて いないわ……!$"
+	.string "全然 動じて いないわ……!$"
 
 VictoryRoad_B2F_Text_DiannePostBattle:
-	.string "あなた どきょうが あるのね\nきにいったわ がんばって!$"
+	.string "あなた 度胸が あるのね\n気に入ったわ 頑張って!$"

@@ -52,5 +52,5 @@ InsideOfTruck_EventScript_MovingBox::
 	end
 
 InsideOfTruck_Text_BoxPrintedWithMonLogo:
-	.string "はこには ポケモンの えが かいてある\pポケモンマークの ひっこしやさん だ!$"
+	.string "箱には ポケモンの 絵が 書いてある\pポケモンマークの 引っ越し屋さん だ!$"
 

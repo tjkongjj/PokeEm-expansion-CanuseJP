@@ -216,46 +216,46 @@ SeafloorCavern_Room9_Movement_Delay32:
 	step_end
 
 SeafloorCavern_Room9_Text_ArchieHoldItRightThere:
-	.string "アオギリ『……まつんだ!$"
+	.string "アオギリ『……待つんだ!$"
 
 SeafloorCavern_Room9_Text_ArchieSoItWasYou:
 	.string "アオギリ『ふふふ……\nやはり おまえ だったか$"
 
 SeafloorCavern_Room9_Text_ArchieBeholdKyogre:
-	.string "アオギリ『どうだ みてみろ!\pちょう こだいポケモン カイオーガが\nしずかに ねむる うつくしい すがたを!\pおれは この ひが くるのを\nながい あいだ まっていた……$"
+	.string "アオギリ『どうだ 見てみろ!\p超 古代ポケモン カイオーガが\n静かに 眠る 美しい 姿を!\pおれは この 日が 来るのを\n長い 間 待っていた……$"
 
 SeafloorCavern_Room9_Text_ArchieYouMustDisappear:
-	.string "アオギリ『それにしても まさか\nここまで くいついて くるとはな!\pだが それも もう おわり\nおれの もくてき たっせいの ため\lおまえには ここで きえてもらう!$"
+	.string "アオギリ『それにしても まさか\nここまで 食いついて 来るとはな!\pだが それも もう 終わり\nおれの 目的 達成の ため\lおまえには ここで 消えてもらう!$"
 
 SeafloorCavern_Room9_Text_ArchieDefeat:
-	.string "なにっ!?\nおまえ ごときに おれが……?$"
+	.string "何っ!?\nおまえ ごときに おれが……?$"
 
 SeafloorCavern_Room9_Text_ArchieWithThisRedOrb:
-	.string "アオギリ『フフフ……\pさすが というべきか……\nおまえの その ちからは みとめよう!\pだが……!\nおれには これが ある!\pこの べにいろのたまが あれば\nカイオーガを……$"
+	.string "アオギリ『フフフ……\pさすが というべきか……\nおまえの その 力は 認めよう!\pだが……!\nおれには これが ある!\pこの べにいろのたまが あれば\nカイオーガを……$"
 
 SeafloorCavern_Room9_Text_RedOrbShinesByItself:
-	.string "べにいろのたまが……\nかってに かがやき はじめた……!?$"
+	.string "べにいろのたまが……\n勝手に 輝き 始めた……!?$"
 
 SeafloorCavern_Room9_Text_ArchieWhereDidKyogreGo:
-	.string "アオギリ『……!?\pおれは なにも していないのに\nなぜ べにいろのたまが……?\pカイオーガは どこへ きえた?$"
+	.string "アオギリ『……!?\pおれは 何も していないのに\nなぜ べにいろのたまが……?\pカイオーガは どこへ 消えた?$"
 
 SeafloorCavern_Room9_Text_ArchieAMessageFromOutside:
-	.string "アオギリ『そとに いる\nだんいん からの れんらくか$"
+	.string "アオギリ『外に いる\n団員 からの 連絡か$"
 
 SeafloorCavern_Room9_Text_ArchieWhatRainingTooHard:
-	.string "アオギリ『どうした……?\pふうむ……\nおおあめが ふっている……\pそうだろう…… それこそが\nわれわれ アクアだんの もくてき\lうみを ふやすために カイオーガを\lめざめさせた りゆう なのだからな\pなんだと!\pよそう いじょうの あめで\nこのままでは われわれも キケンだと?\pそんな ばかな……\nとにかく ようすを みているんだ!$"
+	.string "アオギリ『どうした……?\pふうむ……\n大雨が 降っている……\pそうだろう…… それこそが\n我々 アクアだんの 目的\l海を 増やすために カイオーガを\l目覚めさせた 理由 なのだからな\p何だと!\p予想 以上の 雨で\nこのままでは 我々も 危険だと?\pそんな 馬鹿な……\nとにかく 様子を 見ているんだ!$"
 
 SeafloorCavern_Room9_Text_ArchieWhyDidKyogreDisappear:
-	.string "アオギリ『おかしい……\pべにいろのたまで カイオーガが めざめる\nそして コントロール できるはず……\pなのに…… どうして……\nカイオーガは いなくなった!?\pなぜなんだ!?$"
+	.string "アオギリ『おかしい……\pべにいろのたまで カイオーガが 目覚める\nそして コントロール できるはず……\pなのに…… どうして……\nカイオーガは いなくなった!?\pなぜなんだ!?$"
 
 SeafloorCavern_Room9_Text_MaxieWhatHaveYouWrought:
-	.string "マツブサ『なんてことだ……\pアオギリよ…… おまえらも\nカイオーガを めざめさせて しまったな!\pこのまま えいえんに\nおおあめが ふりつづけたら\lせかいは いったい どうなる!\pすべての だいちは\nみずの そこに しずむぞ……$"
+	.string "マツブサ『何てことだ……\pアオギリよ…… おまえらも\nカイオーガを 目覚めさせて しまったな!\pこのまま 永遠に\n大雨が 降り続いたら\l世界は 一体 どうなる!\pすべての 大地は\n水の 底に 沈むぞ……$"
 
 SeafloorCavern_Room9_Text_ArchieDontGetAllHighAndMighty:
-	.string "アオギリ『な なんだと!?\nかってな ことを いわないでくれ!\pおまえら マグマだんこそ グラードンを\nおこらせて しまった じゃないか!\pおれは この べにいろのたまさえ あれば\nカイオーガを コントロール できるはず……\pできる はず なんだ……$"
+	.string "アオギリ『な 何だと!?\n勝手な ことを 言わないでくれ!\pおまえら マグマだんこそ グラードンを\n起こらせて しまった じゃないか!\pおれは この べにいろのたまさえ あれば\nカイオーガを コントロール できるはず……\pできる はず なんだ……$"
 
 SeafloorCavern_Room9_Text_MaxieWeDontHaveTimeToArgue:
-	.string "マツブサ『とにかく いまは ここで\nいいあらそいを している ひまはない!\pそとに でて たしかめると いい!\nめのまえに ひろがっているのが\lわれわれの のぞんだ せかいか どうか!$"
+	.string "マツブサ『とにかく 今は ここで\n言い争いを している 暇はない!\p外に 出て 確かめると いい!\n目の前に 広がっているのが\l我々の 望んだ 世界か どうか!$"
 
 SeafloorCavern_Room9_Text_MaxieComeOnPlayer:
-	.string "マツブサ『{PLAYER}…… おまえも\nはやく そとに でるんだ!$"
+	.string "マツブサ『{PLAYER}…… おまえも\n早く 外に 出るんだ!$"

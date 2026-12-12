@@ -7,7 +7,7 @@ MagmaHideout_3F_2R_EventScript_Grunt10::
 	end
 
 MagmaHideout_3F_2R_Text_Grunt10Intro:
-	.string "あのな リーダーの いうことは\nオレにも よく わかるんだけど な\pちょうこだいポケモンを ほりだしたり\nひとの いんせきを よこどりしたり\lなんか それって ちょっと やりすぎ\lのような きもするんだよ な\pおまえ どう おもう?"
+	.string "あのな リーダーの 言うことは\nオレにも よく 分かるんだけど な\p超古代ポケモンを 掘り出したり\n人の 隕石を 横取りしたり\l何か それって ちょっと やり過ぎ\lのような 気がするんだよ な\pおまえ どう 思う?"
 	.string ""
 	.string ""
 	.string ""
@@ -16,10 +16,10 @@ MagmaHideout_3F_2R_Text_Grunt10Intro:
 	.string "$"
 
 MagmaHideout_3F_2R_Text_Grunt10Defeat:
-	.string "やっぱり なんか まちがってる よなあ?"
+	.string "やっぱり 何か 間違ってる よなあ?"
 	.string "$"
 
 MagmaHideout_3F_2R_Text_Grunt10PostBattle:
-	.string "しょうぶに まけて スッキリしたよ!\pオレも こんど リーダーに あったら\nじっさい どうなのか きいて みるよ!"
+	.string "勝負に 負けて スッキリしたよ!\pオレも 今度 リーダーに 会ったら\n実際 どうなのか 聞いて みるよ!"
 	.string ""
 	.string "$"

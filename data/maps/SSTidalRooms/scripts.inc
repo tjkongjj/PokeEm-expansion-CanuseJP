@@ -63,106 +63,106 @@ SSTidalRooms_EventScript_Naomi::
 	end
 
 SSTidalRooms_Text_TakeRestOnBed:
-	.string "ベッドが ある……\nやすんでいこう$"
+	.string "ベッドが ある……\n休んでいこう$"
 
 SSTidalRooms_Text_ColtonIntro:
-	.string "ミナモシティには よく いくんだ\p"
-	.string "コンテストの けんがくが\n"
-	.string "わたしの たのしみ なんだよ$"
+	.string "ミナモシティには よく 行くんだ\p"
+	.string "コンテストの 見学が\n"
+	.string "わたしの 楽しみ なんだよ$"
 
 SSTidalRooms_Text_ColtonDefeat:
-	.string "たのしい しょうぶ だったよ$"
+	.string "楽しい 勝負 だったよ$"
 
 SSTidalRooms_Text_ColtonPostBattle:
-	.string "つぎの コンテストには\n"
-	.string "どんな ポケモンが でるのか\l"
-	.string "たのしみで たまらないよ$"
+	.string "次の コンテストには\n"
+	.string "どんな ポケモンが 出るのか\l"
+	.string "楽しみで たまらないよ$"
 
 SSTidalRooms_Text_MicahIntro:
-	.string "きみの ともだちは つよいのかね？$"
+	.string "君の 友達は 強いのかね?$"
 
 SSTidalRooms_Text_MicahDefeat:
-	.string "つよい ともだち だね！$"
+	.string "強い 友達 だね!$"
 
 SSTidalRooms_Text_MicahPostBattle:
-	.string "にんげん だけが ともだち じゃない\n"
+	.string "人間 だけが 友達 じゃない\n"
 	.string "わたしに とっては ポケモンが\l"
-	.string "たいせつな ともだち なんだよ！$"
+	.string "大切な 友達 なんだよ!$"
 
 SSTidalRooms_Text_ThomasIntro:
-	.string "おきゃくさん\n"
-	.string "ノックは したかね？$"
+	.string "お客さん\n"
+	.string "ノックは したかね?$"
 
 SSTidalRooms_Text_ThomasDefeat:
-	.string "まけても\n"
-	.string "あわてず さわがず$"
+	.string "負けても\n"
+	.string "慌てず 騒がず$"
 
 SSTidalRooms_Text_ThomasPostBattle:
-	.string "どんな ときでも とりみださないのが\n"
-	.string "しんしの みだしなみ だよ$"
+	.string "どんな ときでも 取り乱さないのが\n"
+	.string "紳士の 身だしなみ だよ$"
 
 SSTidalRooms_Text_JedIntro:
-	.string "ジン『ちょっと はずかしいけど\n"
-	.string "ぼくたちの ラブラブ パワー みせようかな$"
+	.string "ジン『ちょっと 恥ずかしいけど\n"
+	.string "ぼくたちの ラブラブ パワー 見せようかな$"
 
 SSTidalRooms_Text_JedDefeat:
 	.string "ジン『はぁ……$"
 
 SSTidalRooms_Text_JedPostBattle:
-	.string "ジン『ぼくたちの ラブラブ パワーでも\nかてないのは はじめて だよ!\lきみは すごい トレーナー なんだね!$"
+	.string "ジン『ぼくたちの ラブラブ パワーでも\n勝てないのは 初めて だよ!\l君は すごい トレーナー なんだね!$"
 
 SSTidalRooms_Text_JedNotEnoughMons:
-	.string "ジン『ポケモン いっぴき？\n"
-	.string "それだと さみしくないか？$"
+	.string "ジン『ポケモン 一匹?\n"
+	.string "それだと 寂しくないか?$"
 
 SSTidalRooms_Text_LeaIntro:
-	.string "カホ『ちょっと はずかしいけど\n"
-	.string "ふたりの ラブラブ パワー みせてあげる！$"
+	.string "カホ『ちょっと 恥ずかしいけど\n"
+	.string "二人の ラブラブ パワー 見せてあげる!$"
 
 SSTidalRooms_Text_LeaDefeat:
-	.string "カホ『やん！$"
+	.string "カホ『やん!$"
 
 SSTidalRooms_Text_LeaPostBattle:
-	.string "カホ『ふたりの ラブラブ パワーでも\n"
-	.string "かてない だなんて\l"
-	.string "あなた すごい トレーナー なのね！$"
+	.string "カホ『二人の ラブラブ パワーでも\n"
+	.string "勝てない だなんて\l"
+	.string "あなた すごい トレーナー なのね!$"
 
 SSTidalRooms_Text_LeaNotEnoughMons:
-	.string "カホ『しょうぶ したかったのに……\nポケモン 2ひき いないのね……$"
+	.string "カホ『勝負 したかったのに……\nポケモン 2匹 いないのね……$"
 
 SSTidalRooms_Text_GarretIntro:
-	.string "キミ ちょうど いいところに きたね！\p"
+	.string "キミ ちょうど いいところに 来たね!\p"
 	.string "ボク たいくつで たまらないんだ\n"
-	.string "ちょっと たのしませて くれよ$"
+	.string "ちょっと 楽しませて くれよ$"
 
 SSTidalRooms_Text_GarretDefeat:
 	.string "……もう いいよ$"
 
 SSTidalRooms_Text_GarretPostBattle:
 	.string "パパに たのんで ボク せんようの\n"
-	.string "ヨットを かってもらおうかな？\l"
-	.string "ポケモンと いっしょに のれる ヨット！$"
+	.string "ヨットを 買ってもらおうかな?\l"
+	.string "ポケモンと 一緒に 乗れる ヨット!$"
 
 SSTidalRooms_Text_NaomiIntro:
 	.string "あら かわいい トレーナーさん\n"
-	.string "おちゃに なさる？\l"
-	.string "それとも しょうぶ かしら？$"
+	.string "お茶に なさる?\l"
+	.string "それとも 勝負 かしら?$"
 
 SSTidalRooms_Text_NaomiDefeat:
-	.string "かっぱつで いらっしゃるのね$"
+	.string "活発で いらっしゃるのね$"
 
 SSTidalRooms_Text_NaomiPostBattle:
-	.string "ゆうがな きゃくせんで\nせかい いっしゅうも よろしいけど……\pれんらくせんで のんびり\nホウエンを みるのも すてき ですわ$"
+	.string "優雅な 客船で\n世界 一周も よろしいけど……\p連絡船で のんびり\nホウエンを 見るのも 素敵 ですわ$"
 
 SSTidalRooms_Text_NotSuspiciousTakeThis:
-	.string "わたし あやしく ないです！\n"
-	.string "だから これを あなたに あげます！\p"
-	.string "べつに だれか から\n"
-	.string "よこどりした モノじゃ ないです！\l"
-	.string "あんしん して つかって ください！$"
+	.string "わたし 怪しく ないです!\n"
+	.string "だから これを あなたに あげます!\p"
+	.string "別に 誰か から\n"
+	.string "横取りした モノじゃ ないです!\l"
+	.string "安心 して 使って ください!$"
 
 SSTidalRooms_Text_ExplainSnatch:
-	.string "よこどり という わざは\n"
-	.string "あいてが つかおうとする わざを\l"
-	.string "じぶんで つかって しまうのです！$"
+	.string "横取り という 技は\n"
+	.string "相手が 使おうとする 技を\l"
+	.string "自分で 使って しまうのです!$"
 

@@ -163,46 +163,46 @@ SootopolisCity_MysteryEventsHouse_1F_Movement_OldManMoveAsideRight:
 	step_end
 
 SootopolisCity_MysteryEventsHouse_1F_Text_OnlyAmusementWatchingBattles:
-	.string "わしも わかいころは\nポケモン トレーナーとして\lせかいじゅうを たび していたのじゃ\pジジイとなった いまでは\nわかい トレーナーの しょうぶを みるのが\lゆいいつの たのしみ じゃ$"
+	.string "わしも 若いころは\nポケモン トレーナーとして\l世界中を 旅 していたのじゃ\pジジイとなった 今では\n若い トレーナーの 勝負を 見るのが\l唯一の 楽しみ じゃ$"
 
 SootopolisCity_MysteryEventsHouse_1F_Text_DoorAppearsToBeLocked:
-	.string "{JPN}とびらには かぎが かかって いるようだ!$"
+	.string "{JPN}扉には 鍵が かかって いるようだ!$"
 
 SootopolisCity_MysteryEventsHouse_1F_Text_ChallengeVisitingTrainer:
-	.string "いまは {STR_VAR_1} という トレーナーが\nわしの いえに きておる!\p{STR_VAR_1}と しょうぶ してみたいのじゃな?$"
+	.string "今は {STR_VAR_1} という トレーナーが\nわしの 家に 来ておる!\p{STR_VAR_1}と 勝負 してみたいのじゃな?$"
 
 SootopolisCity_MysteryEventsHouse_1F_Text_YouWontBattle:
-	.string "しょうぶ せんのか……\nしょうぶを みられなくて ガッカリ……$"
+	.string "勝負 せんのか……\n勝負を 見られなくて ガッカリ……$"
 
 SootopolisCity_MysteryEventsHouse_1F_Text_KeepItTo3On3:
-	.string "おお そうか そうか!\pじゃが この いえは\nあんまり がんじょう じゃないから\pせめて 3たい3の\nしょうぶに して くれんかのう?$"
+	.string "おお そうか そうか!\pじゃが この 家は\nあんまり 頑丈 じゃないから\pせめて 3対3の\n勝負に して くれんかのう?$"
 
 SootopolisCity_MysteryEventsHouse_1F_Text_SaveProgressBeforeBattle:
-	.string "じゃあ しょうぶの まえに\nレポートを かいて おいたほうが よいぞ$"
+	.string "じゃあ 勝負の 前に\nレポートを 書いて おいたほうが よいぞ$"
 
 SootopolisCity_MysteryEventsHouse_1F_Text_HopeToSeeGoodMatch:
-	.string "よい しょうぶを きたい しておるぞ!$"
+	.string "良い 勝負を 期待 しておるぞ!$"
 
 @ Unused
 SootopolisCity_MysteryEventsHouse_1F_Text_StrVar1Tie:
 	.string "{JPN}{STR_VAR_1}$"
 
 SootopolisCity_MysteryEventsHouse_B1F_Text_MatchEndedUpDraw:
-	.string "しょうぶは ひきわけに おわった!$"
+	.string "勝負は 引き分けに 終わった!$"
 
 SootopolisCity_MysteryEventsHouse_1F_Text_BrilliantStandoff:
-	.string "ひきわけ じゃったか!\pおたがい いっぽも ゆずらぬ\nすばらしい しょうぶ じゃったぞ!$"
+	.string "引き分け じゃったか!\pお互い 一歩も 譲らぬ\n素晴らしい 勝負 じゃったぞ!$"
 
 @ Unused
 SootopolisCity_MysteryEventsHouse_1F_Text_StrVar1Won:
 	.string "{JPN}{STR_VAR_1}$"
 
 SootopolisCity_MysteryEventsHouse_1F_Text_ThatWasSuperlative:
-	.string "みごと じゃったぞ!\pまるで わしの わかい ころを\nみている ようじゃわい!$"
+	.string "見事 じゃったぞ!\pまるで わしの 若い ころを\n見ている ようじゃわい!$"
 
 @ Unused
 SootopolisCity_MysteryEventsHouse_1F_Text_StrVar1Lost:
 	.string "{JPN}{STR_VAR_1}$"
 
 SootopolisCity_MysteryEventsHouse_1F_Text_TooBadForYou:
-	.string "ざんねん じゃったのう\nじゃが よい しょうぶ じゃったぞ!\lつぎこそは かてると よいのう$"
+	.string "残念 じゃったのう\nじゃが 良い 勝負 じゃったぞ!\l次こそは 勝てると 良いのう$"

@@ -104,51 +104,51 @@ SootopolisCity_LotadAndSeedotHouse_EventScript_LotadSizeRecord::
 	end
 
 SootopolisCity_LotadAndSeedotHouse_Text_PleaseShowMeBigSeedot:
-	.string "きみ タネボーって ポケモン しってる?\nルネでは めったに みられないん だけどね\pわし おおきな タネボーが\nめちゃめちゃ だいすき なのよ!\pおとうとは ハスボーの ほうが\nおおきいって いうんだけど\pタネボーの ほうが\nおおきいに きまってる よね!\pん? きみ タネボー もってるの?\nちょ ちょ ちょっと……\lおじさんに みせて おくれ!$"
+	.string "君 タネボーって ポケモン 知ってる?\nルネでは 滅多に 見られないん だけどね\pわし 大きな タネボーが\nめちゃめちゃ 大好き なのよ!\p弟は ハスボーの ほうが\n大きいって 言うんだけど\pタネボーの ほうが\n大きいに 決まってる よね!\pん? 君 タネボー 持ってるの?\nちょ ちょ ちょっと……\lおじさんに 見せて おくれ!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_GoshMightBeBiggerThanLotad:
-	.string "{STR_VAR_2}cm!!\nおお! こいつは でかい!\pおとうとが みた でかい ハスボーに\nまけない おおきさ かも!\pみせて くれて ありがとう\nおれいに これを あげるよ!$"
+	.string "{STR_VAR_2}cm!!\nおお! こいつは でかい!\p弟が 見た でかい ハスボーに\n負けない 大きさ かも!\p見せて くれて ありがとう\nお礼に これを あげるよ!$"
 
 @ Unused
 SootopolisCity_LotadAndSeedotHouse_Text_ReceivedPotion1:
 	.string "{JPN}{PLAYER}は\nきずぐすりを もらった!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_BagCrammedFull1:
-	.string "ありゃ?\nきみ もちもの いっぱいだね$"
+	.string "ありゃ?\n君 持ち物 いっぱいだね$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_SeenBiggerSeedot:
-	.string "{STR_VAR_2}cmか……\pううむ わしは これより おおきい\nタネボーを みたこと あるな……$"
+	.string "{STR_VAR_2}cmか……\pううむ わしは これより 大きい\nタネボーを 見たこと あるな……$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_ThatsNotSeedot:
 	.string "おお こいつは なかなか…… って\nこれ タネボーじゃ ないよ!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_DontHaveBigSeedot:
-	.string "おおきい タネボー もってないの?\nそれは ざんねん……\pこんど おおきい タネボー みせてね$"
+	.string "大きい タネボー 持ってないの?\nそれは 残念……\p今度 大きい タネボー 見せてね$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_BiggestSeedotInHistory:
-	.string "しじょう さいだいの タネボー!\n{STR_VAR_2}の {STR_VAR_3}cmのやつ!\pハスボーより おおきい タネボー\nいつでも ぼしゅうちゅう!$"
+	.string "史上 最大の タネボー!\n{STR_VAR_2}の {STR_VAR_3}cmのやつ!\pハスボーより 大きい タネボー\nいつでも 募集中!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_PleaseShowMeBigLotad:
-	.string "きみ ハスボーって ポケモン しってる?\nルネでは めったに みられないん だけどね\pわし おおきな ハスボーが\nめちゃめちゃ だいすき なのよ!\pアニキは タネボーの ほうが\nおおきいって いうんだけど\pハスボーの ほうが\nおおきいに きまってる よね!\pん? きみ ハスボー もってるの?\nちょ ちょ ちょっと……\lおじさんに みせて おくれ!$"
+	.string "君 ハスボーって ポケモン 知ってる?\nルネでは 滅多に 見られないん だけどね\pわし 大きな ハスボーが\nめちゃめちゃ 大好き なのよ!\pアニキは タネボーの ほうが\n大きいって 言うんだけど\pハスボーの ほうが\n大きいに 決まってる よね!\pん? 君 ハスボー 持ってるの?\nちょ ちょ ちょっと……\lおじさんに 見せて おくれ!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_WowMightBeBiggerThanSeedot:
-	.string "{STR_VAR_2}cm!!\nおお! こいつは でかい!\pあにきが みた でかい タネボーに\nまけない おおきさ かも!\pみせて くれて ありがとう\nおれいに これを あげるよ!$"
+	.string "{STR_VAR_2}cm!!\nおお! こいつは でかい!\p兄貴が 見た でかい タネボーに\n負けない 大きさ かも!\p見せて くれて ありがとう\nお礼に これを あげるよ!$"
 
 @ Unused
 SootopolisCity_LotadAndSeedotHouse_Text_ReceivedPotion2:
 	.string "{JPN}{PLAYER}は\nきずぐすりを もらった!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_BagCrammedFull2:
-	.string "ありゃ?\nきみ もちもの いっぱいだね$"
+	.string "ありゃ?\n君 持ち物 いっぱいだね$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_SeenBiggerLotad:
-	.string "{STR_VAR_2}cmか……\pううむ わしは これより おおきい\nハスボーを みたこと あるな……$"
+	.string "{STR_VAR_2}cmか……\pううむ わしは これより 大きい\nハスボーを 見たこと あるな……$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_ThatsNotLotad:
 	.string "おお こいつは なかなか…… って\nこれ ハスボーじゃ ないよ!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_DontHaveBigLotad:
-	.string "おおきい ハスボー もってないの?\nそれは ざんねん……\pこんど おおきい ハスボー みせてね$"
+	.string "大きい ハスボー 持ってないの?\nそれは 残念……\p今度 大きい ハスボー 見せてね$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_BiggestLotadInHistory:
-	.string "しじょう さいだいの ハスボー!\n{STR_VAR_2}の {STR_VAR_3}cmのやつ!\pタネボーより おおきい ハスボー\nいつでも ぼしゅうちゅう!$"
+	.string "史上 最大の ハスボー!\n{STR_VAR_2}の {STR_VAR_3}cmのやつ!\pタネボーより 大きい ハスボー\nいつでも 募集中!$"

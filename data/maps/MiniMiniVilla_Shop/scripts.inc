@@ -107,7 +107,7 @@ VillaShop_Text_BallDone:
 	.string "{STR_VAR_1}に 変えました！$"
 
 VillaShop_Text_NotEnoughBP:
-	.string "{JPN}BPが たりません。$"
+	.string "{JPN}BPが 足りません$"
 
 VillaShop_Text_StorageFull:
 	.string "{JPN}この 種類の かざりは\nこれいじょう もてません。$"

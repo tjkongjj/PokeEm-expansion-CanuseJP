@@ -384,7 +384,7 @@ PetalburgWoods_Text_GoBugPokemonTeam:
 	.string "$"
 
 PetalburgWoods_Text_ICouldntWin:
-	.string "こんなに ポケモン いるのに\nかてなかったのか……"
+	.string "こんなに ポケモン いるのに\n勝てなかったのか……"
 	.string "$"
 
 PetalburgWoods_Text_ImOutOfPokeBalls:
@@ -396,7 +396,7 @@ PetalburgWoods_Text_InstantlyPopularWithBugPokemon:
 	.string "$"
 
 PetalburgWoods_Text_CantBePopularIfILose:
-	.string "まけると にんきものに なれないや$"
+	.string "負けると 人気者に なれないや$"
 
 PetalburgWoods_Text_PeopleRespectYou:
 	.string "でかい 虫ポケモン もってると\nそれだけで そんけー されるだろ!?"
@@ -415,7 +415,7 @@ PetalburgWoods_Text_MyPokemonHaveGrown:
 	.string "$"
 
 PetalburgWoods_Text_CantBePopularIfLose:
-	.string "まけると にんきものに なれないや$"
+	.string "負けると 人気者に なれないや$"
 
 PetalburgWoods_Text_IveBeenTrainingHard:
 	.string "強い ポケモン もってると\nにんきものに なれるだろ?\lだから がんばって そだててるのさ!"
@@ -434,7 +434,7 @@ PetalburgWoods_Text_HiddenItemsExplanation:
 	.string "$"
 
 PetalburgWoods_Text_TryUsingThisItem:
-	.string "それって カナズミの ジムバッジ!\pあなた トレーナーなのね\nこの どうぐ つかってみたら どうかしら?"
+	.string "それって カナズミの ジムバッジ!\pあなた トレーナーなのね\nこの 道具 使ってみたら どうかしら?"
 	.string ""
 	.string "$"
 

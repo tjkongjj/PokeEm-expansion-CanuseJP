@@ -56,4 +56,4 @@ MirageTower_4F_EventScript_CollapseMirageTower::
 	end
 
 MirageTower_4F_Text_GimmighoulFled:
-	.string "コレクレーは コインを\nおとして あわてて にげた\pコレクレーのコインを {STR_VAR_1}まい\nてにいれた！$"
+	.string "コレクレーは コインを\n落として 慌てて 逃げた\pコレクレーのコインを {STR_VAR_1}枚\n手に入れた!$"

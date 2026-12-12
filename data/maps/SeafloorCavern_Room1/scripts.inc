@@ -12,19 +12,19 @@ SeafloorCavern_Room1_EventScript_Grunt2::
 	end
 
 SeafloorCavern_Room1_Text_Grunt1Intro:
-	.string "こどもに ようは ねーんだ\nほら さっさと かえれよ!$"
+	.string "子供に 用は ねーんだ\nほら さっさと 帰れよ!$"
 
 SeafloorCavern_Room1_Text_Grunt1Defeat:
-	.string "おれが かえりたいよー!$"
+	.string "おれが 帰りたいよー!$"
 
 SeafloorCavern_Room1_Text_Grunt1PostBattle:
-	.string "はやく かんぶに なって\nしたっぱを しごいて やりたい……$"
+	.string "早く 幹部に なって\n下っ端を しごいて やりたい……$"
 
 SeafloorCavern_Room1_Text_Grunt2Intro:
-	.string "せんすいてい ちっちゃいからよー\nからだの あちこちが いたい じゃねーか!$"
+	.string "潜水艇 小っちゃいからよー\n体の あちこちが 痛い じゃねーか!$"
 
 SeafloorCavern_Room1_Text_Grunt2Defeat:
-	.string "まけたら\nいたい じゃねーか!$"
+	.string "負けたら\n痛い じゃねーか!$"
 
 SeafloorCavern_Room1_Text_Grunt2PostBattle:
-	.string "うばった せんすいていの のりごこち\nありゃ さいあく だな!\lとにかく せますぎ じゃねーか!$"
+	.string "奪った 潜水艇の 乗り心地\nありゃ 最悪 だな!\lとにかく 狭すぎ じゃねーか!$"

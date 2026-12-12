@@ -19,10 +19,10 @@ SootopolisCity_House2_EventScript_DontKnowAboutOrbs::
 	return
 
 SootopolisCity_House2_Text_DidYouKnowAboutMtPyreOrbs:
-	.string "おくりびやま……\pちょうじょうに ふたつのたまが\nおかれて いるのは ごぞんじ ですか……?$"
+	.string "おくりびやま……\p頂上に 二つのたまが\n置かれて いるのは ご存じ ですか……?$"
 
 SootopolisCity_House2_Text_YesTwoOrbsSideBySide:
-	.string "そう…… ふたつのたまが\nとなりあわせに おかれている ようすは\lなにか こころが やすらぎますよ……$"
+	.string "そう…… 二つのたまが\n隣り合わせに 置かれている 様子は\l何か 心が 安らぎますよ……$"
 
 SootopolisCity_House2_Text_OughtToVisitAndSee:
-	.string "そうですか……\nいちど いかれては どうでしょう……$"
+	.string "そうですか……\n一度 行かれては どうでしょう……$"

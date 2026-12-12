@@ -80,7 +80,7 @@ Route102_Text_WallyIDidIt:
 	.string "ミツル『やった…… ぼくの……\nぼくの ポケモンだ……!!$"
 
 Route102_Text_LetsGoBack:
-	.string "{PLAYER}さん ありがとう!\nジムに もどろうよ!$"
+	.string "{PLAYER}さん ありがとう!\nジムに 戻ろうよ!$"
 
 Route102_Text_ImNotVeryTall:
 	.string "ぼく…… せが 低いから\n草むらを 歩くと もぐっちゃうんだ\pはっぱが はなの あなに 入って\nふぁ　ふぁ ふぁ ふぁ……\pぶわっくしょーん!$"

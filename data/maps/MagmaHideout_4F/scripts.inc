@@ -125,44 +125,44 @@ MagmaHideout_4F_EventScript_Tabitha::
 	end
 
 MagmaHideout_4F_Text_Grunt11Intro:
-	.string "オレも グラードンを みたいのに\nまだ シッポすら みせて もらえなくて\pイライラ してるんだ……\pあっ!\nグラードンのこと いっちゃった!"
+	.string "オレも グラードンを 見たいのに\nまだ シッポすら 見せて もらえなくて\pイライラ してるんだ……\pあっ!\nグラードンのこと 言っちゃった!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 MagmaHideout_4F_Text_Grunt11Defeat:
-	.string "やっぱり れいせいな きもちを\nうしなって いたら かてないな……"
+	.string "やっぱり 冷静な 気持ちを\n失って いたら 勝てないな……"
 	.string "$"
 
 MagmaHideout_4F_Text_Grunt11PostBattle:
 	.string "そういえば グラードンには\nシッポなんて あるんだろうか……?$"
 
 MagmaHideout_4F_Text_Grunt12Intro:
-	.string "ふはは もうすぐ! もうすぐだ!\nオレたちの もくてきが じつげん する!"
+	.string "ふはは もうすぐ! もうすぐだ!\nオレたちの 目的が 実現 する!"
 	.string ""
 	.string "$"
 
 MagmaHideout_4F_Text_Grunt12Defeat:
-	.string "ぐうう ここまで きていながら!"
+	.string "ぐうう ここまで 来ていながら!"
 	.string "$"
 
 MagmaHideout_4F_Text_Grunt12PostBattle:
-	.string "マツブサさまー!\nしんにゅうしゃが そっちにー!"
+	.string "マツブサさまー!\n侵入者が そっちにー!"
 	.string "$"
 
 MagmaHideout_4F_Text_Grunt13Intro:
-	.string "まだまだー!\nかんたんには おくへ いかせない!"
+	.string "まだまだー!\n簡単には 奥へ 行かせない!"
 	.string "$"
 
 MagmaHideout_4F_Text_Grunt13Defeat:
-	.string "オレって たおすの かんたん だった?$"
+	.string "オレって 倒すの 簡単 だった?$"
 
 MagmaHideout_4F_Text_Grunt13PostBattle:
-	.string "も もう ひとしょうぶ…… がくっ$"
+	.string "も もう 一勝負…… がくっ$"
 
 MagmaHideout_4F_Text_TabithaIntro:
-	.string "ウヒョ!\nここまで きたんだから おしえて やろう\pそうさ このさきには\nグラードンが ねむって いるのさ!\pマツブサさまは たったいま\nグラードンの ところへ いった!\pもうすぐ ねむりから めをさますぞ!\nウヒョ! ウヒョヒョ!"
+	.string "ウヒョ!\nここまで 来たんだから 教えて やろう\pそうさ この先には\nグラードンが 眠って いるのさ!\pマツブサさまは たった今\nグラードンの ところへ 行った!\pもうすぐ 眠りから 目を覚ますぞ!\nウヒョ! ウヒョヒョ!"
 	.string ""
 	.string ""
 	.string ""
@@ -176,11 +176,11 @@ MagmaHideout_4F_Text_TabithaDefeat:
 	.string "$"
 
 MagmaHideout_4F_Text_TabithaPostBattle:
-	.string "……と こんな ぐあいに おまえと\nあそんで やっている あいだに\lマツブサさまが グラードンを…… ウヒョ"
+	.string "……と こんな 具合に おまえと\n遊んで やっている 間に\lマツブサさまが グラードンを…… ウヒョ"
 	.string "$"
 
 MagmaHideout_4F_Text_MaxieAwakenGroudon:
-	.string "マツブサ『マグマに ねむる グラードンよ\nなにをしても めざめなかった おまえが\lもとめて いたのは あいいろのたま……\pそうなんだろう?\pさあ ここに もってきて やったぞ\nこの かがやきで めを さませ!\pそして ほんとうの ちからを\nわたしに みせて おくれ!"
+	.string "マツブサ『マグマに 眠る グラードンよ\n何をしても 目覚めなかった おまえが\l求めて いたのは あいいろのたま……\pそうなんだろう?\pさあ ここに 持ってきて やったぞ\nこの 輝きで 目を 覚ませ!\pそして 本当の 力を\nわたしに 見せて おくれ!"
 	.string ""
 	.string ""
 	.string ""
@@ -191,25 +191,25 @@ MagmaHideout_4F_Text_MaxieAwakenGroudon:
 	.string "$"
 
 MagmaHideout_4F_Text_MaxieGroudonWhatsWrong:
-	.string "マツブサ『……グラードン!\nいったい どうしたと いうんだ!?\pあいいろのたまでは だめだと いうのか?\pグラードンよ!\nどこへ きえて しまったんだ……"
+	.string "マツブサ『……グラードン!\n一体 どうしたと 言うんだ!?\pあいいろのたまでは だめだと 言うのか?\pグラードンよ!\nどこへ 消えて しまったんだ……"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 MagmaHideout_4F_Text_MaxieOhItWasYou:
-	.string "マツブサ『おまえか!\pあっちでも こっちでも ちょこちょこと\nうろつき まわって いたようだが\pなるほど おまえが なにか\nこざいくを していたんだな……!"
+	.string "マツブサ『おまえか!\pあっちでも こっちでも ちょこちょこと\nうろつき 回って いたようだが\pなるほど おまえが 何か\n小細工を していたんだな……!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 MagmaHideout_4F_Text_MaxieDefeat:
-	.string "おまえは なぜ そんなに\nポケモンを うまく あつかえるのだ……"
+	.string "おまえは なぜ そんなに\nポケモンを うまく 扱えるのだ……"
 	.string "$"
 
 MagmaHideout_4F_Text_MaxieImGoingAfterGroudon:
-	.string "マツブサ『グラードンが にげだしたの には\nなにか わけがある……\lそう いいたいの だろう?\p…… …… ……\n…… …… ……\pふん……\nそれぐらい わたしも わかっていたさ\pグラードンが いなくなって しまえば\nもう こんな やまに ようはない\pわたしは グラードンを おいかけるから\nおまえとも ここで おわかれだな!"
+	.string "マツブサ『グラードンが 逃げ出したの には\n何か わけがある……\lそう 言いたいの だろう?\p…… …… ……\n…… …… ……\pふん……\nそれぐらい わたしも 分かっていたさ\pグラードンが いなくなって しまえば\nもう こんな 山に 用はない\pわたしは グラードンを 追いかけるから\nおまえとも ここで お別れだな!"
 	.string ""
 	.string ""
 	.string ""

@@ -220,40 +220,40 @@ EverGrandeCity_ChampionsRoom_Movement_BirchArrives:
 	step_end
 
 EverGrandeCity_ChampionsRoom_Text_IntroSpeech:
-	.string "ミクリ『ようこそ {PLAYER}{KUN}\pルネシティで おこった だいじけんを\nきみが ひとりで かいけつ したのは\lなかなか みごと だったよ\p……おっと!\pきみひとりの ちからで\nかいけつ したわけでは なかったな\pきみと…… きみの ポケモンが\nちからを あわせたからこそ\lこんなんを のりこえ られたんだ\pわたしたち トレーナーは\nいろんな どうぐを あたえたり\lいろんな わざを おしえたり して\lポケモンを そだてている……\pけれど わたしたち じしんも\nポケモンから たくさんの ことを\lおしえられて いるのさ\pそして ここは……\nその せいかを ぶつけあう ばしょ\pさあ!\pホウエンで いちばん かれいに\nポケモンと おどれるのは だれなのか!\pいま ここで みせて もらおう!$"
+	.string "ミクリ『ようこそ {PLAYER}{KUN}\pルネシティで 起こった 大事件を\n君が 一人で 解決 したのは\lなかなか 見事 だったよ\p……おっと!\p君一人の 力で\n解決 したわけでは なかったな\p君と…… 君の ポケモンが\n力を 合わせたからこそ\l困難を 乗り越え られたんだ\pわたしたち トレーナーは\nいろんな 道具を 与えたり\lいろんな 技を 教えたり して\lポケモンを 育てている……\pけれど わたしたち 自身も\nポケモンから たくさんの ことを\l教えられて いるのさ\pそして ここは……\nその 成果を ぶつけ合う 場所\pさあ!\pホウエンで 一番 華麗に\nポケモンと 踊れるのは 誰なのか!\p今 ここで 見せて もらおう!$"
 
 EverGrandeCity_ChampionsRoom_Text_Defeat:
-	.string "チャンピオンである\nわたしを うちまかす とは……\pなんと ワンダフル!\nにくらしいほど エレガント!\lだけど とっても グロリアス!\pさすがだよ {PLAYER}{KUN}!\pきみは ほんとうに すばらしい\nポケモン トレーナーだ!$"
+	.string "チャンピオンである\nわたしを 打ち負かす とは……\p何と ワンダフル!\n憎らしいほど エレガント!\lだけど とっても グロリアス!\pさすがだよ {PLAYER}{KUN}!\p君は 本当に 素晴らしい\nポケモン トレーナーだ!$"
 
 EverGrandeCity_ChampionsRoom_Text_PostBattleSpeech:
-	.string "ミクリ『きみが くりだしてきた\nポケモンの かずかず……\pときに はるかぜの ように まい\nあるいは いなづまの ように さす\pそんな ポケモンたちを\nかろやかに あやつる きみの すがた\pこの わたしで さえも\nほれぼれ するほど だったよ!\pこの ポケモンリーグで\nみごと ちょうてんに たった きみこそ\lホウエンちほうの あたらしい……$"
+	.string "ミクリ『君が 繰り出してきた\nポケモンの 数々……\pときに 春風の ように 舞い\nあるいは 稲妻の ように 刺す\pそんな ポケモンたちを\n軽やかに 操る 君の 姿\pこの わたしで さえも\nほれぼれ するほど だったよ!\pこの ポケモンリーグで\n見事 頂点に 立った 君こそ\lホウエン地方の 新しい……$"
 
 EverGrandeCity_ChampionsRoom_Text_MayAdvice:
-	.string "ハルカ『{PLAYER}{KUN}!\pチャンピオンに ちょうせん するまえに\nアドバイス……!$"
+	.string "ハルカ『{PLAYER}{KUN}!\pチャンピオンに 挑戦 する前に\nアドバイス……!$"
 
 EverGrandeCity_ChampionsRoom_Text_MayItsAlreadyOver:
-	.string "ハルカ『あれ? あれれ?\p{PLAYER}{KUN}……\nひょっとして……\lもう おわっちゃった……?$"
+	.string "ハルカ『あれ? あれれ?\p{PLAYER}{KUN}……\nひょっとして……\lもう 終わっちゃった……?$"
 
 EverGrandeCity_ChampionsRoom_Text_BrendanAdvice:
-	.string "ユウキ『{PLAYER}!\pチャンピオンに ちょうせん するまえに\nオレが アドバイス してやろうか……$"
+	.string "ユウキ『{PLAYER}!\pチャンピオンに 挑戦 する前に\nオレが アドバイス してやろうか……$"
 
 EverGrandeCity_ChampionsRoom_Text_BrendanYouveWon:
-	.string "ユウキ『{PLAYER}……\pおまえ ひょっとして\nチャンピオンに かったのか?$"
+	.string "ユウキ『{PLAYER}……\pおまえ ひょっとして\nチャンピオンに 勝ったのか?$"
 
 EverGrandeCity_ChampionsRoom_Text_BirchArriveRatePokedex:
-	.string "オダマキ『ほれみろ {RIVAL}!\p{PLAYER}{KUN}なら しんぱい いらんと\nわたしが いったとおり だろう!\p…… …… ……\n{PLAYER}{KUN} とうとう やりとげたな\pきみが トウカ ジムの おとうさんに\nかちぬいたと きいた ときに\lもしや…… とは おもったが\pまさか ほんとうに チャンピオンに\nなってしまうとは な!\p……おお そうだ!\pきみの ポケモンずかんは どうなった?\nわたしに みせて ごらん!$"
+	.string "オダマキ『ほれ見ろ {RIVAL}!\p{PLAYER}{KUN}なら 心配 いらんと\nわたしが 言ったとおり だろう!\p…… …… ……\n{PLAYER}{KUN} とうとう やり遂げたな\p君が トウカ ジムの お父さんに\n勝ち抜いたと 聞いた ときに\lもしや…… とは 思ったが\pまさか 本当に チャンピオンに\nなってしまうとは な!\p……おお そうだ!\p君の ポケモン図鑑は どうなった?\nわたしに 見せて ごらん!$"
 
 EverGrandeCity_ChampionsRoom_Text_BirchCongratulations:
-	.string "オダマキ『とにかく おめでとう!\pさあ むねをはって おくの へやに\nいってくるが いいよ!$"
+	.string "オダマキ『とにかく おめでとう!\pさあ 胸を張って 奥の 部屋に\n行ってくるが いいよ!$"
 
 EverGrandeCity_ChampionsRoom_Text_WallaceComeWithMe:
-	.string "ミクリ『{PLAYER}{KUN}\p……いや あらためて よびなおそう\pあたらしい チャンピオン!\pさあ わたしに ついて きたまえ$"
+	.string "ミクリ『{PLAYER}{KUN}\p……いや 改めて 呼び直そう\p新しい チャンピオン!\pさあ わたしに ついて 来たまえ$"
 
 EverGrandeCity_ChampionsRoom_Text_WallaceWaitOutside:
-	.string "ミクリ『もうしわけ ないが……\pここから さきの へやは\nチャンピオンに なった トレーナー だけが\lはいることの できる ばしょ\pきみは そこで オダマキはかせと\nいっしょに まっていて くれたまえ$"
+	.string "ミクリ『申し訳 ないが……\pここから 先の 部屋は\nチャンピオンに なった トレーナー だけが\l入ることの できる 場所\p君は そこで オダマキ博士と\n一緒に 待っていて くれたまえ$"
 
 EverGrandeCity_ChampionsRoom_Text_MayCongratulations:
-	.string "ハルカ『……がーん!\p…… …… ……\n…… …… ……\pなーんてね いいの いいの!\nだって そういう きまり だもんね!\p{PLAYER}{KUN}!\nほんとうに おめでとう!!$"
+	.string "ハルカ『……がーん!\p…… …… ……\n…… …… ……\pなーんてね いいの いいの!\nだって そういう 決まり だもんね!\p{PLAYER}{KUN}!\n本当に おめでとう!!$"
 
 EverGrandeCity_ChampionsRoom_Text_BrendanCongratulations:
-	.string "ユウキ『……えーっ!\n…… …… ……\n…… …… ……\pま しかたないか\nそういう きまり だもんな\p{PLAYER}! よかったな\nおめでとう!!$"
+	.string "ユウキ『……えーっ!\n…… …… ……\n…… …… ……\pま 仕方ないか\nそういう 決まり だもんな\p{PLAYER}! よかったな\nおめでとう!!$"

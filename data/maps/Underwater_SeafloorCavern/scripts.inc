@@ -41,4 +41,4 @@ Underwater_SeafloorCavern_EventScript_CheckStolenSub::
 	end
 
 Underwater_SeafloorCavern_Text_SubExplorer1:
-	.string "せんすいてい には\n「かいえん 1ごう」と かかれている\pアクアだんが カイナから\nうばって いった せんすいてい だ!\pアクアだんは\nここから うえに あがったみたいだ$"
+	.string "潜水艇 には\n「かいえん 1号」と 書かれている\pアクアだんが カイナから\n奪って いった 潜水艇 だ!\pアクアだんは\nここから 上に 上がったみたいだ$"

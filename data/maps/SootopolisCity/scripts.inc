@@ -1365,148 +1365,148 @@ SootopolisCity_Movement_DestroyTask::
 	step_end
 
 SootopolisCity_Text_GymSign:
-	.string "ルネ シティ ポケモンジム\nリーダー アダン\lみずも したたる ジムリーダー!$"
+	.string "ルネ シティ ポケモンジム\nリーダー アダン\l水も 滴る ジムリーダー!$"
 
 SootopolisCity_Text_CitySign:
-	.string "ここは ルネ シティ\nれきしが ねむる しんぴの まち$"
+	.string "ここは ルネ シティ\n歴史が 眠る 神秘の 町$"
 
 SootopolisCity_Text_DoorIsClosed:
-	.string "とびらは とざされて いる!$"
+	.string "扉は 閉ざされて いる!$"
 
 SootopolisCity_Text_PhysicallyFitLivingHere:
-	.string "うみに もぐったり\nかいだんを のぼったり おりたり……\pこのまちで くらして いると\nけっこう たくましく なるんだよね$"
+	.string "海に 潜ったり\n階段を 上ったり 下りたり……\pこの町で 暮らして いると\nけっこう たくましく なるんだよね$"
 
 SootopolisCity_Text_GiantPokemonSuddenlyAppeared:
-	.string "おっきな ポケモンが とつぜん\nまちの まんなかに あらわれたんだ!\lしかも みたことない やつが 2ひきも!\pあの 2ひき……\nどうして ぶつかり あってるの?\lポケモンどうし なかよく できないの?$"
+	.string "おっきな ポケモンが とつぜん\n町の まんなかに あらわれたんだ!\lしかも 見たことない やつが 2匹も!\pあの 2匹……\nどうして ぶつかり 合ってるの?\lポケモンどうし 仲良く できないの?$"
 
 SootopolisCity_Text_WhatIsThatGreenPokemon:
-	.string "なに? なに? なに?\nあの みどりの ポケモン なにー!?$"
+	.string "何? 何? 何?\nあの 緑の ポケモン 何ー!?$"
 
 SootopolisCity_Text_WhereDidLegendariesGo:
-	.string "グラードンと カイオーガ\nどこ いっちゃったんだろう……\pまた どこかで ひでりに したり\nおおあめ ふらせたり してるのかな?$"
+	.string "グラードンと カイオーガ\nどこ 行っちゃったんだろう……\pまた どこかで 日照りに したり\n大雨 降らせたり してるのかな?$"
 
 SootopolisCity_Text_TwoPokemonArentAngry:
-	.string "なんとなく かんじるよ…… あの2ひき\nおこってる わけじゃ ないみたい\pたぶん…… じぶんの ちからを\nコントロール できなく なってるんだ……$"
+	.string "なんとなく 感じるよ…… あの2匹\nおこってる わけじゃ ないみたい\pたぶん…… じぶんの 力を\nコントロール できなく なってるんだ……$"
 
 SootopolisCity_Text_FlyingMonStoppedRampage:
-	.string "そらから きた ポケモンが\nあばれていた 2ひきを\lおとなしく させちゃった……$"
+	.string "空から 来た ポケモンが\n暴れていた 2匹を\l大人しく させちゃった……$"
 
 SootopolisCity_Text_WonderWhatWorldIsLike:
-	.string "ぼく…… まだ いちども このまちから\nそとに でたこと ないんだ\pあの まあるい そらの むこうには\nどんな せかいが あるのかな?$"
+	.string "ぼく…… まだ 一度も この町から\n外に 出たこと ないんだ\pあの まあるい 空の 向こうには\nどんな 世界が あるのかな?$"
 
 SootopolisCity_Text_ThisIsWicked:
-	.string "すげー だいはくりょく!$"
+	.string "すげー 大迫力!$"
 
 SootopolisCity_Text_ThatWasWicked:
-	.string "すげー だいはくりょく だった!$"
+	.string "すげー 大迫力 だった!$"
 
 SootopolisCity_Text_GoRedAndBlueMon:
-	.string "それいけ! あかい ポケモン!\nまけるな! あおい ポケモン!$"
+	.string "それ行け! 赤い ポケモン!\n負けるな! 青い ポケモン!$"
 
 SootopolisCity_Text_DoYouKnowMonNames:
-	.string "…… …… ……\pきみ あそこで たたかってる\nポケモンたちの なまえ しってる?$"
+	.string "…… …… ……\p君 あそこで 戦ってる\nポケモンたちの 名前 知ってる?$"
 
 SootopolisCity_Text_GreenOneSettlesThings:
-	.string "あかい ポケモンと あおい ポケモン\nどっちが かつのかと おもったら\lみどりの ポケモンかよ!\pこりゃ だいドンデンがえしだ!$"
+	.string "赤い ポケモンと 青い ポケモン\nどっちが 勝つのかと 思ったら\l緑の ポケモンかよ!\pこりゃ 大ドンデン返しだ!$"
 
 SootopolisCity_Text_SeeingLegendWithOwnEyes:
-	.string "ポケモンの たたかいに よって\nりくちと うみが つくられた という\lおおむかし からの いいつたえが\pいま めのまえで さいげん されている!\pうぉぉー! こんな すごいものを\nこの めで みられる なんてー!!$"
+	.string "ポケモンの 戦いに よって\n陸地と 海が 作られた という\l大昔 からの 言い伝えが\p今 目の前で 再現 されている!\pうぉぉー! こんな 凄いものを\nこの 目で 見られる なんてー!!$"
 
 SootopolisCity_Text_SawLegendWithOwnEyes:
-	.string "ポケモンの たたかいに よって\nりくちと うみが つくられた という\lおおむかし からの いいつたえが\pいま このまちで さいげん された!\pうぉぉー! こんな すごいものを\nこの めで みられた なんてー!!$"
+	.string "ポケモンの 戦いに よって\n陸地と 海が 作られた という\l大昔 からの 言い伝えが\p今 この町で 再現 された!\pうぉぉー! こんな 凄いものを\nこの 目で 見られた なんてー!!$"
 
 SootopolisCity_Text_BigPokemonFighting:
-	.string "おっきな ポケモンと ポケモンが\nけんか してるよ!\pだれか とめて あげて!$"
+	.string "おっきな ポケモンと ポケモンが\nけんか してるよ!\pだれか 止めて あげて!$"
 
 SootopolisCity_Text_PrettyMonCameFromSky:
-	.string "きれいな ポケモン\nおそらから おりて きた……$"
+	.string "きれいな ポケモン\nお空から 下りて 来た……$"
 
 SootopolisCity_Text_SootopolisWillBeWrecked:
-	.string "ひー ルネシティが こわれちゃうよー!$"
+	.string "ひー ルネシティが 壊れちゃうよー!$"
 
 SootopolisCity_Text_SootopolisDidntGetWrecked:
-	.string "ルネシティ こわれないで すんだよー!$"
+	.string "ルネシティ 壊れないで 済んだよー!$"
 
 SootopolisCity_Text_NoOrdinaryTourist:
-	.string "ほう!\nわざわざ ルネに やってくるとは\lただの かんこうきゃく じゃ ないな!\pだからといって おかねを はらった\nかんこうきゃく でも ないな……$"
+	.string "ほう!\nわざわざ ルネに やって来るとは\lただの 観光客 じゃ ないな!\pだからといって お金を 払った\n観光客 でも ないな……$"
 
 SootopolisCity_Text_CityRegainedCalm:
-	.string "まちが また しずかに なった……$"
+	.string "町が また 静かに なった……$"
 
 SootopolisCity_Text_CaveOfOriginPleaseLeave:
-	.string "あなたは なんですかな?\pここは めざめのほこら……\pおくりびやまで しずめられた\nポケモンの たましいが\lよみがえると いわれる ばしょ……\pどうか おひきとり ください$"
+	.string "あなたは 何ですかな?\pここは めざめのほこら……\pおくりびやまで 鎮められた\nポケモンの 魂が\l蘇ると 言われる 場所……\pどうか お引き取り ください$"
 
 SootopolisCity_Text_LeadSuperiorTrainerToCave:
-	.string "つよい いしと すぐれた さいのう\pそして たくさんの ポケモンを みてきた\nちしきと けいけん……\pそんな じんぶつが やってきたら\nこの ほこらへ あんない するよう\lミクリから もうしつけられて いたのです$"
+	.string "強い 意志と 優れた 才能\pそして たくさんの ポケモンを 見てきた\n知識と 経験……\pそんな 人物が やって来たら\nこの ほこらへ 案内 するよう\lミクリから 申し付けられて いたのです$"
 
 SootopolisCity_Text_AwakenedPokemonClash:
-	.string "おお……\pめざめた 2ひきの あらそいを\nもう 1ひきの めざめが しずめた……$"
+	.string "おお……\p目覚めた 2匹の 争いを\nもう 1匹の 目覚めが 鎮めた……$"
 
 SootopolisCity_Text_CaveOfOriginSleepsToo:
-	.string "ここは めざめのほこら……\pけれど わざわいが きえさった いま\nほこらも しずかに ねむるのです……$"
+	.string "ここは めざめのほこら……\pけれど 災いが 消え去った 今\nほこらも 静かに 眠るのです……$"
 
 SootopolisCity_Text_SootopolisSkyBeautiful:
-	.string "ルネは かざんの\nかこうの なかに できた まち\pうえを みあげると\nかこうも いっしょに みえてしまって\lそらの すべては みえない\pでも だからこそ\nルネから みえる そらが\lいちばん うつくしいの$"
+	.string "ルネは 火山の\n火口の 中に 出来た 町\p上を 見上げると\n火口も 一緒に 見えてしまって\l空の すべては 見えない\pでも だからこそ\nルネから 見える 空が\l一番 美しいの$"
 
 SootopolisCity_Text_GiganticPokemonFight:
-	.string "あんなに おおきな ポケモンが\n2ひきも あばれている なんて\lとても わたしたちの てに おえないわ!$"
+	.string "あんなに 大きな ポケモンが\n2匹も 暴れている なんて\lとても わたしたちの 手に 負えないわ!$"
 
 SootopolisCity_Text_FearedWorstWhenPokemonFlewDown:
-	.string "3ひきめの おおきな ポケモンが\nそらから おりてきた ときには\lもう どうなることかと おもったわ……$"
+	.string "3匹目の 大きな ポケモンが\n空から 下りてきた ときには\lもう どうなることかと 思ったわ……$"
 
 SootopolisCity_Text_NightSkyFavoriteScenery:
-	.string "かざんの かこう という\nわっかに かこまれた まるい よぞら\pその なかでは たくさんの ほしが\nいきている みたいに またたくの……\lわたしが いちばん すきな けしき$"
+	.string "火山の 火口 という\n輪っかに 囲まれた 丸い 夜空\pその 中では たくさんの 星が\n生きている みたいに 瞬くの……\lわたしが 一番 好きな 景色$"
 
 SootopolisCity_Text_WeatherWentWild:
-	.string "きょうの あさは いいてんき だったのよ\nそれが……\pとつぜん くもり はじめたと おもったら\nつよい あめが ふりだして\lかみなりも ゴロゴロ なりだして\lてんきが メチャメチャに なっちゃったの\pそれも これも ぜんぶ\nあの ポケモンの せい かしら……?$"
+	.string "今日の 朝は 良い天気 だったのよ\nそれが……\p突然 曇り 始めたと 思ったら\n強い 雨が 降り出して\l雷も ゴロゴロ 鳴り出して\l天気が メチャメチャに なっちゃったの\pそれも これも 全部\nあの ポケモンの せい かしら……?$"
 
 SootopolisCity_Text_YouBroughtFlyingMon:
-	.string "えっ!\pあの そらから おりてきた ポケモンを\nつれてきたの って あなたなの!?\p……へえ やるじゃない!$"
+	.string "えっ!\pあの 空から 下りてきた ポケモンを\n連れてきたの って あなたなの!?\p……へえ やるじゃない!$"
 
 SootopolisCity_Text_GroudonPleaseStop:
-	.string "マツブサ『グ… グラードン……\nたのむから もう やめてくれ!\pおまえの ちからは もう わかった!\pこのままでは ルネ だけじゃない\nホウエンじゅうが\lめちゃめちゃに なってしまう!$"
+	.string "マツブサ『グ… グラードン……\n頼むから もう 止めてくれ!\pおまえの 力は もう 分かった!\pこのままでは ルネ だけじゃない\nホウエン中が\lめちゃめちゃに なってしまう!$"
 
 SootopolisCity_Text_AfterAllOurScheming:
-	.string "マツブサ『ちょうこだい ポケモンは\nグラードンと カイオーガ だけじゃ\lなかったと いうのか……\pわれわれは ひっしに なって\nあれこれ うごきまわって きたが\lあの ポケモンの ひとはたらきで\lぜんぶ もとどおり というわけか……\pふ…… ふははは……$"
+	.string "マツブサ『超古代 ポケモンは\nグラードンと カイオーガ だけじゃ\lなかったと いうのか……\p我々は 必死に なって\nあれこれ 動き回って 来たが\lあの ポケモンの 一働きで\l全部 元通り というわけか……\pふ…… ふははは……$"
 
 SootopolisCity_Text_KyogreCalmDown:
-	.string "アオギリ『カイオーガ! どうした!?\nこれを みろ! べにいろのたま だぞ!\lおとなしくなるんだ! カイオーガ!\p…… …… ……\n…… …… ……\pだめだ! ぜんぜん きかない!$"
+	.string "アオギリ『カイオーガ! どうした!?\nこれを 見ろ! べにいろのたま だぞ!\l大人しくなるんだ! カイオーガ!\p…… …… ……\n…… …… ……\pだめだ! 全然 効かない!$"
 
 SootopolisCity_Text_TryingMeaninglessToPokemon:
-	.string "アオギリ『カイオーガと グラードンは\nどこかへ とびさって しまった\pそして ホウエンの てんきも\nまた もとどおりに なった……\pはは ははは……\pおれたちの やろうと したことは\nポケモンから みれば\lちっぽけなこと だったの かもな……$"
+	.string "アオギリ『カイオーガと グラードンは\nどこかへ 飛び去って しまった\pそして ホウエンの 天気も\nまた 元通りに なった……\pはは ははは……\pおれたちの やろうと したことは\nポケモンから 見れば\lちっぽけなこと だったの かもな……$"
 
 SootopolisCity_Text_InvolvedWithCrisisComeWithMe:
-	.string "ダイゴ『あそこで たたかって いるのは\nグラードン……\lそして カイオーガ……\pながい ねむりから めざめた\n2ひきの ちょうこだい ポケモンは\pやりばのない エネルギーを\nおたがいに ぶつけあっている……\p……{PLAYER}{KUN}\pここまで きた ということは\nきみは このじけんに かかわる\lかくごが できている ということだね\pよし! それなら\nきみに あわせたい ひとが いるんだ\pちょっと ボクに ついておいで$"
+	.string "ダイゴ『あそこで 戦って いるのは\nグラードン……\lそして カイオーガ……\p長い 眠りから 目覚めた\n2匹の 超古代 ポケモンは\pやり場のない エネルギーを\nお互いに ぶつけ合っている……\p……{PLAYER}{KUN}\pここまで 来た ということは\n君は この事件に 関わる\l覚悟が 出来ている ということだね\pよし! それなら\n君に 会わせたい 人が いるんだ\pちょっと ボクに 付いておいで$"
 
 SootopolisCity_Text_DoesThisMakeYourFearPokemon:
-	.string "ダイゴ『ねえ {PLAYER}{KUN}\nグラードンと カイオーガを みて\lポケモンは こわいものだと おもったかい?\pでも そんなことは ないんだよ\nポケモンって ほんとうは もっと……\p……いや きみなら そんなことは\nもう とっくに きがついて いるよね$"
+	.string "ダイゴ『ねえ {PLAYER}{KUN}\nグラードンと カイオーガを 見て\lポケモンは 怖いものだと 思ったかい?\pでも そんなことは ないんだよ\nポケモンって 本当は もっと……\p……いや 君なら そんなことは\nもう とっくに 気が付いて いるよね$"
 
 SootopolisCity_Text_HereWereAreHelpWallace:
-	.string "ダイゴ『さあ ついた!\pこのおくに ミクリさん という\nひとが いるんだ\pきみなら かれの ちからに\nなって あげられると おもうよ……$"
+	.string "ダイゴ『さあ 着いた!\pこの奥に ミクリさん という\n人が いるんだ\p君なら 彼の 力に\nなって あげられると 思うよ……$"
 
 SootopolisCity_Text_KnowWhatsNeededToHelpHim:
-	.string "ダイゴ『きみなら かれの ちからに\nなって あげられると おもうよ……$"
+	.string "ダイゴ『君なら 彼の 力に\nなって あげられると 思うよ……$"
 
 SootopolisCity_Text_NeverBeenToSkyPillar:
-	.string "ダイゴ『そらのはしら……\nボクも まだ いったことが ないけど\lいったい どこに あるんだろうね$"
+	.string "ダイゴ『そらのはしら……\nボクも まだ 行ったことが ないけど\lいったい どこに あるんだろうね$"
 
 SootopolisCity_Text_SoThatsRayquaza:
-	.string "ダイゴ『あれが レックウザか……\pあばれていた 2ひきが おそれをなして\nさっていく なんて すごいや……$"
+	.string "ダイゴ『あれが レックウザか……\p暴れていた 2匹が 恐れをなして\n去っていく なんて 凄いや……$"
 
 SootopolisCity_Text_MaxieArchieLeft:
-	.string "ダイゴ『マツブサと アオギリの ふたりは\nどこかへ いって しまった ようだね\pもしかすると おくりびやまに\nたまを かえしに いったのかも……$"
+	.string "ダイゴ『マツブサと アオギリの 二人は\nどこかへ 行って しまった ようだね\pもしかすると おくりびやまに\nたまを 返しに 行ったのかも……$"
 
 SootopolisCity_Text_HaventYouScaledSkyPillar:
-	.string "ミクリ『おや? {PLAYER}{KUN}\pあれから そらのはしらを のぼって\nいかなかったのかい?\pきみなら きっと いけるさ\nそらのはしらの おくじょうへ……$"
+	.string "ミクリ『おや? {PLAYER}{KUN}\pあれから そらのはしらを 上って\n行かなかったのかい?\p君なら きっと 行けるさ\nそらのはしらの 屋上へ……$"
 
 SootopolisCity_Text_AquaMagmaDidntMeanHarm:
-	.string "ミクリ『{PLAYER}{KUN}……\pマグマだんと アクアだんの ふたりも\nきっと わるぎは なかったの だろうね\pちょっと かれらの はなしを\nきいてやって みては どうかな……$"
+	.string "ミクリ『{PLAYER}{KUN}……\pマグマ団と アクア団の 二人も\nきっと 悪気は なかったの だろうね\pちょっと 彼らの 話を\n聞いてやって みては どうかな……$"
 
 SootopolisCity_Text_ThankYouForHelpAcceptThis:
-	.string "ミクリ『{PLAYER}{KUN}……\nやはり わたしの めは ただしかった\pきみが ちからを かしてくれた おかげで\nルネシティは……\lいや ホウエンは すくわれたんだよ\pまちの みんなを だいひょうして\nおれいを いわせて もらうよ\l……ありがとう\pこれは わたしからの プレゼントだ\nうけとって くれたまえ!$"
+	.string "ミクリ『{PLAYER}{KUN}……\nやはり わたしの 目は 正しかった\p君が 力を 貸してくれた おかげで\nルネシティは……\lいや ホウエンは 救われたんだよ\p町の みんなを 代表して\nお礼を 言わせて もらうよ\l……ありがとう\pこれは わたしからの プレゼントだ\n受け取って くれたまえ!$"
 
 SootopolisCity_Text_ExplainWaterfallGoToGym:
-	.string "その ひでんマシンは たきのぼり!\pレインバッジを もっていれば\nそのわざを おぼえさせた ポケモンが\lたきを のぼれるように なるのさ!\pそして…… レインバッジは\nどこで もらえるのか というと……\pもう おわかりだね\nそう! ルネの ジムリーダーに かつこと\pさあ じゅんびが できたら\nなかに はいって くれたまえ!$"
+	.string "その ひでんマシンは たきのぼり!\pレインバッジを 持っていれば\nその技を 覚えさせた ポケモンが\l滝を 上れるように なるのさ!\pそして…… レインバッジは\nどこで もらえるのか というと……\pもう お分かりだね\nそう! ルネの ジムリーダーに 勝つこと\pさあ 準備が 出来たら\n中に 入って くれたまえ!$"
 
 SootopolisCity_Text_DazzledByMentor:
-	.string "ミクリ『わたしの ししょうの\nかれい かつ ゆうがな たたかいぶりに\lきっと きみは おどろく だろうよ!$"
+	.string "ミクリ『わたしの 師匠の\n華麗 かつ 優雅な 戦いぶりに\lきっと 君は 驚く だろうよ!$"

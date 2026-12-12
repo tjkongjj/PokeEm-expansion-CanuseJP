@@ -29,10 +29,10 @@ SootopolisCity_House1_EventScript_Kecleon::
 	end
 
 SootopolisCity_House1_Text_DevelopedThisTM:
-	.string "うむう……\nルネシティに こもること 30ねん……\pわしが あみだした ひっさつの わざマシン!\nおまえに ゆずろう!$"
+	.string "うむう……\nルネシティに こもること 30年……\pわしが 編み出した 必殺の わざマシン!\nおまえに 譲ろう!$"
 
 SootopolisCity_House1_Text_ExplainBrickBreak:
-	.string "わざマシン31は かわらわり!\nせつめい するのも おそろしい わざよ……$"
+	.string "わざマシン31は かわらわり!\n説明 するのも 恐ろしい 技よ……$"
 
 SootopolisCity_House1_Text_Kecleon:
 	.string "カクレオン『ぷー ぷひゃあー$"

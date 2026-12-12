@@ -130,7 +130,7 @@ LocalRoom_EventScript_SandOrnament::
 LocalRoom_Text_BootPC:
 	.string "{JPN}マイルームの パソコンを 開いた！$"
 LocalRoom_Text_Choose:
-	.string "{JPN}なにを しますか？$"
+	.string "{JPN}何を しますか?$"
 LocalRoom_Text_Floor:
 	.string "{JPN}ゆかを 選んでください。$"
 LocalRoom_Text_Wall:

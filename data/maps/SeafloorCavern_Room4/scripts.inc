@@ -12,19 +12,19 @@ SeafloorCavern_Room4_EventScript_Grunt4::
 	end
 
 SeafloorCavern_Room4_Text_Grunt3Intro:
-	.string "だれだ おまえ?\nどこから はいってきた?$"
+	.string "誰だ おまえ?\nどこから 入ってきた?$"
 
 SeafloorCavern_Room4_Text_Grunt3Defeat:
-	.string "まけた……!$"
+	.string "負けた……!$"
 
 SeafloorCavern_Room4_Text_Grunt3PostBattle:
-	.string "でぐちが わかんねーんだよ\pこわがってる わけじゃ ねーぞ\nかんちがい すんなよ!$"
+	.string "出口が 分かんねーんだよ\p怖がってる わけじゃ ねーぞ\n勘違い すんなよ!$"
 
 SeafloorCavern_Room4_Text_Grunt4Intro:
-	.string "あなた だれ?\nどこへ いこうってのよ!?$"
+	.string "あなた 誰?\nどこへ 行こうってのよ!?$"
 
 SeafloorCavern_Room4_Text_Grunt4Defeat:
-	.string "かてなかった……!$"
+	.string "勝てなかった……!$"
 
 SeafloorCavern_Room4_Text_Grunt4PostBattle:
-	.string "このひとったら せんすいていに\nちずを わすれて きちゃったの!\pまったく たよりに なんないんだから!$"
+	.string "この人ったら 潜水艇に\n地図を 忘れて 来ちゃったの!\pまったく 頼りに なんないんだから!$"

@@ -74,10 +74,10 @@ EverGrandeCity_PokemonCenter_1F_Movement_ScottExit:
 	step_end
 
 EverGrandeCity_PokemonCenter_1F_Text_LeagueAfterVictoryRoad:
-	.string "ポケモンリーグは\nチャンピオンロードを ぬけると すぐ!\pここまで きたら\nまえに すすむしかないわ!$"
+	.string "ポケモンリーグは\nチャンピオンロードを 抜けると すぐ!\pここまで 来たら\n前に 進むしかないわ!$"
 
 EverGrandeCity_PokemonCenter_1F_Text_BelieveInYourPokemon:
-	.string "チャンピオンロードの\nながくて けわしい みちのり……\pまるで いままで あるいてきた みちを\nおもいださせるかの ようだな\pきみ じぶんの ポケモンを\nしんじて がんばりたまえ!$"
+	.string "チャンピオンロードの\n長くて 険しい 道のり……\pまるで 今まで 歩いてきた 道を\n思い出させるかの ようだな\p君 自分の ポケモンを\n信じて 頑張りたまえ!$"
 
 EverGrandeCity_PokemonCenter_1F_Text_ScottHappyForYou:
-	.string "エニシダ『{PLAYER}{KUN}\nついに ポケモンリーグだね!\lわたしも おうえん した かいがあったよ!\pもし {PLAYER}{KUN}が\nポケモンチャンピオンに なったら……\lそのときは また れんらく するからね\pじゃ……\n{PLAYER}{KUN} がんばってね!$"
+	.string "エニシダ『{PLAYER}{KUN}\nついに ポケモンリーグだね!\lわたしも 応援 した 甲斐があったよ!\pもし {PLAYER}{KUN}が\nポケモンチャンピオンに なったら……\lそのときは また 連絡 するからね\pじゃ……\n{PLAYER}{KUN} 頑張ってね!$"

@@ -119,64 +119,64 @@ VictoryRoad_1F_EventScript_Katelynn::
 	end
 
 VictoryRoad_1F_Text_WallyNotGoingToLoseAnymore:
-	.string "ミツル『あっ! {PLAYER}さん!\pぼくが こんな ところに いるなんて\nおどろいた でしょ!\pぼくが ここまで これたのは\n{PLAYER}さんの おかげだよ!\pあのとき {PLAYER}さんに まけたから\nぼくは つよく なれたんだ!\p……だけど!\nぼくは もう まけない\pぼくに ゆうきと げんきを くれた\nポケモンの ためにも かつんだ!\pそれでは…… いきますよ!$"
+	.string "ミツル『あっ! {PLAYER}さん!\pぼくが こんな ところに いるなんて\n驚いた でしょ!\pぼくが ここまで 来れたのは\n{PLAYER}さんの おかげだよ!\pあのとき {PLAYER}さんに 負けたから\nぼくは 強く なれたんだ!\p……だけど!\nぼくは もう 負けない\pぼくに 勇気と 元気を くれた\nポケモンの ためにも 勝つんだ!\pそれでは…… 行きますよ!$"
 
 VictoryRoad_1F_Text_WallyEntranceDefeat:
-	.string "うわぁ!\nやっぱり {PLAYER}さんは つよいよ!$"
+	.string "うわぁ!\nやっぱり {PLAYER}さんは 強いよ!$"
 
 VictoryRoad_1F_Text_WallyPostEntranceBattle:
-	.string "ミツル『…… こんかいは\n{PLAYER}さんに かてなかった けど\lいつか きっと おいついて みせるからね!$"
+	.string "ミツル『…… 今回は\n{PLAYER}さんに 勝てなかった けど\lいつか きっと 追いついて 見せるからね!$"
 
 VictoryRoad_1F_Text_WallyIntro:
-	.string "ミツル『あっ! {PLAYER}さん!\pぼく あれから つよくなった はずだよ!\nそれを {PLAYER}さんに\lみてもらいたいんだ!\pそれでは…… いきますよ!$"
+	.string "ミツル『あっ! {PLAYER}さん!\pぼく あれから 強くなった はずだよ!\nそれを {PLAYER}さんに\l見てもらいたいんだ!\pそれでは…… 行きますよ!$"
 
 VictoryRoad_1F_Text_WallyDefeat:
-	.string "うわぁ!\nやっぱり {PLAYER}さんは つよいよ!$"
+	.string "うわぁ!\nやっぱり {PLAYER}さんは 強いよ!$"
 
 VictoryRoad_1F_Text_WallyPostBattle:
-	.string "ミツル『…… こんかいも\n{PLAYER}さんに かてなかった けど\lいつか きっと おいついて……\pポケモンリーグに ちょうせん するんだ!$"
+	.string "ミツル『…… 今回も\n{PLAYER}さんに 勝てなかった けど\lいつか きっと 追いついて……\pポケモンリーグに 挑戦 するんだ!$"
 
 VictoryRoad_1F_Text_EdgarIntro:
-	.string "ここまでは なんとか これたが\nあと すこしが とても とおいよ……$"
+	.string "ここまでは 何とか 来れたが\n後 少しが とても 遠いよ……$"
 
 VictoryRoad_1F_Text_EdgarDefeat:
-	.string "ここで おわったか……$"
+	.string "ここで 終わったか……$"
 
 VictoryRoad_1F_Text_EdgarPostBattle:
-	.string "ここまで きたなら\nいきおいで チャンピオンに なれよ!\lきみなら できるさ!$"
+	.string "ここまで 来たなら\n勢いで チャンピオンに なれよ!\l君なら できるさ!$"
 
 VictoryRoad_1F_Text_AlbertIntro:
-	.string "せっかく ここまで きたんだ\nいまさら まけるなんて ありえないよ!$"
+	.string "せっかく ここまで 来たんだ\n今さら 負けるなんて あり得ないよ!$"
 
 VictoryRoad_1F_Text_AlbertDefeat:
-	.string "まさか……\nまけたのか……?$"
+	.string "まさか……\n負けたのか……?$"
 
 VictoryRoad_1F_Text_AlbertPostBattle:
-	.string "ここで まけた……\pということは まだ チャンピオンに なる\nしかくが なかったと いうことか……$"
+	.string "ここで 負けた……\pと言うことは まだ チャンピオンに なる\n資格が なかったと 言うことか……$"
 
 VictoryRoad_1F_Text_HopeIntro:
-	.string "この はてしなく けわしい みち こそ\nまさに チャンピオンへの みち なのよ!$"
+	.string "この 果てしなく 険しい 道 こそ\nまさに チャンピオンへの 道 なのよ!$"
 
 VictoryRoad_1F_Text_HopeDefeat:
-	.string "すばらしい たたかいかた ね……$"
+	.string "素晴らしい 戦い方 ね……$"
 
 VictoryRoad_1F_Text_HopePostBattle:
-	.string "あなたには チャンピオンに なれる\nかのうせいが あるみたいね$"
+	.string "あなたには チャンピオンに なれる\n可能性が あるみたいね$"
 
 VictoryRoad_1F_Text_QuincyIntro:
-	.string "チャンピオンロード とは なにか?\nかてたら おしえてやろう!$"
+	.string "チャンピオンロード とは 何か?\n勝てたら 教えてやろう!$"
 
 VictoryRoad_1F_Text_QuincyDefeat:
 	.string "うん いいだろう!$"
 
 VictoryRoad_1F_Text_QuincyPostBattle:
-	.string "ここを ぶじに ぬけきるって ことが\nポケモンチャンピオンを めざす やつの\lさいごの しれん なんだ!\pだから チャンピオンロードと\nよばれて いるのさ$"
+	.string "ここを 無事に 抜け切るって ことが\nポケモンチャンピオンを 目指す やつの\l最後の 試練 なんだ!\pだから チャンピオンロードと\n呼ばれて いるのさ$"
 
 VictoryRoad_1F_Text_KatelynnIntro:
-	.string "ここまで きた ひとに\nなにも いうことは ない…… いくわよ!$"
+	.string "ここまで 来た 人に\n何も 言うことは ない…… 行くわよ!$"
 
 VictoryRoad_1F_Text_KatelynnDefeat:
-	.string "くやしいわ……!$"
+	.string "悔しいわ……!$"
 
 VictoryRoad_1F_Text_KatelynnPostBattle:
-	.string "ふん…… いいわよ\nあなた から さきに いきなさいよ$"
+	.string "ふん…… いいわよ\nあなた から 先に 行きなさいよ$"

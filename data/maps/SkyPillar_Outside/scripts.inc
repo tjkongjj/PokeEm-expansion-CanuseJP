@@ -137,16 +137,16 @@ SkyPillar_Outside_EventScript_ClosedDoor::
 	end
 
 SkyPillar_Outside_Text_DoorIsClosed:
-	.string "とびらは とざされて いる!$"
+	.string "扉は 閉ざされて いる!$"
 
 SkyPillar_Outside_Text_OpenedDoorToSkyPillar:
-	.string "ミクリ『やっ ごめん ごめん!\pあんまり あわてた ものだから\nきみを おいてきて しまったよ!\pしまっていた そらのはしらの とびらは\nわたしが あけて おいた\p{PLAYER}{KUN} さあ いこう!$"
+	.string "ミクリ『やっ ごめん ごめん!\pあんまり 慌てた ものだから\n君を 置いてきて しまったよ!\p閉まっていた そらのはしらの 扉は\nわたしが 開けて おいた\p{PLAYER}{KUN} さあ 行こう!$"
 
 SkyPillar_Outside_Text_EarthquakeNotMomentToWaste:
-	.string "ミクリ『じしんだ!\pこうしては いられない\nさきを いそごう!$"
+	.string "ミクリ『地震だ!\pこうしては いられない\n先を 急ごう!$"
 
 SkyPillar_Outside_Text_SituationGettingWorse:
-	.string "ミクリ『うーむ じょうきょうは\nだんだん わるくなって きている……$"
+	.string "ミクリ『うーむ 状況は\nだんだん 悪くなって 来ている……$"
 
 SkyPillar_Outside_Text_GotToGoBackForSootopolis:
-	.string "ミクリ『まずいな……\pてんこうの みだれが このあたりまで\nひろがり はじめている……\p{PLAYER}{KUN}\pここを のぼって いけば\nレックウザが いるはずだ\pわたしは まちのことが しんぱい だから\nさきに ルネまで もどっていよう!\pここは きみに まかせるから\nしっかり たのんだよ!$"
+	.string "ミクリ『まずいな……\p天候の 乱れが この辺りまで\n広がり 始めている……\p{PLAYER}{KUN}\pここを 登って 行けば\nレックウザが いるはずだ\pわたしは 町のことが 心配 だから\n先に ルネまで 戻っていよう!\pここは 君に 任せるから\nしっかり 頼んだよ!$"

@@ -13,23 +13,23 @@ SSTidalLowerDeck_EventScript_Leonard::
 
 SSTidalLowerDeck_Text_PhillipIntro:
 	.string "こんなに でっかい ところ\n"
-	.string "そうじ してるのも あきたぞ！\l"
-	.string "ちょいと しょうぶ しようや！$"
+	.string "掃除 してるのも 飽きたぞ!\l"
+	.string "ちょいと 勝負 しようや!$"
 
 SSTidalLowerDeck_Text_PhillipDefeat:
-	.string "おとうと まけちまったよ！$"
+	.string "弟 負けちまったよ!$"
 
 SSTidalLowerDeck_Text_PhillipPostBattle:
-	.string "おれたち おそうじ ブラザーズ!\pあにきが せんざい ぶちまけてー\nおとうと せっせと みがくのさー$"
+	.string "おれたち お掃除 ブラザーズ!\p兄貴が 洗剤 ぶちまけてー\n弟 せっせと 磨くのさー$"
 
 SSTidalLowerDeck_Text_LeonardIntro:
-	.string "こんなに ひろいから\n"
-	.string "ふなぞこで ポケモンしょうぶ しても\l"
-	.string "だいじょうぶ だろ？$"
+	.string "こんなに 広いから\n"
+	.string "船底で ポケモン勝負 しても\l"
+	.string "大丈夫 だろ?$"
 
 SSTidalLowerDeck_Text_LeonardDefeat:
-	.string "あにき まけちまったよ！$"
+	.string "兄貴 負けちまったよ!$"
 
 SSTidalLowerDeck_Text_LeonardPostBattle:
-	.string "{JPN}おれたち おそうじ ブラザーズ!\pあにきが せんざい ぶちまけてー\nおとうと せっせと みがくのさー$"
+	.string "{JPN}おれたち お掃除 ブラザーズ!\p兄貴が 洗剤 ぶちまけてー\n弟 せっせと 磨くのさー$"
 

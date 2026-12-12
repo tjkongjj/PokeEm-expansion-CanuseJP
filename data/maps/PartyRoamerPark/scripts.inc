@@ -93,10 +93,10 @@ PartyRoamerPark_Text_PurifyNeedsPartners:
 	.string "{JPN}{STR_VAR_1}は 心を\nひらきかけている……！\pダークでない なかまが 4ひき\nそばに いてくれたら……$"
 
 PartyRoamerPark_Text_PurifyGather:
-	.string "{JPN}なかまたちが {STR_VAR_1}の\nまわりに あつまってきた……！$"
+	.string "{JPN}仲間たちが {STR_VAR_1}の\n周りに 集まってきた……!$"
 
 PartyRoamerPark_Text_PurifyDone:
-	.string "{JPN}{STR_VAR_1}は うれしそうに\nなかまたちと じゃれあっている！$"
+	.string "{JPN}{STR_VAR_1}は 嬉しそうに\n仲間たちと じゃれ合っている!$"
 
 PartyRoamerPark_EventScript_BathAttendant::
 	lock
@@ -338,7 +338,7 @@ PartyRoamerPark_Text_AlolaFestivalCircle:
 	.string "のびのび 遊べそうね！$"
 
 PartyRoamerPark_Text_FestivalCircleSoundsFun:
-	.string "{JPN}ポロックケースを てにいれたら\n"
+	.string "{JPN}ポロックケースを 手に入れたら\n"
 	.string "一緒に ポロックを 作りましょ！$"
 
 PartyRoamerPark_Text_AskMakePokeblocks:
@@ -347,16 +347,16 @@ PartyRoamerPark_Text_AskMakePokeblocks:
 
 PartyRoamerPark_Text_AskPokeblockFlavor:
 	.string "どういう ポロックが\n"
-	.string "いいかしら？$"
+	.string "いいかしら?$"
 
 PartyRoamerPark_Text_Okay:
-	.string "わかったわ！$"
+	.string "分かったわ!$"
 
 PartyRoamerPark_Text_DeclinePokeblock:
-	.string "ちぇっ ざんねん……$"
+	.string "ちぇっ 残念……$"
 
 PartyRoamerPark_Text_FinishedPokeblockBlending:
-	.string "みんなでつくると\n"
+	.string "みんなで作ると\n"
 	.string "楽しいわね！$"
 
 PartyRoamerPark_Text_NoPokeblockCase:
@@ -372,7 +372,7 @@ PartyRoamerPark_Text_NoBerries:
 	.string "作れないわ$"
 
 PartyRoamerPark_Text_NormanDailyCheckIn:
-	.string "{PLAYER} ちゃんとたべてるか?\n"
+	.string "{PLAYER} ちゃんと食べてるか?\n"
 	.string "元気に しているか?$"
 
 PartyRoamerPark_Text_NormanGift:
@@ -380,41 +380,41 @@ PartyRoamerPark_Text_NormanGift:
 	.string "ポケモンと 一緒に 食べなさい。$"
 
 PartyRoamerPark_Text_NormanGeneric:
-	.string "なにかあったら\n"
+	.string "何かあったら\n"
 	.string "連絡するんだぞ$"
 
 PartyRoamerPark_Text_NormanInvite:
 	.string "{JPN}{PLAYER} 少し パパと\n"
-	.string "あそぼうじゃないか！$"
+	.string "遊ぼうじゃないか!$"
 
 PartyRoamerPark_Text_NormanChooseMon:
 	.string "{JPN}一緒に 遊ぶ ポケモンを\n"
 	.string "選んで ごらん。$"
 
 PartyRoamerPark_Text_NormanWarmUp:
-	.string "{JPN}よーし {STR_VAR_1}！\n"
+	.string "{JPN}よーし {STR_VAR_1}!\n"
 	.string "まずは パパが お手本だ！$"
 
 PartyRoamerPark_Text_NormanTooSerious:
-	.string "{JPN}……はっ！ つい ジムの\n"
+	.string "{JPN}……はっ! つい ジムの\n"
 	.string "特訓みたいに なってしまったな。\p"
 	.string "今日は 遊びだった！\n"
-	.string "ははは！$"
+	.string "ははは!$"
 
 PartyRoamerPark_Text_NormanTrainingHelp:
 	.string "{JPN}どんな 遊びで 鍛えるか\n"
 	.string "基礎ポイントを 決めて ごらん。\p"
 	.string "能力を 選んで Aで へんしゅう。\n"
 	.string "さゆうで けた じょうげで 数字だ。\p"
-	.string "ひとつ 252まで ごうけい 510まで。\n"
+	.string "一つ 252まで 合計 510まで\n"
 	.string "決定で はんえいするぞ。$"
 
 PartyRoamerPark_Text_NormanTrainingDone:
 	.string "{JPN}よし！ いい あせを 書いたな！\n"
-	.string "また パパと あそぼうな。$"
+	.string "また パパと 遊ぼうな$"
 
 PartyRoamerPark_Text_NormanTrainingCancel:
-	.string "{JPN}むりは しなくて いいんだぞ。\n"
+	.string "{JPN}無理は しなくて いいんだぞ\n"
 	.string "基礎ポイントは 変えていないからな。$"
 
 PartyRoamerPark_Text_NormanDecline:
