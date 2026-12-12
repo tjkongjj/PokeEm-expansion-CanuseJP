@@ -19,40 +19,40 @@ extern const u8 EventScript_FollowerDance[];
 extern const u8 EventScript_FollowerLookUp[];
 
 // 'Generic', unconditional happy messages
-static const u8 sHappyMsg00[] = _("{JPN}{STR_VAR_1}は おなかを ツンツン してきた！");
-static const u8 sHappyMsg01[] = _("{JPN}{STR_VAR_1}は うれしくて てれちゃってる！");
-static const u8 sHappyMsg02[] = _("{JPN}{STR_VAR_1}は げんきに ついて きてる！");
-static const u8 sHappyMsg03[] = _("{JPN}{STR_VAR_1}は よゆう たっぷりだ！");
-static const u8 sHappyMsg04[] = _("{JPN}{STR_VAR_1}は きもちよさそうに ついてきてる！");
-static const u8 sHappyMsg05[] = _("{JPN}{STR_VAR_1}は げんき いっぱいだ！");
-static const u8 sHappyMsg06[] = _("{JPN}{STR_VAR_1}は うれしそうな かおを してる！");
-static const u8 sHappyMsg07[] = _("{JPN}{STR_VAR_1}は ググッと ちからを いれた！");
-static const u8 sHappyMsg08[] = _("{JPN}{STR_VAR_1}は まわりの においを かいでる");
-static const u8 sHappyMsg09[] = _("{JPN}{STR_VAR_1}は うれしくて こおどり してる！");
-static const u8 sHappyMsg10[] = _("{JPN}{STR_VAR_1}は まだまだ げんき だ！");
-static const u8 sHappyMsg11[] = _("{JPN}クンクン けむりの においを かいでる");
-static const u8 sHappyMsg12[] = _("{JPN}{STR_VAR_1}は おなかを ツンツン してきた！");
-static const u8 sHappyMsg13[] = _("{JPN}からだを のばして リラックス してる");
-static const u8 sHappyMsg14[] = _("{JPN}{STR_VAR_1}は さきに いきたそうだ！");
-static const u8 sHappyMsg15[] = _("{JPN}{STR_VAR_1}は いっしょうけんめい ついて きてる！");
-static const u8 sHappyMsg16[] = _("{JPN}{STR_VAR_1}は うれしくて すりよってきた！");
-static const u8 sHappyMsg17[] = _("{JPN}{STR_VAR_1}は げんき いっぱいだ！");
-static const u8 sHappyMsg18[] = _("{JPN}{STR_VAR_1}は とっても うれしそうだ！");
-static const u8 sHappyMsg19[] = _("{JPN}{STR_VAR_1}は\nうしくて じっとして いられない！");
+static const u8 sHappyMsg00[] = _("{JPN}{STR_VAR_1}は お腹を ツンツン してきた!");
+static const u8 sHappyMsg01[] = _("{JPN}{STR_VAR_1}は 嬉しくて 照れちゃってる!");
+static const u8 sHappyMsg02[] = _("{JPN}{STR_VAR_1}は 元気に ついて きてる!");
+static const u8 sHappyMsg03[] = _("{JPN}{STR_VAR_1}は 余裕 たっぷりだ!");
+static const u8 sHappyMsg04[] = _("{JPN}{STR_VAR_1}は 気持ちよさそうに ついてきてる!");
+static const u8 sHappyMsg05[] = _("{JPN}{STR_VAR_1}は 元気 いっぱいだ!");
+static const u8 sHappyMsg06[] = _("{JPN}{STR_VAR_1}は 嬉しそうな 顔を してる!");
+static const u8 sHappyMsg07[] = _("{JPN}{STR_VAR_1}は ググッと 力を 入れた!");
+static const u8 sHappyMsg08[] = _("{JPN}{STR_VAR_1}は 周りの 匂いを かいでる");
+static const u8 sHappyMsg09[] = _("{JPN}{STR_VAR_1}は 嬉しくて 小躍り してる!");
+static const u8 sHappyMsg10[] = _("{JPN}{STR_VAR_1}は まだまだ 元気 だ!");
+static const u8 sHappyMsg11[] = _("{JPN}クンクン 煙の 匂いを かいでる");
+static const u8 sHappyMsg12[] = _("{JPN}{STR_VAR_1}は お腹を ツンツン してきた!");
+static const u8 sHappyMsg13[] = _("{JPN}体を 伸ばして リラックス してる");
+static const u8 sHappyMsg14[] = _("{JPN}{STR_VAR_1}は 先に 行きたそうだ!");
+static const u8 sHappyMsg15[] = _("{JPN}{STR_VAR_1}は 一生懸命 ついて きてる!");
+static const u8 sHappyMsg16[] = _("{JPN}{STR_VAR_1}は 嬉しくて すり寄ってきた!");
+static const u8 sHappyMsg17[] = _("{JPN}{STR_VAR_1}は 元気 いっぱいだ!");
+static const u8 sHappyMsg18[] = _("{JPN}{STR_VAR_1}は とっても 嬉しそうだ!");
+static const u8 sHappyMsg19[] = _("{JPN}{STR_VAR_1}は\nうしくて じっとして いられない!");
 static const u8 sHappyMsg20[] = _("{JPN}{STR_VAR_1}は ゆっくりと うなずいた");
-static const u8 sHappyMsg21[] = _("{JPN}{STR_VAR_1}は やるき いっぱいだ！");
-static const u8 sHappyMsg22[] = _("{JPN}{STR_VAR_1}は\nキョロキョロして おとを きいている");
-static const u8 sHappyMsg23[] = _("{JPN}{STR_VAR_1}は きょうみ しんしんだ！");
+static const u8 sHappyMsg21[] = _("{JPN}{STR_VAR_1}は やる気 いっぱいだ!");
+static const u8 sHappyMsg22[] = _("{JPN}{STR_VAR_1}は\nキョロキョロして 音を 聞いている");
+static const u8 sHappyMsg23[] = _("{JPN}{STR_VAR_1}は 興味 津々だ!");
 static const u8 sHappyMsg24[] = _("{JPN}{STR_VAR_1}は なんとか ついて きてる");
-static const u8 sHappyMsg25[] = _("{JPN}{STR_VAR_1}は げんきに あいさつした！");
-static const u8 sHappyMsg26[] = _("{JPN}{STR_VAR_1}は ニコニコ あいさつした！");
-static const u8 sHappyMsg27[] = _("{JPN}クンクン はなの においを かいでる");
-static const u8 sHappyMsg28[] = _("{JPN}{STR_VAR_1}は\nうれしそうに あいさつ した！");
-static const u8 sHappyMsg29[] = _("{JPN}{STR_VAR_1}は\nこっちを みて ニヤッとした");
-static const u8 sHappyMsg30[] = _("{JPN}{STR_VAR_1}は うれしくて すりよってきた！");
+static const u8 sHappyMsg25[] = _("{JPN}{STR_VAR_1}は 元気に 挨拶した!");
+static const u8 sHappyMsg26[] = _("{JPN}{STR_VAR_1}は ニコニコ 挨拶した!");
+static const u8 sHappyMsg27[] = _("{JPN}クンクン 花の 匂いを かいでる");
+static const u8 sHappyMsg28[] = _("{JPN}{STR_VAR_1}は\n嬉しそうに 挨拶 した!");
+static const u8 sHappyMsg29[] = _("{JPN}{STR_VAR_1}は\nこっちを 見て ニヤッとした");
+static const u8 sHappyMsg30[] = _("{JPN}{STR_VAR_1}は 嬉しくて すり寄ってきた!");
 // Conditional messages begin here, index 31
-static const u8 sHappyMsg31[] = _("{JPN}いい てきんで うれしい みたい！");
-static const u8 sHappyMsg32[] = _("{JPN}{STR_VAR_1}は よゆう たっぷりだ！");
+static const u8 sHappyMsg31[] = _("{JPN}いい てきんで 嬉しい みたい!");
+static const u8 sHappyMsg32[] = _("{JPN}{STR_VAR_1}は 余裕 たっぷりだ!");
 
 const struct FollowerMsgInfo gFollowerHappyMessages[] = {
     {sHappyMsg00, EventScript_FollowerPokingPlayer},
@@ -72,20 +72,20 @@ const struct FollowerMsgInfo gFollowerHappyMessages[] = {
 };
 
 // Unconditional neutral messages
-static const u8 sNeutralMsg00[] = _("{JPN}{STR_VAR_1}は じめんを\nコツコツ つっついてる");
-static const u8 sNeutralMsg01[] = _("{JPN}{STR_VAR_1}は けいかいを している！");
-static const u8 sNeutralMsg02[] = _("{JPN}{STR_VAR_1}は\nなにもない ほうを じっと みつめてる……");
+static const u8 sNeutralMsg00[] = _("{JPN}{STR_VAR_1}は 地面を\nコツコツ つっついてる");
+static const u8 sNeutralMsg01[] = _("{JPN}{STR_VAR_1}は 警戒を している!");
+static const u8 sNeutralMsg02[] = _("{JPN}{STR_VAR_1}は\n何もない 方を じっと 見つめてる……");
 static const u8 sNeutralMsg03[] = _("{JPN}{STR_VAR_1}は キョロキョロ してる");
-static const u8 sNeutralMsg04[] = _("{JPN}ウワーっと あくびをした！");
-static const u8 sNeutralMsg05[] = _("{JPN}まわりを キョロキョロ みまわしてる");
-static const u8 sNeutralMsg06[] = _("{JPN}{STR_VAR_1}は ニコッと こっちを みた");
-static const u8 sNeutralMsg07[] = _("{JPN}{STR_VAR_1}は\nキョロキョロ あたりを みまわしてる");
-static const u8 sNeutralMsg08[] = _("{JPN}{STR_VAR_1}は\nきあいを いれている！");
-static const u8 sNeutralMsg09[] = _("{JPN}{STR_VAR_1}は\nすごい おどりを おどった！");
-static const u8 sNeutralMsg10[] = _("{JPN}{STR_VAR_1}は やるき いっぱいだ！");
-static const u8 sNeutralMsg11[] = _("{JPN}{STR_VAR_1}は とおくを\nじーっと みつめてる");
-static const u8 sNeutralMsg12[] = _("{JPN}{STR_VAR_1}は あたりを\nけいかい している！");
-static const u8 sNeutralMsg13[] = _("{JPN}{STR_VAR_1}は\nとおくに むかって ほえだした！");
+static const u8 sNeutralMsg04[] = _("{JPN}ウワーっと あくびをした!");
+static const u8 sNeutralMsg05[] = _("{JPN}周りを キョロキョロ 見回してる");
+static const u8 sNeutralMsg06[] = _("{JPN}{STR_VAR_1}は ニコッと こっちを 見た");
+static const u8 sNeutralMsg07[] = _("{JPN}{STR_VAR_1}は\nキョロキョロ 辺りを 見回してる");
+static const u8 sNeutralMsg08[] = _("{JPN}{STR_VAR_1}は\n気合を 入れている!");
+static const u8 sNeutralMsg09[] = _("{JPN}{STR_VAR_1}は\nすごい 踊りを 踊った!");
+static const u8 sNeutralMsg10[] = _("{JPN}{STR_VAR_1}は やる気 いっぱいだ!");
+static const u8 sNeutralMsg11[] = _("{JPN}{STR_VAR_1}は 遠くを\nじーっと 見つめてる");
+static const u8 sNeutralMsg12[] = _("{JPN}{STR_VAR_1}は 辺りを\n警戒 している!");
+static const u8 sNeutralMsg13[] = _("{JPN}{STR_VAR_1}は\n遠くに 向かって ほえ出した!");
 
 const struct FollowerMsgInfo gFollowerNeutralMessages[] = {
     {sNeutralMsg00, EventScript_FollowerPokeGround},
@@ -103,15 +103,15 @@ const struct FollowerMsgInfo gFollowerNeutralMessages[] = {
 };
 
 // Unconditional sad messages
-static const u8 sSadMsg00[] = _("{JPN}{STR_VAR_1}は\nふらふら してる！");
-static const u8 sSadMsg01[] = _("{JPN}{STR_VAR_1}は\nあしを ふんできた！");
-static const u8 sSadMsg02[] = _("{JPN}{STR_VAR_1}は すこし つかれてる みたい");
+static const u8 sSadMsg00[] = _("{JPN}{STR_VAR_1}は\nふらふら してる!");
+static const u8 sSadMsg01[] = _("{JPN}{STR_VAR_1}は\n足を 踏んできた!");
+static const u8 sSadMsg02[] = _("{JPN}{STR_VAR_1}は 少し 疲れてる みたい");
 // Conditional messages begin, index 3
-static const u8 sSadMsg03[] = _("{JPN}{STR_VAR_1}は うれしく なさそう……");
-static const u8 sSadMsg04[] = _("{JPN}{STR_VAR_1}は ころびそうに なった！");
-static const u8 sSadMsg05[] = _("{JPN}{STR_VAR_1}は いまにも たおれそうだ！");
-static const u8 sSadMsg06[] = _("{JPN}{STR_VAR_1}は\nがんばって ついてきてる……");
-static const u8 sSadMsg07[] = _("{JPN}{STR_VAR_1}は きんちょう してる！");
+static const u8 sSadMsg03[] = _("{JPN}{STR_VAR_1}は 嬉しく なさそう……");
+static const u8 sSadMsg04[] = _("{JPN}{STR_VAR_1}は 転びそうに なった!");
+static const u8 sSadMsg05[] = _("{JPN}{STR_VAR_1}は 今にも 倒れそうだ!");
+static const u8 sSadMsg06[] = _("{JPN}{STR_VAR_1}は\n頑張って ついてきてる……");
+static const u8 sSadMsg07[] = _("{JPN}{STR_VAR_1}は 緊張 してる!");
 
 const struct FollowerMsgInfo gFollowerSadMessages[] = {
     {sSadMsg00, EventScript_FollowerDizzy},
@@ -120,11 +120,11 @@ const struct FollowerMsgInfo gFollowerSadMessages[] = {
 };
 
 // Unconditional upset messages
-static const u8 sUpsetMsg00[] = _("{JPN}{STR_VAR_1}は\nちょっと いやそうな かおをした……");
-static const u8 sUpsetMsg01[] = _("{JPN}{STR_VAR_1}は\nちょっと いやそうなかおを してる……");
-static const u8 sUpsetMsg02[] = _("{JPN}…… ちょっと さむそうに してる");
+static const u8 sUpsetMsg00[] = _("{JPN}{STR_VAR_1}は\nちょっと 嫌そうな 顔をした……");
+static const u8 sUpsetMsg01[] = _("{JPN}{STR_VAR_1}は\nちょっと 嫌そうな顔を してる……");
+static const u8 sUpsetMsg02[] = _("{JPN}…… ちょっと 寒そうに してる");
 // Conditional messages, index 3
-static const u8 sUpsetMsg03[] = _("{JPN}{STR_VAR_1}は くさむらで\nあまやどり してる");
+static const u8 sUpsetMsg03[] = _("{JPN}{STR_VAR_1}は 草むらで\n雨宿り してる");
 
 const struct FollowerMsgInfo gFollowerUpsetMessages[] = {
     {sUpsetMsg00}, {sUpsetMsg01},
@@ -133,11 +133,11 @@ const struct FollowerMsgInfo gFollowerUpsetMessages[] = {
 };
 
 // Unconditional angry messages
-static const u8 sAngryMsg00[] = _("{JPN}{STR_VAR_1}は うなりごえを あげた！");
-static const u8 sAngryMsg01[] = _("{JPN}{STR_VAR_1}は\nおこったかおで うなってる！");
-static const u8 sAngryMsg02[] = _("{JPN}{STR_VAR_1}は なんだか おこってる！");
-static const u8 sAngryMsg03[] = _("{JPN}ブスッとした かおで そっぽむいてる……");
-static const u8 sAngryMsg04[] = _("{JPN}{STR_VAR_1}は ほえだした！");
+static const u8 sAngryMsg00[] = _("{JPN}{STR_VAR_1}は うなり声を 上げた!");
+static const u8 sAngryMsg01[] = _("{JPN}{STR_VAR_1}は\n怒った顔で うなってる!");
+static const u8 sAngryMsg02[] = _("{JPN}{STR_VAR_1}は なんだか 怒ってる!");
+static const u8 sAngryMsg03[] = _("{JPN}ブスッとした 顔で そっぽ向いてる……");
+static const u8 sAngryMsg04[] = _("{JPN}{STR_VAR_1}は ほえ出した!");
 
 const struct FollowerMsgInfo gFollowerAngryMessages[] = {
     {sAngryMsg00}, {sAngryMsg01}, {sAngryMsg02},
@@ -146,26 +146,26 @@ const struct FollowerMsgInfo gFollowerAngryMessages[] = {
 };
 
 // Unconditional pensive messages
-static const u8 sPensiveMsg00[] = _("{JPN}{STR_VAR_1}は\nじーっと したを むいてる");
-static const u8 sPensiveMsg01[] = _("{JPN}{STR_VAR_1}は\nあたりを みまわしている！");
-static const u8 sPensiveMsg02[] = _("{JPN}{STR_VAR_1}は したを\nじーっと のぞいている");
-static const u8 sPensiveMsg03[] = _("{JPN}{STR_VAR_1}は ねむいのを\nなんとか こらえてる……");
-static const u8 sPensiveMsg04[] = _("{JPN}{STR_VAR_1}は なにか\nキョロキョロ してる みたい");
-static const u8 sPensiveMsg05[] = _("{JPN}{STR_VAR_1}は まわりをみて\nぽかーんと してる");
-static const u8 sPensiveMsg06[] = _("{JPN}{STR_VAR_1}は\nおおきな あくびを した！");
+static const u8 sPensiveMsg00[] = _("{JPN}{STR_VAR_1}は\nじーっと 下を 向いてる");
+static const u8 sPensiveMsg01[] = _("{JPN}{STR_VAR_1}は\n辺りを 見回している!");
+static const u8 sPensiveMsg02[] = _("{JPN}{STR_VAR_1}は 下を\nじーっと のぞいている");
+static const u8 sPensiveMsg03[] = _("{JPN}{STR_VAR_1}は 眠いのを\nなんとか こらえてる……");
+static const u8 sPensiveMsg04[] = _("{JPN}{STR_VAR_1}は 何か\nキョロキョロ してる みたい");
+static const u8 sPensiveMsg05[] = _("{JPN}{STR_VAR_1}は 周りを見て\nぽかーんと してる");
+static const u8 sPensiveMsg06[] = _("{JPN}{STR_VAR_1}は\n大きな あくびを した!");
 static const u8 sPensiveMsg07[] = _("{JPN}{STR_VAR_1}は\nゆったり リラックス してる");
-static const u8 sPensiveMsg08[] = _("{JPN}{STR_VAR_1}は じーっと\n{PLAYER}の かおを みつめてる");
-static const u8 sPensiveMsg09[] = _("{JPN}{STR_VAR_1}は\n{PLAYER}の かおを じーっとみてる");
-static const u8 sPensiveMsg10[] = _("{JPN}{STR_VAR_1}は こちらを じーっと みてる ");
-static const u8 sPensiveMsg11[] = _("{JPN}{STR_VAR_1}は おくを\nじーっと みてる……");
-static const u8 sPensiveMsg12[] = _("{JPN}{STR_VAR_1}は じめんの においを\nクンクン かいでる");
-static const u8 sPensiveMsg13[] = _("{JPN}なにも ないところを じーっと みつめてる……");
-static const u8 sPensiveMsg14[] = _("{JPN}{STR_VAR_1}は めを キリッと させた！");
-static const u8 sPensiveMsg15[] = _("{JPN}{STR_VAR_1}は しゅうちゅう している……");
-static const u8 sPensiveMsg16[] = _("{JPN}{STR_VAR_1}は こっちをみて うなずいた");
-static const u8 sPensiveMsg17[] = _("{JPN}{STR_VAR_1}は すこし きんちょう してる みたい");
-static const u8 sPensiveMsg18[] = _("{JPN}{STR_VAR_1}は {PLAYER}の\nあしあとを みてる");
-static const u8 sPensiveMsg19[] = _("{JPN}{STR_VAR_1}は {PLAYER}の めを\nじーっと みつめてる");
+static const u8 sPensiveMsg08[] = _("{JPN}{STR_VAR_1}は じーっと\n{PLAYER}の 顔を 見つめてる");
+static const u8 sPensiveMsg09[] = _("{JPN}{STR_VAR_1}は\n{PLAYER}の 顔を じーっと見てる");
+static const u8 sPensiveMsg10[] = _("{JPN}{STR_VAR_1}は こちらを じーっと 見てる ");
+static const u8 sPensiveMsg11[] = _("{JPN}{STR_VAR_1}は 奥を\nじーっと 見てる……");
+static const u8 sPensiveMsg12[] = _("{JPN}{STR_VAR_1}は 地面の 匂いを\nクンクン かいでる");
+static const u8 sPensiveMsg13[] = _("{JPN}何も ないところを じーっと 見つめてる……");
+static const u8 sPensiveMsg14[] = _("{JPN}{STR_VAR_1}は 目を キリッと させた!");
+static const u8 sPensiveMsg15[] = _("{JPN}{STR_VAR_1}は 集中 している……");
+static const u8 sPensiveMsg16[] = _("{JPN}{STR_VAR_1}は こっちを見て うなずいた");
+static const u8 sPensiveMsg17[] = _("{JPN}{STR_VAR_1}は 少し 緊張 してる みたい");
+static const u8 sPensiveMsg18[] = _("{JPN}{STR_VAR_1}は {PLAYER}の\n足跡を 見てる");
+static const u8 sPensiveMsg19[] = _("{JPN}{STR_VAR_1}は {PLAYER}の 目を\nじーっと 見つめてる");
 
 const struct FollowerMsgInfo gFollowerPensiveMessages[] = {
     {sPensiveMsg00},
@@ -180,16 +180,16 @@ const struct FollowerMsgInfo gFollowerPensiveMessages[] = {
 };
 
 // All 'love' messages are unconditional
-static const u8 sLoveMsg00[] = _("{JPN}{STR_VAR_1}は とつぜん\nあしに すりよってきた！");
-static const u8 sLoveMsg01[] = _("{JPN}{STR_VAR_1}の\nほっぺが あかく なってる！");
-static const u8 sLoveMsg02[] = _("{JPN}わ！ {STR_VAR_1}が いきなり だきついてきた！");
-static const u8 sLoveMsg03[] = _("{JPN}わ！ {STR_VAR_1}が\nきゅうに じゃれてきた！");
-static const u8 sLoveMsg04[] = _("{JPN}{STR_VAR_1}は\nうれしくて すりよってきた！");
-static const u8 sLoveMsg05[] = _("{JPN}{STR_VAR_1}は ほっぺを あかくした！");
-static const u8 sLoveMsg06[] = _("{JPN}わ！ {STR_VAR_1}が\nだきついてきた！");
-static const u8 sLoveMsg07[] = _("{JPN}{STR_VAR_1}は あまえためで\nこっちを みている！");
-static const u8 sLoveMsg08[] = _("{JPN}{STR_VAR_1}は\n{PLAYER}に くっついてきた！");
-static const u8 sLoveMsg09[] = _("{JPN}{STR_VAR_1}は からだに\nピトッと くっついた");
+static const u8 sLoveMsg00[] = _("{JPN}{STR_VAR_1}は 突然\n足に すり寄ってきた!");
+static const u8 sLoveMsg01[] = _("{JPN}{STR_VAR_1}の\nほっぺが 赤く なってる!");
+static const u8 sLoveMsg02[] = _("{JPN}わ! {STR_VAR_1}が いきなり 抱きついてきた!");
+static const u8 sLoveMsg03[] = _("{JPN}わ! {STR_VAR_1}が\n急に じゃれてきた!");
+static const u8 sLoveMsg04[] = _("{JPN}{STR_VAR_1}は\n嬉しくて すり寄ってきた!");
+static const u8 sLoveMsg05[] = _("{JPN}{STR_VAR_1}は ほっぺを 赤くした!");
+static const u8 sLoveMsg06[] = _("{JPN}わ! {STR_VAR_1}が\n抱きついてきた!");
+static const u8 sLoveMsg07[] = _("{JPN}{STR_VAR_1}は 甘えた目で\nこっちを 見ている!");
+static const u8 sLoveMsg08[] = _("{JPN}{STR_VAR_1}は\n{PLAYER}に くっついてきた!");
+static const u8 sLoveMsg09[] = _("{JPN}{STR_VAR_1}は 体に\nピトッと くっついた");
 
 const struct FollowerMsgInfo gFollowerLoveMessages[] = {
     {sLoveMsg00, EventScript_FollowerGetCloser},
@@ -205,28 +205,28 @@ const struct FollowerMsgInfo gFollowerLoveMessages[] = {
 };
 
 // Unconditional surprised messages
-static const u8 sSurpriseMsg00[] = _("{JPN}{STR_VAR_1}は\nあやうく ころびそうに なった！");
-static const u8 sSurpriseMsg01[] = _("{JPN}{STR_VAR_1}は すべって ぶつかった！");
-static const u8 sSurpriseMsg02[] = _("{JPN}{STR_VAR_1}は まだ\nじぶんのなまえに なれてない みたい");
-static const u8 sSurpriseMsg03[] = _("{JPN}{STR_VAR_1}は したを\nじーっと のぞいている");
-static const u8 sSurpriseMsg04[] = _("{JPN}つまずいて ころびそうに なった！");
-static const u8 sSurpriseMsg05[] = _("{JPN}{STR_VAR_1}は なにかを\nかんじて うなっている！");
-static const u8 sSurpriseMsg06[] = _("{JPN}{STR_VAR_1}は からだを しゃきっと させた！");
-static const u8 sSurpriseMsg07[] = _("{JPN}{STR_VAR_1}は いきなり\nうしろに むかって ほえだした！");
-static const u8 sSurpriseMsg08[] = _("{JPN}{STR_VAR_1}は いきなり\nサッと うしろを むいた！");
-static const u8 sSurpriseMsg09[] = _("{JPN}いきなり はなしかけられて\nびっくり したみたい！");
-static const u8 sSurpriseMsg10[] = _("{JPN}クンクン！ なんだか いいにおいが するみたい！");
-static const u8 sSurpriseMsg11[] = _("{JPN}{STR_VAR_1}は\nからだを しゃきっと させた！");
-static const u8 sSurpriseMsg12[] = _("{JPN}{STR_VAR_1}は\nゆらゆら ゆれて ころびそう！");
-static const u8 sSurpriseMsg13[] = _("{JPN}{STR_VAR_1}は\nあやうく ころびそうに なった！");
-static const u8 sSurpriseMsg14[] = _("{JPN}{STR_VAR_1}は\nしんちょうに ついてきている！");
-static const u8 sSurpriseMsg15[] = _("{JPN}{STR_VAR_1}は\nきんちょうして かたくなってる");
-static const u8 sSurpriseMsg16[] = _("{JPN}{STR_VAR_1}は なにかの けはいを\nかんじて びっくりしている！");
-static const u8 sSurpriseMsg17[] = _("{JPN}{STR_VAR_1}は\nこわくて すりよってきた！");
-static const u8 sSurpriseMsg18[] = _("{JPN}{STR_VAR_1}は\nただならぬ けはいを かんじている……");
-static const u8 sSurpriseMsg19[] = _("{JPN}{STR_VAR_1}は\nきんちょうして かたくなってる");
+static const u8 sSurpriseMsg00[] = _("{JPN}{STR_VAR_1}は\n危うく 転びそうに なった!");
+static const u8 sSurpriseMsg01[] = _("{JPN}{STR_VAR_1}は 滑って ぶつかった!");
+static const u8 sSurpriseMsg02[] = _("{JPN}{STR_VAR_1}は まだ\n自分の名前に 慣れてない みたい");
+static const u8 sSurpriseMsg03[] = _("{JPN}{STR_VAR_1}は 下を\nじーっと のぞいている");
+static const u8 sSurpriseMsg04[] = _("{JPN}つまずいて 転びそうに なった!");
+static const u8 sSurpriseMsg05[] = _("{JPN}{STR_VAR_1}は 何かを\n感じて うなっている!");
+static const u8 sSurpriseMsg06[] = _("{JPN}{STR_VAR_1}は 体を しゃきっと させた!");
+static const u8 sSurpriseMsg07[] = _("{JPN}{STR_VAR_1}は いきなり\n後ろに 向かって ほえ出した!");
+static const u8 sSurpriseMsg08[] = _("{JPN}{STR_VAR_1}は いきなり\nサッと 後ろを 向いた!");
+static const u8 sSurpriseMsg09[] = _("{JPN}いきなり 話しかけられて\nびっくり したみたい!");
+static const u8 sSurpriseMsg10[] = _("{JPN}クンクン! なんだか いい匂いが するみたい!");
+static const u8 sSurpriseMsg11[] = _("{JPN}{STR_VAR_1}は\n体を しゃきっと させた!");
+static const u8 sSurpriseMsg12[] = _("{JPN}{STR_VAR_1}は\nゆらゆら 揺れて 転びそう!");
+static const u8 sSurpriseMsg13[] = _("{JPN}{STR_VAR_1}は\n危うく 転びそうに なった!");
+static const u8 sSurpriseMsg14[] = _("{JPN}{STR_VAR_1}は\n慎重に ついてきている!");
+static const u8 sSurpriseMsg15[] = _("{JPN}{STR_VAR_1}は\n緊張して 固くなってる");
+static const u8 sSurpriseMsg16[] = _("{JPN}{STR_VAR_1}は 何かの 気配を\n感じて びっくりしている!");
+static const u8 sSurpriseMsg17[] = _("{JPN}{STR_VAR_1}は\n怖くて すり寄ってきた!");
+static const u8 sSurpriseMsg18[] = _("{JPN}{STR_VAR_1}は\nただならぬ 気配を 感じている……");
+static const u8 sSurpriseMsg19[] = _("{JPN}{STR_VAR_1}は\n緊張して 固くなってる");
 // Conditional messages, index 20
-static const u8 sSurpriseMsg20[] = _("{JPN}{STR_VAR_1}は\nあめに びっくり したみたい！");
+static const u8 sSurpriseMsg20[] = _("{JPN}{STR_VAR_1}は\n雨に びっくり したみたい!");
 
 const struct FollowerMsgInfo gFollowerSurpriseMessages[] = {
     {sSurpriseMsg00},
@@ -244,13 +244,13 @@ const struct FollowerMsgInfo gFollowerSurpriseMessages[] = {
 };
 
 // Unconditional curious messages
-static const u8 sCuriousMsg00[] = _("{JPN}キョロキョロ なにか さがしてる みたい");
-static const u8 sCuriousMsg01[] = _("{JPN}まえが みえなくて ぶつかった！");
-static const u8 sCuriousMsg02[] = _("{JPN}クンクン！ なにか ちかくに あるのかな？");
-static const u8 sCuriousMsg03[] = _("{JPN}{STR_VAR_1}は いしころを\nコロコロ ころがして あそんでる");
-static const u8 sCuriousMsg04[] = _("{JPN}{STR_VAR_1}は\nキョロキョロ なにかを さがしてる");
-static const u8 sCuriousMsg05[] = _("{JPN}{STR_VAR_1}は {PLAYER}の\nにおいを クンクン かいでる");
-static const u8 sCuriousMsg06[] = _("{JPN}{STR_VAR_1}は ちょっと\nまよってる みたい……");
+static const u8 sCuriousMsg00[] = _("{JPN}キョロキョロ 何か 探してる みたい");
+static const u8 sCuriousMsg01[] = _("{JPN}前が 見えなくて ぶつかった!");
+static const u8 sCuriousMsg02[] = _("{JPN}クンクン! 何か 近くに あるのかな?");
+static const u8 sCuriousMsg03[] = _("{JPN}{STR_VAR_1}は 石ころを\nコロコロ 転がして 遊んでる");
+static const u8 sCuriousMsg04[] = _("{JPN}{STR_VAR_1}は\nキョロキョロ 何かを 探してる");
+static const u8 sCuriousMsg05[] = _("{JPN}{STR_VAR_1}は {PLAYER}の\n匂いを クンクン かいでる");
+static const u8 sCuriousMsg06[] = _("{JPN}{STR_VAR_1}は ちょっと\n迷ってる みたい……");
 
 const struct FollowerMsgInfo gFollowerCuriousMessages[] = {
     {sCuriousMsg00, EventScript_FollowerLookAround},
@@ -261,22 +261,22 @@ const struct FollowerMsgInfo gFollowerCuriousMessages[] = {
 };
 
 // Unconditional music messages
-static const u8 sMusicMsg00[] = _("{JPN}{STR_VAR_1}は\nササッと みがるに うごいた！");
-static const u8 sMusicMsg01[] = _("{JPN}{STR_VAR_1}は フンフンっと\nげんきに うごいた！");
-static const u8 sMusicMsg02[] = _("{JPN}わ！ {STR_VAR_1}は\nうれしくて おどっちゃってる！");
-static const u8 sMusicMsg03[] = _("{JPN}{STR_VAR_1}は\nたのしそうに ついてきてる！");
-static const u8 sMusicMsg04[] = _("{JPN}{STR_VAR_1}は\n{PLAYER}と あそびたそうだ！");
-static const u8 sMusicMsg05[] = _("{JPN}{STR_VAR_1}は\nうれしくて スキップ なんて してる！");
-static const u8 sMusicMsg06[] = _("{JPN}{STR_VAR_1}は\nはなうた なんて うたってる！");
-static const u8 sMusicMsg07[] = _("{JPN}{STR_VAR_1}は\nあしもとを つついて きた");
-static const u8 sMusicMsg08[] = _("{JPN}{STR_VAR_1}は {PLAYER}の\nかおを みつめた");
-static const u8 sMusicMsg09[] = _("{JPN}{STR_VAR_1}は\nちからいっぱいに アピールした！");
-static const u8 sMusicMsg10[] = _("{JPN}わ！ {STR_VAR_1}は\nうれしくて おどっちゃった！");
-static const u8 sMusicMsg11[] = _("{JPN}{STR_VAR_1}は ウキウキしてる！");
-static const u8 sMusicMsg12[] = _("{JPN}{STR_VAR_1}は ピョンっと\nみがるに ジャンプした！");
-static const u8 sMusicMsg13[] = _("{JPN}なんだか なつかしい かおりがする みたい……");
+static const u8 sMusicMsg00[] = _("{JPN}{STR_VAR_1}は\nササッと 身軽に 動いた!");
+static const u8 sMusicMsg01[] = _("{JPN}{STR_VAR_1}は フンフンっと\n元気に 動いた!");
+static const u8 sMusicMsg02[] = _("{JPN}わ! {STR_VAR_1}は\n嬉しくて 踊っちゃってる!");
+static const u8 sMusicMsg03[] = _("{JPN}{STR_VAR_1}は\n楽しそうに ついてきてる!");
+static const u8 sMusicMsg04[] = _("{JPN}{STR_VAR_1}は\n{PLAYER}と 遊びたそうだ!");
+static const u8 sMusicMsg05[] = _("{JPN}{STR_VAR_1}は\n嬉しくて スキップ なんて してる!");
+static const u8 sMusicMsg06[] = _("{JPN}{STR_VAR_1}は\n鼻歌 なんて 歌ってる!");
+static const u8 sMusicMsg07[] = _("{JPN}{STR_VAR_1}は\n足元を つついて きた");
+static const u8 sMusicMsg08[] = _("{JPN}{STR_VAR_1}は {PLAYER}の\n顔を 見つめた");
+static const u8 sMusicMsg09[] = _("{JPN}{STR_VAR_1}は\n力いっぱいに アピールした!");
+static const u8 sMusicMsg10[] = _("{JPN}わ! {STR_VAR_1}は\n嬉しくて 踊っちゃった!");
+static const u8 sMusicMsg11[] = _("{JPN}{STR_VAR_1}は ウキウキしてる!");
+static const u8 sMusicMsg12[] = _("{JPN}{STR_VAR_1}は ピョンっと\n身軽に ジャンプした!");
+static const u8 sMusicMsg13[] = _("{JPN}なんだか 懐かしい 香りがする みたい……");
 // Conditional music messages, index 14
-static const u8 sMusicMsg14[] = _("{JPN}{STR_VAR_1}は あめで\nとっても よろこんでる！");
+static const u8 sMusicMsg14[] = _("{JPN}{STR_VAR_1}は 雨で\nとっても 喜んでる!");
 
 const struct FollowerMsgInfo gFollowerMusicMessages[] = {
     {sMusicMsg00, EventScript_FollowerLookAround},
@@ -294,7 +294,7 @@ const struct FollowerMsgInfo gFollowerMusicMessages[] = {
 };
 
 
-static const u8 sPoisonedMsg00[] = _("{JPN}{STR_VAR_1}は\nどくで ぶるぶる してる……");
+static const u8 sPoisonedMsg00[] = _("{JPN}{STR_VAR_1}は\n毒で ぶるぶる してる……");
 
 const struct FollowerMsgInfo gFollowerPoisonedMessages[] = {
     {sPoisonedMsg00, EventScript_FollowerIsShivering},

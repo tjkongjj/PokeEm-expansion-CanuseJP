@@ -1,22 +1,22 @@
-const u8 gRibbonDescriptionPart1_Champion[] = _("チャンピオンを たおして");
-const u8 gRibbonDescriptionPart2_Champion[] = _("でんどういり した きねんリボン");
+const u8 gRibbonDescriptionPart1_Champion[] = _("チャンピオンを 倒して");
+const u8 gRibbonDescriptionPart2_Champion[] = _("殿堂入り した 記念リボン");
 const u8 gRibbonDescriptionPart1_CoolContest[] = _("かっこよさコンテスト");
-const u8 gRibbonDescriptionPart1_BeautyContest[] = _("うつくしさコンテスト");
+const u8 gRibbonDescriptionPart1_BeautyContest[] = _("美しさコンテスト");
 const u8 gRibbonDescriptionPart1_CuteContest[] = _("かわいさコンテスト");
-const u8 gRibbonDescriptionPart1_SmartContest[] = _("かしこさコンテスト");
+const u8 gRibbonDescriptionPart1_SmartContest[] = _("賢さコンテスト");
 const u8 gRibbonDescriptionPart1_ToughContest[] = _("たくましさコンテスト");
-const u8 gRibbonDescriptionPart2_NormalRank[] = _("ノーマルランク ゆうしょう!");
-const u8 gRibbonDescriptionPart2_SuperRank[] = _("スーパーランク ゆうしょう!");
-const u8 gRibbonDescriptionPart2_HyperRank[] = _("ハイパーランク ゆうしょう!");
-const u8 gRibbonDescriptionPart2_MasterRank[] = _("マスターランク ゆうしょう!");
+const u8 gRibbonDescriptionPart2_NormalRank[] = _("ノーマルランク 優勝!");
+const u8 gRibbonDescriptionPart2_SuperRank[] = _("スーパーランク 優勝!");
+const u8 gRibbonDescriptionPart2_HyperRank[] = _("ハイパーランク 優勝!");
+const u8 gRibbonDescriptionPart2_MasterRank[] = _("マスターランク 優勝!");
 const u8 gRibbonDescriptionPart1_Winning[] = _("バトルタワー レベル50を");
 const u8 gRibbonDescriptionPart2_Winning[] = _("かちぬいた きねんのリボン");
 const u8 gRibbonDescriptionPart1_Victory[] = _("バトルタワー オープンレベルを ");
 const u8 gRibbonDescriptionPart2_Victory[] = _("かちぬいた きねんのリボン");
-const u8 gRibbonDescriptionPart1_Artist[] = _("ごうかな にがおえの モデルに");
-const u8 gRibbonDescriptionPart2_Artist[] = _("なった きねんの リボン");
-const u8 gRibbonDescriptionPart1_Effort[] = _("たくさん どりょく している");
-const u8 gRibbonDescriptionPart2_Effort[] = _("ポケモンに おくられる リボン");
+const u8 gRibbonDescriptionPart1_Artist[] = _("豪華な 似顔絵の モデルに");
+const u8 gRibbonDescriptionPart2_Artist[] = _("なった 記念の リボン");
+const u8 gRibbonDescriptionPart1_Effort[] = _("たくさん 努力 している");
+const u8 gRibbonDescriptionPart2_Effort[] = _("ポケモンに 贈られる リボン");
 
 const u8 *const gRibbonDescriptionPointers[][2] =
 {
