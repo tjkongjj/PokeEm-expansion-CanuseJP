@@ -120,8 +120,10 @@ bool32 CanUseZMove(enum BattlerId battler)
 
     enum HoldEffect holdEffect = GetBattlerHoldEffectIgnoreNegation(battler);
 
-    // Check if Player has Z-Power Ring.
-    if (!TESTING && BattlerIsPlayer(battler) && !HasAnyBattleFlags(BATTLE_TYPE_PYRAMID)
+    // Check if Player has Z-Power Ring. Trainers only use Z-Moves once the
+    // player has unlocked them through the story.
+    if (!TESTING
+        && !HasAnyBattleFlags(BATTLE_TYPE_PYRAMID | BATTLE_TYPE_FRONTIER | BATTLE_TYPE_LINK | BATTLE_TYPE_RECORDED | BATTLE_TYPE_RECORDED_LINK)
         && !HasPlayerUnlockedGimmick(GIMMICK_Z_MOVE))
         return FALSE;
 

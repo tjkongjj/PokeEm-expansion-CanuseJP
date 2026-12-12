@@ -8869,10 +8869,10 @@ static bool32 CanMegaEvolveIgnoringShadow(enum BattlerId battler)
 
     enum HoldEffect holdEffect = GetBattlerHoldEffectIgnoreNegation(battler);
 
-    // Check if Player has a Mega Ring.
+    // Check if Player has a Mega Ring. Trainers only Mega Evolve once the
+    // player has unlocked it through the story.
     if (!TESTING
-        && BattlerIsPlayer(battler)
-        && !HasAnyBattleFlags(BATTLE_TYPE_FRONTIER)
+        && !HasAnyBattleFlags(BATTLE_TYPE_FRONTIER | BATTLE_TYPE_LINK | BATTLE_TYPE_RECORDED | BATTLE_TYPE_RECORDED_LINK)
         && !HasPlayerUnlockedGimmick(GIMMICK_MEGA))
         return FALSE;
 
@@ -8917,8 +8917,11 @@ bool32 CanUltraBurst(enum BattlerId battler)
 
     enum HoldEffect holdEffect = GetBattlerHoldEffectIgnoreNegation(battler);
 
-    // Check if Player has a Z-Ring
-    if (!TESTING && BattlerIsPlayer(battler) && !HasPlayerUnlockedGimmick(GIMMICK_ULTRA_BURST))
+    // Check if Player has a Z-Ring. Trainers only Ultra Burst once the
+    // player has unlocked it through the story.
+    if (!TESTING
+        && !HasAnyBattleFlags(BATTLE_TYPE_FRONTIER | BATTLE_TYPE_LINK | BATTLE_TYPE_RECORDED | BATTLE_TYPE_RECORDED_LINK)
+        && !HasPlayerUnlockedGimmick(GIMMICK_ULTRA_BURST))
         return FALSE;
 
     // Check if Trainer has already Ultra Bursted.

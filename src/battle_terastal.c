@@ -98,9 +98,17 @@ bool32 CanTerastallize(enum BattlerId battler)
     if (!HasAnyBattleFlags(BATTLE_TYPE_TRAINER) && !IsOnPlayerSide(battler))
         return FALSE;
 
-    if (TESTING || !BattlerIsPlayer(battler) || (gBattleTypeFlags & (BATTLE_TYPE_PALACE | BATTLE_TYPE_PYRAMID)))
+    if (TESTING || (gBattleTypeFlags & (BATTLE_TYPE_PALACE | BATTLE_TYPE_PYRAMID)))
     {
         // These facilities do not require the player's Tera Orb state.
+    }
+    else if (!BattlerIsPlayer(battler))
+    {
+        // Trainers only Terastallize once the player has unlocked it
+        // through the story.
+        if (!HasAnyBattleFlags(BATTLE_TYPE_FRONTIER | BATTLE_TYPE_LINK | BATTLE_TYPE_RECORDED | BATTLE_TYPE_RECORDED_LINK)
+         && !HasPlayerUnlockedGimmick(GIMMICK_TERA))
+            return FALSE;
     }
     else if (!HasPlayerUnlockedGimmick(GIMMICK_TERA))
     {

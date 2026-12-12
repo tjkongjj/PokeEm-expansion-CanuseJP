@@ -97,6 +97,13 @@ bool32 CanDynamax(enum BattlerId battler)
             return FALSE;
     }
 
+    // Trainers only Dynamax once the player has unlocked it through the
+    // story. Raid bosses are always Dynamaxed and unaffected.
+    if (!TESTING && !BattlerIsPlayer(battler)
+     && !HasAnyBattleFlags(BATTLE_TYPE_RAID | BATTLE_TYPE_FRONTIER | BATTLE_TYPE_LINK | BATTLE_TYPE_RECORDED | BATTLE_TYPE_RECORDED_LINK)
+     && !HasPlayerUnlockedGimmick(GIMMICK_DYNAMAX))
+        return FALSE;
+
     // Check if species isn't allowed to Dynamax.
     if (gSpeciesInfo[species].isDynamaxBanned)
         return FALSE;

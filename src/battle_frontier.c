@@ -779,7 +779,7 @@ u16 Test_GetFrontierRoleTagsForSet(u32 setId)
 }
 #endif
 
-static void AllowTrainerPartyGimmicks(enum BattleTrainer trainer, bool32 dynamax)
+static void AllowTrainerPartyGimmicks(enum BattleTrainer trainer, bool32 dynamax, bool32 tera)
 {
     u32 teraType = TYPE_NONE, dynamaxLevel = MAX_DYNAMAX_LEVEL;
 
@@ -790,7 +790,7 @@ static void AllowTrainerPartyGimmicks(enum BattleTrainer trainer, bool32 dynamax
         if (GetMonData(mon, MON_DATA_SPECIES_OR_EGG) == SPECIES_NONE)
             continue;
         // TYPE_NONE is the Pokémon's own Tera type, chosen by its personality.
-        if (GetMonData(mon, MON_DATA_TERA_TYPE) == TYPE_MYSTERY)
+        if (tera && GetMonData(mon, MON_DATA_TERA_TYPE) == TYPE_MYSTERY)
             SetMonData(mon, MON_DATA_TERA_TYPE, &teraType);
         if (dynamax && GetMonData(mon, MON_DATA_DYNAMAX_LEVEL) == BLOCK_AI_DYNAMAX)
             SetMonData(mon, MON_DATA_DYNAMAX_LEVEL, &dynamaxLevel);
@@ -802,22 +802,27 @@ static void AllowTrainerPartyGimmicks(enum BattleTrainer trainer, bool32 dynamax
 // blocks the AI from them, so those Pokémon get their own Tera type and a full Dynamax level.
 // Mega Evolution and Z-Moves already follow the held item. The in-game partner keeps its own
 // Dynamax setting: its side has only one Dynamax, which stays the player's.
+// Gimmicks are unlocked through the story, so trainers only get them once the
+// player has the matching key item (Dynamax Band / Tera Orb).
 void AllowTrainerBattleGimmicks(void)
 {
 #if !TESTING
-    // Dynamax is always on in this hack; a whiteout clears the flag.
-    if (B_FLAG_DYNAMAX_BATTLE != 0)
+    bool32 dynamax = HasPlayerUnlockedGimmick(GIMMICK_DYNAMAX);
+    bool32 tera = HasPlayerUnlockedGimmick(GIMMICK_TERA);
+
+    // A whiteout clears the flag; restore it while the player has the band.
+    if (dynamax && B_FLAG_DYNAMAX_BATTLE != 0)
         FlagSet(B_FLAG_DYNAMAX_BATTLE);
 
     if (!(gBattleTypeFlags & BATTLE_TYPE_TRAINER)
      || (gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_LINK | BATTLE_TYPE_RECORDED | BATTLE_TYPE_RECORDED_LINK)))
         return;
 
-    AllowTrainerPartyGimmicks(B_TRAINER_OPPONENT_A, TRUE);
+    AllowTrainerPartyGimmicks(B_TRAINER_OPPONENT_A, dynamax, tera);
     if (gBattleTypeFlags & BATTLE_TYPE_TWO_OPPONENTS)
-        AllowTrainerPartyGimmicks(B_TRAINER_OPPONENT_B, TRUE);
+        AllowTrainerPartyGimmicks(B_TRAINER_OPPONENT_B, dynamax, tera);
     if (gBattleTypeFlags & BATTLE_TYPE_INGAME_PARTNER)
-        AllowTrainerPartyGimmicks(B_TRAINER_PARTNER, FALSE);
+        AllowTrainerPartyGimmicks(B_TRAINER_PARTNER, FALSE, tera);
 #endif
 }
 
