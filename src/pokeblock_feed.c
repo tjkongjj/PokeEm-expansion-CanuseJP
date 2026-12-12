@@ -96,9 +96,9 @@ static u8 CreatePokeblockCaseSpriteForFeeding(void);
 static u8 CreateMonSprite(struct Pokemon *);
 static void SpriteCB_ThrownPokeblock(struct Sprite *);
 
-static const u8 sText_Var1AteTheVar2[] = _("{JPN}{STR_VAR_1}は {STR_VAR_2}を\nたべた!{PAUSE_UNTIL_PRESS}");
-static const u8 sText_Var1HappilyAteVar2[] = _("{JPN}{STR_VAR_1}は {STR_VAR_2}を\nよろこんで たべた!{PAUSE_UNTIL_PRESS}");
-static const u8 sText_Var1DisdainfullyAteVar2[] = _("{JPN}{STR_VAR_1}は {STR_VAR_2}を\nいやそうに たべた!{PAUSE_UNTIL_PRESS}");
+static const u8 sText_Var1AteTheVar2[] = _("{JPN}{STR_VAR_1}は {STR_VAR_2}を\n食べた!{PAUSE_UNTIL_PRESS}");
+static const u8 sText_Var1HappilyAteVar2[] = _("{JPN}{STR_VAR_1}は {STR_VAR_2}を\n喜んで 食べた!{PAUSE_UNTIL_PRESS}");
+static const u8 sText_Var1DisdainfullyAteVar2[] = _("{JPN}{STR_VAR_1}は {STR_VAR_2}を\n嫌そうに 食べた!{PAUSE_UNTIL_PRESS}");
 
 EWRAM_DATA static struct PokeblockFeed *sPokeblockFeed = NULL;
 EWRAM_DATA static struct SpritePalette sPokeblockSpritePal = {0};

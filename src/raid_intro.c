@@ -109,11 +109,11 @@ static const u8 sWhiteColors[3] =
 };
 
 static const u8 sText_TypeSep[] = _("{JPN}・");
-static const u8 sText_RecLevel[] = _("{JPN}すいしょう Lv{STR_VAR_1}");
+static const u8 sText_RecLevel[] = _("{JPN}推奨 Lv{STR_VAR_1}");
 static const u8 sText_Rule1[] = _("{JPN}全員ひんしで負け");
 static const u8 sText_Rule2[] = _("{JPN}10ターン経過でも負け");
 static const u8 sText_Rule3[] = _("{JPN}負けたら今日はおしまい");
-static const u8 sText_Footer[] = _("{JPN}A ちょうせんする　B やめる");
+static const u8 sText_Footer[] = _("{JPN}A 挑戦する　B やめる");
 
 static void CB2_RaidIntroSetup(void);
 static void RaidIntro_MainCB(void);

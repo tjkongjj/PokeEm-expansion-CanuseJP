@@ -176,10 +176,10 @@ static void DoTVShowLilycoveContestLady(void);
 
 static const u8 sText_Good[] = _("{JPN}いい");
 static const u8 sText_VeryGood[] = _("{JPN}おいしい");
-static const u8 sText_Excellent[] = _("{JPN}さいこう");
+static const u8 sText_Excellent[] = _("{JPN}最高");
 static const u8 sText_SoSo[] = _("{JPN}いまいち");
 static const u8 sText_Bad[] = _("{JPN}まずい");
-static const u8 sText_TheWorst[] = _("{JPN}さいあく");
+static const u8 sText_TheWorst[] = _("{JPN}最悪");
 
 static const u8 sText_Slots[] = _("{JPN}スロット");
 static const u8 sText_Roulette[] = _("{JPN}ルーレット");

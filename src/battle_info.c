@@ -291,11 +291,11 @@ static const u8 sText_BattleInfo_DetailRButtonGlyph[] = _("{R_BUTTON}");
 
 static const u8 *const sBattleInfoDetailStatLabels[B_INFO_DETAIL_STAT_ROW_COUNT] =
 {
-    COMPOUND_STRING("{JPN}こうげき"),
-    COMPOUND_STRING("{JPN}ぼうぎょ"),
-    COMPOUND_STRING("{JPN}とくこう"),
-    COMPOUND_STRING("{JPN}とくぼう"),
-    COMPOUND_STRING("{JPN}すばやさ"),
+    COMPOUND_STRING("{JPN}攻撃"),
+    COMPOUND_STRING("{JPN}防御"),
+    COMPOUND_STRING("{JPN}特攻"),
+    COMPOUND_STRING("{JPN}特防"),
+    COMPOUND_STRING("{JPN}素早さ"),
     COMPOUND_STRING("{JPN}命中率"),
     COMPOUND_STRING("{JPN}回避率"),
 };
@@ -321,22 +321,22 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
 {
     [INFO_HARSH_SUNLIGHT] =
     {
-        COMPOUND_STRING("{JPN}ひざしがつよい"),
+        COMPOUND_STRING("{JPN}日差しが強い"),
         COMPOUND_STRING("{JPN}ほのお技の ダメージが {ENG}1.5{JPN}倍に みず技は 半分になる")
     },
     [INFO_RAIN] =
     {
-        COMPOUND_STRING("{JPN}あめ"),
+        COMPOUND_STRING("{JPN}雨"),
         COMPOUND_STRING("{JPN}みず技の ダメージが {ENG}1.5{JPN}倍に ほのお技は 半分になる")
     },
     [INFO_SANDSTORM] =
     {
-        COMPOUND_STRING("{JPN}すなあらし"),
+        COMPOUND_STRING("{JPN}砂あらし"),
         COMPOUND_STRING("{JPN}いわ じめん はがね以外は 毎ターン ダメージを受ける。いわタイプの とくぼうは 上がる")
     },
     [INFO_SNOW] =
     {
-        COMPOUND_STRING("{JPN}ゆき"),
+        COMPOUND_STRING("{JPN}雪"),
         COMPOUND_STRING("{JPN}こおりタイプの ぼうぎょが {ENG}1.5{JPN}倍になる")
     },
     [INFO_ELECTRIC_TERRAIN] =
@@ -376,7 +376,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_CONFUSION] =
     {
-        COMPOUND_STRING("{JPN}こんらん"),
+        COMPOUND_STRING("{JPN}混乱"),
         COMPOUND_STRING("{JPN}技を 出そうとすると わけも わからず 自分を 攻撃することがある")
     },
     [INFO_INFATUATION] =
@@ -431,7 +431,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_IDENTIFIED] =
     {
-        COMPOUND_STRING("{JPN}みやぶられた"),
+        COMPOUND_STRING("{JPN}見破られた"),
         COMPOUND_STRING("{JPN}効かなかった 一部の技が 当たる。上がった 回避率も 無視される")
     },
     [INFO_MOVE_DISABLED] =
@@ -441,7 +441,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_CANT_ESCAPE] =
     {
-        COMPOUND_STRING("{JPN}にげられない"),
+        COMPOUND_STRING("{JPN}逃げられない"),
         COMPOUND_STRING("{JPN}逃げたり 交代したり できなくなる")
     },
     [INFO_LOCK_ON] =
@@ -552,7 +552,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     [INFO_PERISHING] =
     {
         COMPOUND_STRING("{JPN}ほろびのうた"),
-        COMPOUND_STRING("{JPN}カウントが {ENG}0{JPN}になると ひんしになる")
+        COMPOUND_STRING("{JPN}カウントが {ENG}0{JPN}になると 瀕死になる")
     },
     [INFO_SPIKES] =
     {
@@ -581,7 +581,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_BOUND] =
     {
-        COMPOUND_STRING("{JPN}しめつけ"),
+        COMPOUND_STRING("{JPN}締め付け"),
         COMPOUND_STRING("{JPN}数ターンの間 ダメージを 受けて 交代できない")
     },
     [INFO_BIDE] =
@@ -596,7 +596,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_BADLY_POISONED] =
     {
-        COMPOUND_STRING("{JPN}もうどく"),
+        COMPOUND_STRING("{JPN}猛毒"),
         COMPOUND_STRING("{JPN}毎ターン どくの ダメージが 増える。交代すると ダメージ量が 元に戻る")
     },
     [INFO_FUTURE_ATTACK] =
@@ -631,37 +631,37 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_RAINBOW] =
     {
-        COMPOUND_STRING("{JPN}にじ"),
+        COMPOUND_STRING("{JPN}虹"),
         COMPOUND_STRING("{JPN}技の 追加効果が 出やすくなる")
     },
     [INFO_SWAMP] =
     {
-        COMPOUND_STRING("{JPN}しつげん"),
-        COMPOUND_STRING("{JPN}すばやさが {ENG}1/4{JPN}になる")
+        COMPOUND_STRING("{JPN}湿原"),
+        COMPOUND_STRING("{JPN}素早さが {ENG}1/4{JPN}になる")
     },
     [INFO_SEA_OF_FIRE] =
     {
-        COMPOUND_STRING("{JPN}ひのうみ"),
+        COMPOUND_STRING("{JPN}火の海"),
         COMPOUND_STRING("{JPN}ほのおタイプ 以外は 毎ターン ダメージを 受ける")
     },
     [INFO_EXTREMELY_HARSH_SUNLIGHT] =
     {
-        COMPOUND_STRING("{JPN}ひざしがとてもつよい"),
+        COMPOUND_STRING("{JPN}日差しがとても強い"),
         COMPOUND_STRING("{JPN}ほのお技が 強くなり みずの 攻撃技は 効かなくなる")
     },
     [INFO_HEAVY_RAIN] =
     {
-        COMPOUND_STRING("{JPN}おおあめ"),
+        COMPOUND_STRING("{JPN}大雨"),
         COMPOUND_STRING("{JPN}みず技が 強くなり ほのおの 攻撃技は 効かなくなる")
     },
     [INFO_STRONG_WINDS] =
     {
-        COMPOUND_STRING("{JPN}らんきりゅう"),
+        COMPOUND_STRING("{JPN}乱気流"),
         COMPOUND_STRING("{JPN}ひこうタイプの 弱点が なくなる")
     },
     [INFO_DARKNESS] =
     {
-        COMPOUND_STRING("{JPN}くらやみ"),
+        COMPOUND_STRING("{JPN}暗闇"),
         COMPOUND_STRING("{JPN}ダークポケモン以外は 毎ターン ダメージを 受ける")
     },
     [INFO_PSYCHIC_TERRAIN] =
@@ -727,7 +727,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_FOG] =
     {
-        COMPOUND_STRING("{JPN}きり"),
+        COMPOUND_STRING("{JPN}霧"),
         COMPOUND_STRING("{JPN}必中の技を 除き 技が 当たりにくくなる")
     },
     [INFO_SALT_CURE] =
@@ -737,7 +737,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_SYRUPY] =
     {
-        COMPOUND_STRING("{JPN}あめまみれ"),
+        COMPOUND_STRING("{JPN}雨まみれ"),
         COMPOUND_STRING("{JPN}毎ターン すばやさが {ENG}1{JPN}段階 下がる")
     },
     [INFO_GOING_ALL_OUT] =
@@ -747,7 +747,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_HANGING_TOUGH] =
     {
-        COMPOUND_STRING("{JPN}がっちりぼうぎょ"),
+        COMPOUND_STRING("{JPN}がっちり防御"),
         COMPOUND_STRING("{JPN}おうえんで ぼうぎょと とくぼうが 上がっている")
     },
     [INFO_BATTLE_STATE_112] =
@@ -757,37 +757,37 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_RECHARGING] =
     {
-        COMPOUND_STRING("{JPN}はんどう"),
+        COMPOUND_STRING("{JPN}反動"),
         COMPOUND_STRING("{JPN}{ENG}1{JPN}ターンの間 行動できない")
     },
     [INFO_CHARGING] =
     {
-        COMPOUND_STRING("{JPN}ちからをためる"),
+        COMPOUND_STRING("{JPN}力をためる"),
         COMPOUND_STRING("{JPN}{ENG}1{JPN}ターン 力をためてから 技を出す")
     },
     [INFO_SKY_HIGH] =
     {
-        COMPOUND_STRING("{JPN}そらのうえ"), // Fly, Bounce, Sky Drop
+        COMPOUND_STRING("{JPN}空の上"), // Fly, Bounce, Sky Drop
         COMPOUND_STRING("{JPN}かみなりなど 一部の技を 除き 攻撃は 当たらない。フィールドも 無効")
     },
     [INFO_SUBMERGED] =
     {
-        COMPOUND_STRING("{JPN}すいちゅう"), // Dive
+        COMPOUND_STRING("{JPN}水中"), // Dive
         COMPOUND_STRING("{JPN}ほとんどの技は 当たらないが なみのりや うずしおの ダメージは {ENG}2{JPN}倍")
     },
     [INFO_UNDERGROUND] =
     {
-        COMPOUND_STRING("{JPN}ちちゅう"), // Dig
+        COMPOUND_STRING("{JPN}地中"), // Dig
         COMPOUND_STRING("{JPN}ほとんどの技は 当たらないが じしんなどで {ENG}2{JPN}倍の ダメージを 受ける")
     },
     [INFO_CONCEALED] =
     {
-        COMPOUND_STRING("{JPN}すがたをかくす"), // Shadow Force, Phantom Force
+        COMPOUND_STRING("{JPN}姿を隠す"), // Shadow Force, Phantom Force
         COMPOUND_STRING("{JPN}技や フィールドの 効果を 受けない")
     },
     [INFO_MINIMIZED] =
     {
-        COMPOUND_STRING("{JPN}ちいさくなる"),
+        COMPOUND_STRING("{JPN}小さくなる"),
         COMPOUND_STRING("{JPN}のしかかりなど 一部の技が 必ず当たり ダメージが {ENG}2{JPN}倍になる")
     },
     [INFO_ATK_DEF_SWAPPED] =
@@ -1807,7 +1807,7 @@ static void Detail_RefreshItemAbilityWindow(void)
 static void PrintHeldItemText(struct PrintText text, enum BattlerId battler)
 {
     text.top = 33;
-    text.string = COMPOUND_STRING("{JPN}もちもの");
+    text.string = COMPOUND_STRING("{JPN}持ち物");
     PrintTextOnWindow(&text);
 
     enum Item heldItem = gBattleMons[battler].item;
@@ -1822,7 +1822,7 @@ static void PrintHeldItemText(struct PrintText text, enum BattlerId battler)
 static void PrintAbilityText(struct PrintText text, enum BattlerId battler)
 {
     text.top = 56;
-    text.string = COMPOUND_STRING("{JPN}とくせい");
+    text.string = COMPOUND_STRING("{JPN}特性");
     PrintTextOnWindow(&text);
 
     enum Ability ability = gBattleMons[battler].ability;

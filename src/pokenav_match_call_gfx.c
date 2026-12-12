@@ -124,10 +124,10 @@ static const u16 sListWindow_Pal[] = INCBIN_U16("build/extracted_pokenav/match_c
 static const u16 sPokeball_Pal[] = INCBIN_U16("build/extracted_pokenav/match_call/pokeball.gbapal");
 static const u32 sPokeball_Gfx[] = INCBIN_U32("build/extracted_pokenav/match_call/pokeball.4bpp.lz");
 
-static const u8 gText_NumberRegistered[] = _("{JPN}とうろく にんずう");
-static const u8 gText_NumberOfBattles[] = _("{JPN}たいせん かいすう");
-static const u8 gText_TrainerCloseBy[] = _("ちかくに いるみたいだから\nちょくせつ あって はなそう!");
-static const u8 gText_Unknown[] = _("{JPN}ふめい");
+static const u8 gText_NumberRegistered[] = _("{JPN}登録 人数");
+static const u8 gText_NumberOfBattles[] = _("{JPN}対戦 回数");
+static const u8 gText_TrainerCloseBy[] = _("近くに いるみたいだから\n直接 会って 話そう!");
+static const u8 gText_Unknown[] = _("{JPN}不明");
 
 static const struct BgTemplate sMatchCallBgTemplates[3] =
 {
@@ -204,8 +204,8 @@ static const struct WindowTemplate sMatchCallInfoBoxWindowTemplate =
 
 static const u8 *const sMatchCallOptionTexts[MATCH_CALL_OPTION_COUNT] =
 {
-    [MATCH_CALL_OPTION_CALL]   = COMPOUND_STRING("{JPN}よびだし"),
-    [MATCH_CALL_OPTION_CHECK]  = COMPOUND_STRING("{JPN}しょうさい"),
+    [MATCH_CALL_OPTION_CALL]   = COMPOUND_STRING("{JPN}呼び出し"),
+    [MATCH_CALL_OPTION_CHECK]  = COMPOUND_STRING("{JPN}詳細"),
     [MATCH_CALL_OPTION_CANCEL] = COMPOUND_STRING("{JPN}やめる")
 };
 

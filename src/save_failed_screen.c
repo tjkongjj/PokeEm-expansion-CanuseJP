@@ -450,15 +450,15 @@ void CB2_FlashNotDetectedScreen(void)
     InitWindows(textWin);
     DrawStdFrameWithCustomTileAndPalette(0, TRUE, 0x214, 0xE);
     static const u8 saveFailedMessage[] =_(
-        "{COLOR RED}エラー！ {COLOR DARK_GRAY}フラッシュメモリが みつかりません！\n"
+        "{COLOR RED}エラー! {COLOR DARK_GRAY}フラッシュメモリが 見つかりません!\n"
         "\n"
-        "エミュレーターで あそんでいるなら\n"
+        "エミュレーターで 遊んでいるなら\n"
         "セーブタイプを\n"
-        "Flash 1Mb/128Kにして ROMを よみなおしてください。\n"
+        "Flash 1Mb/128Kにして ROMを 読み直してください\n"
         "\n"
-        "じっきで あそんでいるなら\n"
+        "実機で 遊んでいるなら\n"
         "カートリッジの フラッシュチップが\n"
-        "うごいていません。");
+        "動いていません");
     SaveFailedScreenTextPrint(saveFailedMessage, 1, 0);
     TransferPlttBuffer();
     *(u16*)PLTT = RGB(17, 18, 31);

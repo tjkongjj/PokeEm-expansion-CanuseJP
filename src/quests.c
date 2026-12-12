@@ -227,7 +227,7 @@ static const u32 sQuestMenuTilemap[] =
 
 //Strings used for the Quest Menu (translated to Japanese for this port)
 static const u8 sText_Empty[] = _("");
-static const u8 sText_AllHeader[] = _("{JPN}すべてのクエスト");
+static const u8 sText_AllHeader[] = _("{JPN}全てのクエスト");
 static const u8 sText_InactiveHeader[] = _("{JPN}未達成のクエスト");
 static const u8 sText_ActiveHeader[] = _("{JPN}進行中のクエスト");
 static const u8 sText_RewardHeader[] = _("{JPN}達成したクエスト");
@@ -242,20 +242,20 @@ static const u8 sText_Complete[] = _("{JPN}完了");
 static const u8 sText_ShowLocation[] =
       _("{JPN}場所: {STR_VAR_2}");
 static const u8 sText_StartForMore[] =
-      _("{JPN}STARTで くわしく");
+      _("{JPN}STARTで 詳しく");
 // Shown for achieved (REWARD) quests. Rewards are not implemented
 // yet, so this is a plain achievement message for now; the in-menu
 // claim prompt replaces it when claiming is implemented.
 static const u8 sText_ReturnRecieveReward[] =
-      _("{JPN}たっせいした!");
+      _("{JPN}達成した!");
 static const u8 sText_SubQuestButton[] = _(" {A_BUTTON}");
-static const u8 sText_Type[] = _("{R_BUTTON}しぼりこみ");
-static const u8 sText_Caught[] = _("{JPN}つかまえた");
-static const u8 sText_Found[] = _("{JPN}みつけた");
-static const u8 sText_Read[] = _("{JPN}よんだ");
-static const u8 sText_Back[] = _("{JPN}もどる");
+static const u8 sText_Type[] = _("{R_BUTTON}絞り込み");
+static const u8 sText_Caught[] = _("{JPN}捕まえた");
+static const u8 sText_Found[] = _("{JPN}見つけた");
+static const u8 sText_Read[] = _("{JPN}読んだ");
+static const u8 sText_Back[] = _("{JPN}戻る");
 static const u8 sText_DotSpace[] = _(". ");
-static const u8 sText_Close[] = _("{JPN}とじる");
+static const u8 sText_Close[] = _("{JPN}閉じる");
 static const u8 sText_ColorGreen[] = _("{COLOR}{GREEN}");
 static const u8 sText_AZ[] = _(" 50音順");
 
@@ -268,7 +268,7 @@ static const u8 sText_AZ[] = _(" 50音順");
 // state when the quest menu is opened. Edit quest texts here, and the
 // ids in include/constants/quests.h.
 
-static const u8 sText_AchievementDoneDesc[] = _("{JPN}たっせいした!");
+static const u8 sText_AchievementDoneDesc[] = _("{JPN}達成した!");
 
 static const u8 sText_MapKanazumi[] = _("{JPN}カナズミシティ");
 static const u8 sText_MapMuro[] = _("{JPN}ムロタウン");
@@ -286,43 +286,43 @@ static const u8 sText_MapLeague[] = _("{JPN}ポケモンリーグ");
 static const u8 sText_Badge1Name[] = _("{JPN}ストーンバッジ");
 static const u8 sText_Badge1Desc[] =
       _("{JPN}カナズミジムの\n"
-        "ツツジに しょうりして\n"
-        "バッジを てにいれる");
+        "ツツジに 勝利して\n"
+        "バッジを 手に入れる");
 static const u8 sText_Badge2Name[] = _("{JPN}ナックルバッジ");
 static const u8 sText_Badge2Desc[] =
       _("{JPN}ムロジムの\n"
-        "トウキに しょうりして\n"
-        "バッジを てにいれる");
+        "トウキに 勝利して\n"
+        "バッジを 手に入れる");
 static const u8 sText_Badge3Name[] = _("{JPN}ダイナモバッジ");
 static const u8 sText_Badge3Desc[] =
       _("{JPN}キンセツジムの\n"
-        "テッセンに しょうりして\n"
-        "バッジを てにいれる");
+        "テッセンに 勝利して\n"
+        "バッジを 手に入れる");
 static const u8 sText_Badge4Name[] = _("{JPN}ヒートバッジ");
 static const u8 sText_Badge4Desc[] =
       _("{JPN}フエンジムの\n"
-        "アスナに しょうりして\n"
-        "バッジを てにいれる");
+        "アスナに 勝利して\n"
+        "バッジを 手に入れる");
 static const u8 sText_Badge5Name[] = _("{JPN}バランスバッジ");
 static const u8 sText_Badge5Desc[] =
       _("{JPN}トウカジムの\n"
-        "センリに しょうりして\n"
-        "バッジを てにいれる");
+        "センリに 勝利して\n"
+        "バッジを 手に入れる");
 static const u8 sText_Badge6Name[] = _("{JPN}フェザーバッジ");
 static const u8 sText_Badge6Desc[] =
       _("{JPN}ヒワマキジムの\n"
-        "ナギに しょうりして\n"
-        "バッジを てにいれる");
+        "ナギに 勝利して\n"
+        "バッジを 手に入れる");
 static const u8 sText_Badge7Name[] = _("{JPN}マインドバッジ");
 static const u8 sText_Badge7Desc[] =
       _("{JPN}トクサネジムの\n"
-        "フウとランに しょうりして\n"
-        "バッジを てにいれる");
+        "フウとランに 勝利して\n"
+        "バッジを 手に入れる");
 static const u8 sText_Badge8Name[] = _("{JPN}レインバッジ");
 static const u8 sText_Badge8Desc[] =
       _("{JPN}ルネジムの\n"
-        "アダンに しょうりして\n"
-        "バッジを てにいれる");
+        "アダンに 勝利して\n"
+        "バッジを 手に入れる");
 
 // Frontier symbol quests
 static const u8 sText_SymbolTowerSilverName[] = _("{JPN}タワーのシルバーシンボル");
@@ -378,62 +378,62 @@ static const u8 sText_SymbolAllGoldDesc[] =
 
 // Pokedex milestone quests. {STR_VAR_2} is replaced with the current
 // number of caught species when the text is generated.
-static const u8 sText_Dex30Name[] = _("{JPN}ずかん 30しゅるい");
+static const u8 sText_Dex30Name[] = _("{JPN}図鑑 30種類");
 static const u8 sText_Dex30Desc[] =
-      _("{JPN}ポケモンを 30しゅるい\n"
-        "つかまえる\n"
+      _("{JPN}ポケモンを 30種類\n"
+        "捕まえる\n"
         "{STR_VAR_2}/30");
-static const u8 sText_Dex50Name[] = _("{JPN}ずかん 50しゅるい");
+static const u8 sText_Dex50Name[] = _("{JPN}図鑑 50種類");
 static const u8 sText_Dex50Desc[] =
-      _("{JPN}ポケモンを 50しゅるい\n"
-        "つかまえる\n"
+      _("{JPN}ポケモンを 50種類\n"
+        "捕まえる\n"
         "{STR_VAR_2}/50");
-static const u8 sText_Dex100Name[] = _("{JPN}ずかん 100しゅるい");
+static const u8 sText_Dex100Name[] = _("{JPN}図鑑 100種類");
 static const u8 sText_Dex100Desc[] =
-      _("{JPN}ポケモンを 100しゅるい\n"
-        "つかまえる\n"
+      _("{JPN}ポケモンを 100種類\n"
+        "捕まえる\n"
         "{STR_VAR_2}/100");
-static const u8 sText_Dex200Name[] = _("{JPN}ずかん 200しゅるい");
+static const u8 sText_Dex200Name[] = _("{JPN}図鑑 200種類");
 static const u8 sText_Dex200Desc[] =
-      _("{JPN}ポケモンを 200しゅるい\n"
-        "つかまえる\n"
+      _("{JPN}ポケモンを 200種類\n"
+        "捕まえる\n"
         "{STR_VAR_2}/200");
-static const u8 sText_Dex300Name[] = _("{JPN}ずかん 300しゅるい");
+static const u8 sText_Dex300Name[] = _("{JPN}図鑑 300種類");
 static const u8 sText_Dex300Desc[] =
-      _("{JPN}ポケモンを 300しゅるい\n"
-        "つかまえる\n"
+      _("{JPN}ポケモンを 300種類\n"
+        "捕まえる\n"
         "{STR_VAR_2}/300");
-static const u8 sText_Dex500Name[] = _("{JPN}ずかん 500しゅるい");
+static const u8 sText_Dex500Name[] = _("{JPN}図鑑 500種類");
 static const u8 sText_Dex500Desc[] =
-      _("{JPN}ポケモンを 500しゅるい\n"
-        "つかまえる\n"
+      _("{JPN}ポケモンを 500種類\n"
+        "捕まえる\n"
         "{STR_VAR_2}/500");
-static const u8 sText_Dex750Name[] = _("{JPN}ずかん 750しゅるい");
+static const u8 sText_Dex750Name[] = _("{JPN}図鑑 750種類");
 static const u8 sText_Dex750Desc[] =
-      _("{JPN}ポケモンを 750しゅるい\n"
-        "つかまえる\n"
+      _("{JPN}ポケモンを 750種類\n"
+        "捕まえる\n"
         "{STR_VAR_2}/750");
-static const u8 sText_Dex1025Name[] = _("{JPN}ずかん かんせい");
+static const u8 sText_Dex1025Name[] = _("{JPN}図鑑 完成");
 static const u8 sText_Dex1025Desc[] =
-      _("{JPN}ポケモンを 1025しゅるい\n"
-        "つかまえる\n"
+      _("{JPN}ポケモンを 1025種類\n"
+        "捕まえる\n"
         "{STR_VAR_2}/1025");
 
 // Hall of Fame quests. {STR_VAR_2} is the number of Hall of Fame entries.
-static const u8 sText_Hof1Name[] = _("{JPN}でんどういり");
+static const u8 sText_Hof1Name[] = _("{JPN}殿堂入り");
 static const u8 sText_Hof1Desc[] =
       _("{JPN}ポケモンリーグで\n"
-        "ゆうしょうする\n"
+        "優勝する\n"
         "{STR_VAR_2}/1");
-static const u8 sText_Hof5Name[] = _("{JPN}でんどういり 5かい");
+static const u8 sText_Hof5Name[] = _("{JPN}殿堂入り 5回");
 static const u8 sText_Hof5Desc[] =
       _("{JPN}ポケモンリーグで\n"
-        "5かい ゆうしょうする\n"
+        "5回 優勝する\n"
         "{STR_VAR_2}/5");
-static const u8 sText_Hof20Name[] = _("{JPN}でんどういり 20かい");
+static const u8 sText_Hof20Name[] = _("{JPN}殿堂入り 20回");
 static const u8 sText_Hof20Desc[] =
       _("{JPN}ポケモンリーグで\n"
-        "20かい ゆうしょうする\n"
+        "20回 優勝する\n"
         "{STR_VAR_2}/20");
 
 //Declaration of subquest structures. Achievements have no subquests;

@@ -97,15 +97,15 @@ static const struct SignatureZMove sSignatureZMoves[] =
     {SPECIES_SNORLAX,                 ITEM_SNORLIUM_Z,           MOVE_GIGA_IMPACT,         MOVE_PULVERIZING_PANCAKE},
 };
 
-static const u8 sText_ResetStats[] = _("へんかを もどす");
+static const u8 sText_ResetStats[] = _("変化を 戻す");
 static const u8 sText_StatsPlus[] = _("{JPN}すべて {ENG}+1");
 static const u8 sText_StatsPlus2[] = _("{JPN}すべて {ENG}+2");
-static const u8 sText_CritHitsPlus[] = _("はりきり じょうたい");
+static const u8 sText_CritHitsPlus[] = _("張り切り 状態");
 static const u8 sText_FollowMe[] = _("このゆびとまれ");
-static const u8 sText_RecoverHP[] = _("かいふく");
-static const u8 sText_HealAllyHP[] = _("ぜんかいふく");
-static const u8 sText_PowerColon[] = _("いりょく ");
-static const u8 sText_NoAdditionalEffect[] = _("こうか なし");
+static const u8 sText_RecoverHP[] = _("回復");
+static const u8 sText_HealAllyHP[] = _("全回復");
+static const u8 sText_PowerColon[] = _("威力 ");
+static const u8 sText_NoAdditionalEffect[] = _("効果 なし");
 
 // Functions
 bool32 IsZMove(enum Move move)

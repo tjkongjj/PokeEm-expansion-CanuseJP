@@ -1222,7 +1222,7 @@ bool8 CloseMuseumFossilPic(void)
     return TRUE;
 }
 
-static const u8 sText_Other[] = _("そのほか");
+static const u8 sText_Other[] = _("その他");
 
 void DrawSeagallopDestinationMenu(void)
 {

@@ -837,12 +837,12 @@ static void ShowTeachMoveText(void)
     {
         const u8 *controls = sFrontierMoveKanaSort
             ? COMPOUND_STRING("{JPN}{START_BUTTON} 五十音")
-            : COMPOUND_STRING("{JPN}{START_BUTTON} ならび");
+            : COMPOUND_STRING("{JPN}{START_BUTTON} 並び");
 
         if (gMoveRelearnerState == MOVE_RELEARNER_FRONTIER_FULL_MOVES)
             controls = sFrontierMoveKanaSort
                 ? COMPOUND_STRING("{JPN}{START_BUTTON} 五十音  {SELECT_BUTTON} しぼりこみ")
-                : COMPOUND_STRING("{JPN}{START_BUTTON} ならび  {SELECT_BUTTON} しぼりこみ");
+                : COMPOUND_STRING("{JPN}{START_BUTTON} 並び  {SELECT_BUTTON} 絞り込み");
         AddTextPrinterParameterized(RELEARNERWIN_MSG, FONT_NORMAL,
             COMPOUND_STRING("{JPN}おしえる 技を えらぶ"), 0, 1, 0, NULL);
         AddTextPrinterParameterized(RELEARNERWIN_MSG, FONT_SMALL, controls, 0, 16, 0, NULL);

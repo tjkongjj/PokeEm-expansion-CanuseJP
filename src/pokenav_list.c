@@ -93,9 +93,9 @@ static u32 LoopedTask_PrintCheckPageInfo(s32);
 static const u16 sListArrow_Pal[] = INCBIN_U16("build/extracted_pokenav/list_arrows.gbapal");
 static const u32 sListArrow_Gfx[] = INCBIN_U32("build/extracted_pokenav/list_arrows.4bpp.lz");
 
-static const u8 gText_PokenavMatchCall_Strategy[] = _("{JPN}さくせん");
-static const u8 gText_PokenavMatchCall_TrainerPokemon[] = _("{JPN}もってる ポケモン");
-static const u8 gText_PokenavMatchCall_SelfIntroduction[] = _("{JPN}じこしょうかい");
+static const u8 gText_PokenavMatchCall_Strategy[] = _("{JPN}作戦");
+static const u8 gText_PokenavMatchCall_TrainerPokemon[] = _("{JPN}持ってる ポケモン");
+static const u8 gText_PokenavMatchCall_SelfIntroduction[] = _("{JPN}自己紹介");
 
 bool32 CreatePokenavList(const struct BgTemplate *bgTemplate, struct PokenavListTemplate *listTemplate, u32 tileOffset)
 {

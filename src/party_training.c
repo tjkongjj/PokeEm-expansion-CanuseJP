@@ -24,7 +24,7 @@
 
 static const u8 sStatOrder[NUM_STATS] = {STAT_HP, STAT_ATK, STAT_DEF, STAT_SPATK, STAT_SPDEF, STAT_SPEED};
 static const u8 *const sStatNames[NUM_STATS] = {gText_HP3, gText_Attack, gText_Defense, gText_SpAtk, gText_SpDef, gText_Speed};
-static const u8 sText_Save[] = _("{JPN}けってい");
+static const u8 sText_Save[] = _("{JPN}決定");
 static const u8 sText_Cancel[] = _("{JPN}やめる");
 
 bool8 PartyTraining_ApplyEVs(u16 partySlot, const u16 *evs)
@@ -81,7 +81,7 @@ static void DrawTrainingMenu(u8 taskId)
     PrintTrainingText(window, text, 0, 0);
     if (task->tEditing)
         total = total - task->data[sStatOrder[task->tRow]] + task->tValue;
-    StringCopy(text, COMPOUND_STRING("{JPN}ごうけい "));
+    StringCopy(text, COMPOUND_STRING("{JPN}合計 "));
     ConvertIntToDecimalStringN(text + StringLength(text), total, STR_CONV_MODE_RIGHT_ALIGN, 3);
     StringAppend(text, COMPOUND_STRING("/510"));
     PrintTrainingText(window, text, GetStringRightAlignXOffset(FONT_NORMAL, text, 208), 0);

@@ -180,14 +180,14 @@ static u16 SampleResortGorgeousReward(void);
 static void Task_ShakeScreen(u8 taskId);
 static void Task_EndScreenShake(u8 taskId);
 
-static const u8 sText_BigGuy[] = _("{JPN}おにいちゃん");
-static const u8 sText_BigGirl[] = _("{JPN}おねえちゃん");
-static const u8 sText_Son[] = _("{JPN}むすこ");
-static const u8 sText_Daughter[] = _("{JPN}むすめ");
-static const u8 sText_99TimesPlus[] = _("{JPN}99かい いじょう");
-static const u8 sText_1MinutePlus[] = _("{JPN}1ぷん いじょう");
-static const u8 sText_SpaceSeconds[] = _("{JPN}びょう");
-static const u8 sText_SpaceTimes[] = _("{JPN}かい");
+static const u8 sText_BigGuy[] = _("{JPN}お兄ちゃん");
+static const u8 sText_BigGirl[] = _("{JPN}お姉ちゃん");
+static const u8 sText_Son[] = _("{JPN}息子");
+static const u8 sText_Daughter[] = _("{JPN}娘");
+static const u8 sText_99TimesPlus[] = _("{JPN}99回 以上");
+static const u8 sText_1MinutePlus[] = _("{JPN}1分 以上");
+static const u8 sText_SpaceSeconds[] = _("{JPN}秒");
+static const u8 sText_SpaceTimes[] = _("{JPN}回");
 
 static const u8 sText_Wallace[] = _("{JPN}ミクリ");
 static const u8 sText_Steven[] = _("{JPN}ダイゴ");
@@ -5855,7 +5855,7 @@ static void Task_ElevatorShake(u8 taskId)
     }
 }
 
-static const u8 sText_NowOn[] = _("いま");
+static const u8 sText_NowOn[] = _("今");
 
 void DrawElevatorCurrentFloorWindow(void)
 {

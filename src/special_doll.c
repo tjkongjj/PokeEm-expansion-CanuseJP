@@ -10,9 +10,9 @@
 #include "constants/decorations.h"
 #include "constants/event_objects.h"
 
-const u8 gText_SpecialDolls[] = _("{JPN}とくしゅドール");
-static const u8 sDescription[] = _("{JPN}とくべつな すがたの\nドール。べっそうに\n3たいまで かざれる。");
-static const u8 sShinyDescription[] = _("{JPN}いろちがいの すがたの\nドール。べっそうに\n3たいまで かざれる。");
+const u8 gText_SpecialDolls[] = _("{JPN}特殊ドール");
+static const u8 sDescription[] = _("{JPN}特別な 姿の\nドール 別荘に\n3体まで 飾れる");
+static const u8 sShinyDescription[] = _("{JPN}色違いの 姿の\nドール 別荘に\n3体まで 飾れる");
 
 static const union AnimCmd sStillAnim[] =
 {

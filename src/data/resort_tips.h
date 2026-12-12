@@ -21,7 +21,7 @@ static const u8 sInfoText_ResortOverview2[] = _(
     "北中央の ゲートを ぬけると\n"
     "フロンティアの 南広場へ でます。\n"
     "リゾートないでは 手持ちの SELECTで\n"
-    "キャンプへ はいりなおすことは できません。");
+    "キャンプへ 入り直すことは できません。");
 
 static const u8 sInfoText_ResortCamp1[] = _(
     "{JPN}タマゴ以外の 手持ちポケモンが\n"
@@ -31,7 +31,7 @@ static const u8 sInfoText_ResortCamp1[] = _(
     "温泉の 入口の おじいさんが\n"
     "入浴剤を 変えてくれます。");
 static const u8 sInfoText_ResortCamp2[] = _(
-    "{JPN}ポロックケースを もらっていると\n"
+    "{JPN}ポロックケースを 貰っていると\n"
     "ママと ポロックを 作れます。\n"
     "きのみと ケースの 空きを よういして\n"
     "すきな あじを 選びましょう。\n"
@@ -83,7 +83,7 @@ static const u8 sInfoText_ResortBath1[] = _(
     "なつき度が 1 あがります。");
 static const u8 sInfoText_ResortBath2[] = _(
     "{JPN}入浴剤を 変えると お湯の色と\n"
-    "あがる コンディションが かわります。\n"
+    "上がる コンディションが 変わります。\n"
     "5秒ごとに 指定の コンディションと\n"
     "毛づやが それぞれ 1ずつ あがります。\n"
     "このあいだは なつき度は あがりません。\n"
@@ -91,14 +91,14 @@ static const u8 sInfoText_ResortBath2[] = _(
 static const u8 sInfoText_ResortBath3[] = _(
     "{JPN}スコヴィランのかおり: かっこよさ\n"
     "ゆきみおんせんのもと: たくましさ\n"
-    "カンポーやくゆ: かしこさ\n"
+    "カンポーやくゆ: 賢さ\n"
     "グラシデアエッセンス: かわいさ\n"
-    "ソルティジオヅム: うつくしさ\n"
-    "もとの おゆは フエンかけながしです。");
+    "ソルティジオヅム: 美しさ\n"
+    "元の お湯は フエンかけながしです。");
 
 static const u8 sInfoText_ResortVilla1[] = _(
     "{JPN}キャンプから 南の 道を\n"
-    "そのまま あるいて いける エリアです。\n"
+    "そのまま 歩いて いける エリアです。\n"
     "左上の 建物が マイルーム\n"
     "右側の お店が BPショップです。\n"
     "飾りを 買って 部屋を 模様替えし\n"
@@ -106,7 +106,7 @@ static const u8 sInfoText_ResortVilla1[] = _(
 
 static const u8 sInfoText_ResortShop1[] = _(
     "{JPN}ひだりの 店員は 飾りを 販売。\n"
-    "つくえ・イス・マット・ドールなど\n"
+    "机・イス・マット・ドールなど\n"
     "カテゴリごとに 選べます。\n"
     "普通の 飾りも 特殊ドールも\n"
     "1個 10BPです。 購入したら\n"
@@ -152,7 +152,7 @@ static const u8 sInfoText_ResortRoom3[] = _(
     "部屋で あるかせられます。\n"
     "タマゴ以外の 手持ちの 順番です。\n"
     "空き場所が 少ないと 全員は\n"
-    "だせないことも あります。\n"
+    "出せないことも あります。\n"
     "模様替え中は 一時 おやすみ。");
 static const u8 sInfoText_ResortRoom4[] = _(
     "{JPN}飾りや 床・壁の 設定は\n"

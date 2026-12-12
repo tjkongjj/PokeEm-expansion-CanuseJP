@@ -181,7 +181,7 @@ static const struct MatchCallStructNPC sMrStoneMatchCallHeader =
     .type = MC_TYPE_NPC,
     .mapSec = MAPSEC_RUSTBORO_CITY,
     .flag = 0xFFFF,
-    .desc = COMPOUND_STRING("{JPN}デボンしゃちょう"),
+    .desc = COMPOUND_STRING("{JPN}デボン社長"),
     .name = COMPOUND_STRING("{JPN}ツワブキ"),
     .textData = (const match_call_text_data_t[]) {
         { MatchCall_Text_MrStone1,  ALWAYS_AVAILABLE,                    FLAG_ENABLE_MR_STONE_POKENAV },
@@ -205,7 +205,7 @@ static const struct MatchCallStructTrainer sNormanMatchCallHeader =
     .mapSec = MAPSEC_PETALBURG_CITY,
     .flag = FLAG_ENABLE_NORMAN_MATCH_CALL,
     .rematchTableIdx = REMATCH_NORMAN,
-    .desc = COMPOUND_STRING("{JPN}つよくてたのもしい"),
+    .desc = COMPOUND_STRING("{JPN}強くて頼もしい"),
     .name = COMPOUND_STRING("{JPN}パパ"),
     .textData = (const match_call_text_data_t[]) {
         { MatchCall_Text_Norman1,                  FLAG_ENABLE_NORMAN_MATCH_CALL, NO_FLAG_TO_SET },
@@ -226,7 +226,7 @@ static const struct MatchCallBirch sProfBirchMatchCallHeader =
     .type = MC_TYPE_BIRCH,
     .mapSec = 0,
     .flag = FLAG_ENABLE_PROF_BIRCH_MATCH_CALL,
-    .desc = COMPOUND_STRING("{JPN}ポケモンはかせ"),
+    .desc = COMPOUND_STRING("{JPN}ポケモン博士"),
     .name = COMPOUND_STRING("{JPN}オダマキ")
 };
 
@@ -242,7 +242,7 @@ static const struct MatchCallStructNPC sMomMatchCallHeader =
     .type = MC_TYPE_NPC,
     .mapSec = MAPSEC_LITTLEROOT_TOWN,
     .flag = FLAG_ENABLE_MOM_MATCH_CALL,
-    .desc = COMPOUND_STRING("{JPN}やさしくてきれい"),
+    .desc = COMPOUND_STRING("{JPN}優しくてきれい"),
     .name = COMPOUND_STRING("{JPN}ママ"),
     .textData = (const match_call_text_data_t[]) {
         { MatchCall_Text_Mom1, ALWAYS_AVAILABLE,            NO_FLAG_TO_SET },
@@ -257,7 +257,7 @@ static const struct MatchCallStructNPC sStevenMatchCallHeader =
     .type = MC_TYPE_NPC,
     .mapSec = MAPSEC_NONE,
     .flag = FLAG_REGISTERED_STEVEN_POKENAV,
-    .desc = COMPOUND_STRING("{JPN}いしがかたいひと"),
+    .desc = COMPOUND_STRING("{JPN}いしがかたい人"),
     .name = COMPOUND_STRING("{JPN}ダイゴ"),
     .textData = (const match_call_text_data_t[]) {
         { MatchCall_Text_Steven1, ALWAYS_AVAILABLE,                    NO_FLAG_TO_SET },
@@ -271,7 +271,7 @@ static const struct MatchCallStructNPC sStevenMatchCallHeader =
     }
 };
 
-static const u8 gText_MayBrendanMatchCallDesc[] = _("{JPN}おとなりさん");
+static const u8 gText_MayBrendanMatchCallDesc[] = _("{JPN}お隣さん");
 
 static const struct MatchCallRival sMayMatchCallHeader =
 {
@@ -333,7 +333,7 @@ static const struct MatchCallWally sWallyMatchCallHeader =
     .mapSec = 0,
     .flag = FLAG_ENABLE_WALLY_MATCH_CALL,
     .rematchTableIdx = REMATCH_WALLY_VR,
-    .desc = COMPOUND_STRING("{JPN}ポケモンがだいすき"),
+    .desc = COMPOUND_STRING("{JPN}ポケモンが大好き"),
     .textData = (const match_call_text_data_t[]) {
         { MatchCall_Text_Wally1, ALWAYS_AVAILABLE,                    NO_FLAG_TO_SET },
         { MatchCall_Text_Wally2, FLAG_RUSTURF_TUNNEL_OPENED,          NO_FLAG_TO_SET },
@@ -357,7 +357,7 @@ static const struct MatchCallStructNPC sScottMatchCallHeader =
     .type = 0,
     .mapSec = MAPSEC_NONE,
     .flag = FLAG_ENABLE_SCOTT_MATCH_CALL,
-    .desc = COMPOUND_STRING("{JPN}しんしゅつきぼつ"),
+    .desc = COMPOUND_STRING("{JPN}神出鬼没"),
     .name = COMPOUND_STRING("{JPN}エニシダ"),
     .textData = (const match_call_text_data_t[]) {
         { MatchCall_Text_Scott1, ALWAYS_AVAILABLE,                    NO_FLAG_TO_SET },
@@ -377,7 +377,7 @@ static const struct MatchCallStructTrainer sRoxanneMatchCallHeader =
     .mapSec = MAPSEC_RUSTBORO_CITY,
     .flag = FLAG_ENABLE_ROXANNE_MATCH_CALL,
     .rematchTableIdx = REMATCH_ROXANNE,
-    .desc = COMPOUND_STRING("{JPN}いわのゆうとうせい"),
+    .desc = COMPOUND_STRING("{JPN}岩の優等生"),
     .name = NULL,
     .textData = (const match_call_text_data_t[]) {
         { MatchCall_Text_Roxanne_Preparing,         REMATCH_CALL_START,  NO_FLAG_TO_SET },
@@ -411,7 +411,7 @@ static const struct MatchCallStructTrainer sWattsonMatchCallHeader =
     .mapSec = MAPSEC_MAUVILLE_CITY,
     .flag = FLAG_ENABLE_WATTSON_MATCH_CALL,
     .rematchTableIdx = REMATCH_WATTSON,
-    .desc = COMPOUND_STRING("{JPN}でんげきおやじ"),
+    .desc = COMPOUND_STRING("{JPN}電撃おやじ"),
     .name = NULL,
     .textData = (const match_call_text_data_t[]) {
         { MatchCall_Text_Wattson_Preparing,         REMATCH_CALL_START,  NO_FLAG_TO_SET },
@@ -428,7 +428,7 @@ static const struct MatchCallStructTrainer sFlanneryMatchCallHeader =
     .mapSec = MAPSEC_LAVARIDGE_TOWN,
     .flag = FLAG_ENABLE_FLANNERY_MATCH_CALL,
     .rematchTableIdx = REMATCH_FLANNERY,
-    .desc = COMPOUND_STRING("{JPN}じょうねつのひと"),
+    .desc = COMPOUND_STRING("{JPN}情熱の人"),
     .name = NULL,
     .textData = (const match_call_text_data_t[]) {
         { MatchCall_Text_Flannery_Preparing,         REMATCH_CALL_START,  NO_FLAG_TO_SET },
@@ -445,7 +445,7 @@ static const struct MatchCallStructTrainer sWinonaMatchCallHeader =
     .mapSec = MAPSEC_FORTREE_CITY,
     .flag = FLAG_ENABLE_WINONA_MATCH_CALL,
     .rematchTableIdx = REMATCH_WINONA,
-    .desc = COMPOUND_STRING("{JPN}せかいのとりつかい"),
+    .desc = COMPOUND_STRING("{JPN}世界の鳥使い"),
     .name = NULL,
     .textData = (const match_call_text_data_t[]) {
         { MatchCall_Text_Winona_Preparing,         REMATCH_CALL_START,  NO_FLAG_TO_SET },
@@ -462,7 +462,7 @@ static const struct MatchCallStructTrainer sTateLizaMatchCallHeader =
     .mapSec = MAPSEC_MOSSDEEP_CITY,
     .flag = FLAG_ENABLE_TATE_AND_LIZA_MATCH_CALL,
     .rematchTableIdx = REMATCH_TATE_AND_LIZA,
-    .desc = COMPOUND_STRING("{JPN}しんぴてきなコンビ"),
+    .desc = COMPOUND_STRING("{JPN}神秘的なコンビ"),
     .name = NULL,
     .textData = (const match_call_text_data_t[]) {
         { MatchCall_Text_TateLiza_Preparing,         REMATCH_CALL_START,  NO_FLAG_TO_SET },
@@ -479,7 +479,7 @@ static const struct MatchCallStructTrainer sJuanMatchCallHeader =
     .mapSec = MAPSEC_SOOTOPOLIS_CITY,
     .flag = FLAG_ENABLE_JUAN_MATCH_CALL,
     .rematchTableIdx = REMATCH_JUAN,
-    .desc = COMPOUND_STRING("{JPN}みわくのダンディ"),
+    .desc = COMPOUND_STRING("{JPN}魅惑のダンディ"),
     .name = NULL,
     .textData = (const match_call_text_data_t[]) {
         { MatchCall_Text_Juan_Preparing,         REMATCH_CALL_START,  NO_FLAG_TO_SET },
@@ -490,7 +490,7 @@ static const struct MatchCallStructTrainer sJuanMatchCallHeader =
     }
 };
 
-static const u8 gText_EliteFourMatchCallDesc[] = _("{JPN}してんのう");
+static const u8 gText_EliteFourMatchCallDesc[] = _("{JPN}四天王");
 
 static const struct MatchCallStructTrainer sSidneyMatchCallHeader =
 {
@@ -642,18 +642,18 @@ static void (*const sMatchCall_GetNameAndDescFunctions[])(match_call_t, const u8
     MatchCall_GetNameAndDesc_Birch
 };
 
-static const u8 gText_MatchCallSteven_Strategy[] = _("{JPN}あいての じゃくてんを つく!");
-static const u8 gText_MatchCallSteven_Pokemon[] = _("{JPN}さいきょうの はがねポケモン");
+static const u8 gText_MatchCallSteven_Strategy[] = _("{JPN}相手の 弱点を 突く!");
+static const u8 gText_MatchCallSteven_Pokemon[] = _("{JPN}最強の はがねポケモン");
 
-static const u8 gText_MatchCallBrendan_Strategy[] = _("{JPN}ポケモンの ちしきで しょうぶ");
-static const u8 gText_MatchCallBrendan_Pokemon[] = _("{JPN}いろんな ポケモンを つかうぜ");
-static const u8 gText_MatchCallBrendan_Intro1[] = _("{JPN}とうさんより すごい ポケモン");
-static const u8 gText_MatchCallBrendan_Intro2[] = _("{JPN}はかせに なって みせるさ!");
+static const u8 gText_MatchCallBrendan_Strategy[] = _("{JPN}ポケモンの 知識で 勝負");
+static const u8 gText_MatchCallBrendan_Pokemon[] = _("{JPN}いろんな ポケモンを 使うぜ");
+static const u8 gText_MatchCallBrendan_Intro1[] = _("{JPN}父さんより すごい ポケモン");
+static const u8 gText_MatchCallBrendan_Intro2[] = _("{JPN}博士に なって みせるさ!");
 
-static const u8 gText_MatchCallMay_Strategy[] = _("{JPN}しょうぶは とくいじゃないかも");
-static const u8 gText_MatchCallMay_Pokemon[] = _("{JPN}どんな ポケモンでも つかうわ");
-static const u8 gText_MatchCallMay_Intro1[] = _("{JPN}ポケモン つれて おとうさんの");
-static const u8 gText_MatchCallMay_Intro2[] = _("{JPN}けんきゅうを おてつだい!");
+static const u8 gText_MatchCallMay_Strategy[] = _("{JPN}勝負は 得意じゃないかも");
+static const u8 gText_MatchCallMay_Pokemon[] = _("{JPN}どんな ポケモンでも 使うわ");
+static const u8 gText_MatchCallMay_Intro1[] = _("{JPN}ポケモン 連れて お父さんの");
+static const u8 gText_MatchCallMay_Intro2[] = _("{JPN}研究を お手伝い!");
 
 static const struct MatchCallCheckPageOverride sCheckPageOverrides[] = {
     {
@@ -663,8 +663,8 @@ static const struct MatchCallCheckPageOverride sCheckPageOverrides[] = {
         .flavorTexts = {
             [CHECK_PAGE_STRATEGY] = gText_MatchCallSteven_Strategy,
             [CHECK_PAGE_POKEMON]  = gText_MatchCallSteven_Pokemon,
-            [CHECK_PAGE_INTRO_1]  = COMPOUND_STRING("{JPN}いしの ためなら"),
-            [CHECK_PAGE_INTRO_2]  = COMPOUND_STRING("{JPN}たきだって のぼって いくよ")
+            [CHECK_PAGE_INTRO_1]  = COMPOUND_STRING("{JPN}石の ためなら"),
+            [CHECK_PAGE_INTRO_2]  = COMPOUND_STRING("{JPN}滝だって 登って いくよ")
         }
     },
     {
@@ -674,8 +674,8 @@ static const struct MatchCallCheckPageOverride sCheckPageOverrides[] = {
         .flavorTexts = {
             [CHECK_PAGE_STRATEGY] = gText_MatchCallSteven_Strategy,
             [CHECK_PAGE_POKEMON]  = gText_MatchCallSteven_Pokemon,
-            [CHECK_PAGE_INTRO_1]  = COMPOUND_STRING("{JPN}けっきょく ボクが いちばん"),
-            [CHECK_PAGE_INTRO_2]  = COMPOUND_STRING("{JPN}つよくて すごいんだよね")
+            [CHECK_PAGE_INTRO_1]  = COMPOUND_STRING("{JPN}結局 ボクが 一番"),
+            [CHECK_PAGE_INTRO_2]  = COMPOUND_STRING("{JPN}強くて すごいんだよね")
         }
     },
     {

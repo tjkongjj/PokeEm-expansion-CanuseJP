@@ -2001,8 +2001,8 @@ static void MoveSelectionDisplayMoveDescription(enum BattlerId battler)
 
     u8 pwr_num[4], acc_num[4];
     u8 cat_desc[7] = _("");
-    u8 pwr_desc[7] = _("いりょく");
-    u8 acc_desc[7] = _("めいちゅう");
+    u8 pwr_desc[7] = _("威力");
+    u8 acc_desc[7] = _("命中");
     u8 cat_start[] = _("{CLEAR_TO 0}");
     u8 pwr_start[] = _("{CLEAR_TO 0}");
     u8 acc_start[] = _("{CLEAR_TO 70}");
@@ -2221,7 +2221,7 @@ static void HandleChooseActionAfterDma3(enum BattlerId battler)
         {
             if (DEBUG_AI_DELAY_TIMER)
             {
-                static const u8 sFramesText[] = _("フレーム かんがえた\n");
+                static const u8 sFramesText[] = _("フレーム 考えた\n");
                 static const u8 sCyclesText[] = _("サイクル");
                 ConvertIntToDecimalStringN(gDisplayedStringBattle, gBattleStruct->aiDelayFrames, STR_CONV_MODE_RIGHT_ALIGN, 3);
                 u8* end = StringAppend(gDisplayedStringBattle, sFramesText);
@@ -2273,7 +2273,7 @@ static void PlayerHandleChooseAction(enum BattlerId battler)
     }
     else if (B_SHOW_PARTNER_TARGET && HasAnyBattleFlags(BATTLE_TYPE_INGAME_PARTNER) && IsBattlerAlive(partner))
     {
-        StringCopy(gStringVar1, COMPOUND_STRING("なかまの わざ:\n"));
+        StringCopy(gStringVar1, COMPOUND_STRING("仲間の 技:\n"));
         enum Move move = GetBattlerChosenMove(partner);
         StringAppend(gStringVar1, GetMoveName(move));
         enum MoveTarget moveTarget = GetBattlerMoveSelectionTargetType(partner, move);
@@ -2311,9 +2311,9 @@ static void PlayerHandleChooseAction(enum BattlerId battler)
         // R calls out to a Shadow Pokemon: say so, louder in Hyper or Reverse Mode, where it is what calms it
         StringCopy(gStringVar1, gDisplayedStringBattle);
         if (IsBattlerInHyperMode(battler) || IsBattlerInReverseMode(battler))
-            StringAppend(gStringVar1, COMPOUND_STRING("{JPN}\nR:よびかけて しずめる！"));
+            StringAppend(gStringVar1, COMPOUND_STRING("{JPN}\nR:呼びかけて 鎮める!"));
         else
-            StringAppend(gStringVar1, COMPOUND_STRING("{JPN}\nR:よびかける"));
+            StringAppend(gStringVar1, COMPOUND_STRING("{JPN}\nR:呼びかける"));
         BattlePutTextOnWindow(gStringVar1, B_WIN_ACTION_PROMPT);
     }
     else

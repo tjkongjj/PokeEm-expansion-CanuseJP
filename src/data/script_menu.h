@@ -6,19 +6,19 @@ static const struct MenuAction MultichoiceList_BrineyOnDewford[] =
     {gText_Exit},
 };
 
-const u8 gText_Info2[] = _("せつめい");
+const u8 gText_Info2[] = _("説明");
 
 static const struct MenuAction MultichoiceList_EnterInfo[] =
 {
-    {COMPOUND_STRING("はいる")},
+    {COMPOUND_STRING("入る")},
     {gText_Info2},
     {gText_Exit},
 };
 
 static const struct MenuAction MultichoiceList_ContestInfo[] =
 {
-    {COMPOUND_STRING("コンテストとは？")},
-    {COMPOUND_STRING("コンテストの しゅるい")},
+    {COMPOUND_STRING("コンテストとは?")},
+    {COMPOUND_STRING("コンテストの 種類")},
     {COMPOUND_STRING("ランク")},
     {gText_Cancel2},
 };
@@ -33,9 +33,9 @@ static const struct MenuAction MultichoiceList_ContestType[] =
     {gText_Exit},
 };
 
-const u8 gText_Decoration2[] = _("かざり");
-const u8 gText_PackUp[] = _("かたづける");
-const u8 gText_Registry[] = _("とうろく");
+const u8 gText_Decoration2[] = _("飾り");
+const u8 gText_PackUp[] = _("片付ける");
+const u8 gText_Registry[] = _("登録");
 
 static const struct MenuAction MultichoiceList_BasePCWithRegistry[] =
 {
@@ -68,11 +68,11 @@ static const struct MenuAction MultichoiceList_Bike[] =
 
 static const struct MenuAction MultichoiceList_StatusInfo[] =
 {
-    {COMPOUND_STRING("どく")},
-    {COMPOUND_STRING("まひ")},
-    {COMPOUND_STRING("ねむり")},
-    {COMPOUND_STRING("やけど")},
-    {COMPOUND_STRING("こおり")},
+    {COMPOUND_STRING("毒")},
+    {COMPOUND_STRING("麻痺")},
+    {COMPOUND_STRING("眠り")},
+    {COMPOUND_STRING("火傷")},
+    {COMPOUND_STRING("氷")},
     {gText_Exit},
 };
 
@@ -84,7 +84,7 @@ static const struct MenuAction MultichoiceList_BrineyOffDewford[] =
 
 static const struct MenuAction MultichoiceList_ViewedPaintings[] =
 {
-    {COMPOUND_STRING("みた")},
+    {COMPOUND_STRING("見た")},
     {COMPOUND_STRING("まだ")},
 };
 
@@ -97,8 +97,8 @@ static const struct MenuAction MultichoiceList_YesNoInfo2[] =
 
 static const struct MenuAction MultichoiceList_ChallengeInfo[] =
 {
-    {COMPOUND_STRING("ちょうせん")},
-    {COMPOUND_STRING("せつめい")},
+    {COMPOUND_STRING("挑戦")},
+    {COMPOUND_STRING("説明")},
     {gText_Exit},
 };
 
@@ -155,27 +155,27 @@ static const struct MenuAction MultichoiceList_Mechadoll3_Q1[] =
 {
     {COMPOUND_STRING("やけどなおし")},
     {COMPOUND_STRING("ハーバーメール")},
-    {COMPOUND_STRING("おなじねだん")},
+    {COMPOUND_STRING("同じ値段")},
 };
 
 static const struct MenuAction MultichoiceList_Mechadoll3_Q2[] =
 {
     {COMPOUND_STRING("60円")},
     {COMPOUND_STRING("55円")},
-    {COMPOUND_STRING("なにもない")},
+    {COMPOUND_STRING("何もない")},
 };
 
 static const struct MenuAction MultichoiceList_Mechadoll3_Q3[] =
 {
-    {COMPOUND_STRING("もっと たかくなる。")},
-    {COMPOUND_STRING("もっと やすくなる。")},
-    {COMPOUND_STRING("おなじねだん")},
+    {COMPOUND_STRING("もっと 高くなる")},
+    {COMPOUND_STRING("もっと 安くなる")},
+    {COMPOUND_STRING("同じ値段")},
 };
 
 static const struct MenuAction MultichoiceList_Mechadoll4_Q1[] =
 {
-    {COMPOUND_STRING("おとこ")},
-    {COMPOUND_STRING("おんな")},
+    {COMPOUND_STRING("男")},
+    {COMPOUND_STRING("女")},
     {COMPOUND_STRING("どちらでもない")},
 };
 
@@ -183,7 +183,7 @@ static const struct MenuAction MultichoiceList_Mechadoll4_Q2[] =
 {
     {COMPOUND_STRING("おじいさん")},
     {COMPOUND_STRING("おばあさん")},
-    {COMPOUND_STRING("おなじかず")},
+    {COMPOUND_STRING("同じ数")},
 };
 
 static const struct MenuAction MultichoiceList_Mechadoll4_Q3[] =
@@ -224,9 +224,9 @@ static const struct MenuAction MultichoiceList_VendingMachine[] =
 
 static const struct MenuAction MultichoiceList_MachBikeInfo[] =
 {
-    {COMPOUND_STRING("のりかた")},
-    {COMPOUND_STRING("まがりかた")},
-    {COMPOUND_STRING("すなのさか")},
+    {COMPOUND_STRING("乗り方")},
+    {COMPOUND_STRING("曲がり方")},
+    {COMPOUND_STRING("砂の坂")},
     {gText_Exit},
 };
 
@@ -240,8 +240,8 @@ static const struct MenuAction MultichoiceList_AcroBikeInfo[] =
 
 static const struct MenuAction MultichoiceList_Satisfaction[] =
 {
-    {COMPOUND_STRING("まんぞく")},
-    {COMPOUND_STRING("ふまん")},
+    {COMPOUND_STRING("満足")},
+    {COMPOUND_STRING("不満")},
 };
 
 static const struct MenuAction MultichoiceList_SternDeepSea[] =
@@ -284,14 +284,14 @@ static const struct MenuAction MultichoiceList_GameCornerTMs[] =
 
 static const struct MenuAction MultichoiceList_GameCornerCoins[] =
 {
-    {COMPOUND_STRING("  50まい    1,000円")},
-    {COMPOUND_STRING("500まい  10,000円")},
+    {COMPOUND_STRING("  50枚    1,000円")},
+    {COMPOUND_STRING("500枚  10,000円")},
     {gText_Exit},
 };
 
 static const struct MenuAction MultichoiceList_HowsFishing[] =
 {
-    {COMPOUND_STRING("いいかんじ")},
+    {COMPOUND_STRING("いい感じ")},
     {COMPOUND_STRING("いまいち")},
 };
 
@@ -313,8 +313,8 @@ static const struct MenuAction MultichoiceList_SSTidalBattleFrontier[] =
 
 static const struct MenuAction MultichoiceList_RightLeft[] =
 {
-    {COMPOUND_STRING("みぎ")},
-    {COMPOUND_STRING("ひだり")},
+    {COMPOUND_STRING("右")},
+    {COMPOUND_STRING("左")},
 };
 
 static const struct MenuAction MultichoiceList_SSTidalSlateportNoBF[] =
@@ -449,7 +449,7 @@ const u8 gText_Opponent[] = _("あいて");
 const u8 gText_Tourney_Tree[] = _("トーナメント");
 const u8 gText_ReadyToStart[] = _("じゅんびOK");
 const u8 gText_Record2[] = _("きろく");
-const u8 gText_Rest[] = _("やすむ");
+const u8 gText_Rest[] = _("休む");
 const u8 gText_Retire[] = _("リタイア");
 
 static const struct MenuAction MultichoiceList_TourneyWithRecord[] =
@@ -477,9 +477,9 @@ static const struct MenuAction MultichoiceList_Tent[] =
     {COMPOUND_STRING("あおいテント")},
 };
 
-const u8 gText_TradeCenter[] = _("こうかんセンター");
+const u8 gText_TradeCenter[] = _("交換センター");
 const u8 gText_Colosseum[] = _("コロシアム");
-const u8 gText_RecordCorner[] = _("きろくコーナー");
+const u8 gText_RecordCorner[] = _("記録コーナー");
 
 static const struct MenuAction MultichoiceList_LinkServicesNoBerry[] =
 {
@@ -540,7 +540,7 @@ static const struct MenuAction MultichoiceList_WirelessMinigame[] =
 
 static const struct MenuAction MultichoiceList_LinkLeader[] =
 {
-    {COMPOUND_STRING("グループにはいる")},
+    {COMPOUND_STRING("グループに入る")},
     {COMPOUND_STRING("リーダーになる")},
     {gText_Exit},
 };
@@ -563,7 +563,7 @@ static const struct MenuAction MultichoiceList_FrontierItemChoose[] =
 
 static const struct MenuAction MultichoiceList_LinkContestInfo[] =
 {
-    {COMPOUND_STRING("つうしんコンテスト")},
+    {COMPOUND_STRING("通信コンテスト")},
     {COMPOUND_STRING("Eモードとは")},
     {COMPOUND_STRING("Gモードとは")},
     {gText_Cancel2},
@@ -657,9 +657,9 @@ static const struct MenuAction MultichoiceList_FrontierPassInfo[] =
 };
 
 const u8 gText_BattleRules[] = _("バトルルール");
-const u8 gText_JudgeMind[] = _("こころの しんさ");
-const u8 gText_JudgeSkill[] = _("わざの しんさ");
-const u8 gText_JudgeBody[] = _("からだの しんさ");
+const u8 gText_JudgeMind[] = _("心の 審査");
+const u8 gText_JudgeSkill[] = _("技の 審査");
+const u8 gText_JudgeBody[] = _("体の 審査");
 
 static const struct MenuAction MultichoiceList_BattleArenaRules[] =
 {
@@ -687,10 +687,10 @@ static const struct MenuAction MultichoiceList_BattleDomeRules[] =
     {gText_Exit},
 };
 
-const u8 gText_BasicRules[] = _("きほんルール");
-const u8 gText_SwapPartners[] = _("こうかん:パートナー");
-const u8 gText_SwapNumber[] = _("こうかん:かず");
-const u8 gText_SwapNotes[] = _("こうかん:メモ");
+const u8 gText_BasicRules[] = _("基本ルール");
+const u8 gText_SwapPartners[] = _("交換:パートナー");
+const u8 gText_SwapNumber[] = _("交換:数");
+const u8 gText_SwapNotes[] = _("交換:メモ");
 
 static const struct MenuAction MultichoiceList_BattleFactoryRules[] =
 {
@@ -729,7 +729,7 @@ static const struct MenuAction MultichoiceList_BattlePikeRules[] =
     {gText_Exit},
 };
 
-const u8 gText_GoOn[] = _("つづける");
+const u8 gText_GoOn[] = _("続ける");
 
 static const struct MenuAction MultichoiceList_GoOnRecordRestRetire[] =
 {
@@ -761,8 +761,8 @@ static const struct MenuAction MultichoiceList_GoOnRetire[] =
 
 static const struct MenuAction MultichoiceList_TVLati[] =
 {
-    {COMPOUND_STRING("あか")},
-    {COMPOUND_STRING("あお")},
+    {COMPOUND_STRING("赤")},
+    {COMPOUND_STRING("青")},
 };
 
 static const struct MenuAction MultichoiceList_BattleTowerFeelings[] =
@@ -778,7 +778,7 @@ static const struct MenuAction MultichoiceList_WheresRayquaza[] =
     {COMPOUND_STRING("めざめのほこら")},
     {COMPOUND_STRING("おくりびやま")},
     {COMPOUND_STRING("そらのはしら")},
-    {COMPOUND_STRING("おぼえていない")},
+    {COMPOUND_STRING("覚えていない")},
 };
 
 static const struct MenuAction MultichoiceList_SlateportTentRules[] =
@@ -812,18 +812,18 @@ static const struct MenuAction MultichoiceList_TagMatchType[] =
 
 static const struct MenuAction MultichoiceList_BerryPlot[] =
 {
-    {COMPOUND_STRING("こやしをまく")},
-    {COMPOUND_STRING("きのみをうえる")},
+    {COMPOUND_STRING("肥やしをまく")},
+    {COMPOUND_STRING("きのみを植える")},
     {gText_Exit},
 };
 
 static const struct MenuAction MultichoiceList_PartyRoamerPokeblockFlavor[] =
 {
-    {COMPOUND_STRING("{JPN}からい")},
-    {COMPOUND_STRING("{JPN}あまい")},
-    {COMPOUND_STRING("{JPN}にがい")},
-    {COMPOUND_STRING("{JPN}しぶい")},
-    {COMPOUND_STRING("{JPN}すっぱい")},
+    {COMPOUND_STRING("{JPN}辛い")},
+    {COMPOUND_STRING("{JPN}甘い")},
+    {COMPOUND_STRING("{JPN}苦い")},
+    {COMPOUND_STRING("{JPN}渋い")},
+    {COMPOUND_STRING("{JPN}酸っぱい")},
 };
 
 static const struct MenuAction sMultichoiceList_PartyBathAdditive[] =
@@ -847,36 +847,36 @@ static const struct MenuAction sMultichoiceList_InnTea[] =
 
 static const struct MenuAction sMultichoiceList_LocalRoomPC[] =
 {
-    {COMPOUND_STRING("{JPN}もようがえ")},
-    {COMPOUND_STRING("{JPN}ゆかを かえる")},
-    {COMPOUND_STRING("{JPN}かべを かえる")},
-    {COMPOUND_STRING("{JPN}ポケモンを はなす")},
-    {COMPOUND_STRING("{JPN}ぜんぶ かたづける")},
-    {COMPOUND_STRING("{JPN}とくしゅドール")},
+    {COMPOUND_STRING("{JPN}模様替え")},
+    {COMPOUND_STRING("{JPN}床を 変える")},
+    {COMPOUND_STRING("{JPN}壁を 変える")},
+    {COMPOUND_STRING("{JPN}ポケモンを 放す")},
+    {COMPOUND_STRING("{JPN}全部 片付ける")},
+    {COMPOUND_STRING("{JPN}特殊ドール")},
     {gText_Exit},
 };
 
 static const struct MenuAction sMultichoiceList_LocalRoomFloorStyle[] =
 {
-    {COMPOUND_STRING("{JPN}きの ゆか")},
-    {COMPOUND_STRING("{JPN}あかるい きの ゆか")},
-    {COMPOUND_STRING("{JPN}タイルの ゆか")},
-    {COMPOUND_STRING("{JPN}たたみ")},
-    {COMPOUND_STRING("{JPN}あおい じゅうたん")},
-    {COMPOUND_STRING("{JPN}あかい タイルの ゆか")},
+    {COMPOUND_STRING("{JPN}木の 床")},
+    {COMPOUND_STRING("{JPN}明るい 木の 床")},
+    {COMPOUND_STRING("{JPN}タイルの 床")},
+    {COMPOUND_STRING("{JPN}畳")},
+    {COMPOUND_STRING("{JPN}青い じゅうたん")},
+    {COMPOUND_STRING("{JPN}赤い タイルの 床")},
     {COMPOUND_STRING("{JPN}ピンクの じゅうたん")},
     {gText_Exit},
 };
 
 static const struct MenuAction sMultichoiceList_LocalRoomWallStyle[] =
 {
-    {COMPOUND_STRING("{JPN}しろい かべ")},
-    {COMPOUND_STRING("{JPN}あおい かべ")},
-    {COMPOUND_STRING("{JPN}もくめの かべ")},
-    {COMPOUND_STRING("{JPN}きいろい しまの かべ")},
-    {COMPOUND_STRING("{JPN}タイルの かべ")},
-    {COMPOUND_STRING("{JPN}みずいろの かべ")},
-    {COMPOUND_STRING("{JPN}みどりの かべ")},
+    {COMPOUND_STRING("{JPN}白い 壁")},
+    {COMPOUND_STRING("{JPN}青い 壁")},
+    {COMPOUND_STRING("{JPN}木目の 壁")},
+    {COMPOUND_STRING("{JPN}黄色い しまの 壁")},
+    {COMPOUND_STRING("{JPN}タイルの 壁")},
+    {COMPOUND_STRING("{JPN}水色の 壁")},
+    {COMPOUND_STRING("{JPN}緑の 壁")},
     {gText_Exit},
 };
 
@@ -886,10 +886,10 @@ STATIC_ASSERT((LOCAL_ROOM_STYLE_COUNT + 1) % 2 == 0, LocalRoomStyleMenuGridRows)
 
 static const struct MenuAction sMultichoiceList_LocalRoomRoamers[] =
 {
-    {COMPOUND_STRING("{JPN}はなさない")},
-    {COMPOUND_STRING("{JPN}1ぴき")},
-    {COMPOUND_STRING("{JPN}2ひき")},
-    {COMPOUND_STRING("{JPN}3びき")},
+    {COMPOUND_STRING("{JPN}放さない")},
+    {COMPOUND_STRING("{JPN}1匹")},
+    {COMPOUND_STRING("{JPN}2匹")},
+    {COMPOUND_STRING("{JPN}3匹")},
     {gText_Exit},
 };
 
@@ -903,7 +903,7 @@ static const struct MenuAction sMultichoiceList_Eeveelutions[] = {
     {COMPOUND_STRING("ブースター")},
     {COMPOUND_STRING("サンダース")},
     {COMPOUND_STRING("シャワーズ")},
-    {COMPOUND_STRING("みるのを やめる。")}
+    {COMPOUND_STRING("見るのを やめる")}
 };
 
 static const u8 gText_SeviiIslands[] = _("ナナシマ");
@@ -1029,13 +1029,13 @@ static const struct MenuAction sMultichoiceList_DeptStoreElevator[] = {
 };
 
 static const struct MenuAction sMultichoiceList_GameCornerCoinPurchaseCounter[] = {
-    {COMPOUND_STRING("{FONT_SMALL} 50まい{CLEAR_TO 69}1,000円")},
-    {COMPOUND_STRING("{FONT_SMALL}500まい{CLEAR_TO 64}10,000円")},
+    {COMPOUND_STRING("{FONT_SMALL} 50枚{CLEAR_TO 69}1,000円")},
+    {COMPOUND_STRING("{FONT_SMALL}500枚{CLEAR_TO 64}10,000円")},
     {gText_Exit}
 };
 
 static const struct MenuAction sMultichoiceList_LinkedDirectUnion[] = {
-    {COMPOUND_STRING("つうしんプレイ")},
+    {COMPOUND_STRING("通信プレイ")},
     {COMPOUND_STRING("ダイレクトコーナー")},
     {COMPOUND_STRING("ユニオンルーム")},
     {gText_Exit}
@@ -1131,8 +1131,8 @@ static const struct MenuAction sMultichoiceList_DomeAmber[] = {
 };
 
 static const struct MenuAction sMultichoiceList_Mushrooms[] = {
-    {COMPOUND_STRING("ちいさなキノコ 2こ")},
-    {COMPOUND_STRING("おおきなキノコ 1こ")}
+    {COMPOUND_STRING("ちいさなキノコ 2個")},
+    {COMPOUND_STRING("おおきなキノコ 1個")}
 };
 
 static const struct MenuAction sMultichoiceList_RooftopB1F[] = {
@@ -1157,7 +1157,7 @@ static const struct MenuAction sMultichoiceList_TrainerCardIconTint[] = {
 };
 
 static const u8 sText_Eggs[] = _("タマゴ");
-static const u8 sText_Victories[] = _("しょうり");
+static const u8 sText_Victories[] = _("勝利");
 
 static const struct MenuAction sMultichoiceList_HOF_Quit[] = {
     {gText_HallOfFame},
@@ -1437,9 +1437,9 @@ const u8 *const gStdStrings[] =
     [STDSTRING_HYPER] = COMPOUND_STRING("ハイパー"),
     [STDSTRING_MASTER] = COMPOUND_STRING("マスター"),
     [STDSTRING_COOL2] = COMPOUND_STRING("かっこよさ"),
-    [STDSTRING_BEAUTY2] = COMPOUND_STRING("うつくしさ"),
+    [STDSTRING_BEAUTY2] = COMPOUND_STRING("美しさ"),
     [STDSTRING_CUTE2] = COMPOUND_STRING("かわいさ"),
-    [STDSTRING_SMART2] = COMPOUND_STRING("かしこさ"),
+    [STDSTRING_SMART2] = COMPOUND_STRING("賢さ"),
     [STDSTRING_TOUGH2] = COMPOUND_STRING("たくましさ"),
     [STDSTRING_ITEMS] = COMPOUND_STRING("どうぐ"),
     [STDSTRING_KEYITEMS] = COMPOUND_STRING("たいせつなもの"),

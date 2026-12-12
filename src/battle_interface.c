@@ -3186,7 +3186,7 @@ void TryToHideMoveInfoWindow(void)
 
 void TryToAddBattleStatusHint(void)
 {
-    static const u8 sText_BattleStatusHint[] = _("{JPN}こうか");
+    static const u8 sText_BattleStatusHint[] = _("{JPN}効果");
     static const union TextColor sHintColor = {.background = 13, .foreground = 11, .shadow = 14, .accent = 13};
 
     if (!B_INFO_ENABLED)

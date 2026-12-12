@@ -62,11 +62,11 @@ static void UpdateStairsMovement(s16, s16, s16*, s16*, s16*);
 static void Task_StairWarp(u8);
 static void ForceStairsMovement(u32, s16*, s16*);
 
-static const u8 sText_PlayerScurriedToCenter[] = _("{JPN}{PLAYER}は\nつかれて うごけなくなった ひんしの\nポケモンたちを かばいながら\nいそいで ポケモンセンターに\nもどるのであった!\p");
-static const u8 sText_PlayerScurriedBackHome[] = _("{JPN}{PLAYER}は\nつかれて うごけなくなったひんしの\nポケモンたちを かばいながら\nいそいで じたくに\nもどるのであった!\p");
-static const u8 sText_PlayerRegroupCenter[] = _("{JPN}{PLAYER}は\nせんりゃくを ねりなおし\nたいせいを たてなおすために\nいそいで ポケモンセンターに\nもどるのであった!\p");
-static const u8 sText_PlayerRegroupHome[] = _("{JPN}{PLAYER}は\nせんりゃくを ねりなおし\nたいせいを たてなおすために\nいそいで じたくに\nもどるのであった!\p");
-static const u8 sText_PlayerScurriedFromSafari[] = _("{JPN}{PLAYER}は\nひんしの ポケモンたちを かばいながら\nいそいで ひきかえした!\p");
+static const u8 sText_PlayerScurriedToCenter[] = _("{JPN}{PLAYER}は\n疲れて 動けなくなった ひんしの\nポケモンたちを かばいながら\n急いで ポケモンセンターに\n戻るのであった!\p");
+static const u8 sText_PlayerScurriedBackHome[] = _("{JPN}{PLAYER}は\n疲れて 動けなくなったひんしの\nポケモンたちを かばいながら\n急いで 自宅に\n戻るのであった!\p");
+static const u8 sText_PlayerRegroupCenter[] = _("{JPN}{PLAYER}は\n戦略を 練り直し\n態勢を 立て直すために\n急いで ポケモンセンターに\n戻るのであった!\p");
+static const u8 sText_PlayerRegroupHome[] = _("{JPN}{PLAYER}は\n戦略を 練り直し\n態勢を 立て直すために\n急いで 自宅に\n戻るのであった!\p");
+static const u8 sText_PlayerScurriedFromSafari[] = _("{JPN}{PLAYER}は\nひんしの ポケモンたちを かばいながら\n急いで 引き返した!\p");
 
 // data[0] is used universally by tasks in this file as a state for switches
 #define tState       data[0]
@@ -1486,9 +1486,9 @@ static void Task_RushInjuredPokemonToCenter(u8 taskId)
             if (gTasks[taskId].tIsPlayerHouse)
             {
                 if (IS_FRLG)
-                    StringCopy(gStringVar1, COMPOUND_STRING("オーキドはかせ"));
+                    StringCopy(gStringVar1, COMPOUND_STRING("オーキド博士"));
                 else
-                    StringCopy(gStringVar1, COMPOUND_STRING("オダマキはかせ"));
+                    StringCopy(gStringVar1, COMPOUND_STRING("オダマキ博士"));
                 ScriptContext_SetupScript(EventScript_AfterWhiteOutMomHeal);
             }
             else if (IS_FRLG)

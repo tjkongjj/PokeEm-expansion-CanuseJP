@@ -24,7 +24,7 @@
 #include "constants/songs.h"
 
 static const u8 sText_Cancel[] = _("{JPN}やめる");
-static const u8 sText_ShinyDolls[] = _("{JPN}いろちがいドール");
+static const u8 sText_ShinyDolls[] = _("{JPN}色違いドール");
 
 static const u8 *const sCategoryNames[VILLA_SHOP_CATEGORY_COUNT] =
 {

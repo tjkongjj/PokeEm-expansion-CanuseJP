@@ -220,7 +220,7 @@ static const u8 *const sTransferredToPCMessages[] =
 };
 
 
-static const u8 sText_RivalsName[] = _("{JPN}ライバルの なまえは?");
+static const u8 sText_RivalsName[] = _("{JPN}ライバルの 名前は?");
 static const u8 sText_AlphabetUpperLower[] = _("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz！");
 
 static const struct BgTemplate sBgTemplates[] =
@@ -517,7 +517,7 @@ static void VBlankCB_NamingScreen(void);
 static void NamingScreen_ShowBgs(void);
 static bool8 IsWideLetter(u8);
 
-static const u8 sText_MoveOkBack[] = _("{ENG}L {JPN}きりかえ  {ENG}R {JPN}きりかえ  {ENG}A {JPN}けってい  {ENG}B {JPN}もどる");
+static const u8 sText_MoveOkBack[] = _("{ENG}L {JPN}切替  {ENG}R {JPN}切替  {ENG}A {JPN}決定  {ENG}B {JPN}戻る");
 
 void DoNamingScreen(u8 templateNum, u8 *destBuffer, u16 monSpeciesOrPlayerGender, u16 monGender, u32 monPersonality, MainCallback returnCallback)
 {
@@ -1392,9 +1392,9 @@ static const u16 sPageSwapPalTags[] = {
     [KBPAGE_SYMBOLS]  = PALTAG_PAGE_SWAP_OTHERS
 };
 
-static const u8 sText_PageSwapEnglish[] = _("えいじ");
-static const u8 sText_PageSwapSymbols[] = _("きごう");
-static const u8 sText_PageSwapJapanese[] = _("にほん");
+static const u8 sText_PageSwapEnglish[] = _("英字");
+static const u8 sText_PageSwapSymbols[] = _("記号");
+static const u8 sText_PageSwapJapanese[] = _("日本");
 
 static const u8 *const sPageSwapLabels[] =
 {
@@ -2543,7 +2543,7 @@ static const struct NamingScreenTemplate sPlayerNamingScreenTemplate =
     .iconFunction = 1,
     .addGenderIcon = FALSE,
     .initialPage = KBPAGE_JAPANESE,
-    .title = COMPOUND_STRING("{JPN}あなた の なまえは?"),
+    .title = COMPOUND_STRING("{JPN}あなた の 名前は?"),
 };
 
 static const struct NamingScreenTemplate sPCBoxNamingTemplate =
@@ -2553,7 +2553,7 @@ static const struct NamingScreenTemplate sPCBoxNamingTemplate =
     .iconFunction = 2,
     .addGenderIcon = FALSE,
     .initialPage = KBPAGE_JAPANESE,
-    .title = COMPOUND_STRING("{JPN}ボックス の なまえは?"),
+    .title = COMPOUND_STRING("{JPN}ボックス の 名前は?"),
 };
 
 static const struct NamingScreenTemplate sMonNamingScreenTemplate =
@@ -2573,7 +2573,7 @@ static const struct NamingScreenTemplate sWaldaWordsScreenTemplate =
     .iconFunction = 4,
     .addGenderIcon = FALSE,
     .initialPage = KBPAGE_JAPANESE,
-    .title = COMPOUND_STRING("{JPN}おじさんに ことばを おしえよう"),
+    .title = COMPOUND_STRING("{JPN}おじさんに 言葉を 教えよう"),
 };
 
 static const struct NamingScreenTemplate sCodeScreenTemplate =
@@ -2583,7 +2583,7 @@ static const struct NamingScreenTemplate sCodeScreenTemplate =
     .iconFunction = 5,
     .addGenderIcon = FALSE,
     .initialPage = KBPAGE_JAPANESE,
-    .title = COMPOUND_STRING("{JPN}コードを いれよう"),
+    .title = COMPOUND_STRING("{JPN}コードを 入れよう"),
 };
 
 static const struct NamingScreenTemplate sRivalNamingScreenTemplate =

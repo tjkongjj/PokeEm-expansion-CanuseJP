@@ -136,15 +136,15 @@ static const u8 sDarkColors[3] =
     TEXT_COLOR_LIGHT_GRAY
 };
 
-static const u8 sText_Clear[] = _("{JPN}クリア！");
-static const u8 sText_Caught[] = _("{JPN}つかまえた！");
-static const u8 sText_NotCaught[] = _("{JPN}つかまえなかった");
+static const u8 sText_Clear[] = _("{JPN}クリア!");
+static const u8 sText_Caught[] = _("{JPN}捕まえた!");
+static const u8 sText_NotCaught[] = _("{JPN}捕まえなかった");
 static const u8 sText_NoBalls[] = _("{JPN}ボールが なかった");
-static const u8 sText_NoSpace[] = _("{JPN}あきが なかった");
-static const u8 sText_RewardsHeader[] = _("{JPN}ほうしゅう");
-static const u8 sText_NoRewards[] = _("{JPN}ほうしゅうは なかった");
+static const u8 sText_NoSpace[] = _("{JPN}空きが なかった");
+static const u8 sText_RewardsHeader[] = _("{JPN}報酬");
+static const u8 sText_NoRewards[] = _("{JPN}報酬は なかった");
 static const u8 sText_Times[] = _("{JPN} ×");
-static const u8 sText_Footer[] = _("{JPN}A とじる");
+static const u8 sText_Footer[] = _("{JPN}A 閉じる");
 
 static void CB2_RaidResultSetup(void);
 static void RaidResult_MainCB(void);

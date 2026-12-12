@@ -256,15 +256,15 @@ static const u32 sBirchSpeechShadowGfx[] = INCGFX_U32("graphics/birch_speech/sha
 static const u32 sBirchSpeechBgMap[] = INCGFX_U32("graphics/birch_speech/map.bin", ".smolTM");
 static const u16 sBirchSpeechBgGradientPal[] = INCGFX_U16("graphics/birch_speech/bg2.pal", ".gbapal");
 
-static const u8 gText_SaveFileCorrupted[] = _("{JPN}レポートが せいかくに かかれていないので\nそのまえのレポートを よみます!");
-static const u8 gText_SaveFileErased[] = _("{JPN}レポートの ないようが きえてしまった!");
-static const u8 sText_SaveFileIncompatible[] = _("{JPN}このバージョンでは\nまえのレポートは つかえません\pレポートは けしていません\nさいしょから はじめてください");
-static const u8 gJPText_No1MSubCircuit[] = _("{JPN}1Mサブきばんが ささっていません!");
-static const u8 gText_BatteryRunDry[] = _("{JPN}でんちぎれの ために\nとけいが うごかなくなりました\pとけいに かんけいする できごとは おきませんが\nゲームを つづけて あそぶことは できます");
+static const u8 gText_SaveFileCorrupted[] = _("{JPN}レポートが 正確に 書かれていないので\nその前のレポートを 読みます!");
+static const u8 gText_SaveFileErased[] = _("{JPN}レポートの 内容が 消えてしまった!");
+static const u8 sText_SaveFileIncompatible[] = _("{JPN}このバージョンでは\n前のレポートは 使えません\pレポートは 消していません\n最初から 始めてください");
+static const u8 gJPText_No1MSubCircuit[] = _("{JPN}1Mサブ基盤が ささっていません!");
+static const u8 gText_BatteryRunDry[] = _("{JPN}電池切れの ために\n時計が 動かなくなりました\p時計に 関係する 出来事は 起きませんが\nゲームを 続けて 遊ぶことは できます");
 
-static const u8 gText_MainMenuNewGame[] = _("さいしょから はじめる");
-static const u8 gText_MainMenuContinue[] = _("つづきから はじめる");
-static const u8 gText_MainMenuOption[] = _("せっていを かえる");
+static const u8 gText_MainMenuNewGame[] = _("最初から 始める");
+static const u8 gText_MainMenuContinue[] = _("続きから 始める");
+static const u8 gText_MainMenuOption[] = _("設定を 変える");
 static const u8 gText_MainMenuMysteryGift[] = _("ふしぎな おくりもの");
 static const u8 gText_MainMenuMysteryGift2[] = _("ふしぎな もらいもの");
 static const u8 gText_MainMenuMysteryEvents[] = _("ふしぎな できごと");
@@ -272,10 +272,10 @@ static const u8 gText_WirelessNotConnected[] = _("{JPN}ワイヤレスアダプ�
 static const u8 gText_MysteryGiftCantUse[] = _("{JPN}ワイヤレスアダプタ を さしたまま\nふしぎなもらいもの は できません");
 static const u8 gText_MysteryEventsCantUse[] = _("{JPN}ワイヤレスアダプタ を さしたまま\nふしぎなできごと は できません");
 
-static const u8 gText_ContinueMenuPlayer[] = _("しゅじんこう");
-static const u8 gText_ContinueMenuTime[] = _("プレイじかん");
-static const u8 gText_ContinueMenuPokedex[] = _("ポケモンずかん");
-static const u8 gText_ContinueMenuBadges[] = _("もっているバッジ");
+static const u8 gText_ContinueMenuPlayer[] = _("主人公");
+static const u8 gText_ContinueMenuTime[] = _("プレイ時間");
+static const u8 gText_ContinueMenuPokedex[] = _("ポケモン図鑑");
+static const u8 gText_ContinueMenuBadges[] = _("持っているバッジ");
 
 #define MENU_LEFT 2
 #define MENU_TOP_WIN0 1

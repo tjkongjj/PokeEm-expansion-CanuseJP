@@ -42,15 +42,15 @@ struct MenuHintRow
     const u8 *text;
 };
 
-static const u8 sText_Hint001[] = _("2かいの へやで\nとけいを あわせよう");
-static const u8 sText_Hint002[] = _("ママが よんでる\nしたに いこう！");
-static const u8 sText_Hint003[] = _("となりの いえに\nあいさつに いこう");
-static const u8 sText_Hint004[] = _("{RIVAL}は どこ？\nさがして みよう");
-static const u8 sText_Hint005[] = _("はかせは どこだろう？\nさがして みよう！");
-static const u8 sText_Hint006[] = _("はかせが ピンチだ！\nたすけよう！");
-static const u8 sText_Hint007[] = _("{RIVAL}は どこだろう？\nさがして みよう！");
-static const u8 sText_Hint008[] = _("けんきゅうじょに もどろう！\n{RIVAL}を おいかけよう！");
-static const u8 sText_Hint009[] = _("ずかんを もらった！\nぼうけんの はじまりだ！");
+static const u8 sText_Hint001[] = _("2階の 部屋で\n時計を 合わせよう");
+static const u8 sText_Hint002[] = _("ママが 呼んでる\n下に 行こう!");
+static const u8 sText_Hint003[] = _("隣の 家に\n挨拶に 行こう");
+static const u8 sText_Hint004[] = _("{RIVAL}は どこ?\n探して みよう");
+static const u8 sText_Hint005[] = _("博士は どこだろう?\n探して みよう!");
+static const u8 sText_Hint006[] = _("博士が ピンチだ!\n助けよう!");
+static const u8 sText_Hint007[] = _("{RIVAL}は どこだろう?\n探して みよう!");
+static const u8 sText_Hint008[] = _("研究所に 戻ろう!\n{RIVAL}を 追いかけよう!");
+static const u8 sText_Hint009[] = _("図鑑を もらった!\n冒険の 始まりだ!");
 static const u8 sText_Hint010[] = _("ヒントテスト10 ヒントテスト10\nヒントテスト10 ヒントテスト10");
 static const u8 sText_Hint011[] = _("ヒントテスト11 ヒントテスト11\nヒントテスト11 ヒントテスト11");
 static const u8 sText_Hint012[] = _("ヒントテスト12 ヒントテスト12\nヒントテスト12 ヒントテスト12");

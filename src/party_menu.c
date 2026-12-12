@@ -527,14 +527,14 @@ static void Task_FirstBattleEnterParty_RunPrinterMsg2(u8 taskId);
 static void Task_FirstBattleEnterParty_FadeNormal(u8 taskId);
 static void Task_FirstBattleEnterParty_WaitFadeNormal(u8 taskId);
 
-static const u8 sText_askText[] = _("{STR_VAR_1}の とくせいを\n{STR_VAR_2}に かえますか？");
-static const u8 sText_doneText[] = _("{STR_VAR_1}の とくせいは\n{STR_VAR_2}に なった！{PAUSE_UNTIL_PRESS}");
-static const u8 sText_BasePointsResetToZero[] = _("{STR_VAR_1}の きそポイントが\nすべて 0に なった！{PAUSE_UNTIL_PRESS}");
-static const u8 sText_CannotSendMonToBoxHM[] = _("ひでんわざを おぼえているので\nボックスへ おくれません。{PAUSE_UNTIL_PRESS}");
-static const u8 sText_CannotSendMonToBoxPartner[] = _("あなたの ポケモンでは ないので\nボックスへ おくれません。{PAUSE_UNTIL_PRESS}");
-static const u8 sText_CannotRenameMon[] = _("{JPN}その ポケモンの なまえは\nかえられません{PAUSE_UNTIL_PRESS}");
+static const u8 sText_askText[] = _("{STR_VAR_1}の 特性を\n{STR_VAR_2}に 変えますか?");
+static const u8 sText_doneText[] = _("{STR_VAR_1}の 特性は\n{STR_VAR_2}に なった!{PAUSE_UNTIL_PRESS}");
+static const u8 sText_BasePointsResetToZero[] = _("{STR_VAR_1}の 基礎ポイントが\nすべて 0に なった!{PAUSE_UNTIL_PRESS}");
+static const u8 sText_CannotSendMonToBoxHM[] = _("ひでんわざを 覚えているので\nボックスへ 送れません{PAUSE_UNTIL_PRESS}");
+static const u8 sText_CannotSendMonToBoxPartner[] = _("あなたの ポケモンでは ないので\nボックスへ 送れません{PAUSE_UNTIL_PRESS}");
+static const u8 sText_CannotRenameMon[] = _("{JPN}その ポケモンの 名前は\n変えられません{PAUSE_UNTIL_PRESS}");
 
-static const u8 sText_EnterPartyRoamerParkPrompt[] = _("{JPN}「{PLAYER}」の パソコンへ \nせつぞくしますか？");
+static const u8 sText_EnterPartyRoamerParkPrompt[] = _("{JPN}「{PLAYER}」の パソコンへ \n接続しますか?");
 
 // static const data
 #include "data/party_menu.h"
@@ -5572,8 +5572,8 @@ void ItemUseCB_AbilityPatch(u8 taskId, TaskFunc task)
 
 void Task_Mint(u8 taskId)
 {
-    static const u8 sText_askText[] = _("{STR_VAR_1}の のうりょくに\nえいきょうするかも。つかいますか？");
-    static const u8 sText_doneText[] = _("{STR_VAR_2}の こうかで\n{STR_VAR_1}の のうりょくが かわったかも！{PAUSE_UNTIL_PRESS}");
+    static const u8 sText_askText[] = _("{STR_VAR_1}の 能力に\n影響するかも 使いますか?");
+    static const u8 sText_doneText[] = _("{STR_VAR_2}の 効果で\n{STR_VAR_1}の 能力が 変わったかも!{PAUSE_UNTIL_PRESS}");
     s16 *data = gTasks[taskId].data;
 
     switch (tState)
@@ -6537,7 +6537,7 @@ static void BufferMonStatsToTaskData(struct Pokemon *mon, s16 *data)
 
 void Task_DynamaxCandy(u8 taskId)
 {
-    static const u8 sText_doneText[] = _("{STR_VAR_1}の ダイマックスレベルが\n1 あがった！{PAUSE_UNTIL_PRESS}");
+    static const u8 sText_doneText[] = _("{STR_VAR_1}の ダイマックスレベルが\n1 上がった!{PAUSE_UNTIL_PRESS}");
     s16 *data = gTasks[taskId].data;
 
     switch (tState)
@@ -8894,7 +8894,7 @@ void CursorCb_MoveItemCallback(u8 taskId)
             StringExpandPlaceholders(gStringVar4, gText_XsYWereSwapped);
             if (GetStringWidth(FONT_NORMAL, gStringVar4, 0) > GetWindowAttribute(WIN_MSG, WINDOW_WIDTH) * TILE_WIDTH)
             {
-                StringAppend(buffer, COMPOUND_STRING("{STR_VAR_1}の {STR_VAR_2}を\lいれかえた！{PAUSE_UNTIL_PRESS}"));
+                StringAppend(buffer, COMPOUND_STRING("{STR_VAR_1}の {STR_VAR_2}を\l入れ替えた!{PAUSE_UNTIL_PRESS}"));
             }
             else
             {

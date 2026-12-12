@@ -145,11 +145,11 @@ static const struct WindowTemplate sWindowTemplates[] =
 static const u8 *const sBerryFirmnessStrings[] =
 {
     [BERRY_FIRMNESS_UNKNOWN]    = COMPOUND_STRING("???"),
-    [BERRY_FIRMNESS_VERY_SOFT]  = COMPOUND_STRING("{JPN}とても やわらかい"),
-    [BERRY_FIRMNESS_SOFT]       = COMPOUND_STRING("{JPN}やわらかい"),
-    [BERRY_FIRMNESS_HARD]       = COMPOUND_STRING("{JPN}かたい"),
-    [BERRY_FIRMNESS_VERY_HARD]  = COMPOUND_STRING("{JPN}とても かたい"),
-    [BERRY_FIRMNESS_SUPER_HARD] = COMPOUND_STRING("{JPN}とてつもなく かたい")
+    [BERRY_FIRMNESS_VERY_SOFT]  = COMPOUND_STRING("{JPN}とても 柔らかい"),
+    [BERRY_FIRMNESS_SOFT]       = COMPOUND_STRING("{JPN}柔らかい"),
+    [BERRY_FIRMNESS_HARD]       = COMPOUND_STRING("{JPN}硬い"),
+    [BERRY_FIRMNESS_VERY_HARD]  = COMPOUND_STRING("{JPN}とても 硬い"),
+    [BERRY_FIRMNESS_SUPER_HARD] = COMPOUND_STRING("{JPN}とてつもなく 硬い")
 };
 
 // this file's functions
@@ -174,8 +174,8 @@ static void Task_DisplayAnotherBerry(u8 taskId);
 static void TryChangeDisplayedBerry(u8 taskId, s8 toMove);
 static void HandleBagCursorPositionChange(s8 toMove);
 
-static const u8 sText_SizeSlash[] = _("おおきさ");
-static const u8 sText_FirmSlash[] = _("かたさ");
+static const u8 sText_SizeSlash[] = _("大きさ");
+static const u8 sText_FirmSlash[] = _("硬さ");
 static const u8 sText_Var1DotVar2Cm[] = _("{ENG}{STR_VAR_1}.{STR_VAR_2} cm");
 static const u8 sText_NumberVar1Var2[] = _("{NO}{STR_VAR_1} {STR_VAR_2}");
 static const u8 sText_BerryTag[] = _("きのみのタグ");

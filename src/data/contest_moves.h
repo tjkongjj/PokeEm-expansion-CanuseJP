@@ -14,7 +14,7 @@ const struct ContestEffect gContestEffects[] =
     },
     [CONTEST_EFFECT_USER_MORE_EASILY_STARTLED] =
     {
-        .description = COMPOUND_STRING("{JPN}この アピールの あと\nびっくり しやすく なってしまう"),
+        .description = COMPOUND_STRING("{JPN}この アピールの 後\nびっくり しやすく なってしまう"),
         .effectType = CONTEST_EFFECT_TYPE_APPEAL,
         .appeal = 60,
         .jam = 0,
@@ -38,7 +38,7 @@ const struct ContestEffect gContestEffects[] =
     },
     [CONTEST_EFFECT_AVOID_STARTLE_ONCE] =
     {
-        .description = COMPOUND_STRING("{JPN}ほかの ポケモンに おどかされても\n1ど くらいは がまんできる"),
+        .description = COMPOUND_STRING("{JPN}ほかの ポケモンに おどかされても\n1度 くらいは 我慢できる"),
         .effectType = CONTEST_EFFECT_TYPE_AVOID_STARTLE,
         .appeal = 20,
         .jam = 0,
@@ -46,7 +46,7 @@ const struct ContestEffect gContestEffects[] =
     },
     [CONTEST_EFFECT_AVOID_STARTLE] =
     {
-        .description = COMPOUND_STRING("{JPN}ほかの ポケモンに おどかされても\nがまんできる"),
+        .description = COMPOUND_STRING("{JPN}ほかの ポケモンに おどかされても\n我慢できる"),
         .effectType = CONTEST_EFFECT_TYPE_AVOID_STARTLE,
         .appeal = 10,
         .jam = 0,
@@ -54,7 +54,7 @@ const struct ContestEffect gContestEffects[] =
     },
     [CONTEST_EFFECT_AVOID_STARTLE_SLIGHTLY] =
     {
-        .description = COMPOUND_STRING("{JPN}ほかの ポケモンに おどかされても\nすこし くらいなら がまんできる"),
+        .description = COMPOUND_STRING("{JPN}ほかの ポケモンに おどかされても\n少し くらいなら 我慢できる"),
         .effectType = CONTEST_EFFECT_TYPE_AVOID_STARTLE,
         .appeal = 30,
         .jam = 0,
@@ -62,7 +62,7 @@ const struct ContestEffect gContestEffects[] =
     },
     [CONTEST_EFFECT_USER_LESS_EASILY_STARTLED] =
     {
-        .description = COMPOUND_STRING("{JPN}この わざを だした あとは\nあまり びっくり しなくなる"),
+        .description = COMPOUND_STRING("{JPN}この 技を 出した 後は\nあまり びっくり しなくなる"),
         .effectType = CONTEST_EFFECT_TYPE_AVOID_STARTLE,
         .appeal = 30,
         .jam = 0,
@@ -286,7 +286,7 @@ const struct ContestEffect gContestEffects[] =
     },
     [CONTEST_EFFECT_BETTER_WHEN_LATER] =
     {
-        .description = COMPOUND_STRING("{JPN}みんなの あとで アピールするほど\nすごい アピールに みせられる"),
+        .description = COMPOUND_STRING("{JPN}みんなの 後で アピールするほど\nすごい アピールに 見せられる"),
         .effectType = CONTEST_EFFECT_TYPE_SPECIAL_APPEAL,
         .appeal = 10,
         .jam = 0,

@@ -3,7 +3,7 @@
 #include "mystery_gift_server.h"
 #include "mystery_gift.h"
 
-static const u8 sText_CanceledReadingCard[] = _("{JPN}カードの よみとりを\nちゅうししました");
+static const u8 sText_CanceledReadingCard[] = _("{JPN}カードの 読み取りを\n中止しました");
 
 
 //==================

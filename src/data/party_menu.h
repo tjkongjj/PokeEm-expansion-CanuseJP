@@ -748,7 +748,7 @@ static const u8 *const sActionStringTable[] =
     [PARTY_MSG_ALREADY_HOLDING_ONE]    = gText_AlreadyHoldingOne,
     [PARTY_MSG_WHICH_APPLIANCE]        = gText_WhichAppliance,
     [PARTY_MSG_CHOOSE_SECOND_FUSION]   = gText_NextFusionMon,
-    [PARTY_MSG_NO_POKEMON]             = COMPOUND_STRING("{JPN}ポケモンを もっていません"),
+    [PARTY_MSG_NO_POKEMON]             = COMPOUND_STRING("{JPN}ポケモンを 持っていません"),
     [PARTY_MSG_CHOOSE_MON_FOR_BOX]     = gText_SendWhichMonToPC,
     [PARTY_MSG_MOVE_ITEM_WHERE]        = gText_MoveItemWhere,
 };
@@ -779,7 +779,7 @@ static const u16 sUnusedData[] =
     0x0121, 0x013b, 0x000f, 0x0013, 0x0039, 0x0046, 0x0094, 0x00f9, 0x007f, 0x0123,
 };
 
-static const u8 sText_Trade4[] = _("つうしん");
+static const u8 sText_Trade4[] = _("通信");
 
 struct
 {
@@ -787,34 +787,34 @@ struct
     TaskFunc func;
 } static const sCursorOptions[MENU_FIELD_MOVES] =
 {
-    [MENU_SUMMARY]         = {COMPOUND_STRING("つよさをみる"),          CursorCb_Summary},
-    [MENU_SWITCH]          = {COMPOUND_STRING("ならびかえ"),        CursorCb_Switch},
+    [MENU_SUMMARY]         = {COMPOUND_STRING("強さを見る"),          CursorCb_Summary},
+    [MENU_SWITCH]          = {COMPOUND_STRING("並び替え"),        CursorCb_Switch},
     [MENU_CANCEL1]         = {gText_Cancel2,                      CursorCb_Cancel1},
-    [MENU_ITEM]            = {COMPOUND_STRING("もちもの"),        CursorCb_Item},
-    [MENU_GIVE]            = {COMPOUND_STRING("もたせる"),        CursorCb_Give},
-    [MENU_TAKE_ITEM]       = {COMPOUND_STRING("あずかる"),            CursorCb_TakeItem},
-    [MENU_MOVE_ITEM]       = {COMPOUND_STRING("いどう"),          CursorCb_MoveItem},
+    [MENU_ITEM]            = {COMPOUND_STRING("持ち物"),        CursorCb_Item},
+    [MENU_GIVE]            = {COMPOUND_STRING("持たせる"),        CursorCb_Give},
+    [MENU_TAKE_ITEM]       = {COMPOUND_STRING("預かる"),            CursorCb_TakeItem},
+    [MENU_MOVE_ITEM]       = {COMPOUND_STRING("移動"),          CursorCb_MoveItem},
     [MENU_MAIL]            = {COMPOUND_STRING("メール"),          CursorCb_Mail},
-    [MENU_TAKE_MAIL]       = {COMPOUND_STRING("メールを とる"),            CursorCb_TakeMail},
-    [MENU_READ]            = {COMPOUND_STRING("メールを よむ"),            CursorCb_Read},
+    [MENU_TAKE_MAIL]       = {COMPOUND_STRING("メールを 取る"),            CursorCb_TakeMail},
+    [MENU_READ]            = {COMPOUND_STRING("メールを 読む"),            CursorCb_Read},
     [MENU_CANCEL2]         = {gText_Cancel2,                      CursorCb_Cancel2},
-    [MENU_SHIFT]           = {COMPOUND_STRING("いれかえ"),        CursorCb_SendMon},
-    [MENU_SEND_OUT]        = {COMPOUND_STRING("だす"),            CursorCb_SendMon},
-    [MENU_ENTER]           = {COMPOUND_STRING("さんか"),          CursorCb_Enter},
-    [MENU_NO_ENTRY]        = {COMPOUND_STRING("はずす"),          CursorCb_NoEntry},
-    [MENU_STORE]           = {COMPOUND_STRING("おくる"),          CursorCb_Store},
+    [MENU_SHIFT]           = {COMPOUND_STRING("入れ替え"),        CursorCb_SendMon},
+    [MENU_SEND_OUT]        = {COMPOUND_STRING("出す"),            CursorCb_SendMon},
+    [MENU_ENTER]           = {COMPOUND_STRING("参加"),          CursorCb_Enter},
+    [MENU_NO_ENTRY]        = {COMPOUND_STRING("外す"),          CursorCb_NoEntry},
+    [MENU_STORE]           = {COMPOUND_STRING("送る"),          CursorCb_Store},
     [MENU_REGISTER]        = {gText_Register,                     CursorCb_Register},
     [MENU_TRADE1]          = {sText_Trade4,                       CursorCb_Trade1},
     [MENU_TRADE2]          = {sText_Trade4,                       CursorCb_Trade2},
-    [MENU_TOSS]            = {COMPOUND_STRING("すてる"),          CursorCb_Toss},
-    [MENU_CATALOG_BULB]    = {COMPOUND_STRING("でんきゅう"),      CursorCb_CatalogBulb},
-    [MENU_CATALOG_OVEN]    = {COMPOUND_STRING("でんしレンジ"),  CursorCb_CatalogOven},
-    [MENU_CATALOG_WASHING] = {COMPOUND_STRING("せんたくき"), CursorCb_CatalogWashing},
-    [MENU_CATALOG_FRIDGE]  = {COMPOUND_STRING("れいぞうこ"),    CursorCb_CatalogFridge},
-    [MENU_CATALOG_FAN]     = {COMPOUND_STRING("せんぷうき"),    CursorCb_CatalogFan},
-    [MENU_CATALOG_MOWER]   = {COMPOUND_STRING("しばかりき"),      CursorCb_CatalogMower},
+    [MENU_TOSS]            = {COMPOUND_STRING("捨てる"),          CursorCb_Toss},
+    [MENU_CATALOG_BULB]    = {COMPOUND_STRING("電球"),      CursorCb_CatalogBulb},
+    [MENU_CATALOG_OVEN]    = {COMPOUND_STRING("電子レンジ"),  CursorCb_CatalogOven},
+    [MENU_CATALOG_WASHING] = {COMPOUND_STRING("洗濯機"), CursorCb_CatalogWashing},
+    [MENU_CATALOG_FRIDGE]  = {COMPOUND_STRING("冷蔵庫"),    CursorCb_CatalogFridge},
+    [MENU_CATALOG_FAN]     = {COMPOUND_STRING("扇風機"),    CursorCb_CatalogFan},
+    [MENU_CATALOG_MOWER]   = {COMPOUND_STRING("芝刈り機"),      CursorCb_CatalogMower},
     [MENU_CHANGE_FORM]     = {COMPOUND_STRING("フォルムチェンジ"),     CursorCb_ChangeForm},
-    [MENU_CHANGE_ABILITY]  = {COMPOUND_STRING("とくせいへんこう"),  CursorCb_ChangeAbility},
+    [MENU_CHANGE_ABILITY]  = {COMPOUND_STRING("特性変更"),  CursorCb_ChangeAbility},
     [MENU_NICKNAME]        = {COMPOUND_STRING("{JPN}ニックネーム"), CursorCb_Nickname},
 };
 

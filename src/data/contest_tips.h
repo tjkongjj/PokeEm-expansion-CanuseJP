@@ -11,9 +11,9 @@ static const u8 sInfoText_TitleContestRewards[] = _("{JPN}報酬と ショップ
 static const u8 sInfoText_ContestBasics1[] = _(
     "{JPN}ハブから コンテスト会場へ。\n"
     "1匹を 選び 4人で きそいます。\n"
-    "かっこよさ・うつくしさ・かわいさ・\n"
+    "かっこよさ・美しさ・かわいさ・\n"
     "かしこさ・たくましさの 5部門。\n"
-    "タマゴと ひんしの ポケモンは\n"
+    "タマゴと 瀕死の ポケモンは\n"
     "参加できません。");
 static const u8 sInfoText_ContestBasics2[] = _(
     "{JPN}ノーマル / スーパー / ハイパー /\n"
@@ -54,7 +54,7 @@ static const u8 sInfoText_ContestPreparation3[] = _(
 
 static const u8 sInfoText_ContestSelection1[] = _(
     "{JPN}技を 選ぶ 画面で SELECTを\n"
-    "おすたび ギミックが かわります。\n"
+    "押すたび ギミックが 変わります。\n"
     "左上に 選んだ 内容が でます。\n"
     "条件を みたすものだけ 選べます。\n"
     "Aで 技と ギミックを 決定。\n"
@@ -75,7 +75,7 @@ static const u8 sInfoText_ContestMega1[] = _(
     "妨害を う桁 ときは\n"
     "この 追加分が つきません。");
 static const u8 sInfoText_ContestMega2[] = _(
-    "{JPN}にっしょく・げっしょくネクロズマに\n"
+    "{JPN}日食・月食ネクロズマに\n"
     "ウルトラネクロZを 持たせると\n"
     "ウルトラバーストを 使えます。\n"
     "その ターンは 技を だしません。\n"
@@ -88,7 +88,7 @@ static const u8 sInfoText_ContestZ1[] = _(
     "専用Zワザは さらに ハート+1。\n"
     "技の 部門は もとの 技と 同じ。\n"
     "でる 部門と あえば エキサイト+2。\n"
-    "あわなくても エキサイト+1です。");
+    "合わなくても エキサイト+1です。");
 static const u8 sInfoText_ContestZ2[] = _(
     "{JPN}Zアピールは 1大会に 1回です。\n"
     "専用Zワザには ポケモンの 種類と\n"
@@ -107,12 +107,12 @@ static const u8 sInfoText_ContestTera1[] = _(
 static const u8 sInfoText_ContestTera2[] = _(
     "{JPN}かっこよさ:\n"
     "ほのお・でんき・ドラゴン・あく\n"
-    "うつくしさ:\n"
+    "美しさ:\n"
     "みず・こおり・エスパー\n"
     "かわいさ:\n"
     "ノーマル・くさ・フェアリー");
 static const u8 sInfoText_ContestTera3[] = _(
-    "{JPN}かしこさ:\n"
+    "{JPN}賢さ:\n"
     "どく・ゴースト・はがね・むし\n"
     "たくましさ:\n"
     "かくとう・じめん・いわ・ひこう");
@@ -127,7 +127,7 @@ static const u8 sInfoText_ContestDynamax1[] = _(
     "{JPN}ダイマックスは アピール 3回分。\n"
     "技は ダイアピールに かわります。\n"
     "でる 部門と あえば ハート3つ。\n"
-    "あわない ときは ハート2つ。\n"
+    "合わない ときは ハート2つ。\n"
     "キョダイ個体の 対応技は\n"
     "さらに ハート+1です。");
 static const u8 sInfoText_ContestDynamax2[] = _(

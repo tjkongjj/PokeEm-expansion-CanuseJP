@@ -98,10 +98,10 @@ static const u16 sGridBackgroundPalette[] =
 static const u8 sGridTextColors[] = {1, 3, 1};
 static const u8 sGridButtonColors[] = {1, 3, 1};
 static const u8 sText_GridParty[] = _("ポケモン");
-static const u8 sText_GridPartner[] = _("なかまの ポケモン");
-static const u8 sText_GridNoItem[] = _("もちもの なし");
-static const u8 sText_GridBothTeams[] = _("じぶん");
-static const u8 sText_GridOtherTeam[] = _("なかま");
+static const u8 sText_GridPartner[] = _("仲間の ポケモン");
+static const u8 sText_GridNoItem[] = _("持ち物 なし");
+static const u8 sText_GridBothTeams[] = _("自分");
+static const u8 sText_GridOtherTeam[] = _("仲間");
 
 static const struct OamData sGridItemOam =
 {

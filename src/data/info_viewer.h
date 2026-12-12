@@ -173,12 +173,12 @@ static const u8 sInfoText_DiaryTestPage1[] = _(
     "{JPN}今日は フロンティアで\n"
     "新しい ルールを 読んだ\n\n"
     "難しいけれど\n"
-    "おもしろい しくみだった");
+    "面白い 仕組みだった");
 
 static const u8 sInfoText_DiaryTestPage2[] = _(
     "{JPN}次に 来るときは\n"
     "素早い ポケモンを\n"
-    "つれてこよう\n\n"
+    "連れてこよう\n\n"
     "メモとして 残しておく");
 
 static const u8 sInfoText_DiaryTestKanji[] = _(
@@ -191,13 +191,13 @@ static const u8 sInfoText_DiaryTestKanji[] = _(
 
 static const u8 sInfoText_MonologueTestPage1[] = _(
     "{JPN}ここまで 来たんだ\n"
-    "もうすこし だけ\n"
+    "もう少し だけ\n"
     "前に 進んでみよう");
 
 static const u8 sInfoText_MonologueTestPage2[] = _(
     "{JPN}迷っても いい\n"
     "でも 立ち止まったままでは\n"
-    "なにも かわらない");
+    "何も 変わらない");
 
 static const u8 sInfoText_ChoiceTestPage1[] = _(
     "{JPN}これは 分岐テストです\n"

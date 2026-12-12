@@ -1262,7 +1262,7 @@ static void Task_MiningWaitFadeIn(u8 taskId)
         return;
 
     ConvertIntToDecimalStringN(gStringVar1, GetTotalNumberOfBuriedItems(), STR_CONV_MODE_LEFT_ALIGN, 2);
-    StringExpandPlaceholders(gStringVar2, COMPOUND_STRING("{JPN}かべの なかから はんのうが ある！\n{STR_VAR_1}こ はっけん！"));
+    StringExpandPlaceholders(gStringVar2, COMPOUND_STRING("{JPN}壁の 中から 反応が ある!\n{STR_VAR_1}個 発見!"));
     PrintMessage(gStringVar2);
     gTasks[taskId].func = Task_WaitButtonPressOpening;
 }
@@ -2222,7 +2222,7 @@ static void GetItemOrPrintError(u8 taskId, u32 itemIndex, enum Item itemId)
     if (AddBagItem(itemId, 1))
         return;
 
-    PrintMessage(COMPOUND_STRING("{JPN}ざんねん！\nバッグが いっぱいだ！"));
+    PrintMessage(COMPOUND_STRING("{JPN}残念!\nバッグが いっぱいだ!"));
     gTasks[taskId].func = Task_WaitButtonPressOpening;
 }
 
@@ -2253,7 +2253,7 @@ static void Task_WallCollapseDelay(u8 taskId)
     {
         DestroyTask(taskId);
         sMiningUiState->isCollapseAnimActive = FALSE;
-        PrintMessage(COMPOUND_STRING("{JPN}かべが くずれてしまった！"));
+        PrintMessage(COMPOUND_STRING("{JPN}壁が 崩れてしまった!"));
     }
     else
     {
@@ -2286,7 +2286,7 @@ static void HandleGameFinish(u8 taskId)
         // Here, we only set the Shake Duration. The Task, which handles the shake effect, is created by the input handler.
         sMiningUiState->shakeDuration = 6;
     else
-        PrintMessage(COMPOUND_STRING("{JPN}すべて ほりだした！"));
+        PrintMessage(COMPOUND_STRING("{JPN}すべて 掘り出した!"));
 
     sMiningUiState->loadGameState++;
     gTasks[taskId].func = Task_WaitButtonPressOpening;
@@ -2295,7 +2295,7 @@ static void HandleGameFinish(u8 taskId)
 static void PrintItemSuccess(enum Item itemId)
 {
     CopyItemName(itemId,gStringVar1);
-    StringExpandPlaceholders(gStringVar2, COMPOUND_STRING("{JPN}{STR_VAR_1}を てにいれた！"));
+    StringExpandPlaceholders(gStringVar2, COMPOUND_STRING("{JPN}{STR_VAR_1}を 手に入れた!"));
     PrintMessage(gStringVar2);
 }
 

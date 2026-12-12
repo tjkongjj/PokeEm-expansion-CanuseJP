@@ -494,7 +494,7 @@ const u8 gText_LinkStandby4[] = _("{JPN}通信 待機中!");
 const u8 gText_AppealNumWhichMoveWillBePlayed[] = _("{JPN}{STR_VAR_1}回目の アピール!\nどの わざを だす?");
 const u8 gText_AppealNumButItCantParticipate[] = _("{JPN}{STR_VAR_1}回目の アピール!\nしかし 参加 できない!");
 const u8 gText_MonAppealedWithMove[] = _("{JPN}{STR_VAR_1}は\n{STR_VAR_2}で アピール!");
-const u8 gText_MonWasWatchingOthers[] = _("{JPN}{STR_VAR_1}は\nみんなを みていた!{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
+const u8 gText_MonWasWatchingOthers[] = _("{JPN}{STR_VAR_1}は\n皆を 見ていた!{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
 const u8 gText_AllOutOfAppealTime[] = _("{JPN}アピールタイム 終了!{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
 const u8 gText_JudgeLookedAtMonExpectantly[] = _("{JPN}審査員が 期待して\n{STR_VAR_1}を 見つめた!{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
 const u8 gText_AppealComboWentOverWell[] = _("{JPN}アピールの 組み合わせが\n気に 入って もらえた!{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
@@ -506,7 +506,7 @@ const u8 gText_BadConditionResultedInWeakAppeal[] = _("{JPN}調子が よく な
 const u8 gText_MonWasUnaffected[] = _("{JPN}{STR_VAR_1}は\n平気 だった!{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
 const u8 gText_RepeatedAppeal[] = _("{JPN}{STR_VAR_1}は 同じアピールを\n続けて がっかり された!{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
 const u8 gText_MonsXWentOverGreat[] = _("{JPN}{STR_VAR_1}の {STR_VAR_3}が\n周りに とても うけた!{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
-const u8 gText_MonsXDidntGoOverWell[] = _("{JPN}{STR_VAR_1}の {STR_VAR_3}は\nここでは うけなかった…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
+const u8 gText_MonsXDidntGoOverWell[] = _("{JPN}{STR_VAR_1}の {STR_VAR_3}は\nここでは 受けなかった…{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
 const u8 gText_MonsXGotTheCrowdGoing[] = _("{JPN}{STR_VAR_1}の {STR_VAR_3}に\n周りが 盛り上がった!{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
 const u8 gText_MonCantAppealNextTurn[] = _("{JPN}{STR_VAR_1}は 次の アピールに\n参加 できなくなった!{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
 const u8 gText_AttractedCrowdsAttention[] = _("{JPN}観客の\n注目を あつめた!{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}{PAUSE 0x0F}");
@@ -818,7 +818,7 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
     {
         .name = COMPOUND_STRING("{JPN}かっこよさ"),
         .condition = COMPOUND_STRING("{JPN}かっこいい"),
-        .generic = COMPOUND_STRING("{JPN}かっこいい わざ"),
+        .generic = COMPOUND_STRING("{JPN}かっこいい 技"),
         .negativeTrait = COMPOUND_STRING("{JPN}モジモジ"),
         .ribbon = MON_DATA_COOL_RIBBON,
         .imageEffect = IMAGE_EFFECT_OUTLINE_COLORED,
@@ -835,9 +835,9 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
 
     [CONTEST_CATEGORY_BEAUTY] =
     {
-        .name = COMPOUND_STRING("{JPN}うつくしさ"),
-        .condition = COMPOUND_STRING("{JPN}うつくしい"),
-        .generic = COMPOUND_STRING("{JPN}うつくしい わざ"),
+        .name = COMPOUND_STRING("{JPN}美しさ"),
+        .condition = COMPOUND_STRING("{JPN}美しい"),
+        .generic = COMPOUND_STRING("{JPN}美しい 技"),
         .negativeTrait = COMPOUND_STRING("{JPN}ドキドキ"),
         .ribbon = MON_DATA_BEAUTY_RIBBON,
         .imageEffect = IMAGE_EFFECT_SHIMMER,
@@ -856,7 +856,7 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
     {
         .name = COMPOUND_STRING("{JPN}かわいさ"),
         .condition = COMPOUND_STRING("{JPN}かわいい"),
-        .generic = COMPOUND_STRING("{JPN}かわいい わざ"),
+        .generic = COMPOUND_STRING("{JPN}かわいい 技"),
         .negativeTrait = COMPOUND_STRING("{JPN}デレデレ"),
         .ribbon = MON_DATA_CUTE_RIBBON,
         .imageEffect = IMAGE_EFFECT_POINTILLISM,
@@ -873,9 +873,9 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
 
     [CONTEST_CATEGORY_SMART] =
     {
-        .name = COMPOUND_STRING("{JPN}かしこさ"),
-        .condition = COMPOUND_STRING("{JPN}かしこい"),
-        .generic = COMPOUND_STRING("{JPN}かしこい わざ"),
+        .name = COMPOUND_STRING("{JPN}賢さ"),
+        .condition = COMPOUND_STRING("{JPN}賢い"),
+        .generic = COMPOUND_STRING("{JPN}賢い 技"),
         .negativeTrait = COMPOUND_STRING("{JPN}オロオロ"),
         .ribbon = MON_DATA_SMART_RIBBON,
         .imageEffect = IMAGE_EFFECT_CHARCOAL,
@@ -894,7 +894,7 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
     {
         .name = COMPOUND_STRING("{JPN}たくましさ"),
         .condition = COMPOUND_STRING("{JPN}たくましい"),
-        .generic = COMPOUND_STRING("{JPN}たくましい わざ"),
+        .generic = COMPOUND_STRING("{JPN}たくましい 技"),
         .negativeTrait = COMPOUND_STRING("{JPN}ビクビク"),
         .ribbon = MON_DATA_TOUGH_RIBBON,
         .imageEffect = IMAGE_EFFECT_GRAYSCALE_LIGHT,

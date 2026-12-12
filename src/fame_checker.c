@@ -491,13 +491,13 @@ extern const u8 gFameCheckerPersonQuote_ProfOak[];
 extern const u8 gFameCheckerPersonQuote_Sabrina[];
 
 static const u8 gFameCheckerText_ClearTextbox[] = _("");
-static const u8 gFameCheckerText_MainScreenUI[] = _("{JPN}みる くわしく やめる");
-static const u8 gFameCheckerText_FlavorTextUI[] = _("{JPN}きく もどる");
-static const u8 gFameCheckerText_PickScreenUI[] = _("{JPN}もどる");
-static const u8 gFameCheckerText_FameCheckerWillBeClosed[] = _("ボイスチェッカーを\nとじます");
-static const u8 gFameCheckerText_Cancel[] = _("{JPN}もどる");
+static const u8 gFameCheckerText_MainScreenUI[] = _("{JPN}見る 詳しく 止める");
+static const u8 gFameCheckerText_FlavorTextUI[] = _("{JPN}聞く 戻る");
+static const u8 gFameCheckerText_PickScreenUI[] = _("{JPN}戻る");
+static const u8 gFameCheckerText_FameCheckerWillBeClosed[] = _("ボイスチェッカーを\n閉じます");
+static const u8 gFameCheckerText_Cancel[] = _("{JPN}戻る");
 static const u8 sText_FameCheckerHelp[] = _("{JPN}ヘルプ");
-static const u8 sText_FameCheckerHelpDesc[] = _("フロンティアの\nせつめいを みます");
+static const u8 sText_FameCheckerHelpDesc[] = _("フロンティアの\n説明を 見ます");
 
 static const u8 sText_FameCheckerName_Birch[] = _("{JPN}オダマキ");
 static const u8 sText_FameCheckerName_Rival[] = _("{JPN}ライバル");
@@ -516,22 +516,22 @@ static const u8 sText_FameCheckerName_Wallace[] = _("{JPN}ミクリ");
 static const u8 sText_FameCheckerName_Wally[] = _("{JPN}ミツル");
 static const u8 sText_FameCheckerName_Scott[] = _("{JPN}エニシダ");
 
-static const u8 sText_FameCheckerQuote_Birch[] = _("{JPN}ポケモンと くらす せかいを\nしらべている");
-static const u8 sText_FameCheckerQuote_Rival[] = _("{JPN}いつか {PLAYER}を\nこえてみせる");
-static const u8 sText_FameCheckerQuote_Steven[] = _("{JPN}いしと はがねを あいする\nすごうで トレーナー");
-static const u8 sText_FameCheckerQuote_Maxie[] = _("{JPN}だいちの ちからを\nもとめる マグマだんの ボス");
-static const u8 sText_FameCheckerQuote_Archie[] = _("{JPN}うみの ちからを\nもとめる アクアだんの ボス");
-static const u8 sText_FameCheckerQuote_Roxanne[] = _("{JPN}いわを あやつる\nカナズミの ジムリーダー");
-static const u8 sText_FameCheckerQuote_Brawly[] = _("{JPN}かくとうを きわめる\nムロの ジムリーダー");
-static const u8 sText_FameCheckerQuote_Wattson[] = _("{JPN}でんきと メカに くわしい\nキンセツの ジムリーダー");
-static const u8 sText_FameCheckerQuote_Flannery[] = _("{JPN}ほのおの こころを もつ\nフエンの ジムリーダー");
-static const u8 sText_FameCheckerQuote_Norman[] = _("{JPN}{PLAYER}の ちちであり\nトウカの ジムリーダー");
-static const u8 sText_FameCheckerQuote_Winona[] = _("{JPN}そらを まう\nヒワマキの ジムリーダー");
-static const u8 sText_FameCheckerQuote_TateLiza[] = _("{JPN}ふたごで いきを あわせる\nトクサネの ジムリーダー");
-static const u8 sText_FameCheckerQuote_Juan[] = _("{JPN}みずを あやつる\nルネの ジムリーダー");
-static const u8 sText_FameCheckerQuote_Wallace[] = _("{JPN}みずと うつくしさを\nたいせつにする トレーナー");
-static const u8 sText_FameCheckerQuote_Wally[] = _("{JPN}つよくなりたいと ねがう\nやさしい トレーナー");
-static const u8 sText_FameCheckerQuote_Scott[] = _("{JPN}バトルフロンティアを\nみまもる おとこ");
+static const u8 sText_FameCheckerQuote_Birch[] = _("{JPN}ポケモンと 暮らす 世界を\n調べている");
+static const u8 sText_FameCheckerQuote_Rival[] = _("{JPN}いつか {PLAYER}を\n超えてみせる");
+static const u8 sText_FameCheckerQuote_Steven[] = _("{JPN}石と はがねを 愛する\n凄腕 トレーナー");
+static const u8 sText_FameCheckerQuote_Maxie[] = _("{JPN}大地の 力を\n求める マグマ団の ボス");
+static const u8 sText_FameCheckerQuote_Archie[] = _("{JPN}海の 力を\n求める アクア団の ボス");
+static const u8 sText_FameCheckerQuote_Roxanne[] = _("{JPN}いわを 操る\nカナズミの ジムリーダー");
+static const u8 sText_FameCheckerQuote_Brawly[] = _("{JPN}かくとうを 極める\nムロの ジムリーダー");
+static const u8 sText_FameCheckerQuote_Wattson[] = _("{JPN}でんきと メカに 詳しい\nキンセツの ジムリーダー");
+static const u8 sText_FameCheckerQuote_Flannery[] = _("{JPN}ほのおの 心を 持つ\nフエンの ジムリーダー");
+static const u8 sText_FameCheckerQuote_Norman[] = _("{JPN}{PLAYER}の 父であり\nトウカの ジムリーダー");
+static const u8 sText_FameCheckerQuote_Winona[] = _("{JPN}空を 舞う\nヒワマキの ジムリーダー");
+static const u8 sText_FameCheckerQuote_TateLiza[] = _("{JPN}双子で 息を 合わせる\nトクサネの ジムリーダー");
+static const u8 sText_FameCheckerQuote_Juan[] = _("{JPN}みずを 操る\nルネの ジムリーダー");
+static const u8 sText_FameCheckerQuote_Wallace[] = _("{JPN}みずと 美しさを\n大切にする トレーナー");
+static const u8 sText_FameCheckerQuote_Wally[] = _("{JPN}強くなりたいと 願う\n優しい トレーナー");
+static const u8 sText_FameCheckerQuote_Scott[] = _("{JPN}バトルフロンティアを\n見守る 男");
 
 static const u8 *const sFameCheckerPersonNamePointers[NUM_FAMECHECKER_PERSONS] = {
     [FAMECHECKER_BIRCH]     = sText_FameCheckerName_Birch,
@@ -629,141 +629,141 @@ static const u8 *const sFameCheckerNameAndQuotesPointers[2 * NUM_FAMECHECKER_PER
 
 static const u8 sFameCheckerFlavorTexts[NUM_FAMECHECKER_PERSONS][FC_FLAVOR_TEXT_COUNT][FC_FLAVOR_TEXT_LENGTH] = {
     [FAMECHECKER_BIRCH] = {
-        _("{JPN}ホウエンの\nポケモンはかせ"),
-        _("{JPN}ミシロタウンで\nけんきゅうしている"),
-        _("{JPN}やせいの すがたを\nしらべるのが すき"),
-        _("{JPN}フィールドワークを\nたいせつにする"),
-        _("{JPN}{PLAYER}に ポケモンを\nたくした"),
-        _("{JPN}いつも げんきに\nそとへ とびだす"),
+        _("{JPN}ホウエンの\nポケモン博士"),
+        _("{JPN}ミシロタウンで\n研究している"),
+        _("{JPN}野生の 姿を\n調べるのが 好き"),
+        _("{JPN}フィールドワークを\n大切にする"),
+        _("{JPN}{PLAYER}に ポケモンを\n託した"),
+        _("{JPN}いつも 元気に\n外へ 飛び出す"),
     },
     [FAMECHECKER_RIVAL] = {
-        _("{JPN}オダマキの こどもで\n{PLAYER}の ライバル"),
-        _("{JPN}103ばんどうろで\nはじめて たたかう"),
-        _("{JPN}{PLAYER}と ともに\nせいちょうする"),
-        _("{JPN}ポケモンずかんを\nたすけてくれる"),
-        _("{JPN}たびの さきざきで\nしょうぶする"),
-        _("{JPN}まじめで\nせわずきな トレーナー"),
+        _("{JPN}オダマキの 子供で\n{PLAYER}の ライバル"),
+        _("{JPN}103番道路で\n初めて 戦う"),
+        _("{JPN}{PLAYER}と 共に\n成長する"),
+        _("{JPN}ポケモン図鑑を\n助けてくれる"),
+        _("{JPN}旅の 先々で\n勝負する"),
+        _("{JPN}真面目で\n世話好きな トレーナー"),
     },
     [FAMECHECKER_STEVEN] = {
-        _("{JPN}いしを あいする\nすごうで トレーナー"),
-        _("{JPN}ダイゴへの てがみを\nとどける"),
-        _("{JPN}はがねタイプを\nつかいこなす"),
-        _("{JPN}めずらしい いしを\nさがしている"),
-        _("{JPN}ホウエンを しずかに\nみまもる"),
-        _("{JPN}チャンピオンの\nふうかくを もつ"),
+        _("{JPN}石を 愛する\n凄腕 トレーナー"),
+        _("{JPN}ダイゴへの 手紙を\n届ける"),
+        _("{JPN}はがねタイプを\n使いこなす"),
+        _("{JPN}珍しい 石を\n探している"),
+        _("{JPN}ホウエンを 静かに\n見守る"),
+        _("{JPN}チャンピオンの\n風格を 持つ"),
     },
     [FAMECHECKER_MAXIE] = {
-        _("{JPN}マグマだんを\nひきいる おとこ"),
-        _("{JPN}だいちを ひろげる\nゆめを もつ"),
-        _("{JPN}えんとつやまで\nたくらむ"),
-        _("{JPN}グラードンを\nねらっている"),
-        _("{JPN}れいせいだが\nしんねんは あつい"),
-        _("{JPN}ホウエンを めぐる\nそうどうの かなめ"),
+        _("{JPN}マグマ団を\n率いる 男"),
+        _("{JPN}大地を 広げる\n夢を 持つ"),
+        _("{JPN}えんとつやまで\n企む"),
+        _("{JPN}グラードンを\n狙っている"),
+        _("{JPN}冷静だが\n信念は 熱い"),
+        _("{JPN}ホウエンを 巡る\n騒動の 要"),
     },
     [FAMECHECKER_ARCHIE] = {
-        _("{JPN}アクアだんを\nひきいる おとこ"),
-        _("{JPN}うみを ひろげる\nゆめを もつ"),
-        _("{JPN}カイナや ミナモで\nうごきまわる"),
-        _("{JPN}カイオーガを\nねらっている"),
-        _("{JPN}ごうかいで\nなかまおもい"),
-        _("{JPN}ホウエンを めぐる\nそうどうの かなめ"),
+        _("{JPN}アクア団を\n率いる 男"),
+        _("{JPN}海を 広げる\n夢を 持つ"),
+        _("{JPN}カイナや ミナモで\n動き回る"),
+        _("{JPN}カイオーガを\n狙っている"),
+        _("{JPN}豪快で\n仲間思い"),
+        _("{JPN}ホウエンを 巡る\n騒動の 要"),
     },
     [FAMECHECKER_ROXANNE] = {
         _("{JPN}カナズミシティの\nジムリーダー"),
-        _("{JPN}いわタイプを\nつかいこなす"),
-        _("{JPN}トレーナーズスクールで\nまなんだ"),
-        _("{JPN}きほんを たいせつに\nたたかう"),
-        _("{JPN}ノズパスが\nじまんの あいて"),
-        _("{JPN}まじめで\nけんきゅうねっしん"),
+        _("{JPN}いわタイプを\n使いこなす"),
+        _("{JPN}トレーナーズスクールで\n学んだ"),
+        _("{JPN}基本を 大切に\n戦う"),
+        _("{JPN}ノズパスが\n自慢の 相手"),
+        _("{JPN}真面目で\n研究熱心"),
     },
     [FAMECHECKER_BRAWLY] = {
         _("{JPN}ムロタウンの\nジムリーダー"),
-        _("{JPN}かくとうタイプを\nつかいこなす"),
-        _("{JPN}くらい ジムで\nうでを みがく"),
-        _("{JPN}サーフィンも\nとくい"),
-        _("{JPN}マクノシタと\nともに たたかう"),
-        _("{JPN}おおらかで\nからだを きたえる"),
+        _("{JPN}かくとうタイプを\n使いこなす"),
+        _("{JPN}暗い ジムで\n腕を 磨く"),
+        _("{JPN}サーフィンも\n得意"),
+        _("{JPN}マクノシタと\n共に 戦う"),
+        _("{JPN}おおらかで\n体を 鍛える"),
     },
     [FAMECHECKER_WATTSON] = {
         _("{JPN}キンセツシティの\nジムリーダー"),
-        _("{JPN}でんきタイプを\nつかいこなす"),
-        _("{JPN}メカと しかけが\nだいすき"),
-        _("{JPN}ジムを ゆかいな\nしかけにした"),
-        _("{JPN}レアコイルが\nじまんの あいて"),
-        _("{JPN}わらいごえが\nとても おおきい"),
+        _("{JPN}でんきタイプを\n使いこなす"),
+        _("{JPN}メカと 仕掛けが\n大好き"),
+        _("{JPN}ジムを 愉快な\n仕掛けにした"),
+        _("{JPN}レアコイルが\n自慢の 相手"),
+        _("{JPN}笑い声が\nとても 大きい"),
     },
     [FAMECHECKER_FLANNERY] = {
         _("{JPN}フエンタウンの\nジムリーダー"),
-        _("{JPN}ほのおタイプを\nつかいこなす"),
+        _("{JPN}ほのおタイプを\n使いこなす"),
         _("{JPN}ジムリーダーに\nなったばかり"),
-        _("{JPN}あつい きもちで\nしょうぶする"),
-        _("{JPN}コータスが\nじまんの あいて"),
-        _("{JPN}せいいっぱい\nがんばっている"),
+        _("{JPN}熱い 気持ちで\n勝負する"),
+        _("{JPN}コータスが\n自慢の 相手"),
+        _("{JPN}精一杯\n頑張っている"),
     },
     [FAMECHECKER_NORMAN] = {
         _("{JPN}トウカシティの\nジムリーダー"),
-        _("{JPN}ノーマルタイプを\nつかいこなす"),
-        _("{JPN}{PLAYER}の ちちで\nつよい トレーナー"),
-        _("{JPN}せいどうどうと\nしょうぶする"),
-        _("{JPN}ケッキングが\nじまんの あいて"),
-        _("{JPN}きびしくも\nやさしい ちち"),
+        _("{JPN}ノーマルタイプを\n使いこなす"),
+        _("{JPN}{PLAYER}の 父で\n強い トレーナー"),
+        _("{JPN}正々堂々と\n勝負する"),
+        _("{JPN}ケッキングが\n自慢の 相手"),
+        _("{JPN}厳しくも\n優しい 父"),
     },
     [FAMECHECKER_WINONA] = {
         _("{JPN}ヒワマキシティの\nジムリーダー"),
-        _("{JPN}ひこうタイプを\nつかいこなす"),
-        _("{JPN}そらを まうように\nたたかう"),
-        _("{JPN}ジムには かぜの\nしかけが ある"),
-        _("{JPN}チルタリスが\nじまんの あいて"),
-        _("{JPN}すがすがしい\nこころを もつ"),
+        _("{JPN}ひこうタイプを\n使いこなす"),
+        _("{JPN}空を 舞うように\n戦う"),
+        _("{JPN}ジムには 風の\n仕掛けが ある"),
+        _("{JPN}チルタリスが\n自慢の 相手"),
+        _("{JPN}清々しい\n心を 持つ"),
     },
     [FAMECHECKER_TATE_LIZA] = {
         _("{JPN}トクサネシティの\nジムリーダー"),
-        _("{JPN}エスパータイプを\nつかいこなす"),
-        _("{JPN}ふたごで いきを\nあわせて たたかう"),
-        _("{JPN}うちゅうセンターの\nまちを まもる"),
-        _("{JPN}ルナトーンと\nソルロックが じまん"),
-        _("{JPN}こころを あわせる\nしょうぶが とくい"),
+        _("{JPN}エスパータイプを\n使いこなす"),
+        _("{JPN}双子で 息を\n合わせて 戦う"),
+        _("{JPN}宇宙センターの\n町を 守る"),
+        _("{JPN}ルナトーンと\nソルロックが 自慢"),
+        _("{JPN}心を 合わせる\n勝負が 得意"),
     },
     [FAMECHECKER_JUAN] = {
         _("{JPN}ルネシティの\nジムリーダー"),
-        _("{JPN}みずタイプを\nつかいこなす"),
-        _("{JPN}うつくしい たたかいを\nたいせつにする"),
-        _("{JPN}ミクリの ししょうと\nよばれる"),
-        _("{JPN}キングドラが\nじまんの あいて"),
-        _("{JPN}おだやかで\nきひんが ある"),
+        _("{JPN}みずタイプを\n使いこなす"),
+        _("{JPN}美しい 戦いを\n大切にする"),
+        _("{JPN}ミクリの 師匠と\n呼ばれる"),
+        _("{JPN}キングドラが\n自慢の 相手"),
+        _("{JPN}穏やかで\n気品が ある"),
     },
     [FAMECHECKER_WALLACE] = {
         _("{JPN}ルネに ゆかりある\nみずの トレーナー"),
-        _("{JPN}うつくしさを\nたいせつにする"),
-        _("{JPN}コンテストにも\nふかく かかわる"),
-        _("{JPN}ミロカロスが\nじまんの あいて"),
-        _("{JPN}ホウエンを\nみちびく そんざい"),
-        _("{JPN}はなやかな\nふるまいが めだつ"),
+        _("{JPN}美しさを\n大切にする"),
+        _("{JPN}コンテストにも\n深く 関わる"),
+        _("{JPN}ミロカロスが\n自慢の 相手"),
+        _("{JPN}ホウエンを\n導く 存在"),
+        _("{JPN}華やかな\n振る舞いが 目立つ"),
     },
     [FAMECHECKER_WALLY] = {
-        _("{JPN}トウカで であう\nやさしい しょうねん"),
-        _("{JPN}ポケモンを つかまえる\nれんしゅうをした"),
-        _("{JPN}ラルトスと ともに\nつよくなる"),
-        _("{JPN}からだは よわいが\nこころは つよい"),
-        _("{JPN}チャンピオンロードで\nまっている"),
-        _("{JPN}{PLAYER}を こえるため\nどりょくする"),
+        _("{JPN}トウカで 出会う\n優しい 少年"),
+        _("{JPN}ポケモンを 捕まえる\n練習をした"),
+        _("{JPN}ラルトスと 共に\n強くなる"),
+        _("{JPN}体は 弱いが\n心は 強い"),
+        _("{JPN}チャンピオンロードで\n待っている"),
+        _("{JPN}{PLAYER}を 超えるため\n努力する"),
     },
     [FAMECHECKER_SCOTT] = {
-        _("{JPN}フロンティアを\nみまもる おとこ"),
-        _("{JPN}つよい トレーナーを\nさがしている"),
-        _("{JPN}ホウエンを あるき\nさいのうを みる"),
-        _("{JPN}バトルの うでを\nたしかめる"),
-        _("{JPN}{PLAYER}に きたいを\nよせている"),
-        _("{JPN}バトルフロンティアへ\nみちびく"),
+        _("{JPN}フロンティアを\n見守る 男"),
+        _("{JPN}強い トレーナーを\n探している"),
+        _("{JPN}ホウエンを 歩き\n才能を 見る"),
+        _("{JPN}バトルの 腕を\n確かめる"),
+        _("{JPN}{PLAYER}に 期待を\n寄せている"),
+        _("{JPN}バトルフロンティアへ\n導く"),
     },
 };
 
-static const u8 sText_FameCheckerOrigin_Profile[] = _("{JPN}しょうかい");
-static const u8 sText_FameCheckerOrigin_Place[] = _("{JPN}ばしょ");
+static const u8 sText_FameCheckerOrigin_Profile[] = _("{JPN}紹介");
+static const u8 sText_FameCheckerOrigin_Place[] = _("{JPN}場所");
 static const u8 sText_FameCheckerOrigin_Battle[] = _("{JPN}バトル");
-static const u8 sText_FameCheckerOrigin_Rumor[] = _("{JPN}うわさ");
-static const u8 sText_FameCheckerOrigin_Partner[] = _("{JPN}なかま");
-static const u8 sText_FameCheckerOrigin_Word[] = _("{JPN}ひとこと");
+static const u8 sText_FameCheckerOrigin_Rumor[] = _("{JPN}噂");
+static const u8 sText_FameCheckerOrigin_Partner[] = _("{JPN}仲間");
+static const u8 sText_FameCheckerOrigin_Word[] = _("{JPN}一言");
 
 static const u8 *const sFameCheckerFlavorOriginLocationTexts[FC_FLAVOR_TEXT_COUNT] = {
     sText_FameCheckerOrigin_Profile,

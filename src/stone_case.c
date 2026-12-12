@@ -287,12 +287,12 @@ static const u8 sMsgColors[3] =
 };
 
 static const u8 sText_Cancel[] = _("{JPN}やめる");
-static const u8 sText_Empty[] = _("{JPN}なにも はいっていない");
-static const u8 sText_Gave[] = _("{JPN}{STR_VAR_1}に {STR_VAR_2}を\nもたせた");
-static const u8 sText_Swapped[] = _("{JPN}{STR_VAR_1}に {STR_VAR_2}を もたせて\n{STR_VAR_3}を うけとった");
-static const u8 sText_SwapPrompt[] = _("{JPN}{STR_VAR_1}は {STR_VAR_2}を\nもっている。 こうかんしますか？");
-static const u8 sText_CantFull[] = _("{JPN}バッグも パソコンも いっぱいで\nこうかんできない");
-static const u8 sText_CantMail[] = _("{JPN}メールは こうかんできない");
+static const u8 sText_Empty[] = _("{JPN}何も 入っていない");
+static const u8 sText_Gave[] = _("{JPN}{STR_VAR_1}に {STR_VAR_2}を\n持たせた");
+static const u8 sText_Swapped[] = _("{JPN}{STR_VAR_1}に {STR_VAR_2}を 持たせて\n{STR_VAR_3}を 受け取った");
+static const u8 sText_SwapPrompt[] = _("{JPN}{STR_VAR_1}は {STR_VAR_2}を\n持っている 交換しますか?");
+static const u8 sText_CantFull[] = _("{JPN}バッグも パソコンも いっぱいで\n交換できない");
+static const u8 sText_CantMail[] = _("{JPN}メールは 交換できない");
 
 static void CB2_StoneCaseSetup(void);
 static void StoneCase_MainCB(void);

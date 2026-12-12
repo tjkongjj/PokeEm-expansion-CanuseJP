@@ -57,17 +57,17 @@
 // static .rodata strings
 
 static const u8 sText_No0000[] = _("0000");
-static const u8 sText_TenDashes[] = _("？？？？？？？？？？");
+static const u8 sText_TenDashes[] = _("??????????");
 ALIGNED(4) static const u8 sExpandedPlaceholder_PokedexDescription[] = _("");
 
-static const u8 sText_Stats_Buttons[] = _("{A_BUTTON}きりかえ   {DPAD_UPDOWN}わざ");
-static const u8 sText_Stats_Buttons_Decapped[] = _("{A_BUTTON}きりかえ   {DPAD_UPDOWN}わざ");
+static const u8 sText_Stats_Buttons[] = _("{A_BUTTON}切り替え   {DPAD_UPDOWN}技");
+static const u8 sText_Stats_Buttons_Decapped[] = _("{A_BUTTON}切り替え   {DPAD_UPDOWN}技");
 static const u8 sText_Stats_HP[] = _("HP");
-static const u8 sText_Stats_Attack[] = _("こうげき");
-static const u8 sText_Stats_Defense[] = _("ぼうぎょ");
-static const u8 sText_Stats_Speed[] = _("すばやさ");
-static const u8 sText_Stats_SpAttack[] = _("とくこう");
-static const u8 sText_Stats_SpDefense[] = _("とくぼう");
+static const u8 sText_Stats_Attack[] = _("攻撃");
+static const u8 sText_Stats_Defense[] = _("防御");
+static const u8 sText_Stats_Speed[] = _("素早さ");
+static const u8 sText_Stats_SpAttack[] = _("特攻");
+static const u8 sText_Stats_SpDefense[] = _("特防");
 // Base stat grid: two-kanji abbreviations (as in Pokémon HOME), as four kana and a
 // three-digit value do not fit twice in the panel.
 static const u8 sText_Stats_BaseAttack[] = _("攻撃");
@@ -88,82 +88,82 @@ static const u8 sText_Stats_Gender_50[] = _("♀ 1/1 ♂");     //_("♀ 50 / 50
 static const u8 sText_Stats_Gender_75[] = _("♀ 3/1 ♂");     //_("♀ 75 / 25 ♂");
 static const u8 sText_Stats_Gender_87_5[] = _("♀ 7/1 ♂");
 static const u8 sText_Stats_Gender_100[] = _("♀");
-static const u8 sText_Stats_CatchRate[] = _("ほかく:");
-static const u8 sText_Stats_CatchRate_Legend[] = _("でんせつ");
-static const u8 sText_Stats_CatchRate_VeryHard[] = _("とてもむずかしい");
-static const u8 sText_Stats_CatchRate_Difficult[] = _("むずかしい");
-static const u8 sText_Stats_CatchRate_Medium[] = _("ふつう");
-static const u8 sText_Stats_CatchRate_Relaxed[] = _("ややかんたん");
-static const u8 sText_Stats_CatchRate_Easy[] = _("かんたん");
-static const u8 sText_Stats_ExpYield[] = _("けいけんち: ");
-static const u8 sText_Stats_EggCycles[] = _("ふかほすう:");
+static const u8 sText_Stats_CatchRate[] = _("捕獲:");
+static const u8 sText_Stats_CatchRate_Legend[] = _("伝説");
+static const u8 sText_Stats_CatchRate_VeryHard[] = _("とても難しい");
+static const u8 sText_Stats_CatchRate_Difficult[] = _("難しい");
+static const u8 sText_Stats_CatchRate_Medium[] = _("普通");
+static const u8 sText_Stats_CatchRate_Relaxed[] = _("やや簡単");
+static const u8 sText_Stats_CatchRate_Easy[] = _("簡単");
+static const u8 sText_Stats_ExpYield[] = _("経験値: ");
+static const u8 sText_Stats_EggCycles[] = _("孵化歩数:");
 static const u8 sText_Stats_EggCycles_VeryFast[] = _("{EMOJI_BOLT}{ENG}{EMOJI_DIZZYEGG}");
 static const u8 sText_Stats_EggCycles_Fast[] = _("{ENG}{EMOJI_DIZZYEGG}");
 static const u8 sText_Stats_EggCycles_Normal[] = _("{ENG}{EMOJI_DIZZYEGG}{EMOJI_DIZZYEGG}");
 static const u8 sText_Stats_EggCycles_Slow[] = _("{ENG}{EMOJI_DIZZYEGG}{EMOJI_DIZZYEGG}{EMOJI_DIZZYEGG}");
-static const u8 sText_Stats_Growthrate[] = _("そだち: ");
-static const u8 sText_Stats_Friendship[] = _("なつき: ");
+static const u8 sText_Stats_Growthrate[] = _("育ち: ");
+static const u8 sText_Stats_Friendship[] = _("懐き: ");
 static const u8 sText_Stats_Friendship_BigAnger[] = _("{EMOJI_BIGANGER}");
 static const u8 sText_Stats_Friendship_Neutral[] = _("{EMOJI_NEUTRAL}");
 static const u8 sText_Stats_Friendship_Happy[] = _("{EMOJI_HAPPY}");
 static const u8 sText_Stats_Friendship_BigSmile[] = _("{EMOJI_BIGSMILE}");
-static const u8 sText_Stats_MEDIUM_FAST[] = _("ふつうはやい");
-static const u8 sText_Stats_ERRATIC[] = _("きまぐれ");
-static const u8 sText_Stats_FLUCTUATING[] = _("ふあんてい");
-static const u8 sText_Stats_MEDIUM_SLOW[] = _("ふつうおそい");
-static const u8 sText_Stats_FAST[] = _("はやい");
-static const u8 sText_Stats_SLOW[] = _("おそい");
+static const u8 sText_Stats_MEDIUM_FAST[] = _("普通早い");
+static const u8 sText_Stats_ERRATIC[] = _("気まぐれ");
+static const u8 sText_Stats_FLUCTUATING[] = _("不安定");
+static const u8 sText_Stats_MEDIUM_SLOW[] = _("普通遅い");
+static const u8 sText_Stats_FAST[] = _("早い");
+static const u8 sText_Stats_SLOW[] = _("遅い");
 static const u8 sText_Stats_ContestHeart[] = _("H");
 static const u8 sText_Stats_Minus[] = _("{ENG}-");
 static const u8 sText_Stats_eggGroup[] = _("タマゴG1:");
 static const u8 sText_Stats_eggGroup_Groups[] = _("{STR_VAR_1}/{STR_VAR_2}");
-static const u8 sText_Stats_eggGroup_MONSTER[] = _("{JPN}かいじゅう");
-static const u8 sText_Stats_eggGroup_WATER_1[] = _("{JPN}すいちゅう{ENG}{CIRCLE_1}");
-static const u8 sText_Stats_eggGroup_BUG[] = _("{JPN}むし");
-static const u8 sText_Stats_eggGroup_FLYING[] = _("{JPN}ひこう");
-static const u8 sText_Stats_eggGroup_FIELD[] = _("{JPN}りくじょう");
-static const u8 sText_Stats_eggGroup_FAIRY[] = _("{JPN}ようせい");
-static const u8 sText_Stats_eggGroup_GRASS[] = _("{JPN}しょくぶつ");
-static const u8 sText_Stats_eggGroup_HUMAN_LIKE[] = _("{JPN}ひとがた");
-static const u8 sText_Stats_eggGroup_WATER_3[] = _("{JPN}すいちゅう{ENG}{CIRCLE_3}");
-static const u8 sText_Stats_eggGroup_MINERAL[] = _("{JPN}こうぶつ");
-static const u8 sText_Stats_eggGroup_AMORPHOUS[] = _("{JPN}ふていけい");
-static const u8 sText_Stats_eggGroup_WATER_2[] = _("{JPN}すいちゅう{ENG}{CIRCLE_2}");
+static const u8 sText_Stats_eggGroup_MONSTER[] = _("{JPN}怪獣");
+static const u8 sText_Stats_eggGroup_WATER_1[] = _("{JPN}水中{ENG}{CIRCLE_1}");
+static const u8 sText_Stats_eggGroup_BUG[] = _("{JPN}虫");
+static const u8 sText_Stats_eggGroup_FLYING[] = _("{JPN}飛行");
+static const u8 sText_Stats_eggGroup_FIELD[] = _("{JPN}陸上");
+static const u8 sText_Stats_eggGroup_FAIRY[] = _("{JPN}妖精");
+static const u8 sText_Stats_eggGroup_GRASS[] = _("{JPN}植物");
+static const u8 sText_Stats_eggGroup_HUMAN_LIKE[] = _("{JPN}人型");
+static const u8 sText_Stats_eggGroup_WATER_3[] = _("{JPN}水中{ENG}{CIRCLE_3}");
+static const u8 sText_Stats_eggGroup_MINERAL[] = _("{JPN}鉱物");
+static const u8 sText_Stats_eggGroup_AMORPHOUS[] = _("{JPN}不定形");
+static const u8 sText_Stats_eggGroup_WATER_2[] = _("{JPN}水中{ENG}{CIRCLE_2}");
 static const u8 sText_Stats_eggGroup_DITTO[] = _("{JPN}メタモン");
 static const u8 sText_Stats_eggGroup_DRAGON[] = _("{JPN}ドラゴン");
-static const u8 sText_Stats_eggGroup_NO_EGGS_DISCOVERED[] = _("？？？");
-static const u8 sText_Stats_eggGroup_UNKNOWN[] = _("？？？");
-static const u8 sText_Dex_SEEN[] = _("みつけた");
-static const u8 sText_Dex_OWN[] = _("つかまえた");
+static const u8 sText_Stats_eggGroup_NO_EGGS_DISCOVERED[] = _("???");
+static const u8 sText_Stats_eggGroup_UNKNOWN[] = _("???");
+static const u8 sText_Dex_SEEN[] = _("見つけた");
+static const u8 sText_Dex_OWN[] = _("捕まえた");
 
-static const u8 sText_EVO_Buttons[] = _("{JPN}{DPAD_UPDOWN}しんか {A_BUTTON}みる");
-static const u8 sText_EVO_Buttons_Decapped[] = _("{JPN}{DPAD_UPDOWN}しんか {A_BUTTON}みる");
-static const u8 sText_EVO_Buttons_PE[] = _("{DPAD_UPDOWN}しんか {A_BUTTON}みる {START_BUTTON}フォルム");
-static const u8 sText_EVO_Buttons_Decapped_PE[] = _("{DPAD_UPDOWN}しんか {A_BUTTON}みる {START_BUTTON}フォルム");
+static const u8 sText_EVO_Buttons[] = _("{JPN}{DPAD_UPDOWN}進化 {A_BUTTON}見る");
+static const u8 sText_EVO_Buttons_Decapped[] = _("{JPN}{DPAD_UPDOWN}進化 {A_BUTTON}見る");
+static const u8 sText_EVO_Buttons_PE[] = _("{DPAD_UPDOWN}進化 {A_BUTTON}見る {START_BUTTON}フォルム");
+static const u8 sText_EVO_Buttons_Decapped_PE[] = _("{DPAD_UPDOWN}進化 {A_BUTTON}見る {START_BUTTON}フォルム");
 static const u8 sText_EVO_Name[] = _("{STR_VAR_3}:");
 static const u8 sText_EVO_NotCaught[] = _("{ENG}-");
-static const u8 sText_EVO_PreEvo[] = _("{STR_VAR_2}から しんか");
+static const u8 sText_EVO_PreEvo[] = _("{STR_VAR_2}から 進化");
 static const u8 sText_EVO_PreEvo_PE_Mega[] = _("{STR_VAR_2}で メガシンカ");
 static const u8 sText_EVO_LEVEL_SILCOON[] = _("{ENG}{LV}{JPN}{UP_ARROW}{STR_VAR_2} カラサリス");
 static const u8 sText_EVO_LEVEL_CASCOON[] = _("{ENG}{LV}{JPN}{UP_ARROW}{STR_VAR_2} マユルド");
-static const u8 sText_EVO_MOVE[] = _("{ENG}{LV}{JPN}{UP_ARROW}{STR_VAR_2}を おぼえる");
-static const u8 sText_EVO_LEVEL_RAIN[] = _("{ENG}{LV}{JPN}{UP_ARROW}{STR_VAR_2} あめのとき");
-static const u8 sText_EVO_TRADE_SPECIFIC_MON[] = _("{STR_VAR_2}と こうかん");
-static const u8 sText_EVO_CRITICAL_HITS[] = _("1かいのバトルで\nきゅうしょ {STR_VAR_2}かい");
-static const u8 sText_EVO_SCRIPT_TRIGGER_DMG[] = _("HPを {STR_VAR_2}いじょう へらす");
-static const u8 sText_EVO_DARK_SCROLL[] = _("あくのかけじくを つかう");
-static const u8 sText_EVO_WATER_SCROLL[] = _("みずのかけじくを つかう");
-static const u8 sText_EVO_USE_MOVE_TWENTY_TIMES[] = _("{STR_VAR_2}を 20かい つかう");
-static const u8 sText_EVO_RECOIL_DAMAGE_MALE[] = _("{STR_VAR_2}の はんどう ♂");
-static const u8 sText_EVO_RECOIL_DAMAGE_FEMALE[] = _("{STR_VAR_2}の はんどう ♀");
-static const u8 sText_EVO_DEFEAT_THREE_WITH_ITEM[] = _("{STR_VAR_3}を 3ひき たおす\n{STR_VAR_2}もち");
-static const u8 sText_EVO_NONE[] = _("{STR_VAR_1}は しんかしない。");
+static const u8 sText_EVO_MOVE[] = _("{ENG}{LV}{JPN}{UP_ARROW}{STR_VAR_2}を 覚える");
+static const u8 sText_EVO_LEVEL_RAIN[] = _("{ENG}{LV}{JPN}{UP_ARROW}{STR_VAR_2} 雨のとき");
+static const u8 sText_EVO_TRADE_SPECIFIC_MON[] = _("{STR_VAR_2}と 交換");
+static const u8 sText_EVO_CRITICAL_HITS[] = _("1回のバトルで\n急所 {STR_VAR_2}回");
+static const u8 sText_EVO_SCRIPT_TRIGGER_DMG[] = _("HPを {STR_VAR_2}以上 減らす");
+static const u8 sText_EVO_DARK_SCROLL[] = _("あくのかけじくを 使う");
+static const u8 sText_EVO_WATER_SCROLL[] = _("みずのかけじくを 使う");
+static const u8 sText_EVO_USE_MOVE_TWENTY_TIMES[] = _("{STR_VAR_2}を 20回 使う");
+static const u8 sText_EVO_RECOIL_DAMAGE_MALE[] = _("{STR_VAR_2}の 反動 ♂");
+static const u8 sText_EVO_RECOIL_DAMAGE_FEMALE[] = _("{STR_VAR_2}の 反動 ♀");
+static const u8 sText_EVO_DEFEAT_THREE_WITH_ITEM[] = _("{STR_VAR_3}を 3匹 倒す\n{STR_VAR_2}持ち");
+static const u8 sText_EVO_NONE[] = _("{STR_VAR_1}は 進化しない。");
 
-static const u8 sText_FORMS_Buttons_PE[] = _("{A_BUTTON}フォルム {START_BUTTON}しんか");
-static const u8 sText_FORMS_Buttons_Decapped_PE[] = _("{A_BUTTON}フォルム {START_BUTTON}しんか");
-static const u8 sText_FORMS_Buttons_Submenu_PE[] = _("{DPAD_NONE}フォルム {A_BUTTON}みる {START_BUTTON}しんか");
-static const u8 sText_FORMS_Buttons_Submenu_Decapped_PE[] = _("{DPAD_NONE}フォルム {A_BUTTON}みる {START_BUTTON}しんか");
-static const u8 sText_FORMS_NONE[] = _("{STR_VAR_1}に べつのフォルムは ありません。");
+static const u8 sText_FORMS_Buttons_PE[] = _("{A_BUTTON}フォルム {START_BUTTON}進化");
+static const u8 sText_FORMS_Buttons_Decapped_PE[] = _("{A_BUTTON}フォルム {START_BUTTON}進化");
+static const u8 sText_FORMS_Buttons_Submenu_PE[] = _("{DPAD_NONE}フォルム {A_BUTTON}見る {START_BUTTON}進化");
+static const u8 sText_FORMS_Buttons_Submenu_Decapped_PE[] = _("{DPAD_NONE}フォルム {A_BUTTON}見る {START_BUTTON}進化");
+static const u8 sText_FORMS_NONE[] = _("{STR_VAR_1}に 別のフォルムは ありません。");
 static const u8 sText_PlusSymbol[] = _("{ENG}+");
 
 // static .rodata graphics
@@ -3560,7 +3560,7 @@ static void PrintEvolutionTargetSpeciesAndMethod(u8 taskId, enum Species species
         bool32 caught = GetSetPokedexFlag(SpeciesToNationalPokedexNum(targetSpecies), FLAG_GET_CAUGHT);
         if (HGSS_HIDE_UNOWNED_EVOLUTION_METHODS == TRUE && !caught)
         {
-            StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("ふめい"));
+            StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("不明"));
         }
         else
         {
@@ -3568,7 +3568,7 @@ static void PrintEvolutionTargetSpeciesAndMethod(u8 taskId, enum Species species
             {
             case EVO_SCRIPT_TRIGGER:
             case EVO_NONE:
-                StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("ふめい"));
+                StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("不明"));
                 break;
             case EVO_LEVEL:
             case EVO_LEVEL_BATTLE_ONLY:
@@ -3579,34 +3579,34 @@ static void PrintEvolutionTargetSpeciesAndMethod(u8 taskId, enum Species species
                     StringAppend(gStringVar4, gStringVar2);
                 }
                 if ((enum EvolutionMethods)evolutions[i].method == EVO_LEVEL_BATTLE_ONLY)
-                    StringAppend(gStringVar4, COMPOUND_STRING(" バトルちゅう"));
+                    StringAppend(gStringVar4, COMPOUND_STRING(" バトル中"));
                 break;
             case EVO_TRADE:
-                StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("こうかん"));
+                StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("交換"));
                 break;
             case EVO_ITEM:
                 CopyItemName(evolutions[i].param, gStringVar2);
-                StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("{STR_VAR_2}を つかう"));
+                StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("{STR_VAR_2}を 使う"));
                 break;
             case EVO_SPLIT_FROM_EVO:
-                StringCopy(gStringVar4, COMPOUND_STRING("ぶんれつ: "));
+                StringCopy(gStringVar4, COMPOUND_STRING("分裂: "));
                 StringAppend(gStringVar4, GetSpeciesName(evolutions[i].param)); //mon name
                 break;
             case EVO_BATTLE_END:
-                StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("バトルご"));
+                StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("バトル後"));
                 break;
             case EVO_SPIN:
-                StringCopy(gStringVar4, COMPOUND_STRING("かいてん "));
+                StringCopy(gStringVar4, COMPOUND_STRING("回転 "));
                 if (evolutions[i].param == SPIN_CW_SHORT)
-                    StringAppend(gStringVar4, COMPOUND_STRING("みぎ 5びょういか"));
+                    StringAppend(gStringVar4, COMPOUND_STRING("右 5秒以下"));
                 else if (evolutions[i].param == SPIN_CW_LONG)
-                    StringAppend(gStringVar4, COMPOUND_STRING("みぎ 5びょういじょう"));
+                    StringAppend(gStringVar4, COMPOUND_STRING("右 5秒以上"));
                 else if (evolutions[i].param == SPIN_CCW_SHORT)
-                    StringAppend(gStringVar4, COMPOUND_STRING("ひだり 5びょういか"));
+                    StringAppend(gStringVar4, COMPOUND_STRING("左 5秒以下"));
                 else if (evolutions[i].param == SPIN_CCW_LONG)
-                    StringAppend(gStringVar4, COMPOUND_STRING("ひだり 5びょういじょう"));
+                    StringAppend(gStringVar4, COMPOUND_STRING("左 5秒以上"));
                 else
-                    StringAppend(gStringVar4, COMPOUND_STRING("10びょういじょう"));
+                    StringAppend(gStringVar4, COMPOUND_STRING("10秒以上"));
                 break;
             }//Switch end
 
@@ -3630,40 +3630,40 @@ static void PrintEvolutionTargetSpeciesAndMethod(u8 taskId, enum Species species
                     }
                     break;
                 case IF_MIN_FRIENDSHIP:
-                    StringAppend(gStringVar4, COMPOUND_STRING("{UP_ARROW_2}なつき"));
+                    StringAppend(gStringVar4, COMPOUND_STRING("{UP_ARROW_2}懐き"));
                     break;
                 case IF_ATK_GT_DEF:
-                    StringAppend(gStringVar4, COMPOUND_STRING("こうげき {ENG}>{JPN} ぼうぎょ"));
+                    StringAppend(gStringVar4, COMPOUND_STRING("攻撃 {ENG}>{JPN} 防御"));
                     break;
                 case IF_ATK_EQ_DEF:
-                    StringAppend(gStringVar4, COMPOUND_STRING("こうげき {ENG}={JPN} ぼうぎょ"));
+                    StringAppend(gStringVar4, COMPOUND_STRING("攻撃 {ENG}={JPN} 防御"));
                     break;
                 case IF_ATK_LT_DEF:
-                    StringAppend(gStringVar4, COMPOUND_STRING("こうげき {ENG}<{JPN} ぼうぎょ"));
+                    StringAppend(gStringVar4, COMPOUND_STRING("攻撃 {ENG}<{JPN} 防御"));
                     break;
                 case IF_TIME:
                     switch (evolutions[i].params[j].arg1)
                     {
-                    case TIME_MORNING: StringAppend(gStringVar4, COMPOUND_STRING("あさ")); break;
-                    case TIME_DAY:     StringAppend(gStringVar4, COMPOUND_STRING("ひる")); break;
-                    case TIME_EVENING: StringAppend(gStringVar4, COMPOUND_STRING("ゆうがた")); break;
-                    case TIME_NIGHT:   StringAppend(gStringVar4, COMPOUND_STRING("よる")); break;
+                    case TIME_MORNING: StringAppend(gStringVar4, COMPOUND_STRING("朝")); break;
+                    case TIME_DAY:     StringAppend(gStringVar4, COMPOUND_STRING("昼")); break;
+                    case TIME_EVENING: StringAppend(gStringVar4, COMPOUND_STRING("夕方")); break;
+                    case TIME_NIGHT:   StringAppend(gStringVar4, COMPOUND_STRING("夜")); break;
                     }
                     break;
                 case IF_NOT_TIME:
                     switch (evolutions[i].params[j].arg1)
                     {
-                    case TIME_MORNING: StringAppend(gStringVar4, COMPOUND_STRING("あさいがい")); break;
-                    case TIME_DAY:     StringAppend(gStringVar4, COMPOUND_STRING("ひるいがい")); break;
-                    case TIME_EVENING: StringAppend(gStringVar4, COMPOUND_STRING("ゆうがたいがい")); break;
-                    case TIME_NIGHT:   StringAppend(gStringVar4, COMPOUND_STRING("ひる"));         break; // More intuitive than "NOT Night"
+                    case TIME_MORNING: StringAppend(gStringVar4, COMPOUND_STRING("朝以外")); break;
+                    case TIME_DAY:     StringAppend(gStringVar4, COMPOUND_STRING("昼以外")); break;
+                    case TIME_EVENING: StringAppend(gStringVar4, COMPOUND_STRING("夕方以外")); break;
+                    case TIME_NIGHT:   StringAppend(gStringVar4, COMPOUND_STRING("昼"));         break; // More intuitive than "NOT Night"
                     }
                     break;
                 case IF_HOLD_ITEM:
-                    StringAppend(gStringVar4, COMPOUND_STRING("もち "));
+                    StringAppend(gStringVar4, COMPOUND_STRING("持ち "));
                     if (isAlcremie && IsItemSweet(evolutions[i].params[j].arg1))
                     {
-                        StringAppend(gStringVar4, COMPOUND_STRING("あまい")); //item
+                        StringAppend(gStringVar4, COMPOUND_STRING("甘い")); //item
                     }
                     else
                     {
@@ -3704,7 +3704,7 @@ static void PrintEvolutionTargetSpeciesAndMethod(u8 taskId, enum Species species
                 // Gen 4
                 case IF_SPECIES_IN_PARTY:
                     StringAppend(gStringVar4, GetSpeciesName(evolutions[i].params[j].arg1)); //mon name
-                    StringAppend(gStringVar4, COMPOUND_STRING(" てもち"));
+                    StringAppend(gStringVar4, COMPOUND_STRING(" 手持ち"));
                     break;
                 case IF_IN_MAPSEC:
                     StringAppend(gStringVar4, COMPOUND_STRING("で "));
@@ -3717,26 +3717,26 @@ static void PrintEvolutionTargetSpeciesAndMethod(u8 taskId, enum Species species
                     StringAppend(gStringVar4, gStringVar2);
                     break;
                 case IF_KNOWS_MOVE:
-                    StringAppend(gStringVar4, COMPOUND_STRING("おぼえる "));
+                    StringAppend(gStringVar4, COMPOUND_STRING("覚える "));
                     StringAppend(gStringVar4, GetMoveName(evolutions[i].params[j].arg1));
                     break;
                 // Gen 5
                 case IF_TRADE_PARTNER_SPECIES:
-                    StringAppend(gStringVar4, COMPOUND_STRING("こうかん "));
+                    StringAppend(gStringVar4, COMPOUND_STRING("交換 "));
                     StringAppend(gStringVar4, GetSpeciesName(evolutions[i].params[j].arg1));
                     break;
                 // Gen 6
                 case IF_TYPE_IN_PARTY:
                     StringAppend(gStringVar4, gTypesInfo[evolutions[i].params[j].arg1].name); //type name
-                    StringAppend(gStringVar4, COMPOUND_STRING("タイプ てもち"));
+                    StringAppend(gStringVar4, COMPOUND_STRING("タイプ 手持ち"));
                     break;
                 case IF_WEATHER:
-                    StringAppend(gStringVar4, COMPOUND_STRING("てんき "));
+                    StringAppend(gStringVar4, COMPOUND_STRING("天気 "));
                     StringAppend(gStringVar4, GetWeatherName(evolutions[i].params[j].arg1));
                     break;
                 case IF_KNOWS_MOVE_TYPE:
                     StringAppend(gStringVar4, gTypesInfo[evolutions[i].params[j].arg1].name);
-                    StringAppend(gStringVar4, COMPOUND_STRING(" わざ"));
+                    StringAppend(gStringVar4, COMPOUND_STRING(" 技"));
                     break;
                 case IF_REGION:
                 case IF_NOT_REGION:
@@ -3744,13 +3744,13 @@ static void PrintEvolutionTargetSpeciesAndMethod(u8 taskId, enum Species species
                     if (condition == IF_REGION)
                         StringAppend(gStringVar4, COMPOUND_STRING("で "));
                     else if (condition == IF_NOT_REGION)
-                        StringAppend(gStringVar4, COMPOUND_STRING("のそと "));
+                        StringAppend(gStringVar4, COMPOUND_STRING("の外 "));
 
                     switch ((enum Region)evolutions[i].params[j].arg1)
                     {
                     case REGION_NONE:
                     case REGIONS_COUNT:
-                        StringAppend(gStringVar4, COMPOUND_STRING("？？？"));
+                        StringAppend(gStringVar4, COMPOUND_STRING("???"));
                         break;
                     case REGION_KANTO: StringAppend(gStringVar4, COMPOUND_STRING("カントー")); break;
                     case REGION_JOHTO: StringAppend(gStringVar4, COMPOUND_STRING("ジョウト")); break;
@@ -3769,46 +3769,46 @@ static void PrintEvolutionTargetSpeciesAndMethod(u8 taskId, enum Species species
                 case IF_NATURE:
                     StringCopy(gStringVar2, gNaturesInfo[evolutions[i].params[j].arg1].name);
                     StringAppend(gStringVar4, gStringVar2);
-                    StringAppend(gStringVar4, COMPOUND_STRING(" せいかく"));
+                    StringAppend(gStringVar4, COMPOUND_STRING(" 性格"));
                     break;
                 case IF_AMPED_NATURE:
-                    StringAppend(gStringVar4, COMPOUND_STRING("ハイな せいかく"));
+                    StringAppend(gStringVar4, COMPOUND_STRING("ハイな 性格"));
                     break;
                 case IF_LOW_KEY_NATURE:
-                    StringAppend(gStringVar4, COMPOUND_STRING("ローな せいかく"));
+                    StringAppend(gStringVar4, COMPOUND_STRING("ローな 性格"));
                     break;
                 case IF_RECOIL_DAMAGE_GE:
-                    StringAppend(gStringVar4, COMPOUND_STRING("いじょううける{ENG}= "));
+                    StringAppend(gStringVar4, COMPOUND_STRING("以上受ける{ENG}= "));
                     ConvertIntToDecimalStringN(gStringVar2, evolutions[i].params[j].arg1, STR_CONV_MODE_LEFT_ALIGN, 3);
                     StringAppend(gStringVar4, gStringVar2);
-                    StringAppend(gStringVar4, COMPOUND_STRING(" はんどうダメージ"));
+                    StringAppend(gStringVar4, COMPOUND_STRING(" 反動ダメージ"));
                     break;
                 case IF_CURRENT_DAMAGE_GE:
                     ConvertIntToDecimalStringN(gStringVar2, evolutions[i].params[j].arg1, STR_CONV_MODE_LEFT_ALIGN, 3);
                     StringAppend(gStringVar4, gStringVar2);
-                    StringAppend(gStringVar4, COMPOUND_STRING(" いまのダメージ"));
+                    StringAppend(gStringVar4, COMPOUND_STRING(" 今のダメージ"));
                     break;
                 case IF_CRITICAL_HITS_GE:
                     ConvertIntToDecimalStringN(gStringVar2, evolutions[i].params[j].arg1, STR_CONV_MODE_LEFT_ALIGN, 2);
                     StringAppend(gStringVar4, gStringVar2);
-                    StringAppend(gStringVar4, COMPOUND_STRING(" きゅうしょ"));
+                    StringAppend(gStringVar4, COMPOUND_STRING(" 急所"));
                     break;
                 case IF_USED_MOVE_X_TIMES:
-                    StringAppend(gStringVar4, COMPOUND_STRING("わざをつかう "));
+                    StringAppend(gStringVar4, COMPOUND_STRING("技を使う "));
                     StringAppend(gStringVar4, GetMoveName(evolutions[i].params[j].arg1));
                     StringAppend(gStringVar4, COMPOUND_STRING(" "));
                     ConvertIntToDecimalStringN(gStringVar2, evolutions[i].params[j].arg2, STR_CONV_MODE_LEFT_ALIGN, 3);
                     StringAppend(gStringVar4, gStringVar2);
-                    StringAppend(gStringVar4, COMPOUND_STRING(" かい"));
+                    StringAppend(gStringVar4, COMPOUND_STRING(" 回"));
                     break;
                 // Gen 9
                 case IF_DEFEAT_X_WITH_ITEMS:
-                    StringAppend(gStringVar4, COMPOUND_STRING("たおす "));
+                    StringAppend(gStringVar4, COMPOUND_STRING("倒す "));
                     ConvertIntToDecimalStringN(gStringVar2, evolutions[i].params[j].arg3, STR_CONV_MODE_LEFT_ALIGN, 3);
                     StringAppend(gStringVar4, gStringVar2);
                     StringAppend(gStringVar4, COMPOUND_STRING(" "));
                     StringAppend(gStringVar4, GetSpeciesName(evolutions[i].params[j].arg1));
-                    StringAppend(gStringVar4, COMPOUND_STRING(" もち "));
+                    StringAppend(gStringVar4, COMPOUND_STRING(" 持ち "));
                     CopyItemName(evolutions[i].params[j].arg2, gStringVar2);
                     StringAppend(gStringVar4, gStringVar2);
                     break;
@@ -3830,7 +3830,7 @@ static void PrintEvolutionTargetSpeciesAndMethod(u8 taskId, enum Species species
                     StringAppend(gStringVar4, COMPOUND_STRING(""));
                     ConvertIntToDecimalStringN(gStringVar2, evolutions[i].params[j].arg1, STR_CONV_MODE_LEFT_ALIGN, 4);
                     StringAppend(gStringVar4, gStringVar2);
-                    StringAppend(gStringVar4, COMPOUND_STRING(" ほ"));
+                    StringAppend(gStringVar4, COMPOUND_STRING(" 歩"));
                     break;
                 case IF_BAG_ITEM_COUNT:
                     ConvertIntToDecimalStringN(gStringVar2, evolutions[i].params[j].arg2, STR_CONV_MODE_LEFT_ALIGN, 3);

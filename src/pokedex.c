@@ -704,23 +704,23 @@ static const u8 sText_UnkHeight[] = _("{ENG}{CLEAR_TO 12}??'??”");
 static const u8 sText_UnkHeightMetric[] = _("{ENG}???.? m");
 static const u8 sText_UnkWeight[] = _("{ENG}????.? lbs.");
 static const u8 sText_UnkWeightMetric[] = _("{ENG}???.? kg.");
-static const u8 sText_PokedexRegistration[] = _("ポケモンずかんの とうろく かんりょう!");
-static const u8 sText_HTHeight[] = _("{JPN}たかさ");
-static const u8 sText_WTWeight[] = _("{JPN}おもさ");
-static const u8 sText_SearchingPleaseWait[] = _("{JPN}けんさくを しています……");
-static const u8 sText_SearchCompleted[] = _("{JPN}けんさくが しゅうりょう しました!");
-static const u8 sText_NoMatchingPkmnWereFound[] = _("{JPN}がいとう する ポケモンは いませんでした……");
-static const u8 sText_SearchForPkmnBasedOnParameters[] = _("{JPN}じょうけんを していして\nポケモンの けんさくを します");
-static const u8 sText_SwitchPokedexListings[] = _("{JPN}ずかんリストの ならびを きりかえます");
-static const u8 sText_ReturnToPokedex[] = _("{JPN}ずかんに もどります");
-static const u8 sText_SelectPokedexMode[] = _("{JPN}ずかんモードを してい します");
-static const u8 sText_SelectPokedexListingMode[] = _("{JPN}ずかんの ならびを してい します");
-static const u8 sText_ListByFirstLetter[] = _("{JPN}なまえの さいしょの もじを してい します\n みつけたポケモンのみ");
-static const u8 sText_ListByBodyColor[] = _("{JPN}からだの いろを してい します\n みつけたポケモンのみ");
-static const u8 sText_ListByType[] = _("{JPN}タイプを してい します\n つかまえたポケモンのみ");
-static const u8 sText_ExecuteSearchSwitch[] = _("{JPN}けんさく/きりかえを じっこうします");
+static const u8 sText_PokedexRegistration[] = _("ポケモン図鑑の 登録 完了!");
+static const u8 sText_HTHeight[] = _("{JPN}高さ");
+static const u8 sText_WTWeight[] = _("{JPN}重さ");
+static const u8 sText_SearchingPleaseWait[] = _("{JPN}検索を しています……");
+static const u8 sText_SearchCompleted[] = _("{JPN}検索が 終了 しました!");
+static const u8 sText_NoMatchingPkmnWereFound[] = _("{JPN}該当 する ポケモンは いませんでした……");
+static const u8 sText_SearchForPkmnBasedOnParameters[] = _("{JPN}条件を 指定して\nポケモンの 検索を します");
+static const u8 sText_SwitchPokedexListings[] = _("{JPN}図鑑リストの 並びを 切り替えます");
+static const u8 sText_ReturnToPokedex[] = _("{JPN}図鑑に 戻ります");
+static const u8 sText_SelectPokedexMode[] = _("{JPN}図鑑モードを 指定 します");
+static const u8 sText_SelectPokedexListingMode[] = _("{JPN}図鑑の 並びを 指定 します");
+static const u8 sText_ListByFirstLetter[] = _("{JPN}名前の 最初の 文字を 指定 します\n 見つけたポケモンのみ");
+static const u8 sText_ListByBodyColor[] = _("{JPN}体の 色を 指定 します\n 見つけたポケモンのみ");
+static const u8 sText_ListByType[] = _("{JPN}タイプを 指定 します\n 捕まえたポケモンのみ");
+static const u8 sText_ExecuteSearchSwitch[] = _("{JPN}検索/切り替えを 実行します");
 static const u8 sText_DexEmptyString[] = _("");
-static const u8 sText_DexSearchDontSpecify[] = _("{JPN}してい しない");
+static const u8 sText_DexSearchDontSpecify[] = _("{JPN}指定 しない");
 static const u8 sText_DexSearchTypeNone[] = _("{JPN}なし");
 
 ALIGNED(4) static const u8 sExpandedPlaceholder_PokedexDescription[] = _("");
@@ -1203,18 +1203,18 @@ static const u8 sSearchMovementMap_ShiftHoennDex[SEARCH_COUNT][4] =
 
 static const struct SearchOptionText sDexModeOptions[] =
 {
-    {COMPOUND_STRING("{JPN}ぜんこく ばん ポケモンずかん"), COMPOUND_STRING("{JPN}ぜんこく ずかん")},
+    {COMPOUND_STRING("{JPN}全国 版 ポケモン図鑑"), COMPOUND_STRING("{JPN}全国 図鑑")},
     {},
 };
 
 static const struct SearchOptionText sDexOrderOptions[] =
 {
-    [ORDER_NUMERICAL]    = {COMPOUND_STRING("{JPN}ポケモンを\nばんごうじゅんで ひょうじ します"),               COMPOUND_STRING("{JPN}ばんごう じゅん")},
-    [ORDER_ALPHABETICAL] = {COMPOUND_STRING("{JPN}みつけたポケモンの なまえを\nごじゅうおんじゅんで ひょうじ します"),        COMPOUND_STRING("{JPN}ごじゅうおん じゅん")},
-    [ORDER_HEAVIEST]     = {COMPOUND_STRING("{JPN}つかまえたポケモンを\nおもい じゅんばんで ひょうじ します"), COMPOUND_STRING("{JPN}おもい じゅん")},
-    [ORDER_LIGHTEST]     = {COMPOUND_STRING("{JPN}つかまえたポケモンを\nかるい じゅんばんで ひょうじ します"), COMPOUND_STRING("{JPN}かるい じゅん")},
-    [ORDER_TALLEST]      = {COMPOUND_STRING("{JPN}つかまえたポケモンを\nしんちょうのたかい じゅんばんで ひょうじ します"),  COMPOUND_STRING("{JPN}たかい じゅん")},
-    [ORDER_SMALLEST]     = {COMPOUND_STRING("{JPN}つかまえたポケモンを\nしんちょうのひくい じゅんばんで ひょうじ します"),  COMPOUND_STRING("{JPN}ひくい じゅん")},
+    [ORDER_NUMERICAL]    = {COMPOUND_STRING("{JPN}ポケモンを\n番号順で 表示 します"),               COMPOUND_STRING("{JPN}番号 順")},
+    [ORDER_ALPHABETICAL] = {COMPOUND_STRING("{JPN}見つけたポケモンの 名前を\n五十音順で 表示 します"),        COMPOUND_STRING("{JPN}五十音 順")},
+    [ORDER_HEAVIEST]     = {COMPOUND_STRING("{JPN}捕まえたポケモンを\n重い 順番で 表示 します"), COMPOUND_STRING("{JPN}重い 順")},
+    [ORDER_LIGHTEST]     = {COMPOUND_STRING("{JPN}捕まえたポケモンを\n軽い 順番で 表示 します"), COMPOUND_STRING("{JPN}軽い 順")},
+    [ORDER_TALLEST]      = {COMPOUND_STRING("{JPN}捕まえたポケモンを\n身長の高い 順番で 表示 します"),  COMPOUND_STRING("{JPN}高い 順")},
+    [ORDER_SMALLEST]     = {COMPOUND_STRING("{JPN}捕まえたポケモンを\n身長の低い 順番で 表示 します"),  COMPOUND_STRING("{JPN}低い 順")},
     {},
 };
 
@@ -1236,15 +1236,15 @@ static const struct SearchOptionText sDexSearchNameOptions[] =
 static const struct SearchOptionText sDexSearchColorOptions[] =
 {
     {sText_DexEmptyString, sText_DexSearchDontSpecify},
-    [BODY_COLOR_RED + 1]    = {sText_DexEmptyString, COMPOUND_STRING("{JPN}あか")},
-    [BODY_COLOR_BLUE + 1]   = {sText_DexEmptyString, COMPOUND_STRING("{JPN}あお")},
-    [BODY_COLOR_YELLOW + 1] = {sText_DexEmptyString, COMPOUND_STRING("{JPN}きいろ")},
-    [BODY_COLOR_GREEN + 1]  = {sText_DexEmptyString, COMPOUND_STRING("{JPN}みどり")},
-    [BODY_COLOR_BLACK + 1]  = {sText_DexEmptyString, COMPOUND_STRING("{JPN}くろ")},
-    [BODY_COLOR_BROWN + 1]  = {sText_DexEmptyString, COMPOUND_STRING("{JPN}ちゃいろ")},
-    [BODY_COLOR_PURPLE + 1] = {sText_DexEmptyString, COMPOUND_STRING("{JPN}むらさき")},
-    [BODY_COLOR_GRAY + 1]   = {sText_DexEmptyString, COMPOUND_STRING("{JPN}はいいろ")},
-    [BODY_COLOR_WHITE + 1]  = {sText_DexEmptyString, COMPOUND_STRING("{JPN}しろ")},
+    [BODY_COLOR_RED + 1]    = {sText_DexEmptyString, COMPOUND_STRING("{JPN}赤")},
+    [BODY_COLOR_BLUE + 1]   = {sText_DexEmptyString, COMPOUND_STRING("{JPN}青")},
+    [BODY_COLOR_YELLOW + 1] = {sText_DexEmptyString, COMPOUND_STRING("{JPN}黄色")},
+    [BODY_COLOR_GREEN + 1]  = {sText_DexEmptyString, COMPOUND_STRING("{JPN}緑")},
+    [BODY_COLOR_BLACK + 1]  = {sText_DexEmptyString, COMPOUND_STRING("{JPN}黒")},
+    [BODY_COLOR_BROWN + 1]  = {sText_DexEmptyString, COMPOUND_STRING("{JPN}茶色")},
+    [BODY_COLOR_PURPLE + 1] = {sText_DexEmptyString, COMPOUND_STRING("{JPN}紫")},
+    [BODY_COLOR_GRAY + 1]   = {sText_DexEmptyString, COMPOUND_STRING("{JPN}灰色")},
+    [BODY_COLOR_WHITE + 1]  = {sText_DexEmptyString, COMPOUND_STRING("{JPN}白")},
     [BODY_COLOR_PINK + 1]   = {sText_DexEmptyString, COMPOUND_STRING("{JPN}ピンク")},
     {},
 };

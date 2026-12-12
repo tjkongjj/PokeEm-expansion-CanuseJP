@@ -36,7 +36,7 @@ static u32 CB2_HandleCallExitInput(struct Pokenav_MatchCallMenu *);
 static u32 LoopedTask_BuildMatchCallList(s32);
 static bool32 ShouldDoNearbyMessage(void);
 
-static const u8 gText_CallCantBeMadeHere[] = _("{JPN}ここでは あいてを よびだす ことが\nできないようだ");
+static const u8 gText_CallCantBeMadeHere[] = _("{JPN}ここでは 相手を 呼び出す ことが\nできないようだ");
 
 #include "data/text/match_call_messages.h"
 

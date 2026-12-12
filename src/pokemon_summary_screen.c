@@ -773,14 +773,14 @@ static const TaskFunc sTextPrinterTasks[] =
     [PSS_PAGE_CONTEST_MOVES] = Task_PrintContestMoves
 };
 
-static const u8 sText_Relearn[] = _("{START_BUTTON} {JPN}おもいだす"); // future note: don't decap this, because it mimics the summary screen BG graphics which will not get decapped
+static const u8 sText_Relearn[] = _("{START_BUTTON} {JPN}思い出す"); // future note: don't decap this, because it mimics the summary screen BG graphics which will not get decapped
 
 static const u8 *const sRelearnTexts[MOVE_RELEARNER_COUNT] =
 {
     [MOVE_RELEARNER_LEVEL_UP_MOVES] = COMPOUND_STRING("{START_BUTTON} レベル"),
     [MOVE_RELEARNER_EGG_MOVES] =      COMPOUND_STRING("{START_BUTTON} タマゴ"),
     [MOVE_RELEARNER_TM_MOVES] =       COMPOUND_STRING("{START_BUTTON} わざマシン"),
-    [MOVE_RELEARNER_TUTOR_MOVES] =    COMPOUND_STRING("{START_BUTTON} おしえ"),
+    [MOVE_RELEARNER_TUTOR_MOVES] =    COMPOUND_STRING("{START_BUTTON} 教え"),
 };
 
 static const u8 sMemoNatureTextColor[] = _("{COLOR LIGHT_RED}{SHADOW GREEN}");
@@ -5079,10 +5079,10 @@ static inline bool32 ShouldShowIvEvPrompt(void)
 static inline void ShowUtilityPrompt(s16 mode)
 {
     const u8* promptText = NULL;
-    const u8* gText_SkillPageIvs = COMPOUND_STRING("こたい");
-    const u8* gText_SkillPageEvs = COMPOUND_STRING("きそ");
-    const u8* gText_SkillPageStats = COMPOUND_STRING("のうりょく");
-    const u8* gText_Rename = COMPOUND_STRING("なまえ");
+    const u8* gText_SkillPageIvs = COMPOUND_STRING("個体");
+    const u8* gText_SkillPageEvs = COMPOUND_STRING("基礎");
+    const u8* gText_SkillPageStats = COMPOUND_STRING("能力");
+    const u8* gText_Rename = COMPOUND_STRING("名前");
 
     if (sMonSummaryScreen->currPageIndex == PSS_PAGE_INFO)
     {

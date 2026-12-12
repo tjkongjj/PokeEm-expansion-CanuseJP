@@ -262,7 +262,7 @@ enum PickupToastState
     TOAST_SLIDE_OUT
 };
 
-static const u8 sPickupToastText[] = _("{STR_VAR_1}が なにかを\nひろったようだ！");
+static const u8 sPickupToastText[] = _("{STR_VAR_1}が 何かを\n拾ったようだ!");
 
 static u8 sToastState;
 static u16 sToastTimer;

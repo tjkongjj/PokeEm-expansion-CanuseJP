@@ -40,7 +40,7 @@ enum
 #define MON_SPRITE_X_OFF -32
 #define MON_SPRITE_Y     104
 
-static const u8 gText_RibbonsF700[] = _("{JPN}リボン {DYNAMIC 0}こ");
+static const u8 gText_RibbonsF700[] = _("{JPN}リボン {DYNAMIC 0}個");
 
 struct Pokenav_RibbonsSummaryList
 {

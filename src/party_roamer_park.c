@@ -55,12 +55,12 @@ static const u8 *const sPartyBathNames[PARTY_BATH_COUNT] =
 
 static const u8 *const sPartyBathEffects[PARTY_BATH_COUNT] =
 {
-    [PARTY_BATH_FUEN] = COMPOUND_STRING("{JPN}なつきど"),
-    [PARTY_BATH_SCOVILLAIN] = COMPOUND_STRING("{JPN}かっこよさと けづや"),
-    [PARTY_BATH_SNOW] = COMPOUND_STRING("{JPN}たくましさと けづや"),
-    [PARTY_BATH_HERBAL] = COMPOUND_STRING("{JPN}かしこさと けづや"),
-    [PARTY_BATH_GRACIDEA] = COMPOUND_STRING("{JPN}かわいさと けづや"),
-    [PARTY_BATH_SALT] = COMPOUND_STRING("{JPN}うつくしさと けづや"),
+    [PARTY_BATH_FUEN] = COMPOUND_STRING("{JPN}なつき度"),
+    [PARTY_BATH_SCOVILLAIN] = COMPOUND_STRING("{JPN}かっこよさと 毛づや"),
+    [PARTY_BATH_SNOW] = COMPOUND_STRING("{JPN}たくましさと 毛づや"),
+    [PARTY_BATH_HERBAL] = COMPOUND_STRING("{JPN}賢さと 毛づや"),
+    [PARTY_BATH_GRACIDEA] = COMPOUND_STRING("{JPN}かわいさと 毛づや"),
+    [PARTY_BATH_SALT] = COMPOUND_STRING("{JPN}美しさと 毛づや"),
 };
 
 static const s32 sPartyBathStats[PARTY_BATH_COUNT] =

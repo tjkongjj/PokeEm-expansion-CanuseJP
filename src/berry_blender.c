@@ -261,32 +261,32 @@ static const u16 sBlenderOuter_Pal[] = INCBIN_U16("build/extracted_berry/blender
 static const u16 sUnused_Pal[] = INCBIN_U16("build/extracted_berry/blender/sUnused_Pal.gbapal");
 static const u16 sEmpty_Pal[16 * 14] = {0};
 
-static const u8 sText_BerryBlenderStart[] = _("{JPN}きのみブレンダーを きどうします\pバッグから きのみブレンダーに いれる\nきのみを えらんでください\p");
+static const u8 sText_BerryBlenderStart[] = _("{JPN}きのみブレンダーを 起動します\pバッグから きのみブレンダーに 入れる\nきのみを 選んでください\p");
 static const u8 sText_NewParagraph[] = _("\p");
-static const u8 sText_WasMade[] = _("{JPN} ができた！");
+static const u8 sText_WasMade[] = _("{JPN} ができた!");
 
 static const u8 *const sBlenderOpponentsNames[] =
 {
     [BLENDER_MISTER] = COMPOUND_STRING(" おじさん"),
-    [BLENDER_LADDIE] = COMPOUND_STRING(" おとこのこ"),
-    [BLENDER_LASSIE] = COMPOUND_STRING("おんなのこ"),
-    [BLENDER_MASTER] = COMPOUND_STRING("めいじん"),
-    [BLENDER_DUDE]   = COMPOUND_STRING(" おにいさん"),
+    [BLENDER_LADDIE] = COMPOUND_STRING(" 男の子"),
+    [BLENDER_LASSIE] = COMPOUND_STRING("女の子"),
+    [BLENDER_MASTER] = COMPOUND_STRING("名人"),
+    [BLENDER_DUDE]   = COMPOUND_STRING(" お兄さん"),
     [BLENDER_MISS]   = COMPOUND_STRING("おばさん"),
 };
 
-static const u8 sText_CommunicationStandby[] = _("{JPN}つうしんたいきちゅうです");
-static const u8 sText_WouldLikeToBlendAnotherBerry[] = _("{JPN}もういちど きのみを まぜますか？\n");
-static const u8 sText_RunOutOfBerriesForBlending[] = _("{JPN}きのみブレンダーに いれる きのみが\nないので これいじょう できません\p");
+static const u8 sText_CommunicationStandby[] = _("{JPN}通信待機中です");
+static const u8 sText_WouldLikeToBlendAnotherBerry[] = _("{JPN}もう一度 きのみを 混ぜますか?\n");
+static const u8 sText_RunOutOfBerriesForBlending[] = _("{JPN}きのみブレンダーに 入れる きのみが\nないので これ以上 できません\p");
 static const u8 sText_YourPokeblockCaseIsFull[] = _("{JPN}ポロックケースが いっぱいの ようです\p");
-static const u8 sText_HasNoBerriesToPut[] = _("{JPN}は きのみブレンダーに\nいれる きのみがないようです");
+static const u8 sText_HasNoBerriesToPut[] = _("{JPN}は きのみブレンダーに\n入れる きのみがないようです");
 static const u8 sText_ApostropheSPokeblockCaseIsFull[] = _("{JPN}は ポロックケースが\nいっぱいの ようです\p");
-static const u8 sText_BlendingResults[] = _("{JPN}まぜたけっか");
+static const u8 sText_BlendingResults[] = _("{JPN}混ぜた結果");
 static const u8 sText_SpaceBerry[] = _("のみ");
-static const u8 sText_Time[] = _("じかん:");
-static const u8 sText_Min[] = _("ふん");
-static const u8 sText_Sec[] = _("びょう");
-static const u8 sText_MaximumSpeed[] = _("さいこうそくど");
+static const u8 sText_Time[] = _("時間:");
+static const u8 sText_Min[] = _("分");
+static const u8 sText_Sec[] = _("秒");
+static const u8 sText_MaximumSpeed[] = _("最高速度");
 static const u8 sText_RPM[] = _("{JPN}rpm");
 static const u8 sPartyRoamerBlenderMomName[] = _("{JPN}ママ");
 static const u8 sPartyRoamerBlenderDadName[] = _("{JPN}パパ");
@@ -308,12 +308,12 @@ static const u8 sText_Dot[] = _(".");
 static const u8 sText_NewLine[] = _("\n");
 static const u8 sText_Ranking[] = _("ランキング");
 static const u8 sText_TheLevelIs[] = _("レベル");
-static const u8 sText_TheFeelIs[] = _("で なめらかさは");
+static const u8 sText_TheFeelIs[] = _("で 滑らかさは");
 static const u8 sText_Dot2[] = _("だ");
 
-static const u8 sText_SavingDontTurnOff2[] = _("{JPN}ポケモンレポートに かきこんでいます    \nでんげんを きらないで ください      ");
-static const u8 sText_BlenderMaxSpeedRecord[] = _("きのみブレンダー\nさいこうそくど ランキング！");
-static const u8 sText_234Players[] = _("ふたり\nさんにん\nよにん");
+static const u8 sText_SavingDontTurnOff2[] = _("{JPN}ポケモンレポートに 書き込んでいます    \n電源を 切らないで ください      ");
+static const u8 sText_BlenderMaxSpeedRecord[] = _("きのみブレンダー\n最高速度 ランキング!");
+static const u8 sText_234Players[] = _("二人\n三人\n四人");
 
 static const struct BgTemplate sBgTemplates[3] =
 {
@@ -914,7 +914,7 @@ static const u8 sBlackPokeblockFlavorFlags[] = {
     (1 << FLAVOR_SOUR)   | (1 << FLAVOR_SWEET)  | (1 << FLAVOR_SPICY),
 };
 
-static const u8 sJPText_GoodTvReady[] = _("\nいいTVができました "); // Unused
+static const u8 sJPText_GoodTvReady[] = _("\n良いTVができました "); // Unused
 static const u8 sJPText_BadTvReady[] = _("\nダメTVができました "); // Unused
 static const u8 sJPText_Flavors[][5] = {_("からい"), _("しぶい"), _("あまい"), _("にがい"), _("すっぱい")}; // Unused
 

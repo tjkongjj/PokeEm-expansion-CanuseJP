@@ -880,8 +880,8 @@ void SetMonFormPSS(struct BoxPokemon *boxMon, enum FormChanges method);
 void SetMonFormPSS_ItemHold(struct BoxPokemon *boxMon);
 void UpdateSpeciesSpritePSS(struct BoxPokemon *boxmon);
 
-static const u8 gText_JustOnePkmn[] = _("てもちポケモンが 1ひきしかいません!");
-static const u8 gText_PartyFull[] = _("てもちポケモンが いっぱいです!");
+static const u8 gText_JustOnePkmn[] = _("手持ちポケモンが 1匹しかいません!");
+static const u8 gText_PartyFull[] = _("手持ちポケモンが いっぱいです!");
 static const u8 gText_Box[] = _("{JPN}ボックス");
 
 struct {
@@ -889,11 +889,11 @@ struct {
     const u8 *desc;
 } static const sMainMenuTexts[OPTIONS_COUNT] =
 {
-    [OPTION_WITHDRAW]   = {COMPOUND_STRING("{JPN}ポケモンを つれていく"), COMPOUND_STRING("{JPN}ボックスに あずけている ポケモンを \nてもちに くわえる ことが できます ")},
-    [OPTION_DEPOSIT]    = {COMPOUND_STRING("{JPN}ポケモンを あずける"),  COMPOUND_STRING("{JPN}てもちの ポケモンを         \nボックスに あずける ことが できます   ")},
-    [OPTION_MOVE_MONS]  = {COMPOUND_STRING("{JPN}ポケモンを せいりする"),     COMPOUND_STRING("{JPN}ボックスに あずけている ポケモンや \nてもちの ポケモンを せいり できます")},
-    [OPTION_MOVE_ITEMS] = {COMPOUND_STRING("{JPN}どうぐせいり"),       COMPOUND_STRING("{JPN}ポケモンが もっている どうぐを\nせいり できます")},
-    [OPTION_EXIT]       = {COMPOUND_STRING("{JPN}さようなら"),          COMPOUND_STRING("{JPN}ひとつ まえの メニューに もどります")}
+    [OPTION_WITHDRAW]   = {COMPOUND_STRING("{JPN}ポケモンを 連れていく"), COMPOUND_STRING("{JPN}ボックスに 預けている ポケモンを \n手持ちに 加える ことが できます ")},
+    [OPTION_DEPOSIT]    = {COMPOUND_STRING("{JPN}ポケモンを 預ける"),  COMPOUND_STRING("{JPN}手持ちの ポケモンを         \nボックスに 預ける ことが できます   ")},
+    [OPTION_MOVE_MONS]  = {COMPOUND_STRING("{JPN}ポケモンを 整理する"),     COMPOUND_STRING("{JPN}ボックスに 預けている ポケモンや \n手持ちの ポケモンを 整理 できます")},
+    [OPTION_MOVE_ITEMS] = {COMPOUND_STRING("{JPN}道具整理"),       COMPOUND_STRING("{JPN}ポケモンが 持っている 道具を\n整理 できます")},
+    [OPTION_EXIT]       = {COMPOUND_STRING("{JPN}さようなら"),          COMPOUND_STRING("{JPN}一つ 前の メニューに 戻ります")}
 };
 
 static const struct WindowTemplate sWindowTemplate_MainMenu =
@@ -1070,44 +1070,44 @@ static const u8 gText_PkmnIsSelected[] = _("{DYNAMIC 0} を どうしますか?"
 
 static const struct StorageMessage sMessages[] =
 {
-    [MSG_EXIT_BOX]             = {COMPOUND_STRING("{JPN}ボックスを しゅうりょうしますか?"),         MSG_VAR_NONE},
+    [MSG_EXIT_BOX]             = {COMPOUND_STRING("{JPN}ボックスを 終了しますか?"),         MSG_VAR_NONE},
     [MSG_WHAT_YOU_DO]          = {COMPOUND_STRING("{JPN}このボックスを どうしますか?"),    MSG_VAR_NONE},
     [MSG_PICK_A_THEME]         = {COMPOUND_STRING("{JPN}どの テーマにしますか?"),       MSG_VAR_NONE},
-    [MSG_PICK_A_WALLPAPER]     = {COMPOUND_STRING("{JPN}どの かべがみにしますか?"),        MSG_VAR_NONE},
+    [MSG_PICK_A_WALLPAPER]     = {COMPOUND_STRING("{JPN}どの 壁紙にしますか?"),        MSG_VAR_NONE},
     [MSG_IS_SELECTED]          = {gText_PkmnIsSelected,                          MSG_VAR_MON_NAME_1},
     [MSG_JUMP_TO_WHICH_BOX]    = {COMPOUND_STRING("{JPN}どの ボックスに ジャンプしますか?"),         MSG_VAR_NONE},
-    [MSG_DEPOSIT_IN_WHICH_BOX] = {COMPOUND_STRING("{JPN}どの ボックスに あずけますか?"),      MSG_VAR_NONE},
-    [MSG_WAS_DEPOSITED]        = {COMPOUND_STRING("{JPN}{DYNAMIC 0}  を あずけました"), MSG_VAR_MON_NAME_1},
+    [MSG_DEPOSIT_IN_WHICH_BOX] = {COMPOUND_STRING("{JPN}どの ボックスに 預けますか?"),      MSG_VAR_NONE},
+    [MSG_WAS_DEPOSITED]        = {COMPOUND_STRING("{JPN}{DYNAMIC 0}  を 預けました"), MSG_VAR_MON_NAME_1},
     [MSG_BOX_IS_FULL]          = {COMPOUND_STRING("{JPN}このボックスは いっぱいだ!"),           MSG_VAR_NONE},
-    [MSG_RELEASE_POKE]         = {COMPOUND_STRING("{JPN}ほんとうに にがしますか?"),      MSG_VAR_NONE},
-    [MSG_WAS_RELEASED]         = {COMPOUND_STRING("{JPN}{DYNAMIC 0} を そとに にがしてあげた"),  MSG_VAR_RELEASE_MON_1},
+    [MSG_RELEASE_POKE]         = {COMPOUND_STRING("{JPN}本当に 逃がしますか?"),      MSG_VAR_NONE},
+    [MSG_WAS_RELEASED]         = {COMPOUND_STRING("{JPN}{DYNAMIC 0} を 外に 逃がしてあげた"),  MSG_VAR_RELEASE_MON_1},
     [MSG_BYE_BYE]              = {COMPOUND_STRING("{JPN}ばいばい {DYNAMIC 0} !"),      MSG_VAR_RELEASE_MON_3},
     [MSG_MARK_POKE]            = {COMPOUND_STRING("{JPN}マーキングしてください"),         MSG_VAR_NONE},
-    [MSG_LAST_POKE]            = {COMPOUND_STRING("{JPN}たたかうポケモンが いなくなります!"),  MSG_VAR_NONE},
+    [MSG_LAST_POKE]            = {COMPOUND_STRING("{JPN}戦うポケモンが いなくなります!"),  MSG_VAR_NONE},
     [MSG_PARTY_FULL]           = {gText_YourPartysFull,                          MSG_VAR_NONE},
     [MSG_HOLDING_POKE]         = {COMPOUND_STRING("{JPN}ポケモンを つかんだままですよ!"),  MSG_VAR_NONE},
-    [MSG_WHICH_ONE_WILL_TAKE]  = {COMPOUND_STRING("{JPN}つれていく ポケモンを えらんで!"),   MSG_VAR_NONE},
-    [MSG_CANT_RELEASE_EGG]     = {COMPOUND_STRING("{JPN}タマゴを にがすことは できません!"),  MSG_VAR_NONE},
-    [MSG_CANT_RELEASE_FUSION]  = {COMPOUND_STRING("{JPN}がったいちゅうの ポケモンは\nにがせません!"), MSG_VAR_NONE},
-    [MSG_CONTINUE_BOX]         = {COMPOUND_STRING("{JPN}ボックスそうさを つづけますか?"),   MSG_VAR_NONE},
-    [MSG_CAME_BACK]            = {COMPOUND_STRING("{JPN}{DYNAMIC 0} は かえってきた!"),     MSG_VAR_MON_NAME_1},
-    [MSG_WORRIED]              = {COMPOUND_STRING("{JPN}しんぱい だったのかな……"),  MSG_VAR_NONE},
+    [MSG_WHICH_ONE_WILL_TAKE]  = {COMPOUND_STRING("{JPN}連れていく ポケモンを 選んで!"),   MSG_VAR_NONE},
+    [MSG_CANT_RELEASE_EGG]     = {COMPOUND_STRING("{JPN}タマゴを 逃がすことは できません!"),  MSG_VAR_NONE},
+    [MSG_CANT_RELEASE_FUSION]  = {COMPOUND_STRING("{JPN}合体中の ポケモンは\n逃がせません!"), MSG_VAR_NONE},
+    [MSG_CONTINUE_BOX]         = {COMPOUND_STRING("{JPN}ボックス操作を 続けますか?"),   MSG_VAR_NONE},
+    [MSG_CAME_BACK]            = {COMPOUND_STRING("{JPN}{DYNAMIC 0} は 帰ってきた!"),     MSG_VAR_MON_NAME_1},
+    [MSG_WORRIED]              = {COMPOUND_STRING("{JPN}心配 だったのかな……"),  MSG_VAR_NONE},
     [MSG_SURPRISE]             = {COMPOUND_STRING("{JPN}……………!"),                  MSG_VAR_NONE},
-    [MSG_PLEASE_REMOVE_MAIL]   = {COMPOUND_STRING("{JPN}メールを はずして ください!"),    MSG_VAR_NONE},
+    [MSG_PLEASE_REMOVE_MAIL]   = {COMPOUND_STRING("{JPN}メールを 外して ください!"),    MSG_VAR_NONE},
     [MSG_IS_SELECTED2]         = {gText_PkmnIsSelected,                          MSG_VAR_ITEM_NAME},
-    [MSG_GIVE_TO_MON]          = {COMPOUND_STRING("{JPN}どうぐを もたせますか?"),         MSG_VAR_NONE},
-    [MSG_PLACED_IN_BAG]        = {COMPOUND_STRING("{JPN}{DYNAMIC 0} を バッグへいれた!"),    MSG_VAR_ITEM_NAME},
+    [MSG_GIVE_TO_MON]          = {COMPOUND_STRING("{JPN}道具を 持たせますか?"),         MSG_VAR_NONE},
+    [MSG_PLACED_IN_BAG]        = {COMPOUND_STRING("{JPN}{DYNAMIC 0} を バッグへ入れた!"),    MSG_VAR_ITEM_NAME},
     [MSG_BAG_FULL]             = {COMPOUND_STRING("{JPN}バッグが いっぱいです!"),           MSG_VAR_NONE},
-    [MSG_PUT_IN_BAG]           = {COMPOUND_STRING("{JPN}どうぐを バッグに いれますか?"),  MSG_VAR_NONE},
-    [MSG_ITEM_IS_HELD]         = {COMPOUND_STRING("{JPN}{DYNAMIC 0} を もたせた!"),   MSG_VAR_ITEM_NAME},
-    [MSG_CHANGED_TO_ITEM]      = {COMPOUND_STRING("{JPN}{DYNAMIC 0} と とりかえた!"),    MSG_VAR_ITEM_NAME},
-    [MSG_CANT_STORE_MAIL]      = {COMPOUND_STRING("{JPN}メールを あずかることは できません!"),      MSG_VAR_NONE},
-    [MSG_SORT_WHICH_BOXES]     = {COMPOUND_STRING("{JPN}どこを ならびかえますか?"),      MSG_VAR_NONE},
-    [MSG_SORT_BY_WHAT]         = {COMPOUND_STRING("{JPN}なにで ならびかえますか?"),      MSG_VAR_NONE},
-    [MSG_SORT_PICK_TYPE]       = {COMPOUND_STRING("{JPN}どの タイプを あつめますか?"),    MSG_VAR_NONE},
-    [MSG_SORT_PICK_MOVE]       = {COMPOUND_STRING("{JPN}どの わざを あつめますか?"),      MSG_VAR_NONE},
-    [MSG_SORT_PICK_ABILITY]    = {COMPOUND_STRING("{JPN}どの とくせいを あつめますか?"),  MSG_VAR_NONE},
-    [MSG_SORT_DONE]            = {COMPOUND_STRING("{JPN}ならびかえました!"),             MSG_VAR_NONE},
+    [MSG_PUT_IN_BAG]           = {COMPOUND_STRING("{JPN}道具を バッグに 入れますか?"),  MSG_VAR_NONE},
+    [MSG_ITEM_IS_HELD]         = {COMPOUND_STRING("{JPN}{DYNAMIC 0} を 持たせた!"),   MSG_VAR_ITEM_NAME},
+    [MSG_CHANGED_TO_ITEM]      = {COMPOUND_STRING("{JPN}{DYNAMIC 0} と 取り替えた!"),    MSG_VAR_ITEM_NAME},
+    [MSG_CANT_STORE_MAIL]      = {COMPOUND_STRING("{JPN}メールを 預かることは できません!"),      MSG_VAR_NONE},
+    [MSG_SORT_WHICH_BOXES]     = {COMPOUND_STRING("{JPN}どこを 並び替えますか?"),      MSG_VAR_NONE},
+    [MSG_SORT_BY_WHAT]         = {COMPOUND_STRING("{JPN}何で 並び替えますか?"),      MSG_VAR_NONE},
+    [MSG_SORT_PICK_TYPE]       = {COMPOUND_STRING("{JPN}どの タイプを 集めますか?"),    MSG_VAR_NONE},
+    [MSG_SORT_PICK_MOVE]       = {COMPOUND_STRING("{JPN}どの 技を 集めますか?"),      MSG_VAR_NONE},
+    [MSG_SORT_PICK_ABILITY]    = {COMPOUND_STRING("{JPN}どの 特性を 集めますか?"),  MSG_VAR_NONE},
+    [MSG_SORT_DONE]            = {COMPOUND_STRING("{JPN}並び替えました!"),             MSG_VAR_NONE},
     [MSG_SORT_NO_MONS]         = {COMPOUND_STRING("{JPN}ポケモンが いません!"),          MSG_VAR_NONE},
 };
 
@@ -8355,58 +8355,58 @@ static void InitMenu(void)
     sStorage->menuWindow.baseBlock = 92;
 }
 
-static const u8 gPCText_Give[] = _("{JPN}もたせる");
+static const u8 gPCText_Give[] = _("{JPN}持たせる");
 
 static const u8 *const sMenuTexts[] =
 {
     [MENU_CANCEL]     = COMPOUND_STRING("{JPN}やめる"),
-    [MENU_STORE]      = COMPOUND_STRING("{JPN}あずける"),
-    [MENU_WITHDRAW]   = COMPOUND_STRING("{JPN}つれていく"),
-    [MENU_MOVE]       = COMPOUND_STRING("{JPN}いれかえる"),
+    [MENU_STORE]      = COMPOUND_STRING("{JPN}預ける"),
+    [MENU_WITHDRAW]   = COMPOUND_STRING("{JPN}連れていく"),
+    [MENU_MOVE]       = COMPOUND_STRING("{JPN}入れ替える"),
     [MENU_SHIFT]      = COMPOUND_STRING("{JPN}つかむ"),
-    [MENU_PLACE]      = COMPOUND_STRING("{JPN}ここにおく"),
-    [MENU_SUMMARY]    = COMPOUND_STRING("{JPN}ようすをみる"),
-    [MENU_RELEASE]    = COMPOUND_STRING("{JPN}にがす"),
+    [MENU_PLACE]      = COMPOUND_STRING("{JPN}ここに置く"),
+    [MENU_SUMMARY]    = COMPOUND_STRING("{JPN}様子を見る"),
+    [MENU_RELEASE]    = COMPOUND_STRING("{JPN}逃がす"),
     [MENU_MARK]       = COMPOUND_STRING("{JPN}マーキング"),
     [MENU_JUMP]       = COMPOUND_STRING("{JPN}ジャンプ"),
-    [MENU_WALLPAPER]  = COMPOUND_STRING("{JPN}かべがみ"),
-    [MENU_NAME]       = COMPOUND_STRING("{JPN}なまえ"),
-    [MENU_TAKE]       = COMPOUND_STRING("{JPN}とる"),
+    [MENU_WALLPAPER]  = COMPOUND_STRING("{JPN}壁紙"),
+    [MENU_NAME]       = COMPOUND_STRING("{JPN}名前"),
+    [MENU_TAKE]       = COMPOUND_STRING("{JPN}取る"),
     [MENU_GIVE]       = gPCText_Give,
     [MENU_GIVE_2]     = gPCText_Give,
-    [MENU_SWITCH]     = COMPOUND_STRING("{JPN}とりかえる"),
+    [MENU_SWITCH]     = COMPOUND_STRING("{JPN}取り替える"),
     [MENU_BAG]        = COMPOUND_STRING("{JPN}バッグへ"),
-    [MENU_INFO]       = COMPOUND_STRING("{JPN}せつめい"),
-    [MENU_SCENERY_1]  = COMPOUND_STRING("{JPN}ふうけい1"),
-    [MENU_SCENERY_2]  = COMPOUND_STRING("{JPN}ふうけい2"),
-    [MENU_SCENERY_3]  = COMPOUND_STRING("{JPN}ふうけい3"),
+    [MENU_INFO]       = COMPOUND_STRING("{JPN}説明"),
+    [MENU_SCENERY_1]  = COMPOUND_STRING("{JPN}風景1"),
+    [MENU_SCENERY_2]  = COMPOUND_STRING("{JPN}風景2"),
+    [MENU_SCENERY_3]  = COMPOUND_STRING("{JPN}風景3"),
     [MENU_ETCETERA]   = COMPOUND_STRING("{JPN}エトセトラ"),
     [MENU_FRIENDS]    = COMPOUND_STRING("{JPN}だいすき"),
-    [MENU_FOREST]     = COMPOUND_STRING("{JPN}もり"),
+    [MENU_FOREST]     = COMPOUND_STRING("{JPN}森"),
     [MENU_CITY]       = COMPOUND_STRING("{JPN}シティ"),
-    [MENU_DESERT]     = COMPOUND_STRING("{JPN}さばく"),
+    [MENU_DESERT]     = COMPOUND_STRING("{JPN}砂漠"),
     [MENU_SAVANNA]    = COMPOUND_STRING("{JPN}サバンナ"),
-    [MENU_CRAG]       = COMPOUND_STRING("{JPN}いわやま"),
-    [MENU_VOLCANO]    = COMPOUND_STRING("{JPN}かざん"),
-    [MENU_SNOW]       = COMPOUND_STRING("{JPN}ゆきやま"),
-    [MENU_CAVE]       = COMPOUND_STRING("{JPN}どうくつ"),
-    [MENU_BEACH]      = COMPOUND_STRING("{JPN}うみべ"),
-    [MENU_SEAFLOOR]   = COMPOUND_STRING("{JPN}かいてい"),
-    [MENU_RIVER]      = COMPOUND_STRING("{JPN}かわ"),
-    [MENU_SKY]        = COMPOUND_STRING("{JPN}そら"),
-    [MENU_POLKADOT]   = COMPOUND_STRING("{JPN}みずたま"),
+    [MENU_CRAG]       = COMPOUND_STRING("{JPN}岩山"),
+    [MENU_VOLCANO]    = COMPOUND_STRING("{JPN}火山"),
+    [MENU_SNOW]       = COMPOUND_STRING("{JPN}雪山"),
+    [MENU_CAVE]       = COMPOUND_STRING("{JPN}洞窟"),
+    [MENU_BEACH]      = COMPOUND_STRING("{JPN}海辺"),
+    [MENU_SEAFLOOR]   = COMPOUND_STRING("{JPN}海底"),
+    [MENU_RIVER]      = COMPOUND_STRING("{JPN}川"),
+    [MENU_SKY]        = COMPOUND_STRING("{JPN}空"),
+    [MENU_POLKADOT]   = COMPOUND_STRING("{JPN}水玉"),
     [MENU_POKECENTER] = COMPOUND_STRING("{JPN}ポケセン"),
-    [MENU_MACHINE]    = COMPOUND_STRING("{JPN}きかい"),
+    [MENU_MACHINE]    = COMPOUND_STRING("{JPN}機械"),
     [MENU_SIMPLE]     = COMPOUND_STRING("{JPN}シンプル"),
-    [MENU_SELECT]     = COMPOUND_STRING("{JPN}えらぶ"),
-    [MENU_SORT]            = COMPOUND_STRING("{JPN}ならびかえ"),
+    [MENU_SELECT]     = COMPOUND_STRING("{JPN}選ぶ"),
+    [MENU_SORT]            = COMPOUND_STRING("{JPN}並び替え"),
     [MENU_SORT_THIS_BOX]   = COMPOUND_STRING("{JPN}このボックス"),
     [MENU_SORT_ALL_BOXES]  = COMPOUND_STRING("{JPN}すべてのボックス"),
-    [MENU_SORT_BY_DEX]     = COMPOUND_STRING("{JPN}ずかんばんごう"),
+    [MENU_SORT_BY_DEX]     = COMPOUND_STRING("{JPN}図鑑番号"),
     [MENU_SORT_BY_KANA]    = COMPOUND_STRING("{JPN}五十音順"),
     [MENU_SORT_BY_TYPE]    = COMPOUND_STRING("{JPN}タイプ"),
-    [MENU_SORT_BY_MOVE]    = COMPOUND_STRING("{JPN}わざ"),
-    [MENU_SORT_BY_ABILITY] = COMPOUND_STRING("{JPN}とくせい"),
+    [MENU_SORT_BY_MOVE]    = COMPOUND_STRING("{JPN}技"),
+    [MENU_SORT_BY_ABILITY] = COMPOUND_STRING("{JPN}特性"),
 };
 
 static void SetMenuText(u8 textId)

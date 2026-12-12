@@ -37,27 +37,27 @@ static int BerryFix_TrySetScene(int);
 static void BerryFix_SetScene(int);
 static void BerryFix_HideScene(void);
 
-static const u8 sText_BerryProgramUpdate[] = _("きのみ しゅうせいプログラム");
+static const u8 sText_BerryProgramUpdate[] = _("きのみ 修正プログラム");
 static const u8 sText_RubySapphire[] = _("ルビー/サファイア");
 static const u8 sText_Emerald[] = _("エメラルド");
 static const u8 sText_BerryProgramWillBeUpdatedPressA[] = _("{JPN}ルビー・サファイアの カートリッジの\n"
-                                                            "きのみプログラムを しゅうせいします\n"
-                                                            "{COLOR RED}{SHADOW LIGHT_RED}Aボタンを おしてください");
-static const u8 sText_EnsureGBAConnectionMatches[] = _("{JPN}ゲームボーイアドバンスが えのとおりに\n"
-                                                       "つながっているか たしかめてください\n"
-                                                       "{COLOR RED}{SHADOW LIGHT_RED}はい: Aボタンを おしてください\n"
-                                                       "いいえ: でんげんを きり やりなおしてください");
+                                                            "きのみプログラムを 修正します\n"
+                                                            "{COLOR RED}{SHADOW LIGHT_RED}Aボタンを 押してください");
+static const u8 sText_EnsureGBAConnectionMatches[] = _("{JPN}ゲームボーイアドバンスが 絵のとおりに\n"
+                                                       "繋がっているか 確かめてください\n"
+                                                       "{COLOR RED}{SHADOW LIGHT_RED}はい: Aボタンを 押してください\n"
+                                                       "いいえ: 電源を 切り やり直してください");
 static const u8 sText_TurnOffPowerHoldingStartSelect[] = _("{JPN}ルビー・サファイアを\n"
-                                                           "STARTと SELECTを おしながら\n"
-                                                           "でんげんを いれてください\n"
-                                                           "うえの えと おなじ がめんに なりますか?");
-static const u8 sText_TransmittingPleaseWait[] = _("{JPN}そうしんちゅうです おまちください\n"
-                                                   "{COLOR RED}{SHADOW LIGHT_RED}でんげんを きったり\n"
-                                                   "つうしんケーブルを ぬいたり\nしないでください");
-static const u8 sText_PleaseFollowInstructionsOnScreen[] = _("{JPN}ルビー・サファイアの がめんの\n"
-                                                             "しじに したがってください");
-static const u8 sText_TransmissionFailureTryAgain[] = _("{JPN}そうしんに しっぱいしました\n"
-                                                        "{COLOR RED}{SHADOW LIGHT_RED}もういちど やりなおしてください");
+                                                           "STARTと SELECTを 押しながら\n"
+                                                           "電源を 入れてください\n"
+                                                           "上の 絵と 同じ 画面に なりますか?");
+static const u8 sText_TransmittingPleaseWait[] = _("{JPN}送信中です お待ちください\n"
+                                                   "{COLOR RED}{SHADOW LIGHT_RED}電源を 切ったり\n"
+                                                   "通信ケーブルを 抜いたり\nしないでください");
+static const u8 sText_PleaseFollowInstructionsOnScreen[] = _("{JPN}ルビー・サファイアの 画面の\n"
+                                                             "指示に 従ってください");
+static const u8 sText_TransmissionFailureTryAgain[] = _("{JPN}送信に 失敗しました\n"
+                                                        "{COLOR RED}{SHADOW LIGHT_RED}もう一度 やり直してください");
 
 static const struct BgTemplate sBerryFixBgTemplates[] = {
     {

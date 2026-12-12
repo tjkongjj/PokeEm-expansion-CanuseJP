@@ -106,14 +106,14 @@ static const u16 sFrontierAiLevels[] =
     FRONTIER_AI_LEVEL_STRONGEST,
 };
 
-static const u8 gText_Option[]             = _("せってい");
-static const u8 gText_TextSpeedSlow[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}おそい");
-static const u8 gText_TextSpeedMid[]       = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}ふつう");
-static const u8 gText_TextSpeedFast[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}はやい");
+static const u8 gText_Option[]             = _("設定");
+static const u8 gText_TextSpeedSlow[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}遅い");
+static const u8 gText_TextSpeedMid[]       = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}普通");
+static const u8 gText_TextSpeedFast[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}速い");
 static const u8 gText_BattleSceneOn[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}あり");
 static const u8 gText_BattleSceneOff[]     = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}なし");
-static const u8 gText_BattleStyleShift[]   = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}いれかえ");
-static const u8 gText_BattleStyleSet[]     = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}かちぬき");
+static const u8 gText_BattleStyleShift[]   = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}入れ替え");
+static const u8 gText_BattleStyleSet[]     = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}勝ち抜き");
 static const u8 gText_SoundMono[]          = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}モノラル");
 static const u8 gText_SoundStereo[]        = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}ステレオ");
 static const u8 gText_FrameType[]          = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}タイプ");
@@ -123,10 +123,10 @@ static const u8 gText_ButtonTypeLR[]       = _("{COLOR GREEN}{SHADOW LIGHT_GREEN
 static const u8 gText_ButtonTypeLEqualsA[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}L=A");
 static const u8 *const sText_FrontierAiLevels[] =
 {
-    COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}かんたん"),
+    COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}簡単"),
     COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}いつもの"),
-    COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}むずかしい"),
-    COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}さいきょう"),
+    COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}難しい"),
+    COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}最強"),
 };
 STATIC_ASSERT(ARRAY_COUNT(sText_FrontierAiLevels) == ARRAY_COUNT(sFrontierAiLevels), FrontierAiLevelNames);
 
@@ -147,8 +147,8 @@ static u32 GetFrontierAiIndex(void)
     }
     return 1; // unknown values play like FRONTIER_AI_LEVEL_NORMAL
 }
-static const u8 gText_BannedAllow[]        = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}みとめる");
-static const u8 gText_BannedForbid[]       = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}みとめない");
+static const u8 gText_BannedAllow[]        = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}認める");
+static const u8 gText_BannedForbid[]       = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}認めない");
 
 static const u16 sOptionMenuText_Pal[] = INCGFX_U16("graphics/interface/option_menu_text.pal", ".gbapal");
 // note: this is only used in the Japanese release
@@ -156,15 +156,15 @@ static const u8 sEqualSignGfx[] = INCGFX_U8("graphics/interface/option_menu_equa
 
 static const u8 *const sOptionMenuItemsNames[MENUITEM_COUNT] =
 {
-    [MENUITEM_TEXTSPEED]   = COMPOUND_STRING("はなしの はやさ"),
-    [MENUITEM_BATTLESCENE] = COMPOUND_STRING("せんとうアニメ"),
-    [MENUITEM_BATTLESTYLE] = COMPOUND_STRING("しあいの ルール"),
-    [MENUITEM_TYPEICONS]   = COMPOUND_STRING("{JPN}タイプひょうじ"),
+    [MENUITEM_TEXTSPEED]   = COMPOUND_STRING("話の 速さ"),
+    [MENUITEM_BATTLESCENE] = COMPOUND_STRING("戦闘アニメ"),
+    [MENUITEM_BATTLESTYLE] = COMPOUND_STRING("試合の ルール"),
+    [MENUITEM_TYPEICONS]   = COMPOUND_STRING("{JPN}タイプ表示"),
     [MENUITEM_SOUND]       = COMPOUND_STRING("サウンド"),
     [MENUITEM_BUTTONMODE]  = COMPOUND_STRING("ボタンモード"),
     [MENUITEM_FRAMETYPE]   = COMPOUND_STRING("ウィンドウ"),
-    [MENUITEM_FRONTIER_AI] = COMPOUND_STRING("AIの つよさ"),
-    [MENUITEM_CANCEL]      = COMPOUND_STRING("もどる"),
+    [MENUITEM_FRONTIER_AI] = COMPOUND_STRING("AIの 強さ"),
+    [MENUITEM_CANCEL]      = COMPOUND_STRING("戻る"),
 };
 
 static const struct WindowTemplate sOptionMenuWinTemplates[] =

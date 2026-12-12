@@ -650,11 +650,11 @@ static void SpriteCB_ReelTimeDuck(struct Sprite *);
 static void SpriteCB_ReelTimeSmoke(struct Sprite *);
 static void SpriteCB_PikaPowerBolt(struct Sprite *);
 
-static const u8 sText_QuitTheGame[] = _("ゲームを やめますか？");
-static const u8 sText_YouveGot9999Coins[] = _("コインが 9,999まい あります。");
-static const u8 sText_YouveRunOutOfCoins[] = _("コインが なくなりました。\nゲームオーバー！");
-static const u8 sText_YouDontHaveThreeCoins[] = _("コインが 3まい ありません。");
-static const u8 sText_ReelTimeHelp[] = _("リールタイム\nマークを ねらって\nとめる チャンス！\nあたえられた かいすうだけ\nリールタイムは つづきます。\nビッグボーナスで おわります。");
+static const u8 sText_QuitTheGame[] = _("ゲームを やめますか?");
+static const u8 sText_YouveGot9999Coins[] = _("コインが 9,999枚 あります");
+static const u8 sText_YouveRunOutOfCoins[] = _("コインが なくなりました\nゲームオーバー!");
+static const u8 sText_YouDontHaveThreeCoins[] = _("コインが 3枚 ありません");
+static const u8 sText_ReelTimeHelp[] = _("リールタイム\nマークを 狙って\n止める チャンス!\n与えられた 回数だけ\nリールタイムは 続きます\nビッグボーナスで 終わります");
 
 // Ewram variables
 static EWRAM_DATA u16 *sMenuGfx = NULL;

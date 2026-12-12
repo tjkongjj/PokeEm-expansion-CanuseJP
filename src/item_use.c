@@ -95,20 +95,20 @@ static void CB2_OpenPokeblockFromBag(void);
 static void ItemUseOnFieldCB_Honey(u8 taskId);
 static bool32 IsValidLocationForVsSeeker(void);
 
-static const u8 sText_CantDismountBike[] = _("{JPN}ここでは おりられない!{PAUSE_UNTIL_PRESS}");
-static const u8 sText_ItemFinderNearby[] = _("おっ!\nマシンが はんのう しているぞ!\pちかくに どうぐが うまってる!！{PAUSE_UNTIL_PRESS}");
-static const u8 sText_ItemFinderOnTop[] = _("マシンが あしもとで\nすごく はんのう しているぞ!{PAUSE_UNTIL_PRESS}");
-static const u8 sText_ItemFinderNothing[] = _("…… …… ふう!\n…… なんにも はんのう しない{PAUSE_UNTIL_PRESS}");
-static const u8 sText_CoinCase[] = _("{JPN}あなたの コイン\n{STR_VAR_1}まい{PAUSE_UNTIL_PRESS}");
-static const u8 sText_PowderQty[] = _("{JPN}こなの りょう {STR_VAR_1}{PAUSE_UNTIL_PRESS}");
-static const u8 sText_BootedUpTM[] = _("わざマシンを きどうした!");
-static const u8 sText_BootedUpHM[] = _("ひでんマシンを きどうした!");
-static const u8 sText_TMHMContainedVar1[] = _("{JPN}なかには {STR_VAR_1}が\nきろくされていた!\p{STR_VAR_1}を\nポケモンに おぼえさせますか?");
-static const u8 sText_UsedVar2WildLured[] = _("{JPN}{PLAYER}は\n{STR_VAR_2}を つかった!\pポケモンと\nそうぐう しやすくなった!{PAUSE_UNTIL_PRESS}");
-static const u8 sText_UsedVar2WildRepelled[] = _("{JPN}{PLAYER}は\n{STR_VAR_2}を つかった!\pポケモンと\nそうぐう しにくくなった!{PAUSE_UNTIL_PRESS}");
-static const u8 sText_PlayedPokeFluteCatchy[] = _("ポケモンのふえを つかった!\pうーん!\nすばらしい ねいろだ!{PAUSE_UNTIL_PRESS}");
-static const u8 sText_PlayedPokeFlute[] = _("ポケモンのふえを つかった!");
-static const u8 sText_PokeFluteAwakenedMon[] = _("ふえのねを きいた\nポケモンは めを さました{PAUSE_UNTIL_PRESS}");
+static const u8 sText_CantDismountBike[] = _("{JPN}ここでは 降りられない!{PAUSE_UNTIL_PRESS}");
+static const u8 sText_ItemFinderNearby[] = _("おっ!\nマシンが 反応 しているぞ!\p近くに 道具が 埋まってる!!{PAUSE_UNTIL_PRESS}");
+static const u8 sText_ItemFinderOnTop[] = _("マシンが 足元で\nすごく 反応 しているぞ!{PAUSE_UNTIL_PRESS}");
+static const u8 sText_ItemFinderNothing[] = _("…… …… ふう!\n…… 何にも 反応 しない{PAUSE_UNTIL_PRESS}");
+static const u8 sText_CoinCase[] = _("{JPN}あなたの コイン\n{STR_VAR_1}枚{PAUSE_UNTIL_PRESS}");
+static const u8 sText_PowderQty[] = _("{JPN}粉の 量 {STR_VAR_1}{PAUSE_UNTIL_PRESS}");
+static const u8 sText_BootedUpTM[] = _("わざマシンを 起動した!");
+static const u8 sText_BootedUpHM[] = _("ひでんマシンを 起動した!");
+static const u8 sText_TMHMContainedVar1[] = _("{JPN}中には {STR_VAR_1}が\n記録されていた!\p{STR_VAR_1}を\nポケモンに 覚えさせますか?");
+static const u8 sText_UsedVar2WildLured[] = _("{JPN}{PLAYER}は\n{STR_VAR_2}を 使った!\pポケモンと\n遭遇 しやすくなった!{PAUSE_UNTIL_PRESS}");
+static const u8 sText_UsedVar2WildRepelled[] = _("{JPN}{PLAYER}は\n{STR_VAR_2}を 使った!\pポケモンと\n遭遇 しにくくなった!{PAUSE_UNTIL_PRESS}");
+static const u8 sText_PlayedPokeFluteCatchy[] = _("ポケモンのふえを 使った!\pうーん!\n素晴らしい 音色だ!{PAUSE_UNTIL_PRESS}");
+static const u8 sText_PlayedPokeFlute[] = _("ポケモンのふえを 使った!");
+static const u8 sText_PokeFluteAwakenedMon[] = _("笛の音を 聞いた\nポケモンは 目を 覚ました{PAUSE_UNTIL_PRESS}");
 
 // EWRAM variables
 EWRAM_DATA static TaskFunc sItemUseOnFieldCB = NULL;
@@ -870,7 +870,7 @@ static void Task_AccessPokemonBoxLink(u8 taskId)
     DestroyTask(taskId);
 }
 
-static const u8 sText_EnterPartyRoamerParkPrompt[] = _("{JPN}「{PLAYER}」の パソコンへ \nせつぞくしますか？");
+static const u8 sText_EnterPartyRoamerParkPrompt[] = _("{JPN}「{PLAYER}」の パソコンへ \n接続しますか?");
 
 static void Task_EnterPartyRoamerPark(u8 taskId)
 {
@@ -1323,9 +1323,9 @@ bool32 CanThrowBall(void)
     return (GetBallThrowableState() == BALL_THROW_ABLE);
 }
 
-static const u8 sText_CantThrowPokeBall_TwoMons[] = _("ボールは なげられない！\nポケモンが 2ひき いる！\p");
-static const u8 sText_CantThrowPokeBall_SemiInvulnerable[] = _("ボールは なげられない！\nポケモンが みえない！\p");
-static const u8 sText_CantThrowPokeBall_Disabled[] = _("いまは ボールを\nつかえない！\p");
+static const u8 sText_CantThrowPokeBall_TwoMons[] = _("ボールは 投げられない!\nポケモンが 2匹 いる!\p");
+static const u8 sText_CantThrowPokeBall_SemiInvulnerable[] = _("ボールは 投げられない!\nポケモンが 見えない!\p");
+static const u8 sText_CantThrowPokeBall_Disabled[] = _("今は ボールを\n使えない!\p");
 void ItemUseInBattle_PokeBall(u8 taskId)
 {
     switch (GetBallThrowableState())
