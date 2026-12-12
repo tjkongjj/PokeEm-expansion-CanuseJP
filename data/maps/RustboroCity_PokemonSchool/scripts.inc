@@ -200,59 +200,59 @@ RustboroCity_PokemonSchool_EventScript_ScottWatchStudents::
 	end
 
 RustboroCity_PokemonSchool_Text_BlackboardListsStatusChanges:
-	.string "こくばんに\nポケモンが たたかってるときに おこる\lたいちょうの へんかに ついて かかれてる$"
+	.string "黒板に\nポケモンが 戦ってるときに 起こる\l体調の 変化に ついて 書かれてる$"
 
 RustboroCity_PokemonSchool_Text_ReadWhichTopic:
-	.string "どの こうもくを みますか?$"
+	.string "どの 項目を 見ますか?$"
 
 RustboroCity_PokemonSchool_Text_ExplainPoison:
-	.string "どくを うけると\nたいりょくが へっていきます\pせんとうのあとも どくは のこるので\nあるくたびに たいりょくが へります\lどくけしで なおしましょう$"
+	.string "毒を 受けると\n体力が 減っていきます\p戦闘のあとも 毒は 残るので\n歩くたびに 体力が 減ります\lどくけしで 治しましょう$"
 
 RustboroCity_PokemonSchool_Text_ExplainParalysis:
-	.string "まひすると すばやさが さがり\nときどき わざが だせなくなります\pたたかい おわっても まひした ままです\nまひなおしで なおしましょう$"
+	.string "麻痺すると 素早さが 下がり\nときどき 技が 出せなくなります\p戦い 終わっても 麻痺した ままです\nまひなおしで 治しましょう$"
 
 RustboroCity_PokemonSchool_Text_ExplainSleep:
-	.string "ねむって しまうと\nその あいだ こうげき できません\pじぶんで めざめることも ありますが\nねむったまま せんとうが おわると\lずっと ねむっています\pねむけざましで おこして あげましょう$"
+	.string "眠って しまうと\nその あいだ 攻撃 できません\p自分で 目覚めることも ありますが\n眠ったまま 戦闘が 終わると\lずっと 眠っています\pねむけざましで 起こして あげましょう$"
 
 RustboroCity_PokemonSchool_Text_ExplainBurn:
-	.string "やけどは こうげきりょくが さがるだけでなく\nたいりょくも どんどん へっていきます\pせんとうが おわっても やけどの ままです\nやけどなおしで なおしましょう$"
+	.string "火傷は 攻撃力が 下がるだけでなく\n体力も どんどん 減っていきます\p戦闘が 終わっても 火傷の ままです\nやけどなおしで 治しましょう$"
 
 RustboroCity_PokemonSchool_Text_ExplainFreeze:
-	.string "こおって しまうと なにも できなくなります\pたたかい おわっても こおりついた ままです\nこおりなおしで とかしましょう$"
+	.string "凍って しまうと 何も できなくなります\p戦い 終わっても 凍りついた ままです\nこおりなおしで 溶かしましょう$"
 
 RustboroCity_PokemonSchool_Text_StudentsWhoDontStudyGetQuickClaw:
-	.string "べんきょうを しない せいとは\nわたくしの ツメの あかを\lせんじて のませるのです!\pきみが べんきょう する しないは\nこの どうぐを つかいこなせるか どうかで\lわかること でしょう!$"
+	.string "勉強を しない 生徒は\nわたくしの ツメの あかを\l煎じて 飲ませるのです!\p君が 勉強 する しないは\nこの 道具を 使いこなせるか どうかで\l分かること でしょう!$"
 
 RustboroCity_PokemonSchool_Text_ExplainQuickClaw:
-	.string "ポケモンに せんせいのツメを もたせると\nときどき ですが すばやくなって\lせんせい こうげきを するのです!\pこのように ポケモンに もたせる\nどうぐの こと だけでも\lべんきょう することは いっぱい なのです!$"
+	.string "ポケモンに せんせいのツメを 持たせると\nときどき ですが 素早くなって\l先制 攻撃を するのです!\pこのように ポケモンに 持たせる\n道具の こと だけでも\l勉強 することは いっぱい なのです!$"
 
 RustboroCity_PokemonSchool_Text_TradingRightNow:
-	.string "いま ともだちと\nポケモンを こうかん してるんだ!$"
+	.string "今 友達と\nポケモンを こうかん してるんだ!$"
 
 RustboroCity_PokemonSchool_Text_AlwaysWantedSeedot:
-	.string "ほしかった タネボーちゃん が\nやっと てに はいるよ!$"
+	.string "ほしかった タネボーちゃん が\nやっと 手に 入るよ!$"
 
 RustboroCity_PokemonSchool_Text_PokemontCantUseManMadeItems:
-	.string "ポケモンも どうぐ もてるけど\nキズぐすりとか どくけしとか\lひとが つくった どうぐは\lつかいかたが わからない みたい$"
+	.string "ポケモンも どうぐ 持てるけど\nキズぐすりとか どくけしとか\l人が 作った どうぐは\l使い方が 分からない みたい$"
 
 RustboroCity_PokemonSchool_Text_ConfusedPokemonAttacksItself:
-	.string "ポケモンの わざで\nこんらん することが あるでしょ?\pこんらん すると たまに まちがえて\nじぶんを こうげき しちゃうの……\pでも いちどでも せんとうから はなれると\nもとに もどるわよ!$"
+	.string "ポケモンの わざで\nこんらん することが あるでしょ?\pこんらん すると たまに まちがえて\n自分を こうげき しちゃうの……\pでも 一度でも せんとうから はなれると\n元に 戻るわよ!$"
 
 RustboroCity_PokemonSchool_Text_PokemonHealItselfWithBerry:
-	.string "……ポケモンに きのみを もたせると\nじぶんで たいりょくを かいふくする\pポケモンが もてる どうぐは\nほかにも たくさん……\pノートを ちゃんと とるのは\nたいへんだなあ……$"
+	.string "……ポケモンに きのみを 持たせると\n自分で 体力を かいふくする\pポケモンが 持てる どうぐは\nほかにも たくさん……\pノートを ちゃんと 取るのは\n大変だなあ……$"
 
 RustboroCity_PokemonSchool_Text_StudentsNotes:
-	.string "このこの ノートだ……\pポケモンは モンスターボールで つかまえて\nどうじに 6ぴき もちあるける\pそうして つかまえた ポケモンを\nそだてて たたかわせる ひとを\lポケモントレーナーと いう\pトレーナーの もくひょうは\nかくちの ポケモンジムに いる\lつよい トレーナーに かつこと!$"
+	.string "このこの ノートだ……\pポケモンは モンスターボールで つかまえて\nどうじに 6ぴき もちあるける\pそうして つかまえた ポケモンを\nそだてて たたかわせる 人を\lポケモントレーナーと いう\pトレーナーの もくひょうは\nかくちの ポケモンジムに いる\l強い トレーナーに 勝つこと!$"
 
 RustboroCity_PokemonSchool_Text_ScottMetAlreadyCut:
-	.string "おや? きみとは たしか\nトウカシティで あった きがするね\pわたしの なまえは エニシダ\pポケモンしょうぶの さいのうを もった\nゆうしゅうな じんざいを もとめて\lかくちを たびして いるのさ\pスクールを のぞきにきた ということは\nきみも トレーナー?\pならば まずは いあいぎりを\nポケモンに おぼえさせると いいね!\pいあいぎりは たしか このまちの\nだれかが もっていた はずだよ$"
+	.string "おや? 君とは 確か\nトウカシティで 会った 気がするね\p私の 名前は エニシダ\pポケモン勝負の 才能を 持った\n優秀な 人材を 求めて\l各地を 旅して いるのさ\pスクールを 覗きにきた ということは\n君も トレーナー?\pならば まずは いあいぎりを\nポケモンに 覚えさせると いいね!\pいあいぎりは 確か この町の\n誰かが 持っていた はずだよ$"
 
 RustboroCity_PokemonSchool_Text_StudentTalentLevelUnknown:
-	.string "エニシダ『うーん ここに いる\nせいとさん たちの さいのうは\lまだまだ みちすう! これから だな!$"
+	.string "エニシダ『うーん ここに いる\n生徒さん たちの 才能は\lまだまだ 未知数! これから だな!$"
 
 RustboroCity_PokemonSchool_Text_ScottStoneBadge:
-	.string "エニシダ『ん それは……\nストーンバッジ だね\lなかなか やるじゃ ないか!\pだけど できれば\nたたかっている ところを みたかったな\lリーグバッジ だけでは きみが\lどんな トレーナー なのかは\lよく わからない からね$"
+	.string "エニシダ『ん それは……\nストーンバッジ だね\lなかなか やるじゃ ないか!\pだけど できれば\n戦っている ところを 見たかったな\lリーグバッジ だけでは 君が\lどんな トレーナー なのかは\lよく 分からない からね$"
 
 RustboroCity_PokemonSchool_Text_ScottMetAlreadyStoneBadge:
-	.string "おや? きみとは たしか\nトウカシティで あった きがするね\pわたしの なまえは エニシダ\pポケモンしょうぶの さいのうを もった\nゆうしゅうな じんざいを もとめて\lかくちを たびして いるのさ\pきみの それは……\nストーンバッジ だね\lトレーナーに なりたてに しては やるね\pだけど できれば\nたたかっている ところを みたかったな\lリーグバッジ だけでは きみが\lどんな トレーナー なのかは\lよく わからない からね$"
+	.string "おや? 君とは 確か\nトウカシティで 会った 気がするね\p私の 名前は エニシダ\pポケモン勝負の 才能を 持った\n優秀な 人材を 求めて\l各地を 旅して いるのさ\p君の それは……\nストーンバッジ だね\lトレーナーに なりたてに しては やるね\pだけど できれば\n戦っている ところを 見たかったな\lリーグバッジ だけでは 君が\lどんな トレーナー なのかは\lよく 分からない からね$"
 

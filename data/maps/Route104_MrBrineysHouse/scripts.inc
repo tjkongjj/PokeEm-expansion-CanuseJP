@@ -95,11 +95,11 @@ Route104_MrBrineysHouse_EventScript_Peeko::
 	end
 
 Route104_MrBrineysHouse_Text_WaitUpPeeko:
-	.string "ハギ『こらこら!\nまて まて ピーコちゃん!"
+	.string "ハギ『こらこら!\n待て 待て ピーコちゃん!"
 	.string "$"
 
 Route104_MrBrineysHouse_Text_ItsYouLetsSailToDewford:
-	.string "おや? きみは たしか ピーコちゃんを\nたすけて くれた {PLAYER}{KUN}!\lそのせつは せわに なったのう!\p……なぬ? ふねに のりたい とな?\pふむふむ?\nムロに てがみを とどけて\lカイナへ にもつを とどける……\lなんだか いそがしいのう きみは\pじゃが それくらい おやすい ごようだ!\nわしに まかせて おきなさい!\lでは まず ムロに むかうとするか!"
+	.string "おや? 君は 確か ピーコちゃんを\n助けて くれた {PLAYER}{KUN}!\lその節は 世話に なったのう!\p……なぬ? 船に 乗りたい とな?\pふむふむ?\nムロに 手紙を 届けて\lカイナへ 荷物を 届ける……\lなんだか 忙しいのう 君は\pじゃが それくらい お安い 御用だ!\nわしに 任せて おきなさい!\lでは まず ムロに 向かうとするか!"
 	.string ""
 	.string ""
 	.string ""
@@ -112,17 +112,17 @@ Route104_MrBrineysHouse_Text_ItsYouLetsSailToDewford:
 	.string "$"
 
 Route104_MrBrineysHouse_Text_SetSailForDewford:
-	.string "ハギ『ムロタウン か\pよっしゃ! いくぞ ピーコちゃん!"
+	.string "ハギ『ムロタウン か\pよっしゃ! 行くぞ ピーコちゃん!"
 	.string "$"
 
 Route104_MrBrineysHouse_Text_DeclineDeliverySail:
-	.string "ハギ『そうかね\nたのまれごとは いいのかね?\pまあ ふねに のる ひつようが あるときは\nいつでも えんりょなく いっておくれ!"
+	.string "ハギ『そうかね\n頼まれごとは いいのかね?\pまあ 船に 乗る 必要が あるときは\nいつでも 遠慮なく 言っておくれ!"
 	.string ""
 	.string ""
 	.string "$"
 
 Route104_MrBrineysHouse_Text_NeedToMakeDeliveriesSailToDewford:
-	.string "ハギ『きみの いいたいことは わかっとる!\pムロに てがみを とどけて\nカイナへ にもつを とどけるんだろう\pそれくらい おやすい ごようだ!\nわしに まかせて おきなさい!\lでは まず ムロに むかうとするか!"
+	.string "ハギ『君の 言いたいことは 分かっとる!\pムロに 手紙を 届けて\nカイナへ 荷物を 届けるんだろう\pそれくらい お安い 御用だ!\nわしに 任せて おきなさい!\lでは まず ムロに 向かうとするか!"
 	.string ""
 	.string ""
 	.string ""
@@ -130,7 +130,7 @@ Route104_MrBrineysHouse_Text_NeedToMakeDeliveriesSailToDewford:
 	.string "$"
 
 Route104_MrBrineysHouse_Text_NeedToDeliverPackageSailToDewford:
-	.string "ハギ『きみの いいたいことは わかっとる!\pカイナの クスノキさんに\nにもつを とどけるんだろう\pそれくらい おやすい ごようだ!\nわしに まかせて おきなさい!\lでは まず ムロに むかうとするか!"
+	.string "ハギ『君の 言いたいことは 分かっとる!\pカイナの クスノキさんに\n荷物を 届けるんだろう\pそれくらい お安い 御用だ!\nわしに 任せて おきなさい!\lでは まず ムロに 向かうとするか!"
 	.string ""
 	.string ""
 	.string ""
@@ -138,12 +138,12 @@ Route104_MrBrineysHouse_Text_NeedToDeliverPackageSailToDewford:
 	.string "$"
 
 Route104_MrBrineysHouse_Text_WhereAreWeBound:
-	.string "ハギ『やあ! きみのため なら\nいつでも ふねを だそう!\pきみが いきたいのは どこ かな?"
+	.string "ハギ『やあ! 君のため なら\nいつでも 船を 出そう!\p君が 行きたいのは どこ かな?"
 	.string ""
 	.string "$"
 
 Route104_MrBrineysHouse_Text_TellMeWheneverYouWantToSail:
-	.string "ハギ『そうか…… きみは\nピーコちゃんの いのちの おんじんだ\pふねに のる ひつようが あるときは\nいつでも えんりょなく いっておくれ!"
+	.string "ハギ『そうか…… 君は\nピーコちゃんの 命の 恩人だ\p船に 乗る 必要が あるときは\nいつでも 遠慮なく 言っておくれ!"
 	.string ""
 	.string ""
 	.string "$"

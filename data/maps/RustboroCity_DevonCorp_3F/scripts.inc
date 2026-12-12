@@ -196,7 +196,7 @@ RustboroCity_DevonCorp_3F_EventScript_RareRocksDisplay::
 	end
 
 RustboroCity_DevonCorp_3F_Text_MrStoneIHaveFavor:
-	.string "わしが デボン コーポレーション\nしゃちょうの ツワブキ だ!\pきみの ことは さっき きいたよ!\pなんでも うちの けんきゅういんを\n2ども たすけてくれた とか\p……で そんな すごい きみに\nたのみごとを したいのだ!\pきみは にもつを とどけに\nカイナの ぞうせんじょに いくんだろう?\pその とちゅうに\nムロタウンにも よって ほしいのだよ!\pいやー ムロタウンに\nダイゴという おとこが いるはずでね\lちょいと てがみを とどけてほしいのだ!"
+	.string "わしが デボン コーポレーション\n社長の ツワブキ だ!\p君の ことは さっき 聞いたよ!\pなんでも うちの 研究員を\n2度も 助けてくれた とか\p……で そんな すごい 君に\n頼みごとを したいのだ!\p君は 荷物を 届けに\nカイナの 造船所に 行くんだろう?\pその 途中に\nムロタウンにも 寄って ほしいのだよ!\pいやー ムロタウンに\nダイゴという 男が いるはずでね\lちょいと 手紙を 届けてほしいのだ!"
 	.string ""
 	.string ""
 	.string ""
@@ -212,18 +212,18 @@ RustboroCity_DevonCorp_3F_Text_MrStoneIHaveFavor:
 	.string "$"
 
 RustboroCity_DevonCorp_3F_Text_MrStoneWantYouToHaveThis:
-	.string "ツワブキ『もちろん わしは\nすごーい しゃちょうで あるからな!\pただで おねがいすると いうような\nケチな まねは しないのだ!\pきみに こいつを プレゼントしよう!"
+	.string "ツワブキ『もちろん わしは\nすごーい 社長で あるからな!\pただで お願いすると いうような\nケチな 真似は しないのだ!\p君に こいつを プレゼントしよう!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 RustboroCity_DevonCorp_3F_Text_ReceivedPokenav:
-	.string "{PLAYER}は\nポケナビを てにいれた!"
+	.string "{PLAYER}は\nポケナビを 手に入れた!"
 	.string "$"
 
 RustboroCity_DevonCorp_3F_Text_MrStoneExplainPokenavRestUp:
-	.string "ツワブキ『そいつは……\pポケモン ナビゲーター!\nりゃくして ポケナビ といってな\pぼうけんを する トレーナーの\nひつじゅひん なのだよ!\pそいつで ホウエンマップを みれば\nムロや カイナの ばしょ だって\lばっちり わかると いうものだ!\p……さいきんは アクアだの マグマだの\nといった あやしげな れんちゅうが\lあちこちで わるさを してるらしい\pまずは ひとやすみ していきなさい!"
+	.string "ツワブキ『そいつは……\pポケモン ナビゲーター!\n略して ポケナビ といってな\p冒険を する トレーナーの\n必需品 なのだよ!\pそいつで ホウエンマップを 見れば\nムロや カイナの 場所 だって\lばっちり わかると いうものだ!\p……最近は アクアだの マグマだの\nといった 怪しげな 連中が\lあちこちで 悪さを してるらしい\pまずは 一休み していきなさい!"
 	.string ""
 	.string ""
 	.string ""
@@ -237,34 +237,34 @@ RustboroCity_DevonCorp_3F_Text_MrStoneExplainPokenavRestUp:
 	.string "$"
 
 RustboroCity_DevonCorp_3F_Text_MrStoneGoWithCautionAndCare:
-	.string "ツワブキ『それでは {PLAYER}{KUN}\nじゅうぶん きをつけて いくのだよ!"
+	.string "ツワブキ『それでは {PLAYER}{KUN}\n十分 気をつけて 行くのだよ!"
 	.string "$"
 
 RustboroCity_DevonCorp_3F_Text_CountingOnYou:
-	.string "ツワブキ『よろしく たのむよ!$"
+	.string "ツワブキ『よろしく 頼むよ!$"
 
 RustboroCity_DevonCorp_3F_Text_ThankYouForDeliveringLetter:
-	.string "ツワブキ『てがみを とどけて くれたんだね\nいやいや ありがとう!\pこいつは おれい だよ\nトレーナーの きみに やくだつ はずだ!"
+	.string "ツワブキ『手紙を 届けて くれたんだね\nいやいや ありがとう!\pこいつは お礼 だよ\nトレーナーの 君に 役立つ はずだ!"
 	.string ""
 	.string ""
 	.string "$"
 
 RustboroCity_DevonCorp_3F_Text_ExplainExpShare:
-	.string "ツワブキ『がくしゅうそうちを もたせた\nポケモンは しょうぶを しなくても\lけいけんちを わけて もらえる!\pよわい ポケモンを そだてるのに\nなかなか べんりな どうぐ なのだよ!"
+	.string "ツワブキ『がくしゅうそうちを 持たせた\nポケモンは 勝負を しなくても\l経験値を 分けて もらえる!\p弱い ポケモンを 育てるのに\nなかなか 便利な 道具 なのだよ!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 RustboroCity_DevonCorp_3F_Text_NotFamiliarWithTrends:
-	.string "ツワブキ『わたしは わかいころ から\nしごと ばかり だったから\lいまいち わからんのだが……\pわかものは やはり トレーナーとして\nポケモンリーグを めざす もの なのかね"
+	.string "ツワブキ『私は 若いころ から\n仕事 ばかり だったから\lいまいち わからんのだが……\p若者は やはり トレーナーとして\nポケモンリーグを 目指す もの なのかね"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 RustboroCity_DevonCorp_3F_Text_ThisIs3rdFloorWaitHere:
-	.string "ここが デボン コーポレーション 3かい\nしゃちょうの おへや なのよね!\pいやー! きみには\nかんしゃ かんげき あめ あられ なのです\pところで…… きみが\nとりもどしてくれた にもつ\pそいつを カイナシティの ぞうせんじょ\nつまり ふねの こうじょうへ\lとどけて ほしいのです!\pまた おかしな やつらに\nうばわれては たまりません からね\pえへへ……\nよろしく おねがい しますよ\pちょっと まっていて くださいね"
+	.string "ここが デボン コーポレーション 3階\n社長の お部屋 なのよね!\pいやー! 君には\n感謝 感激 雨 あられ なのです\pところで…… 君が\n取り戻してくれた 荷物\pそいつを カイナシティの 造船所\nつまり 船の 工場へ\l届けて ほしいのです!\pまた おかしな やつらに\n奪われては たまりません からね\pえへへ……\nよろしく お願い しますよ\pちょっと 待っていて くださいね"
 	.string ""
 	.string ""
 	.string ""
@@ -280,7 +280,7 @@ RustboroCity_DevonCorp_3F_Text_ThisIs3rdFloorWaitHere:
 	.string "$"
 
 RustboroCity_DevonCorp_3F_Text_WordWithPresidentComeWithMe:
-	.string "しゃちょうが ぜひ\nおはなし したいそうです\pわたしに ついて きてください"
+	.string "社長が ぜひ\nお話し したいそうです\p私に ついて 来てください"
 	.string ""
 	.string "$"
 
@@ -288,17 +288,17 @@ RustboroCity_DevonCorp_3F_Text_PleaseGoAhead:
 	.string "ささ どうぞ!$"
 
 RustboroCity_DevonCorp_3F_Text_VisitCaptSternShipyard:
-	.string "カイナの ぞうせんじょ には\nクスノキさん という ひとが いるから\lかれを たずねていくと いいですよ!"
+	.string "カイナの 造船所 には\nクスノキさん という 人が いるから\l彼を 尋ねていくと いいですよ!"
 	.string ""
 	.string "$"
 
 RustboroCity_DevonCorp_3F_Text_RepeatAndTimerHugelyPopular:
-	.string "デボンの しんせいひん\nリピートボールと タイマーボール\lトレーナーに だいにんき なのよね!"
+	.string "デボンの 新製品\nリピートボールと タイマーボール\lトレーナーに 大人気 なのよね!"
 	.string ""
 	.string "$"
 
 RustboroCity_DevonCorp_3F_Text_RareRocksDisplay:
-	.string "しゃちょうの あつめた\nめずらしい いしが かざってある!"
+	.string "社長の 集めた\n珍しい 石が 飾ってある!"
 	.string "$"
 
 

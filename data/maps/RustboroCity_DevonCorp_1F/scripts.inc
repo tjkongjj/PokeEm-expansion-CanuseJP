@@ -79,23 +79,23 @@ RustboroCity_DevonCorp_1F_EventScript_ProductsDisplay::
 	end
 
 RustboroCity_DevonCorp_1F_Text_WelcomeToDevonCorp:
-	.string "いらっしゃいませ!\nデボン コーポレーション です!\pみなさまの せいかつに やくだつ\nどうぐや くすりを おつくりしてます!"
+	.string "いらっしゃいませ!\nデボン コーポレーション です!\p皆さまの 生活に 役立つ\n道具や 薬を お作りしてます!"
 	.string ""
 	.string ""
 	.string "$"
 
 RustboroCity_DevonCorp_1F_Text_StaffGotRobbed:
-	.string "ドジな けんきゅういんが\nにもつを とられちゃって……"
+	.string "ドジな 研究員が\n荷物を 取られちゃって……"
 	.string "$"
 
 RustboroCity_DevonCorp_1F_Text_ThoseShoesAreOurProduct:
-	.string "おっ! ランニングシューズ!\pじぶんたちの かいしゃの しょうひんを\nじっさいに つかっている ひとを みると\lすごく うれしくなるよね!"
+	.string "おっ! ランニングシューズ!\p自分たちの 会社の 商品を\n実際に 使っている 人を 見ると\lすごく うれしくなるよね!"
 	.string ""
 	.string ""
 	.string "$"
 
 RustboroCity_DevonCorp_1F_Text_RobberWasntVeryBright:
-	.string "たしかに あの にもつは\nだいじな もの だけど\lほかの ひとが ぬすんでいっても\lつかえないと おもうんだよね\pぼくの すいりでは あの どろぼう……\nたんなる マヌケ なんじゃないかな?"
+	.string "確かに あの 荷物は\n大事な もの だけど\l他の 人が 盗んでいっても\l使えないと 思うんだよね\p僕の 推理では あの 泥棒……\n単なる マヌケ なんじゃないかな?"
 	.string ""
 	.string ""
 	.string ""
@@ -103,23 +103,23 @@ RustboroCity_DevonCorp_1F_Text_RobberWasntVeryBright:
 	.string "$"
 
 RustboroCity_DevonCorp_1F_Text_SoundsLikeStolenGoodsRecovered:
-	.string "どうやら デボンのにもつは\nもどってきた らしいね"
+	.string "どうやら デボンの荷物は\n戻ってきた らしいね"
 	.string "$"
 
 RustboroCity_DevonCorp_1F_Text_OnlyAuthorizedPeopleEnter:
-	.string "おっと かんけいしゃ いがいの かたは\nここから さきには はいれませんよ!"
+	.string "おっと 関係者 以外の 方は\nここから 先には 入れませんよ!"
 	.string "$"
 
 RustboroCity_DevonCorp_1F_Text_HowCouldWeGetRobbed:
-	.string "どろぼうに にもつを うばわれるなんて\nなんて ドジなんだろう……"
+	.string "泥棒に 荷物を 奪われるなんて\nなんて ドジなんだろう……"
 	.string "$"
 
 RustboroCity_DevonCorp_1F_Text_YoureAlwaysWelcomeHere:
-	.string "やあ!\nきみなら いつでも だいかんげい だよ!"
+	.string "やあ!\n君なら いつでも 大歓迎 だよ!"
 	.string "$"
 
 RustboroCity_DevonCorp_1F_Text_RocksMetalDisplay:
-	.string "いしや きんぞくの サンプルが\nガラスケースの なかに ならんでいる!\pパネルに せつめいが かいてあるから\nよんでみよう……\p「デボン コーポレーションは もともと\n やまから いしを きりだしたり\p さてつから てつざいを つくるために\n せつりつ された かいしゃ です」\p「やがて デボン コーポレーションは\n ざいりょう だけに とどまらず\p さまざまな こうぎょう せいひんも\n つくるように なったのです」"
+	.string "石や 金属の サンプルが\nガラスケースの 中に 並んでいる!\pパネルに 説明が 書いてあるから\n読んでみよう……\p「デボン コーポレーションは もともと\n 山から 石を 切り出したり\p 砂鉄から 鉄材を 作るために\n 設立 された 会社 です」\p「やがて デボン コーポレーションは\n 材料 だけに とどまらず\p さまざまな 工業 製品も\n 作るように なったのです」"
 	.string ""
 	.string ""
 	.string ""
@@ -133,7 +133,7 @@ RustboroCity_DevonCorp_1F_Text_RocksMetalDisplay:
 	.string "$"
 
 RustboroCity_DevonCorp_1F_Text_ProductDisplay:
-	.string "いろんな どうぐの しさくひんが\nガラスケースの なかに ならんでいる!\pパネルに せつめいが かいてあるから\nよんでみよう……\p「げんざい デボン コーポレーションでは\n こうぎょう せいひんの ほかにも\l にちようひんや くすりなど\p ひとびとの くらしに やくだつ ものを\n かいはつ しています」\p「また げんざいでは モンスターボールや\n ポケナビなどの トレーナーようひんも\l てがけるように なりました」"
+	.string "いろんな 道具の 試作品が\nガラスケースの 中に 並んでいる!\pパネルに 説明が 書いてあるから\n読んでみよう……\p「現在 デボン コーポレーションでは\n 工業 製品の ほかにも\l 日用品や 薬など\p 人々の 暮らしに 役立つ ものを\n 開発 しています」\p「また 現在では モンスターボールや\n ポケナビなどの トレーナー用品も\l 手がけるように なりました」"
 	.string ""
 	.string ""
 	.string ""

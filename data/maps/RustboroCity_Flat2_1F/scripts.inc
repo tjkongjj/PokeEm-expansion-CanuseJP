@@ -16,7 +16,7 @@ RustboroCity_Flat2_1F_EventScript_Skitty::
 	end
 
 RustboroCity_Flat2_1F_Text_DevonWorkersLiveHere:
-	.string "ここには デボン コーポレーションの\nしゃいんの みなさんが すんでるのですよ$"
+	.string "ここには デボン コーポレーションの\n社員の 皆さんが 住んでるのですよ$"
 
 RustboroCity_Flat2_1F_Text_Skitty:
 	.string "エネコ『ぎゃー!!$"

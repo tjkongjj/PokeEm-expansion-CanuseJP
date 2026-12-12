@@ -104,7 +104,7 @@ RustboroCity_Gym_EventScript_RegisterRoxanne::
 	end
 
 RustboroCity_Gym_Text_GymGuideAdvice:
-	.string "げんき しとぉや!!\pいきなり だが きみぃ!\nチャンピオンを めざして みないか!\pぼくは トレーナー じゃないけど\nかつ ために ばっちり\lアドバイス できる!\pよし きまった! いっしょに\nポケモン チャンピオン めざそう!\pトレーナーの もくてき といえば\nジムバッジを あつめること だろう\lだが ジムリーダーは てごわい!\pそこで ぼくの でばん というわけだ!\nきみに ばっちり アドバイス するよ!\pここの ジムリーダー ツツジは\nいわタイプの ポケモンの つかいて!\pいわタイプは がんじょう だけど\nみずタイプや くさタイプの\lこうげきは にがて なんだよ!\pジムリーダーに かてたら\nまた ぼくに はなしかけて くれよ!\pじゃ きばってこォー!!"
+	.string "元気 しとぉや!!\pいきなり だが 君ぃ!\nチャンピオンを 目指して みないか!\p僕は トレーナー じゃないけど\n勝つ ために ばっちり\lアドバイス できる!\pよし 決まった! 一緒に\nポケモン チャンピオン 目指そう!\pトレーナーの 目的 といえば\nジムバッジを 集めること だろう\lだが ジムリーダーは 手強い!\pそこで 僕の 出番 というわけだ!\n君に ばっちり アドバイス するよ!\pここの ジムリーダー ツツジは\n岩タイプの ポケモンの 使い手!\p岩タイプは 頑丈 だけど\n水タイプや 草タイプの\l攻撃は 苦手 なんだよ!\pジムリーダーに 勝てたら\nまた 僕に 話しかけて くれよ!\pじゃ 気張ってこォー!!"
 	.string ""
 	.string ""
 	.string ""
@@ -127,7 +127,7 @@ RustboroCity_Gym_Text_GymGuideAdvice:
 	.string "$"
 
 RustboroCity_Gym_Text_GymGuidePostVictory:
-	.string "うおォ! みごとな しょうり!!\nぼくの おうえんが よかったのか!?\pよし! きみの\nトレーナーカードを みたまえ!\pさっき てにいれた ストーンバッジが\nきちんと きろく されている だろう\pつまり……\pきみは チャンピオンへの かいだんを\nいっぽ のぼったんだ!\pごったましィー!!"
+	.string "うおォ! 見事な 勝利!!\n僕の 応援が よかったのか!?\pよし! 君の\nトレーナーカードを 見たまえ!\pさっき 手に入れた ストーンバッジが\nきちんと 記録 されている だろう\pつまり……\p君は チャンピオンへの 階段を\n一歩 登ったんだ!\pごったましィー!!"
 	.string ""
 	.string ""
 	.string ""
@@ -139,42 +139,42 @@ RustboroCity_Gym_Text_GymGuidePostVictory:
 	.string "$"
 
 RustboroCity_Gym_Text_JoshIntro:
-	.string "ジム トレーナーを なめるなよ!\nじつりょくの ちがいを みせてやる!"
+	.string "ジム トレーナーを なめるなよ!\n実力の 違いを 見せてやる!"
 	.string "$"
 
 RustboroCity_Gym_Text_JoshDefeat:
-	.string "じつりょくが ちがいすぎた……!$"
+	.string "実力が 違いすぎた……!$"
 
 RustboroCity_Gym_Text_JoshPostBattle:
-	.string "いわタイプの おそろしさ\nまだまだ こんな ものじゃない!"
+	.string "岩タイプの おそろしさ\nまだまだ こんな ものじゃない!"
 	.string "$"
 
 RustboroCity_Gym_Text_TommyIntro:
-	.string "ボクに かてる じつりょくが ないと\nツツジさん には ぜったい かなわないよ!"
+	.string "ボクに 勝てる 実力が ないと\nツツジさん には ぜったい かなわないよ!"
 	.string "$"
 
 RustboroCity_Gym_Text_TommyDefeat:
-	.string "すごい じつりょくだ!$"
+	.string "すごい 実力だ!$"
 
 RustboroCity_Gym_Text_TommyPostBattle:
-	.string "ツツジさんは ボクの すうばい つよい!\nゆだん しない ほうが いいよ!"
+	.string "ツツジさんは ボクの すうばい 強い!\nゆだん しない ほうが いいよ!"
 	.string "$"
 
 RustboroCity_Gym_Text_MarcIntro:
-	.string "こんな まちなか でも\nいわタイプで おおあばれだ!"
+	.string "こんな 町中 でも\n岩タイプで 大暴れだ!"
 	.string "$"
 
 RustboroCity_Gym_Text_MarcDefeat:
-	.string "おおーっ!\nいきの いい ちょうせんしゃ だな!"
+	.string "おおーっ!\n勢いの いい 挑戦者 だな!"
 	.string "$"
 
 RustboroCity_Gym_Text_MarcPostBattle:
-	.string "わかくして いわタイプに\nめを つける なんて\lうちの ジムリーダーは センスが いいぜ!"
+	.string "若くして 岩タイプに\n目を つける なんて\lうちの ジムリーダーは センスが いいぜ!"
 	.string ""
 	.string "$"
 
 RustboroCity_Gym_Text_RoxanneIntro:
-	.string "わたくし カナズミ ポケモンジム\nリーダーの ツツジ といいます\pトレーナーズ スクールで\nまなんだこと しょうぶに いかしたくて\lジムリーダーに なったの\pあなた どのような ポケモンで\nどんなふうに たたかうのか\lわたくしに おしえて くださるかしら?"
+	.string "わたくし カナズミ ポケモンジム\nリーダーの ツツジ といいます\pトレーナーズ スクールで\n学んだこと 勝負に 生かしたくて\lジムリーダーに なったの\pあなた どのような ポケモンで\nどんなふうに 戦うのか\lわたくしに 教えて くださるかしら?"
 	.string ""
 	.string ""
 	.string ""
@@ -184,7 +184,7 @@ RustboroCity_Gym_Text_RoxanneIntro:
 	.string "$"
 
 RustboroCity_Gym_Text_RoxanneDefeat:
-	.string "わたくし まけたのね……\pもっと おおくの ことを\nまなぶ ひつようが あるみたい……\pわかりましたわ\pポケモンリーグの きまりでは\nジムリーダーに かった トレーナーに\lこれを わたすことに なっています\pどうぞ ポケモンリーグ こうにんの\nストーンバッジ うけとって ください"
+	.string "わたくし 負けたのね……\pもっと 多くの ことを\n学ぶ 必要が あるみたい……\p分かりましたわ\pポケモンリーグの 決まりでは\nジムリーダーに 勝った トレーナーに\lこれを 渡すことに なっています\pどうぞ ポケモンリーグ 公認の\nストーンバッジ 受け取って ください"
 	.string ""
 	.string ""
 	.string ""
@@ -198,7 +198,7 @@ RustboroCity_Gym_Text_ReceivedStoneBadge:
 	.string "{PLAYER}は ツツジから\nストーンバッジを もらった!$"
 
 RustboroCity_Gym_Text_StoneBadgeInfoTakeThis:
-	.string "ストーンバッジ には あなたの\nポケモンの こうげきりょくを\lたかめる こうかが あるの\pあと たたかっていない ときでも\nひでんわざの いあいぎり が\lつかえるようにも なるわ\pそれから……\nこれも もっていって ください"
+	.string "ストーンバッジ には あなたの\nポケモンの 攻撃力を\l高める 効果が あるの\pあと 戦っていない ときでも\nひでんわざの いあいぎり が\l使えるようにも なるわ\pそれから……\nこれも 持っていって ください"
 	.string ""
 	.string ""
 	.string ""
@@ -208,7 +208,7 @@ RustboroCity_Gym_Text_StoneBadgeInfoTakeThis:
 	.string "$"
 
 RustboroCity_Gym_Text_ExplainRockTomb:
-	.string "その わざマシン39の なかには\nがんせきふうじが はいっているわ\pいわを あいてに むかって おとして\nダメージを あたえる だけでなくて\lすばやさも さげる わざ なの\pちなみに\nわざマシンを つかえば ポケモンに\lいっしゅんで わざを おしえられるの\pただし つかいすて だから\nつかうときは よく かんがえてね"
+	.string "その わざマシン39の 中には\nがんせきふうじが 入っているわ\p岩を 相手に 向かって 落として\nダメージを 与える だけでなくて\l素早さも 下げる 技 なの\pちなみに\nわざマシンを 使えば ポケモンに\l一瞬で 技を 教えられるの\pただし 使い捨て だから\n使うときは よく 考えてね"
 	.string ""
 	.string ""
 	.string ""
@@ -220,7 +220,7 @@ RustboroCity_Gym_Text_ExplainRockTomb:
 	.string "$"
 
 RustboroCity_Gym_Text_RoxannePostBattle:
-	.string "それだけ つよいなら\nほかの ポケモンジムにも\lちょうせん したら どうかしら?\pおおくの トレーナーと\nしょうぶを することで\lさまざまなこと まなべるはずよ"
+	.string "それだけ 強いなら\nほかの ポケモンジムにも\l挑戦 したら どうかしら?\p多くの トレーナーと\n勝負を することで\l様々なこと 学べるはずよ"
 	.string ""
 	.string ""
 	.string ""
@@ -231,12 +231,12 @@ RustboroCity_Gym_Text_GymStatue:
 	.string "カナズミシティ ポケモンジム$"
 
 RustboroCity_Gym_Text_GymStatueCertified:
-	.string "カナズミシティ ポケモンジム\pツツジ にんてい トレーナー!\n{PLAYER}"
+	.string "カナズミシティ ポケモンジム\pツツジ 認定 トレーナー!\n{PLAYER}"
 	.string ""
 	.string "$"
 
 RustboroCity_Gym_Text_RoxanneRegisterCall:
-	.string "{JPN}…… …… ……\n…… …… …… ピッ!\pツツジ『あっ {PLAYER}さん ですか?\nわたくし カナズミの ツツジです!\pトウキさんから ききましたよぉ\nあなた すごい いきおいで\lかちすすんで いるらしい ですね!\pこちらも まけっぱなしでは いられません\nもういちど ジムを きたえなおして\lいつかまた ちょうせんを うけますよ!\pそのひが くるのを\nどうぞ まっていて くださいね!\p…… …… ……\n…… …… …… ツー"
+	.string "{JPN}…… …… ……\n…… …… …… ピッ!\pツツジ『あっ {PLAYER}さん ですか?\nわたくし カナズミの ツツジです!\pトウキさんから 聞きましたよぉ\nあなた すごい 勢いで\l勝ち進んで いるらしい ですね!\pこちらも 負けっぱなしでは いられません\nもう一度 ジムを 鍛え直して\lいつかまた 挑戦を 受けますよ!\pその日が 来るのを\nどうぞ 待っていて くださいね!\p…… …… ……\n…… …… …… ツー"
 	.string ""
 	.string ""
 	.string ""
@@ -252,11 +252,11 @@ RustboroCity_Gym_Text_RoxanneRegisterCall:
 	.string "$"
 
 RustboroCity_Gym_Text_RegisteredRoxanne:
-	.string "ジムリーダー ツツジを\nポケナビに とうろく した!"
+	.string "ジムリーダー ツツジを\nポケナビに 登録 した!"
 	.string "$"
 
 RustboroCity_Gym_Text_RoxannePreRematch:
-	.string "ツツジ『また おめにかかれましたね\nジムリーダーの ツツジ です\pあれから おたがいに\nいくつもの しょうぶを けいけんし\lどれほど つよく なれたのか……\pさあ おてあわせ ねがいます!"
+	.string "ツツジ『また お目にかかれましたね\nジムリーダーの ツツジ です\pあれから お互いに\nいくつもの 勝負を 経験し\lどれほど 強く なれたのか……\pさあ お手合わせ 願います!"
 	.string ""
 	.string ""
 	.string ""
@@ -264,17 +264,17 @@ RustboroCity_Gym_Text_RoxannePreRematch:
 	.string "$"
 
 RustboroCity_Gym_Text_RoxanneRematchDefeat:
-	.string "くうぅ……\nまたしても わたくしの まけ……"
+	.string "くうぅ……\nまたしても わたくしの 負け……"
 	.string "$"
 
 RustboroCity_Gym_Text_RoxannePostRematch:
-	.string "ツツジ『まだまだ ポケモン しょうぶは\nまなぶことが たくさん あるのですね\pわたくし…… ポケモン しょうぶが\nますます すきに なりましたよ!"
+	.string "ツツジ『まだまだ ポケモン 勝負は\n学ぶことが たくさん あるのですね\pわたくし…… ポケモン 勝負が\nますます 好きに なりましたよ!"
 	.string ""
 	.string ""
 	.string "$"
 
 RustboroCity_Gym_Text_RoxanneRematchNeedTwoMons:
-	.string "ツツジ『また おめにかかれましたね\nジムリーダーの ツツジ です\pあれから おたがいに\nいくつもの しょうぶを けいけんし\lどれほど つよく なれたのか……\p……あら? たたかえる ポケモンを\n1ひきしか もっていませんね\pどうぞ 2ひき いじょうの\nポケモンを もって きてください"
+	.string "ツツジ『また お目にかかれましたね\nジムリーダーの ツツジ です\pあれから お互いに\nいくつもの 勝負を 経験し\lどれほど 強く なれたのか……\p……あら? 戦える ポケモンを\n1匹しか 持っていませんね\pどうぞ 2匹 以上の\nポケモンを 持って きてください"
 	.string ""
 	.string ""
 	.string ""

@@ -22,11 +22,11 @@ RustboroCity_Flat2_2F_EventScript_GavePremierBall::
 	end
 
 RustboroCity_Flat2_2F_Text_DevonWasTinyInOldDays:
-	.string "デボンもな むかしは\nちいさな ちいさな かいしゃ だったわい$"
+	.string "デボンもな 昔は\n小さな 小さな 会社 だったわい$"
 
 RustboroCity_Flat2_2F_Text_MyDaddyMadeThisYouCanHaveIt:
-	.string "おとうさんは かいしゃで おしごと!\pこれ おとうさんが つくったんだぜ!\nでも ぼく まだ つかえないから あげるよ$"
+	.string "お父さんは 会社で お仕事!\pこれ お父さんが 作ったんだぜ!\nでも ぼく まだ 使えないから あげるよ$"
 
 RustboroCity_Flat2_2F_Text_GoingToWorkAtDevonToo:
-	.string "おとうさんは かいしゃで おしごと!\pぼくも おおきく なったら\nデボンで はたらくんだ!$"
+	.string "お父さんは 会社で お仕事!\pぼくも 大きく なったら\nデボンで はたらくんだ!$"
 

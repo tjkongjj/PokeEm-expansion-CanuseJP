@@ -21,10 +21,10 @@ RustboroCity_House3_EventScript_Pekachu::
 	end
 
 RustboroCity_House3_Text_IGivePerfectlySuitedNicknames:
-	.string "じぶんの ポケモンには\nぴったりの ニックネームを つけるんじゃ\lいわゆる おりじなりてぃ じゃ!$"
+	.string "自分の ポケモンには\nぴったりの ニックネームを つけるんじゃ\lいわゆる おりじなりてぃ じゃ!$"
 
 RustboroCity_House3_Text_NamingPikachuPekachu:
-	.string "だからって ピカチュウに\n「ペカチュウ」って つけても\lほとんど かわって ないでしょうに……\pまあ わかりやすいのも\nニックネームには だいじ ですけどねぇ$"
+	.string "だからって ピカチュウに\n「ペカチュウ」って つけても\lほとんど 変わって ないでしょうに……\pまあ 分かりやすいのも\nニックネームには 大事 ですけどねぇ$"
 
 RustboroCity_House3_Text_Pekachu:
 	.string "ペカチュウ『ぺかー!$"

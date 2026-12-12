@@ -65,11 +65,11 @@ RustboroCity_Mart_EventScript_BugCatcher::
 	end
 
 RustboroCity_Mart_Text_BuyingHealsInCaseOfShroomish:
-	.string "トウカのもりで キノココが\nとびだして きたときの ため\lまひなおしや どくけしを かっておくの！$"
+	.string "トウカのもりで キノココが\n飛び出して きたときの ため\lまひなおしや どくけしを 買っておくの!$"
 
 RustboroCity_Mart_Text_ShouldBuySuperPotionsInstead:
-	.string "ポケモン しんかして たいりょくが\nふえたから キズぐすり じゃなくて\lいいキズぐすりを かってあげようかな$"
+	.string "ポケモン しんかして たいりょくが\nふえたから キズぐすり じゃなくて\lいいキズぐすりを 買ってあげようかな$"
 
 RustboroCity_Mart_Text_GettingEscapeRopeJustInCase:
-	.string "どうくつで まよった ときのため\nあなぬけのヒモを かっておこう っと！\pつかうと いっしゅんで\nいりぐちに もどれるもんね！$"
+	.string "どうくつで まよった ときのため\nあなぬけのヒモを 買っておこう っと!\p使うと いっしゅんで\n入り口に 戻れるもんね!$"
 

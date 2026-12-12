@@ -31,20 +31,20 @@ RustboroCity_House1_EventScript_Hiker::
 	end
 
 RustboroCity_House1_Text_IllTradeIfYouWant:
-	.string "{JPN}え?\nぼくの ポケモンが かわいい?\lウン しってるよー\pあっ どうしても って いうなら\nこうかん して あげても いいよ\pじゃあ ぼくの {STR_VAR_2}\n{STR_VAR_1} となら こうかん するよ$"
+	.string "{JPN}え?\nぼくの ポケモンが かわいい?\lウン 知ってるよー\pあっ どうしても って いうなら\nこうかん して あげても いいよ\pじゃあ ぼくの {STR_VAR_2}\n{STR_VAR_1} となら こうかん するよ$"
 
 RustboroCity_House1_Text_PleaseBeGoodToMyPokemon:
 	.string "{JPN}えへへ……\nちゃんと かわいがってね$"
 
 RustboroCity_House1_Text_DoesntLookLikeMonToMe:
-	.string "えー どうみても {STR_VAR_1}に\nみえないんだけど……$"
+	.string "えー どう見ても {STR_VAR_1}に\n見えないんだけど……$"
 
 RustboroCity_House1_Text_YouDontWantToThatsOkay:
 	.string "あ いやなら いいけど……\nせっかく かわいい ポケモンなのに$"
 
 RustboroCity_House1_Text_AnyPokemonCanBeCute:
-	.string "だいじに そだてると\nどんな ポケモンも すごく かわいいよねー$"
+	.string "大事に 育てると\nどんな ポケモンも すごく かわいいよねー$"
 
 RustboroCity_House1_Text_AllSortsOfPlaces:
-	.string "いろんな ばしょに\nいろんな ポケモンが いる\lいろんな ひとも いる\pそれが たのしみで わしも\nいろんな ところに でかけるのさ!$"
+	.string "いろんな 場所に\nいろんな ポケモンが いる\lいろんな 人も いる\pそれが 楽しみで わしも\nいろんな ところに 出かけるのさ!$"
 

@@ -655,17 +655,17 @@ RustboroCity_DevonCorp_2F_EventScript_WorkOnNext::
 	end
 
 RustboroCity_DevonCorp_2F_Text_DeviceForTalkingToPokemon:
-	.string "いま ポケモンと はなせる どうぐを\nかいはつ しているのですが……\pなかなか うまく いかないね"
+	.string "今 ポケモンと 話せる 道具を\n開発 しているのですが……\pなかなか うまく いかないね"
 	.string ""
 	.string "$"
 
 RustboroCity_DevonCorp_2F_Text_DevelopingNewBalls:
-	.string "いま しんがたの モンスターボールを\nかいはつ しているのですが……\pなかなか うまく いかないね"
+	.string "今 新型の モンスターボールを\n開発 しているのですが……\pなかなか うまく いかないね"
 	.string ""
 	.string "$"
 
 RustboroCity_DevonCorp_2F_Text_WeFinallyMadeNewBalls:
-	.string "しんがたの モンスターボールが\nついに かんせい したのです!\pリピートボールを つかうと\nいちど つかまえた ポケモンが\lつかまえやすく なります!\pタイマーボールは ポケモンとの\nたたかいが ながびけば ながびくほど\lつかまえやすく なります!\pどちらも わがしゃの じしんさく\nぜひ つかって ください!"
+	.string "新型の モンスターボールが\nついに 完成 したのです!\pリピートボールを 使うと\n一度 捕まえた ポケモンが\l捕まえやすく なります!\pタイマーボールは ポケモンとの\n戦いが 長引けば 長引くほど\l捕まえやすく なります!\pどちらも 我が社の 自信作\nぜひ 使って ください!"
 	.string ""
 	.string ""
 	.string ""
@@ -677,12 +677,12 @@ RustboroCity_DevonCorp_2F_Text_WeFinallyMadeNewBalls:
 	.string "$"
 
 RustboroCity_DevonCorp_2F_Text_IMadePokenav:
-	.string "ポケナビを つくったのは わたし!\pいやー あんな すごいモノを つくれると\nかいはつしゃ みょうりに つきますね!"
+	.string "ポケナビを 作ったのは 私!\pいやー あんな すごいモノを 作れると\n開発者 冥利に 尽きますね!"
 	.string ""
 	.string "$"
 
 RustboroCity_DevonCorp_2F_Text_WowThatsAPokenav:
-	.string "おお! それは ポケナビ!\pポケモンの きもちを しりたい\nという しゃちょうの アイデアを\lじつげん したのです!\pくわしい せつめいを しましょうか?\p…… いやいや\nそのうちに わかるでしょう!\lどんどん ポケナビを つかってくださいね!"
+	.string "おお! それは ポケナビ!\pポケモンの 気持ちを 知りたい\nという 社長の アイデアを\l実現 したのです!\p詳しい 説明を しましょうか?\p…… いやいや\nそのうちに わかるでしょう!\lどんどん ポケナビを 使ってくださいね!"
 	.string ""
 	.string ""
 	.string ""
@@ -692,75 +692,75 @@ RustboroCity_DevonCorp_2F_Text_WowThatsAPokenav:
 	.string "$"
 
 RustboroCity_DevonCorp_2F_Text_DeviceToVisualizePokemonDreams:
-	.string "いま ポケモンが みている\nゆめを うつしだす どうぐを\lかいはつ しているのですが……\pなかなか うまく いかないね"
+	.string "今 ポケモンが 見ている\n夢を 映し出す 道具を\l開発 しているのですが……\pなかなか うまく いかないね"
 	.string ""
 	.string ""
 	.string "$"
 
 RustboroCity_DevonCorp_2F_Text_DevelopDeviceToResurrectFossils:
-	.string "いま ポケモンの かせきを\nさいせい する そうちを\lかいはつ していたのですが……\pなかなか うまく いきましたよ!"
+	.string "今 ポケモンの 化石を\n再生 する 装置を\l開発 していたのですが……\pなかなか うまく いきましたよ!"
 	.string ""
 	.string ""
 	.string "$"
 
 RustboroCity_DevonCorp_2F_Text_WantToBringFossilBackToLife:
-	.string "きみの もっている それは\nポケモンの かせき!?\pよければ わたしが つくった\nカセキ さいせい マシンで\lいきかえらせて みましょうか?"
+	.string "君の 持っている それは\nポケモンの 化石!?\pよければ 私が 作った\nカセキ 再生 マシンで\l生き返らせて みましょうか?"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 RustboroCity_DevonCorp_2F_Text_OhIsThatSo:
-	.string "あー そうですか\pデボンの ぎじゅつは すごいのにな……"
+	.string "あー そうですか\pデボンの 技術は すごいのにな……"
 	.string "$"
 
 RustboroCity_DevonCorp_2F_Text_HandedFossilToResearcher:
-	.string "わかりました!\nでは さっそく……\p{PLAYER}は デボンの けんきゅういんに\n{STR_VAR_1}を あずけた!"
+	.string "わかりました!\nでは さっそく……\p{PLAYER}は デボンの 研究員に\n{STR_VAR_1}を 預けた!"
 	.string ""
 	.string ""
 	.string "$"
 
 RustboroCity_DevonCorp_2F_Text_WantToBringThisFossilBack:
-	.string "{STR_VAR_1}を もっているね!\pわたしの カセキ さいせい マシンで\nいきかえらせて みましょうか?"
+	.string "{STR_VAR_1}を 持っているね!\p私の カセキ 再生 マシンで\n生き返らせて みましょうか?"
 	.string "$"
 
 RustboroCity_DevonCorp_2F_Text_WantToCombineFossils:
-	.string "{STR_VAR_1}と\n{STR_VAR_2}を くみあわせると\p{STR_VAR_3}に いきかえらせるよ!\nためして みましょうか?"
+	.string "{STR_VAR_1}と\n{STR_VAR_2}を 組み合わせると\p{STR_VAR_3}に 生き返らせるよ!\n試して みましょうか?"
 	.string "$"
 
 RustboroCity_DevonCorp_2F_Text_HandedFossilsToResearcher:
-	.string "わかりました!\nでは さっそく……\p{PLAYER}は デボンの けんきゅういんに\n{STR_VAR_1}と {STR_VAR_2}を あずけた!"
+	.string "わかりました!\nでは さっそく……\p{PLAYER}は デボンの 研究員に\n{STR_VAR_1}と {STR_VAR_2}を 預けた!"
 	.string "$"
 
 RustboroCity_DevonCorp_2F_Text_FossilRegeneratorTakesTime:
-	.string "わたしが つくった\nカセキ さいせい マシンは すごいのですが\lじかんが かかるのが けってん……\pすこし そこらへんを\nけんがく なされては いかがですか?"
+	.string "私が 作った\nカセキ 再生 マシンは すごいのですが\l時間が かかるのが 欠点……\p少し そこらへんを\n見学 なされては いかがですか?"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 RustboroCity_DevonCorp_2F_Text_FossilizedMonBroughtBackToLife:
-	.string "おまたせ しました!\nカセキが いきかえり ましたよ!\pカセキは おおむかしの ポケモン\n{STR_VAR_2} でしたよ!"
+	.string "お待たせ しました!\nカセキが 生き返り ましたよ!\pカセキは 大昔の ポケモン\n{STR_VAR_2} でしたよ!"
 	.string ""
 	.string ""
 	.string "$"
 
 RustboroCity_DevonCorp_2F_Text_ReceivedMonFromResearcher:
-	.string "{PLAYER}は デボンの けんきゅういんから\n{STR_VAR_2}を うけとった!"
+	.string "{PLAYER}は デボンの 研究員から\n{STR_VAR_2}を 受け取った!"
 	.string "$"
 
 @ Unused
 RustboroCity_DevonCorp_2F_Text_TooManyPokemon:
-	.string "{JPN}あー ポケモン いっぱいで\nもてないですね"
+	.string "{JPN}あー ポケモン いっぱいで\n持てないですね"
 	.string "$"
 
 RustboroCity_DevonCorp_2F_Text_DevelopNewPokenavFeature:
-	.string "いま ポケナビに ついかする きのうを\nかいはつ しているのですが……\pなかなか うまく いかないね"
+	.string "今 ポケナビに 追加する 機能を\n開発 しているのですが……\pなかなか うまく いかないね"
 	.string ""
 	.string "$"
 
 RustboroCity_DevonCorp_2F_Text_WhatToWorkOnNext:
-	.string "さーて つぎは どんな そうちを\nかいはつ しようかな……\pうちの かいしゃは ひらめいた アイデアを\nどんどん じつげん させて くれるから\lけんきゅうしゃ みょうりに つきますよ!"
+	.string "さーて 次は どんな 装置を\n開発 しようかな……\pうちの 会社は ひらめいた アイデアを\nどんどん 実現 させて くれるから\l研究者 冥利に 尽きますよ!"
 	.string ""
 	.string ""
 	.string ""

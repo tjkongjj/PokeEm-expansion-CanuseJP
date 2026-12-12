@@ -29,11 +29,11 @@ RustboroCity_PokemonCenter_1F_EventScript_Girl::
 	end
 
 RustboroCity_PokemonCenter_1F_Text_PokemonHavePersonalities:
-	.string "わしの ポケモンは むじゃき で\nともだちの ポケモンは ようき なんだよ\pポケモンにも せいかくが ある というのは\nなかなか おもしろい もんだねー!$"
+	.string "わしの ポケモンは 無邪気 で\n友達の ポケモンは 陽気 なんだよ\pポケモンにも 性格が ある というのは\nなかなか おもしろい もんだねー!$"
 
 RustboroCity_PokemonCenter_1F_Text_MaleAndFemalePokemon:
-	.string "にんげんと おなじで\nポケモンにも オスと メスが いるんだけど\lだから なにが ちがうのかは\lさっぱり わかっていない らしいよ$"
+	.string "にんげんと おなじで\nポケモンにも オスと メスが いるんだけど\lだから 何が ちがうのかは\lさっぱり わかっていない らしいよ$"
 
 RustboroCity_PokemonCenter_1F_Text_HMCutNextDoor:
-	.string "となりの いえの おじさんが くれた\nひでんマシンで あたしの ポケモン\lほそい きを きることが できるんだ!$"
+	.string "となりの 家の おじさんが くれた\nひでんマシンで あたしの ポケモン\lほそい 木を 切ることが できるんだ!$"
 
