@@ -1392,9 +1392,11 @@ static const u16 sPageSwapPalTags[] = {
     [KBPAGE_SYMBOLS]  = PALTAG_PAGE_SWAP_OTHERS
 };
 
-static const u8 sText_PageSwapEnglish[] = _("英字");
-static const u8 sText_PageSwapSymbols[] = _("記号");
-static const u8 sText_PageSwapJapanese[] = _("日本");
+// Kana labels: kanji glyphs are 12x12 and overflow the 9px-tall colored
+// button area, while kana ink is 8px tall and fits.
+static const u8 sText_PageSwapEnglish[] = _("えいじ");
+static const u8 sText_PageSwapSymbols[] = _("きごう");
+static const u8 sText_PageSwapJapanese[] = _("かな");
 
 static const u8 *const sPageSwapLabels[] =
 {
