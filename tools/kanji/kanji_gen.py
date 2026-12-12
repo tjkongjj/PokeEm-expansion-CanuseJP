@@ -163,12 +163,18 @@ class Atlas:
 
 
 def glyph_cell(body):
-    """16x16 cell: 1 = body, 2 = shadow one pixel right and down, clipped to 12x12."""
+    """16x16 cell: 1 = body, 2 = shadow, clipped to 12x12.
+
+    The shadow is the union of the body shifted right, down, and right-down,
+    matching the hand-drawn kana glyphs; a right-down-only shadow looked
+    about half as thick on dense kanji.
+    """
     cell = [[0] * 16 for _ in range(16)]
-    for y in range(1, CELL):
-        for x in range(1, CELL):
-            if body[y - 1][x - 1]:
-                cell[y][x] = 2
+    for dy, dx in ((0, 1), (1, 0), (1, 1)):
+        for y in range(dy, CELL):
+            for x in range(dx, CELL):
+                if body[y - dy][x - dx]:
+                    cell[y][x] = 2
     for y in range(CELL):
         for x in range(CELL):
             if body[y][x]:
