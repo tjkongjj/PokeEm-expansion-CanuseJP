@@ -139,7 +139,7 @@ LilycoveCity_LilycoveMuseum_1F_EventScript_Artist2::
 	end
 
 LilycoveCity_LilycoveMuseum_1F_Text_WelcomeToLilycoveMuseum:
-	.string "{JPN}ポケモンの びじゅつかんへ ようこそ！\nミナモゆかりの さくひんも ございます。\p勝負の あいまに\nごゆっくり ごらんくださいね。$"
+	.string "{JPN}ポケモンの 美術館へ ようこそ!\nミナモゆかりの 作品も ございます。\p勝負の 合間に\nごゆっくり ご覧くださいね。$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ImCuratorHaveYouViewedOurPaintings:
 	.string "わたしは この 美術館の\n"
@@ -149,10 +149,10 @@ LilycoveCity_LilycoveMuseum_1F_Text_ImCuratorHaveYouViewedOurPaintings:
 	.string "もう 絵は ご覧に なりましたか?$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_NotDisturbYouTakeYourTime:
-	.string "では おじゃま いたしません から\nゆっくり 見ていって ください!$"
+	.string "では お邪魔 いたしません から\nゆっくり 見ていって ください!$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_HaveYouAnInterestInPaintings:
-	.string "おや? あなたは\nポケモントレーナーさん みたい ですね\pえにも 興味が おあり ですか?$"
+	.string "おや? あなたは\nポケモントレーナーさん みたい ですね\p絵にも 興味が おあり ですか?$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_HonoredYoudVisitInSpiteOfThat:
 	.string "そうですか……\p"
@@ -165,35 +165,35 @@ LilycoveCity_LilycoveMuseum_1F_Text_ExcellentCanYouComeWithMe:
 	.string "ついてきて ください ませんか?$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_VeryOldPainting:
-	.string "昔の ひとが 書いた えだ!\nところどころ えのぐが はがれてる$"
+	.string "昔の 人が 描いた 絵だ!\nところどころ 絵の具が 剥がれてる$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_OddLandscapeFantasticScenery:
-	.string "みたことも ないような 不思議な\nけしきが えがかれている$"
+	.string "見たことも ないような 不思議な\n景色が 描かれている$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfBeautifulWoman:
-	.string "ひざに ポケモンを のせて ほほえむ\n美しい じょせいが えがかれている$"
+	.string "膝に ポケモンを 乗せて 微笑む\n美しい 女性が 描かれている$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfLegendaryPokemon:
-	.string "昔の ひとが そうぞうで 書いた\n伝説の ポケモンの えだ!$"
+	.string "昔の 人が 想像で 描いた\n伝説の ポケモンの 絵だ!$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfGrassPokemon:
-	.string "風に なびいて 気持ち よさそうに\nゆれている くさポケモンが えがかれている$"
+	.string "風に 靡いて 気持ち よさそうに\n揺れている くさポケモンが 描かれている$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfBerries:
 	.string "おいしそうな きのみが 描かれている\n"
-	.string "おなかが すいて きそう!$"
+	.string "お腹が 空いて きそう!$"
 
 LilycoveCity_LilycoveMuseum_Text_BirdPokemonSculptureReplica:
-	.string "古代の とりポケモンを ほった\n有名な ちょうこくの レプリカだ!$"
+	.string "古代の とりポケモンを 彫った\n有名な 彫刻の レプリカだ!$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_BigPokeBallCarvedFromStone:
-	.string "くろい いしで つくられた\n大きい モンスターボールだ!\l昔 おまつりに 使って いたらしい$"
+	.string "黒い 石で 作られた\n大きい モンスターボールだ!\l昔 お祭りに 使って いたらしい$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_StoneTabletWithAncientText:
-	.string "ポケモンの 姿と 知らない 文字が\nこまかく ほられてある せきばんだ!$"
+	.string "ポケモンの 姿と 知らない 文字が\n細かく 彫られてある 石版だ!$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_WorksOfMagnificence:
-	.string "{JPN}うーん すばらしい 作品だ……$"
+	.string "{JPN}うーん 素晴らしい 作品だ……$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ThisLadyIsPretty:
 	.string "この 女の 人 きれーい!\n"
@@ -204,5 +204,5 @@ LilycoveCity_LilycoveMuseum_1F_Text_ThisPokemonIsAdorable:
 	.string "うちの 坊や みたい!$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_AimToSeeGreatPaintings:
-	.string "ここで いい えを たくさん 見て\nべんきょう しないとな!\pここに いつか 自分の さくひんを\nかざって もらうのが 夢 なんだ!$"
+	.string "ここで いい 絵を たくさん 見て\n勉強 しないとな!\pここに いつか 自分の 作品を\n飾って もらうのが 夢 なんだ!$"
 

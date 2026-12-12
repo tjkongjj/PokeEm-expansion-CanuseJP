@@ -371,8 +371,8 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_CRITICAL_HIT_BOOST] =
     {
-        COMPOUND_STRING("{JPN}きゅうしょ率アップ"),
-        COMPOUND_STRING("{JPN}攻撃が きゅうしょに 当たりやすくなる")
+        COMPOUND_STRING("{JPN}急所率アップ"),
+        COMPOUND_STRING("{JPN}攻撃が 急所に 当たりやすくなる")
     },
     [INFO_CONFUSION] =
     {
@@ -401,8 +401,8 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     },
     [INFO_NO_ABILITY] =
     {
-        COMPOUND_STRING("{JPN}とくせい無効"),
-        COMPOUND_STRING("{JPN}とくせいの 効果が なくなる")
+        COMPOUND_STRING("{JPN}特性無効"),
+        COMPOUND_STRING("{JPN}特性の 効果が なくなる")
     },
     [INFO_TORMENT] =
     {
@@ -412,12 +412,12 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     [INFO_TAILWIND] =
     {
         COMPOUND_STRING("{JPN}おいかぜ"),
-        COMPOUND_STRING("{JPN}味方の すばやさが {ENG}2{JPN}倍になる")
+        COMPOUND_STRING("{JPN}味方の 素早さが {ENG}2{JPN}倍になる")
     },
     [INFO_LUCKY_CHANT] =
     {
         COMPOUND_STRING("{JPN}おまじない"),
-        COMPOUND_STRING("{JPN}相手の 攻撃が きゅうしょに 当たらなくなる")
+        COMPOUND_STRING("{JPN}相手の 攻撃が 急所に 当たらなくなる")
     },
     [INFO_GRUDGE] =
     {
@@ -427,7 +427,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     [INFO_HEALING_PREVENTED] =
     {
         COMPOUND_STRING("{JPN}かいふくふうじ"),
-        COMPOUND_STRING("{JPN}技や とくせい 持ち物で {ENG}HP{JPN}を 回復できなくなる")
+        COMPOUND_STRING("{JPN}技や 特性 持ち物で {ENG}HP{JPN}を 回復できなくなる")
     },
     [INFO_IDENTIFIED] =
     {
@@ -447,7 +447,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     [INFO_LOCK_ON] =
     {
         COMPOUND_STRING("{JPN}ロックオン"),
-        COMPOUND_STRING("{JPN}ねらいを 定めた 相手に 次のターンの 技が 必ず当たる")
+        COMPOUND_STRING("{JPN}狙いを 定めた 相手に 次のターンの 技が 必ず当たる")
     },
     [INFO_EMBARGO] =
     {
@@ -462,7 +462,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     [INFO_GRAVITY] =
     {
         COMPOUND_STRING("{JPN}じゅうりょく"),
-        COMPOUND_STRING("{JPN}技が 当たりやすくなる。浮いている ポケモンは 地面に おりる")
+        COMPOUND_STRING("{JPN}技が 当たりやすくなる。浮いている ポケモンは 地面に 下りる")
     },
     [INFO_MIST] =
     {
@@ -472,7 +472,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     [INFO_SAFEGUARD] =
     {
         COMPOUND_STRING("{JPN}しんぴのまもり"),
-        COMPOUND_STRING("{JPN}状態異常や こんらんに ならない")
+        COMPOUND_STRING("{JPN}状態異常や 混乱に ならない")
     },
     [INFO_STEALTH_ROCK] =
     {
@@ -482,7 +482,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     [INFO_STOCKPILING] =
     {
         COMPOUND_STRING("{JPN}たくわえる"),
-        COMPOUND_STRING("{JPN}たくわえた 回数だけ ぼうぎょと とくぼうが 上がる")
+        COMPOUND_STRING("{JPN}蓄えた 回数だけ 防御と 特防が 上がる")
     },
     [INFO_TAUNT] =
     {
@@ -502,7 +502,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     [INFO_TOXIC_SPIKES] =
     {
         COMPOUND_STRING("{JPN}どくびし"),
-        COMPOUND_STRING("{JPN}地面にいる ポケモンが 場に出ると どくになる。{ENG}2{JPN}層なら もうどく")
+        COMPOUND_STRING("{JPN}地面にいる ポケモンが 場に出ると 毒になる。{ENG}2{JPN}層なら 猛毒")
     },
     [INFO_MUD_SPORT] =
     {
@@ -517,7 +517,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     [INFO_STICKY_WEB] =
     {
         COMPOUND_STRING("{JPN}ねばねばネット"),
-        COMPOUND_STRING("{JPN}地面にいる ポケモンが 場に出ると すばやさが {ENG}1{JPN}段階 下がる")
+        COMPOUND_STRING("{JPN}地面にいる ポケモンが 場に出ると 素早さが {ENG}1{JPN}段階 下がる")
     },
     [INFO_INGRAIN] =
     {
@@ -592,17 +592,17 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     [INFO_RAMPAGING] =
     {
         COMPOUND_STRING("{JPN}あばれる"),
-        COMPOUND_STRING("{JPN}数ターン 攻撃を 続けたあと こんらんする")
+        COMPOUND_STRING("{JPN}数ターン 攻撃を 続けたあと 混乱する")
     },
     [INFO_BADLY_POISONED] =
     {
         COMPOUND_STRING("{JPN}猛毒"),
-        COMPOUND_STRING("{JPN}毎ターン どくの ダメージが 増える。交代すると ダメージ量が 元に戻る")
+        COMPOUND_STRING("{JPN}毎ターン 毒の ダメージが 増える。交代すると ダメージ量が 元に戻る")
     },
     [INFO_FUTURE_ATTACK] =
     {
         COMPOUND_STRING("{JPN}未来への攻撃"),
-        COMPOUND_STRING("{JPN}{ENG}2{JPN}ターン後に ねらった 位置の ポケモンが ダメージを 受ける")
+        COMPOUND_STRING("{JPN}{ENG}2{JPN}ターン後に 狙った 位置の ポケモンが ダメージを 受ける")
     },
     [INFO_UPROAR] =
     {
@@ -617,7 +617,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     [INFO_AUTOTOMIZE] =
     {
         COMPOUND_STRING("{JPN}ボディパージ"),
-        COMPOUND_STRING("{JPN}体重が 軽くなり すばやさが ぐーんと 上がる")
+        COMPOUND_STRING("{JPN}体重が 軽くなり 素早さが ぐーんと 上がる")
     },
     [INFO_SMACK_DOWN] =
     {
@@ -692,11 +692,11 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     [INFO_OCTOLOCK] =
     {
         COMPOUND_STRING("{JPN}たこがため"),
-        COMPOUND_STRING("{JPN}交代できなくなり 毎ターン ぼうぎょと とくぼうが 下がる")
+        COMPOUND_STRING("{JPN}交代できなくなり 毎ターン 防御と 特防が 下がる")
     },
     [INFO_WIDE_OPEN] =
     {
-        COMPOUND_STRING("{JPN}みがまえがくずれた"),
+        COMPOUND_STRING("{JPN}身構えが崩れた"),
         COMPOUND_STRING("{JPN}相手の 技が 必ず当たり ダメージが {ENG}2{JPN}倍になる")
     },
     // G-Max effects
@@ -738,17 +738,17 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     [INFO_SYRUPY] =
     {
         COMPOUND_STRING("{JPN}雨まみれ"),
-        COMPOUND_STRING("{JPN}毎ターン すばやさが {ENG}1{JPN}段階 下がる")
+        COMPOUND_STRING("{JPN}毎ターン 素早さが {ENG}1{JPN}段階 下がる")
     },
     [INFO_GOING_ALL_OUT] =
     {
         COMPOUND_STRING("{JPN}いけいけドンドン"),
-        COMPOUND_STRING("{JPN}おうえんで こうげきと とくこうが 上がっている")
+        COMPOUND_STRING("{JPN}応援で 攻撃と 特攻が 上がっている")
     },
     [INFO_HANGING_TOUGH] =
     {
         COMPOUND_STRING("{JPN}がっちり防御"),
-        COMPOUND_STRING("{JPN}おうえんで ぼうぎょと とくぼうが 上がっている")
+        COMPOUND_STRING("{JPN}応援で 防御と 特防が 上がっている")
     },
     [INFO_BATTLE_STATE_112] =
     {
@@ -793,7 +793,7 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
     [INFO_ATK_DEF_SWAPPED] =
     {
         COMPOUND_STRING("{JPN}パワートリック"), // Power Trick
-        COMPOUND_STRING("{JPN}こうげきと ぼうぎょが 入れ替わる")
+        COMPOUND_STRING("{JPN}攻撃と 防御が 入れ替わる")
     },
     [INFO_FLASH_FIRE] =
     {

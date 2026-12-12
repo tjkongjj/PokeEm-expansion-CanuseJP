@@ -23,7 +23,7 @@ Route102_Text_CalvinRematchPostBattle:
 	.string "キミが 強くなるなら\nボクも もっと 強くなって 見せるよ!$"
 
 Route102_Text_AllenIntro:
-	.string "きみ トレーナーに なったばかり?\nおたがい しょしんしゃ だね!$"
+	.string "きみ トレーナーに なったばかり?\nお互い 初心者 だね!$"
 
 Route102_Text_AllenDefeated:
 	.string "勝てると 思ったから\n声を かけたのに!$"
@@ -41,13 +41,13 @@ Route102_Text_RickPostBattle:
 	.string "目が あった トレーナーには\n勝負を いどむのが きまりさ!$"
 
 Route102_Text_TianaIntro:
-	.string "わたしは どんどん 勝ち抜いて\nさいきょうの トレーナーを めざすのよ!\pあなたも きょうりょく してね!$"
+	.string "わたしは どんどん 勝ち抜いて\n最強の トレーナーを 目指すのよ!\pあなたも 協力 してね!$"
 
 Route102_Text_TianaDefeated:
-	.string "わたしが あなたに\nきょうりょく しちゃった みたいね……$"
+	.string "わたしが あなたに\n協力 しちゃった みたいね……$"
 
 Route102_Text_TianaPostBattle:
-	.string "どんどん 勝ち抜くには\nもっと たくさん ポケモンを\lつかまえないと いけない みたいね!$"
+	.string "どんどん 勝ち抜くには\nもっと たくさん ポケモンを\l捕まえないと いけない みたいね!$"
 
 Route103_Text_DaisyIntro:
 	.string "心 安らぐ 香りに\nあなたも 誘われたのですね……$"
@@ -477,7 +477,7 @@ Route107_Text_LisaDefeated:
 	.string "ユミ『すごいわ\n強さの レベルが ちがうのね$"
 
 Route107_Text_LisaPostBattle:
-	.string "ユミ『あなたは いっしょに\nうみに あそびに いくような\lおともだち いるのかしら?$"
+	.string "ユミ『あなたは 一緒に\n海に 遊びに 行くような\lお友達 いるのかしら?$"
 
 Route107_Text_LisaNotEnoughPokemon:
 	.string "ユミ『アタシたちと 戦うなら\nポケモン もっと 連れてきなさいな$"
@@ -606,13 +606,13 @@ Route109_Text_EdmondPostBattle:
 	.string "いつもは もっと 強いんだぞ!\n船酔いで 調子が 悪いだけだ!\p船乗り だけど……$"
 
 Route109_Text_RickyIntro:
-	.string "のどが かわいたよ……\nうみのいえで サイコソーダ のみたいな……$"
+	.string "喉が 渇いたよ……\n海の家で サイコソーダ 飲みたいな……$"
 
 Route109_Text_RickyDefeated:
 	.string "うーん……$"
 
 Route109_Text_RickyPostBattle:
-	.string "おなかも へってきた……\nうきわが おっきな ドーナッツに みえるよ$"
+	.string "お腹も 減ってきた……\nうきわが おっきな ドーナッツに 見えるよ$"
 
 Route109_Text_RickyRegister:
 	.string "今度 のどが かわいて ないときに\nもういっかい 勝負 してくれる?$"
@@ -627,7 +627,7 @@ Route109_Text_RickyRematchPostBattle:
 	.string "すなはまで たべると\nなんでも おいしく 思えるよね$"
 
 Route109_Text_LolaIntro:
-	.string "ビーチパラソルって\nおおきな おはな みたいよねー!$"
+	.string "ビーチパラソルって\n大きな お花 みたいよねー!$"
 
 Route109_Text_LolaDefeated:
 	.string "ママーっ!$"
@@ -636,7 +636,7 @@ Route109_Text_LolaPostBattle:
 	.string "おそらの うえから すなはまを 見たら\nおはなばたけ みたいに みえるのよ!$"
 
 Route109_Text_LolaRegister:
-	.string "わたし だったら\nまいにち ここに きているよ!$"
+	.string "わたし だったら\n毎日 ここに 来ているよ!$"
 
 Route109_Text_LolaRematchIntro:
 	.string "もう あなたには 負けません!\nそのために うきわ してるんだから!$"
@@ -645,7 +645,7 @@ Route109_Text_LolaRematchDefeated:
 	.string "ママーっ!$"
 
 Route109_Text_LolaRematchPostBattle:
-	.string "うきわ もってると あたしと ポケモンの\nかわいさが ぐぐーんと アップするの!$"
+	.string "うきわ 持ってると あたしと ポケモンの\nかわいさが ぐぐーんと アップするの!$"
 
 Route109_Text_AustinaIntro:
 	.string "うきわが ないと およげないけど\nポケモンなら だれにも 負けないよ!$"
@@ -654,7 +654,7 @@ Route109_Text_AustinaDefeated:
 	.string "うきわが あるから 負けちゃったのかな?$"
 
 Route109_Text_AustinaPostBattle:
-	.string "あたしの うきわ\nオシャレだから てばなせないの$"
+	.string "あたしの うきわ\nオシャレだから 手放せないの$"
 
 Route109_Text_GwenIntro:
 	.string "そこの トレーナーさん\nあたしと 戦う でちゅ!$"
@@ -699,16 +699,16 @@ Route109_Text_MelNotEnoughPokemon:
 	.string "シキ『あたしたち ラブラブ だからね\nあたしたちの ポケモンも\l2ひき 一緒に 戦わせるんだ!$"
 
 Route109_Text_ChandlerIntro:
-	.string "じゃーん!\nボクの うきわ まるいでしょーっ!$"
+	.string "じゃーん!\nボクの うきわ 丸いでしょーっ!$"
 
 Route109_Text_ChandlerDefeated:
-	.string "あーあ! ざんねん$"
+	.string "あーあ! 残念$"
 
 Route109_Text_ChandlerPostBattle:
 	.string "せっかく まるい うきわを\n見せて あげたのにさ$"
 
 Route109_Text_HaileyIntro:
-	.string "およげない から\nおよぐ ふりを してるの!$"
+	.string "泳げない から\n泳ぐ ふりを してるの!$"
 
 Route109_Text_HaileyDefeated:
 	.string "やっぱね!\n勝てないって 思ってたんだ$"
@@ -828,7 +828,7 @@ Route110_Text_EdwinRematchIntro:
 	.string "ねえ キミ\n新しい ポケモン つかまえた?\pよかったら ポケモン 見せてくれない?\n一目で いいから おねがい!$"
 
 Route110_Text_EdwinRematchDefeated:
-	.string "キミの ポケモン\nうらやましいな……$"
+	.string "キミの ポケモン\n羨ましいな……$"
 
 Route110_Text_EdwinRematchPostBattle:
 	.string "ああ! とにかく めずらしい ポケモン\n全部 ボクの ものに したいよー!$"
@@ -870,7 +870,7 @@ Route110_Text_TimmyDefeated:
 	.string "かっこいい だけじゃ だめかぁ……$"
 
 Route110_Text_TimmyPostBattle:
-	.string "つかまえた ばかりの ポケモンじゃ\nうまく たたかえないや!$"
+	.string "捕まえた ばかりの ポケモンじゃ\nうまく 戦えないや!$"
 
 Route110_Text_AlyssaIntro:
 	.string "サイクリングロード から 落ちちゃった!\n恥ずかしい…… 勝負で 紛らわすわ!$"
@@ -903,7 +903,7 @@ Route111_Text_DrewIntro:
 	.string "おっ! ゴーゴーゴーグル にあってるね!\nでも ぼくの ほうが にあってるだろ?\lどっちが にあうか 勝負だよ!$"
 
 Route111_Text_DrewDefeat:
-	.string "ゴーゴーゴーグルで まわりが\nよく わからなかったよ$"
+	.string "ゴーゴーゴーグルで 周りが\nよく 分からなかったよ$"
 
 Route111_Text_DrewPostBattle:
 	.string "ゴーゴーゴーグルが あると\nさばくの すなあらしも 平気 だから\lそれだけで うれしくなるよ!$"
@@ -912,7 +912,7 @@ Route111_Text_HeidiIntro:
 	.string "さばくの 中でも ピクニック!\pどんな ところでも トレーナー いるから\n勝負も できるもんね!$"
 
 Route111_Text_HeidiDefeat:
-	.string "いやーん いじわるー!$"
+	.string "いやーん 意地悪ー!$"
 
 Route111_Text_HeidiPostBattle:
 	.string "すなあらしの 中で たたかうなら\nポケモンの 体力に 気を つけないと\lすぐに きぜつ しちゃうわよ!$"
@@ -924,7 +924,7 @@ Route111_Text_BeauDefeat:
 	.string "きぶん だけじゃ 勝てないか……$"
 
 Route111_Text_BeauPostBattle:
-	.string "いつかは ほんものの ヒーローに なる!\nそのために もっと がんばって\lポケモンと じぶんを きたえてみせるよ$"
+	.string "いつかは 本物の ヒーローに なる!\nそのために もっと 頑張って\lポケモンと 自分を 鍛えてみせるよ$"
 
 Route111_Text_BeckyIntro:
 	.string "さばくで カセキが 見つかるって 聞いたけど\nどこに あるのかなあ?$"
@@ -987,7 +987,7 @@ Route111_Text_WiltonIntro:
 	.string "きみが ポケモンを どこまで\nきたえているか 見せて もらおう!$"
 
 Route111_Text_WiltonDefeat:
-	.string "なるほど\nかなり きたえてるね!$"
+	.string "なるほど\nかなり 鍛えてるね!$"
 
 Route111_Text_WiltonPostBattle:
 	.string "ポケモンも トレーナーも\nたたかうことで いろんなことを 学ぶ!\p大事 なのは\n負けても あきらめないことさ!$"
@@ -1029,7 +1029,7 @@ Route111_Text_CeliaIntro:
 	.string "こんな ところで\nピクニックを するんじゃ なかった!$"
 
 Route111_Text_CeliaDefeat:
-	.string "もー\nほんとに くるんじゃ なかった!$"
+	.string "もー\n本当に 来るんじゃ なかった!$"
 
 Route111_Text_CeliaPostBattle:
 	.string "この すなあらし じゃ\nゴーゴーゴーグルを つけて いても\lおべんとうが 広げられないんだもん……$"
@@ -1143,7 +1143,7 @@ Route112_Text_BryantDefeat:
 	.string "おお ボコボコだ$"
 
 Route112_Text_BryantPostBattle:
-	.string "ナカナカ すてきな\nたたかいかたじゃ ないか きみぃ!$"
+	.string "ナカナカ 素敵な\n戦い方じゃ ないか きみぃ!$"
 
 Route112_Text_ShaylaIntro:
 	.string "アラ! 素敵な トレーナーさん\nロマンチックな 勝負を お願いね!\lマアマア 強いわよ わたし!$"
@@ -1200,10 +1200,10 @@ Route113_Text_LaoDefeat:
 	.string "まいったで ござる$"
 
 Route113_Text_LaoPostBattle:
-	.string "もっと かくれかたを けんきゅう しよう\nそれでは しつれいするで ござる$"
+	.string "もっと 隠れ方を 研究 しよう\nそれでは 失礼するで ござる$"
 
 Route113_Text_LaoRegister:
-	.string "やあ! にんぽう\nポケナビ とうろくのじゅつで ござる!$"
+	.string "やあ! 忍法\nポケナビ 登録の術で ござる!$"
 
 Route113_Text_LaoRematchIntro:
 	.string "はいの 中から ドロロロンッ!!\n勝負で ござる!$"
@@ -1272,7 +1272,7 @@ Route113_Text_LawrenceDefeat:
 	.string "えへへ 負けちゃったね$"
 
 Route113_Text_LawrencePostBattle:
-	.string "ぼくも はいに もぐっちゃおう かしら$"
+	.string "ぼくも 灰に 潜っちゃおう かしら$"
 
 Route113_Text_WyattIntro:
 	.string "ぼ ボクと たたかうって 言うんですか!\nまだ つかまえた ばかりなのに!$"
@@ -1506,7 +1506,7 @@ Route115_Text_HectorIntro:
 	.string "ぼく めずらしい ポケモン 持ってるんだ!\nよかったら 見せて あげようか$"
 
 Route115_Text_HectorDefeat:
-	.string "きみ……\nぼくの ポケモン ほしいでしょ?$"
+	.string "きみ……\nぼくの ポケモン 欲しいでしょ?$"
 
 Route115_Text_HectorPostBattle:
 	.string "こんなに めずらしい ポケモン 持ってるんだ\nそれだけで ぼくは まんぞく なのさ!$"
@@ -1521,10 +1521,10 @@ Route115_Text_KyraPostBattle:
 	.string "走りながら 戦おうと したのが\n間違い だったわよ!\lひとっぱしり して アタマ 冷やすかな$"
 
 Route115_Text_JaidenIntro:
-	.string "くらえーっ\nにんぽう すごポケモンの じゅつ!$"
+	.string "くらえーっ\n忍法 すごポケモンの 術!$"
 
 Route115_Text_JaidenDefeat:
-	.string "わーん しっぱいだ!$"
+	.string "わーん 失敗だ!$"
 
 Route115_Text_JaidenPostBattle:
 	.string "でも ぼくの ポケモン\nすごポケモン だった でしょ?$"
@@ -1569,7 +1569,7 @@ Route116_Text_JoeyIntro:
 	.string "おれの ポケモン つえーぞ!\nちょっと 見てみろよ!$"
 
 Route116_Text_JoeyDefeat:
-	.string "あいたたたたっ! キズが できた!\nバンソーコー はらなきゃ!$"
+	.string "あいたたたたっ! 傷が できた!\nバンソーコー 貼らなきゃ!$"
 
 Route116_Text_JoeyPostBattle:
 	.string "バンソーコーは 男の くんしょう!\nまた 一つ 増えたぜ!$"
@@ -1587,7 +1587,7 @@ Route116_Text_JaniceIntro:
 	.string "わたしの かわいい ポケモンの 強さ\nじっくりと 教えて あげるわ!$"
 
 Route116_Text_JaniceDefeat:
-	.string "キミの ほうが いちまい うわてね……$"
+	.string "キミの ほうが 一枚 上手ね……$"
 
 Route116_Text_JanicePostBattle:
 	.string "かわいさと 強さを かねそなえた ポケモン\nそれが わたしの りそうなの!$"
@@ -1656,7 +1656,7 @@ Route116_Text_DawsonDefeat:
 	.string "そりゃないぜ ベイビー$"
 
 Route116_Text_DawsonPostBattle:
-	.string "ああっ\nポケモンの けなみと\lぼくの ヘアーが みだれた!\lびよういん よやく しなきゃ$"
+	.string "ああっ\nポケモンの 毛並みと\lぼくの ヘアーが 乱れた!\l美容院 予約 しなきゃ$"
 
 Route116_Text_DevanIntro:
 	.string "ガツンと 行ってみようかあ!$"
@@ -1785,7 +1785,7 @@ Route117_Text_AnnaNotEnoughMons:
 	.string "ミホ『あたしたちと 勝負 したいなら\nポケモンを 2匹は 持って来てね!$"
 
 Route117_Text_MegIntro:
-	.string "リコ『すてきな センパイとの タッグで\nあなたを まかしちゃうから!$"
+	.string "リコ『素敵な センパイとの タッグで\nあなたを まかしちゃうから!$"
 
 Route117_Text_MegDefeat:
 	.string "リコ『やーん\nセンパイ ごめんなさい!$"
@@ -2064,7 +2064,7 @@ Route119_Text_TakashiDefeat:
 	.string "強いな きみーっ!$"
 
 Route119_Text_TakashiPostBattle:
-	.string "きしゅう さくせんは シッパイだった……$"
+	.string "奇襲 作戦は シッパイだった……$"
 
 Route119_Text_HideoIntro:
 	.string "木を 隠すなら 森の中!$"
@@ -2166,7 +2166,7 @@ Route120_Text_JeffreyDefeat:
 	.string "…… …… ……\n負けた……$"
 
 Route120_Text_JeffreyPostBattle:
-	.string "…… …… ……\n…… …… ……\lがんばろう……$"
+	.string "…… …… ……\n…… …… ……\l頑張ろう……$"
 
 Route120_Text_JeffreyRegister:
 	.string "…… …… ……\n…… …… ……\lポケナビ 持ってる……?$"
@@ -2178,7 +2178,7 @@ Route120_Text_JeffreyRematchDefeat:
 	.string "…… …… ……\nまた 負けた……$"
 
 Route120_Text_JeffreyPostRematch:
-	.string "…… …… ……\n…… …… ……\lまた がんばろう……\l大事な むしポケモンの ために……$"
+	.string "…… …… ……\n…… …… ……\lまた 頑張ろう……\l大事な むしポケモンの ために……$"
 
 Route120_Text_JenniferIntro:
 	.string "ポケモンには 色んな 特性が ある\nそれを 考えてこそ\l一流の トレーナーに なれるのよ!$"
@@ -2652,16 +2652,16 @@ Route124_Text_RoyIntro:
 	.string "コウ『オレの ねえちゃん\nポケモン 強いぞ!\l負けて ないたり するなよ!$"
 
 Route124_Text_RoyDefeat:
-	.string "コウ『うわぁ……\nあとで ねえちゃんに おこられる……$"
+	.string "コウ『うわぁ……\nあとで ねえちゃんに 怒られる……$"
 
 Route124_Text_RoyPostBattle:
-	.string "コウ『オレの ねえちゃん\nおこると むちゃくちゃ こわいんだ……\pだから こいびと いないんだぜ……$"
+	.string "コウ『オレの ねえちゃん\n怒ると むちゃくちゃ 怖いんだ……\pだから 恋人 いないんだぜ……$"
 
 Route124_Text_LilaRoyRegister:
-	.string "コウ『また こんど しょうぶしてよ\n……そのときは てかげんして くれよ!$"
+	.string "コウ『また 今度 勝負してよ\n……そのときは 手加減して くれよ!$"
 
 Route124_Text_RoyNotEnoughMons:
-	.string "コウ『オレらと たたかう つもり?\nポケモン 2ひき つれてきなよ!$"
+	.string "コウ『オレらと 戦う つもり?\nポケモン 2ひき 連れてきなよ!$"
 
 Route124_Text_LilaRematchIntro:
 	.string "カコ『はーあ\pせっかくの 海 なのに\nいっしょに いるのが 弟 なんて……\pあら あなた 久しぶりね\n気晴らしに ポケモン しようか!?$"
@@ -2679,13 +2679,13 @@ Route124_Text_RoyRematchIntro:
 	.string "コウ『負けたら オレが おこられるから\nむちゃくちゃ ほんきで がんばるぞ!$"
 
 Route124_Text_RoyRematchDefeat:
-	.string "コウ『うわぁ……\nまた ねえちゃんに おこられる……$"
+	.string "コウ『うわぁ……\nまた ねえちゃんに 怒られる……$"
 
 Route124_Text_RoyPostRematch:
-	.string "コウ『オレの ねえちゃん\nおこると むちゃくちゃ こわいんだ……\pあとで オレと ポケモン\nもうとっくん だよ……$"
+	.string "コウ『オレの ねえちゃん\n怒ると むちゃくちゃ 怖いんだ……\pあとで オレと ポケモン\nもう特訓 だよ……$"
 
 Route124_Text_RoyRematchNotEnoughMons:
-	.string "コウ『オレらと たたかう つもり?\nポケモン 2ひき つれてきなよ!$"
+	.string "コウ『オレらと 戦う つもり?\nポケモン 2ひき 連れてきなよ!$"
 
 Route124_Text_DeclanIntro:
 	.string "こんな 綺麗な 海で\n一人で 泳いでいる オレ!\lはっきり言って 悲しすぎます!$"
@@ -3183,13 +3183,13 @@ Route131_Text_IanIntro:
 	.string "カツ『きょうだい 力を あわせて\nがんばりまーす!!$"
 
 Route131_Text_IanDefeat:
-	.string "カツ『あねきと がんばったのに\nかてなかったよ……$"
+	.string "カツ『あねきと 頑張ったのに\n勝てなかったよ……$"
 
 Route131_Text_IanPostBattle:
 	.string "カツ『キナギって 海の 上に\n浮かんでる 町 だろ?\pだから 海が つづくかぎり\nそこは キナギ なんだよ!$"
 
 Route131_Text_IanNotEnoughMons:
-	.string "カツ『ポケモン 2ひき いたら\nポケモンしょうぶ してやるよ!$"
+	.string "カツ『ポケモン 2ひき いたら\nポケモン勝負 してやるよ!$"
 
 Route131_Text_TaliaIntro:
 	.string "わたしに 勝てたら\nすごい 情報 教えてあげる!$"

@@ -7,11 +7,11 @@ gText_WhichPCShouldBeAccessed::
 	.string "{JPN}通信 しますか?$"
 
 gText_AccessedSomeonesPC::
-	.string "だれかの パソコンに 接続 した!$"
+	.string "誰かの パソコンに 接続 した!$"
 
 gText_StorageSystemOpened::
 	.string "ポケモンの 預かり システムを\n"
-	.string "{JPN}よびだした!$"
+	.string "{JPN}呼び出した!$"
 
 gText_AccessedPlayersPC::
 	.string "{PLAYER}の パソコンに 接続した!$"

@@ -3,7 +3,7 @@ MoveTutor_Text_ThisMoveCanOnlyBeLearnedOnce:
 	.string "{JPN}一度 だけですが いいですか?$"
 
 MoveTutor_Text_SwaggerTeach:
-	.string "{JPN}ふふーん\nおれの ポケモンは すごいのさ!\lどの ポケモンよりも かっこいいのさ!\p……って いばってたら\nかいちょうに おこられちゃった\pもう いばらない ことに したから\n代わりに おまえの ポケモンに\lいばる 技を 教えて やってもいいぜ$"
+	.string "{JPN}ふふーん\nおれの ポケモンは すごいのさ!\lどの ポケモンよりも かっこいいのさ!\p……って 威張ってたら\n会長に 怒られちゃった\pもう 威張らない ことに したから\n代わりに おまえの ポケモンに\lいばる 技を 教えて やってもいいぜ$"
 
 MoveTutor_Text_SwaggerDeclined:
 	.string "えー\n"
@@ -15,14 +15,14 @@ MoveTutor_Text_SwaggerWhichMon:
 
 MoveTutor_Text_SwaggerTaught:
 	.string "今度っから いばる 代わりに\n"
-	.string "{JPN}じまん するだけに しておくよ……$"
+	.string "{JPN}自慢 するだけに しておくよ……$"
 
 MoveTutor_Text_RolloutTeach:
-	.string "{JPN}ねえ ここから あっちに むかって\n"
-	.string "{JPN}一度も まがらずに ずーっと\l"
+	.string "{JPN}ねえ ここから あっちに 向かって\n"
+	.string "{JPN}一度も 曲がらずに ずーっと\l"
 	.string "{JPN}歩いて いけるって 知ってた?\l"
-	.string "{JPN}ぼく なら ころがって いけるかも……!\p"
-	.string "{JPN}きみの ポケモンも ころがって 見る?\n"
+	.string "{JPN}ぼく なら 転がって いけるかも……!\p"
+	.string "{JPN}きみの ポケモンも 転がって 見る?\n"
 	.string "{JPN}ころがる なら 教えて あげられるよ$"
 
 MoveTutor_Text_RolloutDeclined:
@@ -53,15 +53,15 @@ MoveTutor_Text_FuryCutterWhichMon:
 	.string "{JPN}じゃ 覚えさせる ポケモンを 教えてね$"
 
 MoveTutor_Text_FuryCutterTaught:
-	.string "連続して あたるか どうかの\n"
+	.string "連続して 当たるか どうかの\n"
 	.string "{JPN}スリルが 楽しいんだよねぇ$"
 
 MoveTutor_MimicTeach:
-	.string "{JPN}おお おわかいの!\n"
+	.string "{JPN}おお お若いの!\n"
 	.string "{JPN}わしは 子ども じゃが\l"
-	.string "{JPN}このまちの じいちゃんや ばあちゃんの\l"
+	.string "{JPN}この町の じいちゃんや ばあちゃんの\l"
 	.string "{JPN}話しかたを ものまね しておるのじゃ!\p"
-	.string "{JPN}どうかね? おわかいの\n"
+	.string "{JPN}どうかね? お若いの\n"
 	.string "{JPN}おぬしの ポケモンに わしが\l"
 	.string "{JPN}ものまねを 教えて やろうかね?$"
 
@@ -74,17 +74,17 @@ MoveTutor_Text_MimicWhichMon:
 	.string "{JPN}教えさせる ポケモンを 見せてみぃ$"
 
 MoveTutor_Text_MimicTaught:
-	.string "ものまねは おくの ふかい 技じゃ!\n"
+	.string "ものまねは 奥の 深い 技じゃ!\n"
 	.string "{JPN}ボ… わしの ように\l"
 	.string "{JPN}うまく できるかな?$"
 
 MoveTutor_Text_MetronomeTeach:
-	.string "{JPN}あーん ほしいものが いっぱい!\n"
+	.string "{JPN}あーん 欲しいものが いっぱい!\n"
 	.string "{JPN}でも おこづかいは なくなっちゃったし……\p"
-	.string "{JPN}ゆびを ふれば まほうで\n"
+	.string "{JPN}指を 振れば 魔法で\n"
 	.string "{JPN}おこづかい 出てくれば いーのにな!\l"
 	.string "{JPN}なんてね エヘヘ……\p"
-	.string "{JPN}しかたが ないから\n"
+	.string "{JPN}仕方が ないから\n"
 	.string "{JPN}あなたの ポケモンに\l"
 	.string "{JPN}ゆびをふる でも 教えて あげよっか?$"
 
@@ -104,8 +104,8 @@ MoveTutor_Text_MetronomeTaught:
 MoveTutor_Text_SleepTalkTeach:
 	.string "{JPN}ふん…… ばあさんめ\n"
 	.string "{JPN}めざめるパワー などに\l"
-	.string "{JPN}たより おって……\p"
-	.string "{JPN}ワシと 一緒に おひるね して\n"
+	.string "{JPN}頼り おって……\p"
+	.string "{JPN}ワシと 一緒に お昼寝 して\n"
 	.string "{JPN}ねごとでも いってたほうが 楽しいのに\p"
 	.string "{JPN}もう あんたの ポケモンでも ええわ\n"
 	.string "{JPN}ねごとを 覚えて 使ってみんか?$"
@@ -115,20 +115,20 @@ MoveTutor_Text_SleepTalkDeclined:
 	.string "{JPN}みんな めざめるパワーが 大好きかい$"
 
 MoveTutor_Text_SleepTalkWhichMon:
-	.string "{JPN}むぉう! ものわかりの いい 子どもよ!\n"
+	.string "{JPN}むぉう! 物分かりの いい 子どもよ!\n"
 	.string "{JPN}さて ポケモンは どいつが いいかな?$"
 
 MoveTutor_Text_SleepTalkTaught:
 	.string "ワシ ばあさんの コイン\n"
-	.string "{JPN}一度も あてたことが なくてな……\l"
-	.string "{JPN}ねごとでも ええから あたらんかな$"
+	.string "{JPN}一度も 当てたことが なくてな……\l"
+	.string "{JPN}ねごとでも ええから 当たらんかな$"
 
 MoveTutor_Text_SubstituteTeach:
-	.string "{JPN}ふう\nこうやって おくじょうから\lひろい 世界を 見ていると……\pなんにんもの 自分が いて\nいくつもの じんせいを たのしめたらなー\lって 思うの!\lムリな 話しだけどね うふふ\pそうだわ あなたの ポケモンちゃん!\nみがわりの 技 覚えてみない?$"
+	.string "{JPN}ふう\nこうやって 屋上から\l広い 世界を 見ていると……\p何人もの 自分が いて\nいくつもの 人生を 楽しめたらなー\lって 思うの!\lムリな 話だけどね うふふ\pそうだわ あなたの ポケモンちゃん!\nみがわりの 技 覚えてみない?$"
 
 MoveTutor_Text_SubstituteDeclined:
 	.string "あら そう?\n"
-	.string "{JPN}ポケモンなら 自分の ぶんしんを\l"
+	.string "{JPN}ポケモンなら 自分の 分身を\l"
 	.string "{JPN}作る ことが できるのに$"
 
 MoveTutor_Text_SubstituteWhichMon:
@@ -136,13 +136,13 @@ MoveTutor_Text_SubstituteWhichMon:
 	.string "{JPN}どの ポケモンちゃんが いいかしら?$"
 
 MoveTutor_Text_SubstituteTaught:
-	.string "わたしたち にんげんは\n"
-	.string "{JPN}自分の じんせいを\l"
+	.string "わたしたち 人間は\n"
+	.string "{JPN}自分の 人生を\l"
 	.string "{JPN}思いきり 楽しまなきゃ ね!\l"
-	.string "{JPN}あなたも そうなるように いのってる!$"
+	.string "{JPN}あなたも そうなるように 祈ってる!$"
 
 MoveTutor_Text_DynamicPunchTeach:
-	.string "{JPN}もう できんわ!\p絶対 ムリだわ!\pかくとうタイプの オレは\nトクサネの ジムでは\lぜんぜん かてんわ!\pちきしょーっ! ボカ ボカ!\nボカ ボカ! ボカ ボカ!\pなんだよ\nそんな めで 見るなよ!\lじめんを なぐってる だけだろ!\pそれとも おまえの ポケモンに\nばくれつパンチを 教えて ほしいのかよ?$"
+	.string "{JPN}もう できんわ!\p絶対 ムリだわ!\pかくとうタイプの オレは\nトクサネの ジムでは\l全然 勝てんわ!\pちきしょーっ! ボカ ボカ!\nボカ ボカ! ボカ ボカ!\pなんだよ\nそんな 目で 見るなよ!\l地面を 殴ってる だけだろ!\pそれとも おまえの ポケモンに\nばくれつパンチを 教えて 欲しいのかよ?$"
 
 MoveTutor_Text_DynamicPunchDeclined:
 	.string "ちきしょー おまえまで\n"
@@ -150,7 +150,7 @@ MoveTutor_Text_DynamicPunchDeclined:
 	.string "{JPN}ボカ ボカ!$"
 
 MoveTutor_Text_DynamicPunchWhichMon:
-	.string "{JPN}うぉー! ほんとか! いいやつだな!\n"
+	.string "{JPN}うぉー! 本当か! いいやつだな!\n"
 	.string "{JPN}どのポケモンに 教えれば いい?$"
 
 MoveTutor_Text_DynamicPunchTaught:
@@ -158,11 +158,11 @@ MoveTutor_Text_DynamicPunchTaught:
 	.string "{JPN}トクサネジムで 勝って 来てくれよ!$"
 
 MoveTutor_Text_DoubleEdgeTeach:
-	.string "{JPN}あーあ\nルネシティの ジムリーダーって\lすっごく すてきだから\lライバルが いっぱい なのよねー\pこの あたしが すてみで ぶつかっても\nダメだったわ!\pねえ あなた!\nせっかく だから この あたしの\lじきでんの すてみタックル!\lあなたの ポケモンに 教えさせてよ!$"
+	.string "{JPN}あーあ\nルネシティの ジムリーダーって\lすっごく 素敵だから\lライバルが いっぱい なのよねー\pこの あたしが すてみで ぶつかっても\nダメだったわ!\pねえ あなた!\nせっかく だから この あたしの\l直伝の すてみタックル!\lあなたの ポケモンに 教えさせてよ!$"
 
 MoveTutor_Text_DoubleEdgeDeclined:
 	.string "うん もう!\n"
-	.string "{JPN}あなたに まで ふられちゃったわ$"
+	.string "{JPN}あなたに まで 振られちゃったわ$"
 
 MoveTutor_Text_DoubleEdgeWhichMon:
 	.string "{JPN}ん じゃあ\n"
@@ -170,7 +170,7 @@ MoveTutor_Text_DoubleEdgeWhichMon:
 
 MoveTutor_Text_DoubleEdgeTaught:
 	.string "もう いいわっ!\n"
-	.string "{JPN}あたしも こいを すてて\l"
+	.string "{JPN}あたしも 恋を 捨てて\l"
 	.string "{JPN}強い オンナに なってやるっ!$"
 
 MoveTutor_Text_ExplosionTeach:
@@ -178,9 +178,9 @@ MoveTutor_Text_ExplosionTeach:
 	.string "{JPN}いつまでも くすぶっとる つもりは\l"
 	.string "{JPN}まったく ないんじゃあー!\p"
 	.string "{JPN}みとれよ いつか トカイに 出て\n"
-	.string "{JPN}ドッカーンと はでに やって やるわい!\p"
-	.string "{JPN}おいっ! おまえ きいとったん なら\n"
-	.string "{JPN}けいきよく だいばくはつを 教えさせろ!$"
+	.string "{JPN}ドッカーンと 派手に やって やるわい!\p"
+	.string "{JPN}おいっ! おまえ 聞いとったん なら\n"
+	.string "{JPN}景気よく だいばくはつを 教えさせろ!$"
 
 MoveTutor_Text_ExplosionDeclined:
 	.string "がーっ!\n"
@@ -194,7 +194,7 @@ MoveTutor_Text_ExplosionTaught:
 	.string "いつも ポケモンに ばっか\n"
 	.string "{JPN}だいばくはつを 教えとって\l"
 	.string "{JPN}肝心の ぼくは いつまでも\l"
-	.string "{JPN}ばくはつ できん……\p"
-	.string "{JPN}でも ほんとは\n"
-	.string "{JPN}このまちに いつまでも いたいから\l"
+	.string "{JPN}爆発 できん……\p"
+	.string "{JPN}でも 本当は\n"
+	.string "{JPN}この町に いつまでも いたいから\l"
 	.string "{JPN}かも しれん……$"

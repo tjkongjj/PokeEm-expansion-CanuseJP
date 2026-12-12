@@ -295,107 +295,107 @@ LilycoveCity_ContestHall_EventScript_SmartStageSign::
 	end
 
 LilycoveCity_ContestHall_Text_GiveItBestSmartAppeal:
-	.string "{JPN}司会『はあい かしこい ポケモンと\nそして トレーナーの みなさーん！\l頑張ってくださーーい！\lレッツ！ アピール！！$"
+	.string "{JPN}司会『はあい 賢い ポケモンと\nそして トレーナーの 皆さーん!\l頑張ってくださーーい!\lレッツ! アピール!!$"
 
 LilycoveCity_ContestHall_Text_AreYouEnjoyingThisContest:
-	.string "{JPN}審査員『コンテスト たのしんでますか?\pおともだちを 3にん つれてくれば\n4にん いっしょに 参加 できますよ！$"
+	.string "{JPN}審査員『コンテスト 楽しんでますか?\pお友だちを 3人 連れてくれば\n4人 一緒に 参加 できますよ!$"
 
 LilycoveCity_ContestHall_Text_EnteredWrongContest:
-	.string "{JPN}あわわわ……\n出る コンテスト 間違えた……\pたくましい ポケモンを\n賢さ コンテストに……\pよ よしっ\nかしこそうな いわくだき 頼むぞ！$"
+	.string "{JPN}あわわわ……\n出る コンテスト 間違えた……\p逞しい ポケモンを\n賢さ コンテストに……\pよ よしっ\n賢そうな いわくだき 頼むぞ!$"
 
 LilycoveCity_ContestHall_Text_RaisedMonToBeSmart:
-	.string "{JPN}わしが ながねん\nちしきの すべてを かけて\lかしこく 育てた ポケモン！\pわかい やつらの ポケモン なんぞに\nそう やすやすと 負けたりは せんぞ！\pばあさん みとるかー！?$"
+	.string "{JPN}わしが 長年\n知識の すべてを かけて\l賢く 育てた ポケモン!\p若い やつらの ポケモン なんぞに\nそう 安々と 負けたりは せんぞ!\pばあさん 見とるかー!?$"
 
 LilycoveCity_ContestHall_Text_IfMonPullsSmartMoveNext:
-	.string "{JPN}よし！ おれの ポケモンが\nこの次に かしこい わざをだせば\lいっきに 会場が エキサイトするぞ！$"
+	.string "{JPN}よし! おれの ポケモンが\nこの次に 賢い 技を出せば\l一気に 会場が エキサイトするぞ!$"
 
 LilycoveCity_ContestHall_Text_DontAppreciateCuteLeechLife:
-	.string "{JPN}やだあ！\pわたしの ズバットちゃんの\nきゅうけつが あんまり すてきで\l続けて なんども だしてたら\lなんか がっかり されちゃってるー！$"
+	.string "{JPN}やだあ!\pわたしの ズバットちゃんの\nきゅうけつが あんまり 素敵で\l続けて 何度も 出してたら\lなんか がっかり されちゃってるー!$"
 
 LilycoveCity_ContestHall_Text_YoureBeautifulGrandpa:
-	.string "{JPN}キャー！ おじいさん 素敵ー！$"
+	.string "{JPN}キャー! おじいさん 素敵ー!$"
 
 LilycoveCity_ContestHall_Text_AllSeemToUseDifferentMoves:
-	.string "{JPN}同じ ポケモンを 使っていても\nトレーナーに よって\lぜんぜん 違う わざで\lアピールして くるんだよね\pそれは しょうぶと いっしょだね！$"
+	.string "{JPN}同じ ポケモンを 使っていても\nトレーナーに よって\lぜんぜん 違う わざで\lアピールして くるんだよね\pそれは しょうぶと いっしょだね!$"
 
 LilycoveCity_ContestHall_Text_PokemonSmarterThanTrainers:
-	.string "{JPN}トレーナーより ポケモンの ほうが\nあたま よさそうに 見えるなあ$"
+	.string "{JPN}トレーナーより ポケモンの ほうが\n頭 よさそうに 見えるなあ$"
 
 LilycoveCity_ContestHall_Text_StillLoveSmartnessContests:
-	.string "{JPN}やっぱり 賢さ コンテストよ！\pちせいてきな みどりいろが\nうーん クールだわー！$"
+	.string "{JPN}やっぱり 賢さ コンテストよ!\p知性的な 緑色が\nうーん クールだわー!$"
 
 LilycoveCity_ContestHall_Text_AreYouEnteringBeautyContest:
-	.string "{JPN}司会『あら? あなたも\nうつくしさ コンテストに でるの?\l頑張ってね！$"
+	.string "{JPN}司会『あら? あなたも\n美しさ コンテストに 出るの?\l頑張ってね!$"
 
 LilycoveCity_ContestHall_Text_EveryPokemonPristineBeauty:
-	.string "{JPN}審査員『どの ポケモンも\nじつに うつくしい ですなぁ！\pおもわず さいてんを わすれますよ！$"
+	.string "{JPN}審査員『どの ポケモンも\n実に 美しい ですなぁ!\p思わず 採点を 忘れますよ!$"
 
 LilycoveCity_ContestHall_Text_EyesWillBeGluedToMyBeauty:
-	.string "{JPN}こんなに うつくしい ポケモン\nほかに いないわよ ねえ\pみんなの 目を くぎづけに しちゃうわ！$"
+	.string "{JPN}こんなに 美しい ポケモン\n他に いないわよ ねえ\pみんなの 目を 釘付けに しちゃうわ!$"
 
 LilycoveCity_ContestHall_Text_OverdidGrooming:
-	.string "{JPN}うわーん！\pこの コンテストの ために\n一生けんめい けづくろい したら\pやりすぎて あたしの ポケモン\nボサボサに なっちゃった！\pどうしよう……$"
+	.string "{JPN}うわーん!\pこの コンテストの ために\n一生けんめい けづくろい したら\pやりすぎて あたしの ポケモン\nボサボサに なっちゃった!\pどうしよう……$"
 
 LilycoveCity_ContestHall_Text_JudgeWontSeeAuroraBeam:
-	.string "{JPN}この まぶしすぎる オーロラビームに\n審査員も 目を あけられない！\p……あれ?\nそれじゃ いみが ないのか?$"
+	.string "{JPN}この 眩しすぎる オーロラビームに\n審査員も 目を 開けられない!\p……あれ?\nそれじゃ 意味が ないのか?$"
 
 LilycoveCity_ContestHall_Text_PokemonLooksLikeYoungerMe:
-	.string "{JPN}この きれいな ポケモン\n"
-	.string "あたしの 若い 頃に そっくり！\p"
+	.string "{JPN}この 綺麗な ポケモン\n"
+	.string "あたしの 若い 頃に そっくり!\p"
 	.string "って 言ったら…… 父ちゃんが\n"
 	.string "飲んでた お茶を 吹き出したよ\p"
 	.string "あたし なんか 変なこと 言ったかね?$"
 
 LilycoveCity_ContestHall_Text_WinBeautyContestMakesMeHappy:
-	.string "{JPN}やっぱり じょせいと しては\p美しさコンテストで 勝てると\nいつもより ちょっぴり うれしいのよねー！$"
+	.string "{JPN}やっぱり 女性と しては\p美しさコンテストで 勝てると\nいつもより ちょっぴり 嬉しいのよねー!$"
 
 LilycoveCity_ContestHall_Text_GanderAtAllThosePrettyPokemon:
-	.string "{JPN}うわっはっは！\p"
+	.string "{JPN}うわっはっは!\p"
 	.string "べっぴんな ポケモンちゃん が\n"
 	.string "いっぱいだ……\l"
-	.string "こりゃ 華やかで ええのう！$"
+	.string "こりゃ 華やかで ええのう!$"
 
 LilycoveCity_ContestHall_Text_CantWinOnBeautyAlone:
-	.string "{JPN}ただ 美しい だけじゃ\nなかなか 勝てないわよ！\pあたしの ポケモンみたいに\nおていれして ツヤツヤ じゃなきゃ！$"
+	.string "{JPN}ただ 美しい だけじゃ\nなかなか 勝てないわよ!\pあたしの ポケモンみたいに\nお手入れして ツヤツヤ じゃなきゃ!$"
 
 LilycoveCity_ContestHall_Text_InTheMiddleOfContest:
-	.string "{JPN}司会『あら あらー！\nいまは コンテスト ちゅう ですよー！\p受付で エントリー してから\nでて くださーい！ ねっ！$"
+	.string "{JPN}司会『あら あらー!\n今は コンテスト 中 ですよー!\p受付で エントリー してから\n出て くださーい! ねっ!$"
 
 LilycoveCity_ContestHall_Text_SuchCharmingCuteAppeals:
-	.string "{JPN}審査員『おお\nみんな かわいい アピールだなあ！\pおおっ なんて かわいい\nみずあそびの アピールなんだろう！$"
+	.string "{JPN}審査員『おお\nみんな かわいい アピールだなあ!\pおおっ なんて かわいい\nみずあそびの アピールなんだろう!$"
 
 LilycoveCity_ContestHall_Text_MyAzurillWasDistracted:
-	.string "{JPN}ああ ぼくの ルリリちゃんが\nほかの ポケモンに 気を とられちゃった！$"
+	.string "{JPN}ああ ぼくの ルリリちゃんが\nほかの ポケモンに 気を とられちゃった!$"
 
 LilycoveCity_ContestHall_Text_NeverWonBattleButContest:
-	.string "{JPN}わたしの ポケモンって 勝負だと\n1ども 勝った こと ないけど\lコンテストは おとくい なのよ！$"
+	.string "{JPN}わたしの ポケモンって 勝負だと\n1度も 勝った こと ないけど\lコンテストは おとくい なのよ!$"
 
 LilycoveCity_ContestHall_Text_PetalDanceIsMarvel:
 	.string "{JPN}ぼくの ポケモンの 華麗な\n"
 	.string "はなびらのまい……\l"
-	.string "誰にも 邪魔は させないぞ！$"
+	.string "誰にも 邪魔は させないぞ!$"
 
 LilycoveCity_ContestHall_Text_MyMonAppealSoMuchCuter:
 	.string "{JPN}どなたの ポケモンも\n本当に かわいいわねえ\pでも わたしの ポケモンが\nかわいく アピール すれば……\pきっと もっと かわいい はずよ$"
 
 LilycoveCity_ContestHall_Text_MyChildIsInContest:
-	.string "{JPN}うちのこが コンテストに 出てるんですよ$"
+	.string "{JPN}うちの子が コンテストに 出てるんですよ$"
 
 LilycoveCity_ContestHall_Text_ComeOnDear:
-	.string "{JPN}ほらっ 頑張って！\nあなたの ポケモンが いちばんよっ！$"
+	.string "{JPN}ほらっ 頑張って!\nあなたの ポケモンが 一番よっ!$"
 
 LilycoveCity_ContestHall_Text_ThatGirlThereIsCutest:
-	.string "{JPN}ワシは あの おんなのこが\nいちばん かわいいと おもうな……\pえっ? ポケモンの みた目を\nくらべてるんか！?$"
+	.string "{JPN}ワシは あの 女の子が\n一番 かわいいと 思うな……\pえっ? ポケモンの 見た目を\n比べてるんか!?$"
 
 LilycoveCity_ContestHall_Text_WantCuteMonOfMyOwn:
-	.string "{JPN}ああん 見てたら\nあの ポケモン ほしく なっちゃった\lつかまえに いこっと！$"
+	.string "{JPN}ああん 見てたら\nあの ポケモン ほしく なっちゃった\lつかまえに いこっと!$"
 
 LilycoveCity_ContestHall_Text_BeautyContestStage:
-	.string "{JPN}美しさコンテスト ステージ\nビューティフル ポケモンに クラクラ！$"
+	.string "{JPN}美しさコンテスト ステージ\nビューティフル ポケモンに クラクラ!$"
 
 LilycoveCity_ContestHall_Text_CuteContestStage:
-	.string "{JPN}かわいさコンテスト ステージ\nキュートな ポケモンに ウキウキ！$"
+	.string "{JPN}かわいさコンテスト ステージ\nキュートな ポケモンに ウキウキ!$"
 
 LilycoveCity_ContestHall_Text_SmartContestStage:
-	.string "{JPN}賢さコンテスト ステージ\nインテリ ポケモンに トロトロ！$"
+	.string "{JPN}賢さコンテスト ステージ\nインテリ ポケモンに トロトロ!$"
 

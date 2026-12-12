@@ -4,4 +4,4 @@ Text_WouldYouLikeToMixRecords:
 
 Text_WeHopeToSeeYouAgain:
 	.string "またの\n"
-	.string "{JPN}ごりようを お待ち してます!$"
+	.string "{JPN}ご利用を お待ち してます!$"

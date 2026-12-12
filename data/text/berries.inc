@@ -24,9 +24,9 @@ Route111_Text_WateredPlantsEveryDayTakeBerry:
 	.string "{JPN}これ あげる$"
 
 Route111_Text_GoingToTryToMakeDifferentColorBerries:
-	.string "がんばって いろんな 色の\n"
+	.string "頑張って いろんな 色の\n"
 	.string "{JPN}きのみを 育てるんだ!\l"
-	.string "{JPN}{STR_VAR_1}も がんばってね!$"
+	.string "{JPN}{STR_VAR_1}も 頑張ってね!$"
 
 Route111_Text_WhatColorBerriesToLookForToday:
 	.string "今日は 何色の きのみを\n"
@@ -35,16 +35,16 @@ Route111_Text_WhatColorBerriesToLookForToday:
 Route114_Text_LoveUsingBerryCrushShareBerry:
 	.string "きのみクラッシュが 大好きだから\n"
 	.string "{JPN}きのみを 集めているんだ\p"
-	.string "{JPN}よかったら きみにも わけて あげるよ!$"
+	.string "{JPN}よかったら きみにも 分けて あげるよ!$"
 
 Route114_Text_TryBerryCrushWithFriends:
 	.string "きみも 友だちと\n"
 	.string "{JPN}きのみクラッシュ やってみなよ!$"
 
 Route114_Text_FunToThinkAboutBerries:
-	.string "どの きのみを うめるか?\n"
-	.string "{JPN}きのみは 使うのか ふやすのか?\p"
-	.string "{JPN}って なやむのも また 楽しいよ$"
+	.string "どの きのみを 埋めるか?\n"
+	.string "{JPN}きのみは 使うのか 増やすのか?\p"
+	.string "{JPN}って 悩むのも また 楽しいよ$"
 
 Route120_Text_BerriesExpressionOfLoveIsntIt:
 	.string "光を いっぱい 浴びて\n"
@@ -118,7 +118,7 @@ Route123_BerryMastersHouse_Text_JoyNeverGoesOutOfMyLife:
 
 Route104_PrettyPetalFlowerShop_Text_ThisIsPrettyPetalFlowerShop:
 	.string "こんにちは!\p"
-	.string "{JPN}花を 世界に ひろめる\n"
+	.string "{JPN}花を 世界に 広める\n"
 	.string "{JPN}フラワーショップ サン・トウカです!$"
 
 Route104_PrettyPetalFlowerShop_Text_LearnAboutBerries:
@@ -132,17 +132,17 @@ Route104_PrettyPetalFlowerShop_Text_IntroLearnAboutBerries:
 
 Route104_PrettyPetalFlowerShop_Text_BerriesExplanation:
 	.string "きのみはね 黒い ふかふかの 土の\n"
-	.string "{JPN}ところで たまに とれるの\l"
+	.string "{JPN}ところで たまに 取れるの\l"
 	.string "{JPN}でね……\p"
-	.string "{JPN}とったら その1つを また うめるの!\p"
+	.string "{JPN}取ったら その1つを また 埋めるの!\p"
 	.string "{JPN}そうすると その きのみ から\n"
-	.string "{JPN}芽が出て みきが できて 花が咲いて\l"
+	.string "{JPN}芽が出て 幹が できて 花が咲いて\l"
 	.string "{JPN}また きのみ が できるの\p"
-	.string "{JPN}そうやって 花を ふやして\n"
-	.string "{JPN}世界じゅうを 花に するのが\l"
+	.string "{JPN}そうやって 花を 増やして\n"
+	.string "{JPN}世界中を 花に するのが\l"
 	.string "{JPN}わたしの 夢 なんだ!\p"
-	.string "{JPN}だから {PLAYER}{KUN}も きのみを うめて\n"
-	.string "{JPN}世界に 花を ふやしてね!$"
+	.string "{JPN}だから {PLAYER}{KUN}も きのみを 埋めて\n"
+	.string "{JPN}世界に 花を 増やしてね!$"
 
 Route104_PrettyPetalFlowerShop_Text_FlowersBringHappiness:
 	.string "お花って とっても 幸せな 気分に\n"
@@ -159,22 +159,22 @@ Route104_PrettyPetalFlowerShop_Text_WailmerPailExplanation:
 	.string "きのみが 育つ たびに\n"
 	.string "{JPN}じょうろで 水を あげてね!\p"
 	.string "{JPN}あとね\p"
-	.string "{JPN}きのみは ずっと ずっと ほうっておくと\n"
+	.string "{JPN}きのみは ずっと ずっと 放っておくと\n"
 	.string "{JPN}地面に 落ちてしまうの\l"
 	.string "{JPN}でもね そこから また 芽が出て 来るの!\p"
 	.string "{JPN}すごいよね!\n"
 	.string "{JPN}生き物の 力を 感じるよね$"
 
 Route104_PrettyPetalFlowerShop_Text_ImGrowingFlowers:
-	.string "おねーちゃんたちを みならって\n"
-	.string "{JPN}がんばって お花を 育ててるの\p"
+	.string "おねーちゃんたちを 見習って\n"
+	.string "{JPN}頑張って お花を 育ててるの\p"
 	.string "{JPN}はい! これあげる!$"
 
 Route104_PrettyPetalFlowerShop_Text_MachineMixesBerries:
-	.string "きのみは うめて 大きく したり\n"
-	.string "{JPN}ポケモンに もたせたり できるの\p"
+	.string "きのみは 埋めて 大きく したり\n"
+	.string "{JPN}ポケモンに 持たせたり できるの\p"
 	.string "{JPN}でも 最近 きのみを いくつか 混ぜると\n"
-	.string "{JPN}ポケモンの おかしになる きかいが\l"
+	.string "{JPN}ポケモンの お菓子になる 機械が\l"
 	.string "{JPN}ある らしいんだ\p"
 	.string "{JPN}あたしも おかし ほしー$"
 
@@ -183,9 +183,9 @@ SootopolisCity_Text_NameIsKiriHaveOneOfThese:
 	.string "{JPN}……… ……… ………\n"
 	.string "{JPN}へー いいねー\p"
 	.string "{JPN}わたしは キリ っていう 名前なの\p"
-	.string "{JPN}パパと ママが すくすくと そだって\n"
+	.string "{JPN}パパと ママが すくすくと 育って\n"
 	.string "{JPN}心の 温かい 女の子に なって\l"
-	.string "{JPN}ほしいっていう 願いを 込めたんだって!\p"
+	.string "{JPN}欲しいっていう 願いを 込めたんだって!\p"
 	.string "{JPN}{STR_VAR_1}にも これ あげる$"
 
 SootopolisCity_Text_GiveYouThisBerryToo:
@@ -207,5 +207,5 @@ SootopolisCity_Text_ThenILoveAutumn:
 
 SootopolisCity_Text_OhDoesntMatter:
 	.string "そっか…\n"
-	.string "{JPN}かんけいないのか…\p"
+	.string "{JPN}関係ないのか…\p"
 	.string "{JPN}知りたいことって たくさんあるなー$"

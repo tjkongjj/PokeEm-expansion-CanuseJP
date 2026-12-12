@@ -452,129 +452,129 @@ Common_EventScript_PlayerHandedOverTheItem::
 
 @ The below and surf.inc could be split into some text/notices.inc
 gText_PokemartSign::
-	.string "べんりなどうぐ いろいろ あります\n"
+	.string "便利な道具 いろいろ あります\n"
 	.string "{JPN}「フレンドリィショップ」$"
 
 gText_PokemonCenterSign::
-	.string "つかれた ポケモンも ひとやすみ!\n"
+	.string "疲れた ポケモンも 一休み!\n"
 	.string "{JPN}「ポケモンセンター」$"
 
 gText_MomOrDadMightLikeThisProgram::
-	.string "{STR_VAR_1}が すきそうな ばんぐみをやってる!\n"
-	.string "{JPN}…………………………………………………\pさきを いそがなきゃ!$"
+	.string "{STR_VAR_1}が 好きそうな 番組をやってる!\n"
+	.string "{JPN}…………………………………………………\p先を 急がなきゃ!$"
 
 gText_WhichFloorWouldYouLike::
 	.string "ミナモ デパートへ ようこそ!\p"
-	.string "{JPN}なんかいへ いきますか?$"
+	.string "{JPN}何階へ 行きますか?$"
 
 gText_SandstormIsVicious::
-	.string "さばくの すなあらしが ひどくて\n"
-	.string "{JPN}さきに すすめない!$"
+	.string "砂漠の 砂嵐が ひどくて\n"
+	.string "{JPN}先に 進めない!$"
 
 gText_SelectWithoutRegisteredItem::
-	.string "バッグに いれてある どうぐを\nべんりボタンに とうろく できます$"
+	.string "バッグに 入れてある 道具を\n便利ボタンに 登録 できます$"
 
 gText_PokemonTrainerSchoolEmail::
-	.string "パソコンに\nポケモン トレーナー こうざの\l"
-	.string "{JPN}メールが きている!\p"
+	.string "パソコンに\nポケモン トレーナー 講座の\l"
+	.string "{JPN}メールが 来ている!\p"
 	.string "{JPN}…… …… ……\p"
-	.string "{JPN}ポケモンが おぼえられる わざは 4つ!\p"
-	.string "{JPN}どんな わざを おぼえさせるかで\n"
-	.string "{JPN}トレーナーの じつりょくが とわれます!\p"
+	.string "{JPN}ポケモンが 覚えられる わざは 4つ!\p"
+	.string "{JPN}どんな わざを 覚えさせるかで\n"
+	.string "{JPN}トレーナーの 実力が 問われます!\p"
 	.string "{JPN}…… …… ……$"
 
 gText_PlayerHouseBootPC::
-	.string "{PLAYER}は パソコンの\nスイッチを いれた!$"
+	.string "{PLAYER}は パソコンの\nスイッチを 入れた!$"
 
 gText_PokeblockLinkCanceled::
-	.string "つうしんは キャンセルされました$"
+	.string "通信は キャンセルされました$"
 
 gText_UnusedNicknameReceivedPokemon::
 	.string "{JPN}もらった {STR_VAR_2}に\n"
-	.string "{JPN}ニックネームを つけますか?$"
+	.string "{JPN}ニックネームを 付けますか?$"
 
 gText_PlayerWhitedOut::
-	.string "{PLAYER}の てもとには\n"
-	.string "{JPN}たたかえるポケモンが もういない!\p"
+	.string "{PLAYER}の 手持ちには\n"
+	.string "{JPN}戦えるポケモンが もういない!\p"
 	.string "{JPN}{PLAYER}は\n"
-	.string "{JPN}めのまえが まっくらに なった!$"
+	.string "{JPN}目の前が 真っ暗に なった!$"
 
 gText_FirstShouldRestoreMonsHealth::
 	.string "まずは ポケモンを\n"
-	.string "{JPN}かいふく させましょう$"
+	.string "{JPN}回復 させましょう$"
 
 gText_MonsHealedShouldBuyPotions::
-	.string "みんな げんきに なりましたよ!\p"
-	.string "{JPN}ポケモンの たいりょく HPが\n"
-	.string "{JPN}なくなってきたら\l"
-	.string "{JPN}こまめに ここに きてくださいね\p"
-	.string "{JPN}とおく おでかけに なるときは\n"
+	.string "みんな 元気に なりましたよ!\p"
+	.string "{JPN}ポケモンの 体力 HPが\n"
+	.string "{JPN}無くなってきたら\l"
+	.string "{JPN}こまめに ここに 来てくださいね\p"
+	.string "{JPN}遠く お出かけに なるときは\n"
 	.string "{JPN}フレンドリィショップで\l"
-	.string "{JPN}キズぐすりを かっておくのが\l"
+	.string "{JPN}キズぐすりを 買っておくのが\l"
 	.string "{JPN}おすすめです\p"
-	.string "{JPN}それでは がんばってください!$"
+	.string "{JPN}それでは 頑張ってください!$"
 
 gText_MonsHealed::
-	.string "みんな げんきに なりましたよ!\p"
-	.string "{JPN}それでは がんばってください!$"
+	.string "みんな 元気に なりましたよ!\p"
+	.string "{JPN}それでは 頑張ってください!$"
 
 gText_HadQuiteAnExperienceTakeRest::
 	.string "ママ『{PLAYER}!\n"
-	.string "{JPN}おかえりなさい\p"
-	.string "{JPN}たいへん だったわね\p"
-	.string "{JPN}すこし やすんで いったら\n"
+	.string "{JPN}お帰りなさい\p"
+	.string "{JPN}大変 だったわね\p"
+	.string "{JPN}少し 休んで いったら\n"
 	.string "{JPN}どうかしら……?\l"
 	.string "{JPN}…… …… ……$"
 
 gText_MomExplainHPGetPotions::
 	.string "ママ『あらあら!\n"
 	.string "{JPN}あなたも ポケモンも\l"
-	.string "{JPN}げんき いっぱいね!\p"
-	.string "{JPN}さっき オダマキはかせから\n"
-	.string "{JPN}きいたんだけど……\p"
-	.string "{JPN}ポケモンの たいりょく HPが\n"
-	.string "{JPN}なくなってきたら\p"
+	.string "{JPN}元気 いっぱいね!\p"
+	.string "{JPN}さっき オダマキ博士から\n"
+	.string "{JPN}聞いたんだけど……\p"
+	.string "{JPN}ポケモンの 体力 HPが\n"
+	.string "{JPN}無くなってきたら\p"
 	.string "{JPN}こまめに ポケモンセンターで\n"
-	.string "{JPN}かいふく させるか\p"
-	.string "{JPN}とおくに ぼうけんするときは\n"
+	.string "{JPN}回復 させるか\p"
+	.string "{JPN}遠くに 冒険するときは\n"
 	.string "{JPN}フレンドリィショップで\l"
-	.string "{JPN}キズぐすりを かっておくのが\l"
-	.string "{JPN}きほん らしいわよ\p"
-	.string "{JPN}それじゃ おうえん しているわ!\p"
-	.string "{JPN}きを つけて!\n"
-	.string "{JPN}いってらっしゃい!$"
+	.string "{JPN}キズぐすりを 買っておくのが\l"
+	.string "{JPN}基本 らしいわよ\p"
+	.string "{JPN}それじゃ 応援 しているわ!\p"
+	.string "{JPN}気を つけて!\n"
+	.string "{JPN}行ってらっしゃい!$"
 
 gText_RegisteredTrainerinPokeNav::
 	.string "{STR_VAR_1}の {STR_VAR_2}を\n"
-	.string "{JPN}ポケナビに とうろく した!$"
+	.string "{JPN}ポケナビに 登録 した!$"
 
 gText_ComeBackWithSecretPower::
 	.string "「ひみつのちから」って\n"
-	.string "{JPN}わざマシン しってる?\p"
+	.string "{JPN}わざマシン 知ってる?\p"
 	.string "{JPN}おれら わざマシン 「ひみつのちから」が\n"
-	.string "{JPN}だいすき なんだ\p"
+	.string "{JPN}大好き なんだ\p"
 	.string "{JPN}おれらの メンバーが どこかで くれるから\n"
 	.string "{JPN}それを もらったら また おいで!\p"
-	.string "{JPN}きみも メンバーとして\n"
-	.string "{JPN}ひみつで いいものを うってあげるよ$"
+	.string "{JPN}君も メンバーとして\n"
+	.string "{JPN}秘密で いいものを 売ってあげるよ$"
 
 gText_PokerusExplanation::
-	.string "おあずかりした ポケモンに\n"
+	.string "お預かりした ポケモンに\n"
 	.string "{JPN}ポケルスが ついて いるようです\p"
-	.string "{JPN}くわしいことは わかって いないのですが\n"
-	.string "{JPN}ポケルスと いうのは ポケモンに くっつく\l"
-	.string "{JPN}ちいさな せいめいたいで\l"
-	.string "{JPN}これが ついている あいだ\l"
-	.string "{JPN}ポケモンが よく そだつ みたいです$"
+	.string "{JPN}詳しいことは 分かって いないのですが\n"
+	.string "{JPN}ポケルスと 言うのは ポケモンに くっつく\l"
+	.string "{JPN}小さな 生命体で\l"
+	.string "{JPN}これが ついている 間\l"
+	.string "{JPN}ポケモンが よく 育つ みたいです$"
 
 	.include "data/text/surf.inc"
 
 gText_DoorOpenedFarAway::
-	.string "どこか とおくの とびらが\n"
-	.string "{JPN}ひらいたような おとだ……$"
+	.string "どこか 遠くの 扉が\n"
+	.string "{JPN}開いたような 音だ……$"
 
 gText_BigHoleInTheWall::
-	.string "かべに おおきな あなが あいている!$"
+	.string "壁に 大きな 穴が 空いている!$"
 
 gText_SorryWirelessClubAdjustments::
 	.string "もうしわけ ございません\n"
@@ -598,7 +598,7 @@ gText_SorryRecordCornerPreparation::
 
 gText_PlayerHandedOverTheItem::
 	.string "{PLAYER}は\n"
-	.string "{JPN}{STR_VAR_1}を わたした!$"
+	.string "{JPN}{STR_VAR_1}を 渡した!$"
 
 gText_ThankYouForAccessingMysteryGift::
 	.string "ふしぎな おくりものを ごりよう\n"
@@ -606,22 +606,22 @@ gText_ThankYouForAccessingMysteryGift::
 
 gText_PlayerFoundOneTMHM::
 	.string "{PLAYER}は {STR_VAR_1}\n"
-	.string "{JPN}「{STR_VAR_2}」を みつけた!$"
+	.string "{JPN}「{STR_VAR_2}」を 見つけた!$"
 
 gText_PlayerFoundTMHMs::
 	.string "{PLAYER}は {STR_VAR_1}\n"
-	.string "{JPN}「{STR_VAR_2}」を {STR_VAR_3}コ みつけた!$"
+	.string "{JPN}「{STR_VAR_2}」を {STR_VAR_3}コ 見つけた!$"
 
 gText_Sudowoodo_Attacked::
-	.string "おかしな きは\n"
-	.string "{JPN}ホエルコじょうろを いやがっている!\p"
-	.string "{JPN}おかしな きが おそいかかってきた!$"
+	.string "おかしな 木は\n"
+	.string "{JPN}ホエルコじょうろを 嫌がっている!\p"
+	.string "{JPN}おかしな 木が 襲いかかってきた!$"
 
 gText_LegendaryFlewAway::
-	.string "{STR_VAR_1}は\nどこかへ とびさって いった!$"
+	.string "{STR_VAR_1}は\nどこかへ 飛び去って いった!$"
 
 gText_WantWhichFloor::
-	.string "なんかいへ いきますか?$"
+	.string "何階へ 行きますか?$"
 
 	.include "data/text/pc_transfer.inc"
 	.include "data/text/questionnaire.inc"
@@ -748,7 +748,7 @@ EventScript_TryDarkenRuins::
 	return
 
 Text_MonFlewAway::
-	.string "{STR_VAR_1}は とんでいった!$"
+	.string "{STR_VAR_1}は 飛んでいった!$"
 
 @ Call for legendary bird trio
 Text_Gyaoo::

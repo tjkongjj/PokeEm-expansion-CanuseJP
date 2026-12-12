@@ -895,7 +895,7 @@ static const struct MenuAction sMultichoiceList_LocalRoomRoamers[] =
 
 static const struct MenuAction sMultichoiceList_BikeShop[] = {
     {COMPOUND_STRING("じてんしゃ{CLEAR_TO 73}{FONT_SMALL}1,000,000円")},
-    {COMPOUND_STRING("いりません")}
+    {COMPOUND_STRING("要りません")}
 };
 
 static const struct MenuAction sMultichoiceList_Eeveelutions[] = {
@@ -982,7 +982,7 @@ static const struct MenuAction sMultichoiceList_SeagallopVermilion[] = {
     {gText_Exit}
 };
 
-const u8 sText_NoThanks[] = _("けっこうです");
+const u8 sText_NoThanks[] = _("結構です");
 
 static const struct MenuAction sMultichoiceList_GameCornerPokemonPrizes[] = {
 #if defined(FIRERED)

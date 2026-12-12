@@ -211,13 +211,13 @@ LilycoveCity_LilycoveMuseum_2F_EventScript_ShowToughPainting::
 	end
 
 LilycoveCity_LilycoveMuseum_2F_Text_ThisIsExhibitHall:
-	.string "ここは 特別 てんじしつ です$"
+	.string "ここは 特別 展示室 です$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_ExplainExhibitHall:
-	.string "ごらんの とおり まだ\nえが かざられて おりません\pここには 1かいに あるような\nいわゆる めいが といった ものとは\l違う えを かざりたいの ですよ!\p古い めいが ばかりが\nげいじゅつ なのでは ありません!\pこの てんじしつ には……\pいまにも ポケモンが とびだして きそうな\nモダンで いきいきとした さくひんを\lかざって みたいのです!$"
+	.string "ご覧の とおり まだ\n絵が 飾られて おりません\pここには 1階に あるような\nいわゆる 名画 といった ものとは\l違う 絵を 飾りたいの ですよ!\p古い 名画 ばかりが\n芸術 なのでは ありません!\pこの 展示室 には……\p今にも ポケモンが 飛び出して きそうな\nモダンで 生き生きとした 作品を\l飾って みたいのです!$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_PleaseObtainPaintingsForExhibit:
-	.string "つい ながながと 失礼 しました\pあなたは まだ おわかいし\nたびを なさって いる ようだから\pいきいきとした ポケモンや\nそれを えがいた すてきな さくひんに\lであわれる かも しれません!\pもし そんな さくひんに であったら\nそのえを ここに かざれる ように\lあなたから おねがい して くださると\l大変 うれしいです$"
+	.string "つい 長々と 失礼 しました\pあなたは まだ お若いし\n旅を なさって いる ようだから\p生き生きとした ポケモンや\nそれを 描いた 素敵な 作品に\l出会われる かも しれません!\pもし そんな 作品に 出会ったら\nその絵を ここに 飾れる ように\lあなたから お願い して くださると\l大変 嬉しいです$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_WishToFillExhibit:
 	.string "この 展示室 には\n"
@@ -225,16 +225,16 @@ LilycoveCity_LilycoveMuseum_2F_Text_WishToFillExhibit:
 	.string "絵を 飾りたい ものです$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_ThanksAddedNewPainting:
-	.string "おかげさまで えを\nかざる ことが できましたよ!\pあなたの ポケモン なんですって ね!\n本当に すばらしい です!\pどうも ありがとう……!$"
+	.string "おかげさまで 絵を\n飾る ことが できましたよ!\pあなたの ポケモン なんですって ね!\n本当に 素晴らしい です!\pどうも ありがとう……!$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_ItsYouPlayer:
 	.string "あ あなた! {PLAYER}さん!$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_PaintingsAttractedMoreGuests:
-	.string "どうです 見て ください!\nこの すばらしい さくひん たちを!\pどれも おたがいに\nひけをとらない すばらしさ!\pこの えの おかげで びじゅつかんに\nこられる かたも 増えたんです!\p本当に ありがとう {PLAYER}さん!\nわたしの 夢が かないました!$"
+	.string "どうです 見て ください!\nこの 素晴らしい 作品 たちを!\pどれも お互いに\n引けを取らない 素晴らしさ!\pこの 絵の おかげで 美術館に\n来られる 方も 増えたんです!\p本当に ありがとう {PLAYER}さん!\nわたしの 夢が 叶いました!$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_TokenOfGratitude:
-	.string "……これは わたしからの\nおれいの 気持ち です!$"
+	.string "……これは わたしからの\nお礼の 気持ち です!$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_KeepThisForYou:
 	.string "それでは また いらした ときに\n差し上げましょう$"

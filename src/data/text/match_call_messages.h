@@ -23,8 +23,8 @@ const u8 gText_MatchCallTuber_Ricky_Pokemon[] = _("みずポケモンは 友達!
 const u8 gText_MatchCallTuber_Ricky_Intro1[] = _("泳げない わけじゃ ないよ!");
 const u8 gText_MatchCallTuber_Ricky_Intro2[] = _("うきわが 好き なんだよ!");
 
-const u8 gText_MatchCallSisAndBro_LilaAndRoy_Strategy[] = _("やくわり ぶんたん してるわ");
-const u8 gText_MatchCallSisAndBro_LilaAndRoy_Pokemon[] = _("なかの いい ポケモンよ!");
+const u8 gText_MatchCallSisAndBro_LilaAndRoy_Strategy[] = _("役割 分担 してるわ");
+const u8 gText_MatchCallSisAndBro_LilaAndRoy_Pokemon[] = _("仲の いい ポケモンよ!");
 const u8 gText_MatchCallSisAndBro_LilaAndRoy_Intro1[] = _("きょうだい 仲よく");
 const u8 gText_MatchCallSisAndBro_LilaAndRoy_Intro2[] = _("ポケモン 楽しく ねっ!");
 
@@ -36,7 +36,7 @@ const u8 gText_MatchCallCooltrainer_Cristin_Intro2[] = _("トレーナーを 目
 const u8 gText_MatchCallCooltrainer_Brooke_Strategy[] = _("相手の 弱点を 攻める");
 const u8 gText_MatchCallCooltrainer_Brooke_Pokemon[] = _("バランスが 命よ!");
 const u8 gText_MatchCallCooltrainer_Brooke_Intro1[] = _("目指すは ポケモンチャンピオン");
-const u8 gText_MatchCallCooltrainer_Brooke_Intro2[] = _("あきらめないわよ!");
+const u8 gText_MatchCallCooltrainer_Brooke_Intro2[] = _("諦めないわよ!");
 
 const u8 gText_MatchCallCooltrainer_Wilton_Strategy[] = _("相手が 嫌がる 戦い");
 const u8 gText_MatchCallCooltrainer_Wilton_Pokemon[] = _("タイプに こだわらず なんでも");
@@ -63,7 +63,7 @@ const u8 gText_MatchCallBeauty_Jessica_Pokemon[] = _("かわいいわよ");
 const u8 gText_MatchCallBeauty_Jessica_Intro1[] = _("サファリゾーン 大好き!");
 const u8 gText_MatchCallBeauty_Jessica_Intro2[] = _("つい 足を 運んじゃう");
 
-const u8 gText_MatchCallRichBoy_Winston_Strategy[] = _("さくせんなんて ひつようないぜ");
+const u8 gText_MatchCallRichBoy_Winston_Strategy[] = _("作戦なんて 必要ないぜ");
 const u8 gText_MatchCallRichBoy_Winston_Pokemon[] = _("お金を かけて 育てたよ!");
 const u8 gText_MatchCallRichBoy_Winston_Intro1[] = _("お金持ちの ボクだから");
 const u8 gText_MatchCallRichBoy_Winston_Intro2[] = _("ポケモン ベッドで 寝てるのさ");
@@ -88,22 +88,22 @@ const u8 gText_MatchCallBlackBelt_Koji_Pokemon[] = _("おれの 練習 相手!")
 const u8 gText_MatchCallBlackBelt_Koji_Intro1[] = _("おれと 裸足で");
 const u8 gText_MatchCallBlackBelt_Koji_Intro2[] = _("語り合って みないか?");
 
-const u8 gText_MatchCallGuitarist_Fernando_Strategy[] = _("しびれる サウンド だゼ!");
+const u8 gText_MatchCallGuitarist_Fernando_Strategy[] = _("痺れる サウンド だゼ!");
 const u8 gText_MatchCallGuitarist_Fernando_Pokemon[] = _("電気と 音の コンビだゼ!");
 const u8 gText_MatchCallGuitarist_Fernando_Intro1[] = _("オレの 作った 曲で");
-const u8 gText_MatchCallGuitarist_Fernando_Intro2[] = _("みんな しびれるゼ!");
+const u8 gText_MatchCallGuitarist_Fernando_Intro2[] = _("みんな 痺れるゼ!");
 
-const u8 gText_MatchCallGuitarist_Dalton_Strategy[] = _("ビリビリ しびれさせるゼ!");
+const u8 gText_MatchCallGuitarist_Dalton_Strategy[] = _("ビリビリ 痺れさせるゼ!");
 const u8 gText_MatchCallGuitarist_Dalton_Pokemon[] = _("電気の 力を 見せるゼ!");
 const u8 gText_MatchCallGuitarist_Dalton_Intro1[] = _("ぼくの 心の メロディで");
 const u8 gText_MatchCallGuitarist_Dalton_Intro2[] = _("みんなを 泣かせてみたいよ");
 
 const u8 gText_MatchCallKindler_Bernie_Strategy[] = _("ほのおで 全て 焼き尽くす!");
-const u8 gText_MatchCallKindler_Bernie_Pokemon[] = _("やけどしそうな ポケモン");
+const u8 gText_MatchCallKindler_Bernie_Pokemon[] = _("火傷しそうな ポケモン");
 const u8 gText_MatchCallKindler_Bernie_Intro1[] = _("キャンプファイヤーの ときは");
 const u8 gText_MatchCallKindler_Bernie_Intro2[] = _("火を 消す 水を 忘れるな");
 
-const u8 gText_MatchCallCamper_Ethan_Strategy[] = _("ねばって ねばって ねばる!");
+const u8 gText_MatchCallCamper_Ethan_Strategy[] = _("粘って 粘って 粘る!");
 const u8 gText_MatchCallCamper_Ethan_Pokemon[] = _("どんな ポケモンでも 育てる");
 const u8 gText_MatchCallCamper_Ethan_Intro1[] = _("自然の なかで 育てた");
 const u8 gText_MatchCallCamper_Ethan_Intro2[] = _("ポケモンは 強くなるよ!");
@@ -133,13 +133,13 @@ const u8 gText_MatchCallGentleman_Walter_Pokemon[] = _("気品 溢れる ポケ�
 const u8 gText_MatchCallGentleman_Walter_Intro1[] = _("外国の お土産で");
 const u8 gText_MatchCallGentleman_Walter_Intro2[] = _("毎日の ティータイムです");
 
-const u8 gText_MatchCallSchoolKid_Karen_Strategy[] = _("頭を 使って たたかうよ");
+const u8 gText_MatchCallSchoolKid_Karen_Strategy[] = _("頭を 使って 戦うよ");
 const u8 gText_MatchCallSchoolKid_Karen_Pokemon[] = _("ポケモンは なんでも 好き!");
 const u8 gText_MatchCallSchoolKid_Karen_Intro1[] = _("テストで いい点 取ると");
 const u8 gText_MatchCallSchoolKid_Karen_Intro2[] = _("パパが おこづかい くれるの!");
 
 const u8 gText_MatchCallSchoolKid_Jerry_Strategy[] = _("知識なら 負けないぜ!");
-const u8 gText_MatchCallSchoolKid_Jerry_Pokemon[] = _("かしこそうな ポケモン!");
+const u8 gText_MatchCallSchoolKid_Jerry_Pokemon[] = _("賢そうな ポケモン!");
 const u8 gText_MatchCallSchoolKid_Jerry_Intro1[] = _("将来は ポケモンの");
 const u8 gText_MatchCallSchoolKid_Jerry_Intro2[] = _("研究者に なりたい!");
 
@@ -155,8 +155,8 @@ const u8 gText_MatchCallPokefan_Isabel_Intro2[] = _("一勝負 してますの")
 
 const u8 gText_MatchCallPokefan_Miguel_Strategy[] = _("愛情で 勝負!");
 const u8 gText_MatchCallPokefan_Miguel_Pokemon[] = _("愛を 注いだ ポケモン");
-const u8 gText_MatchCallPokefan_Miguel_Intro1[] = _("ポケモンと しんらいかんけいを");
-const u8 gText_MatchCallPokefan_Miguel_Intro2[] = _("きずく ことが 大事だよ!");
+const u8 gText_MatchCallPokefan_Miguel_Intro1[] = _("ポケモンと 信頼関係を");
+const u8 gText_MatchCallPokefan_Miguel_Intro2[] = _("築く ことが 大事だよ!");
 
 const u8 gText_MatchCallExpert_Timothy_Strategy[] = _("おぬしの 攻撃は 見切った");
 const u8 gText_MatchCallExpert_Timothy_Pokemon[] = _("かくとうの 奥義を 見よ! ");
@@ -171,7 +171,7 @@ const u8 gText_MatchCallExpert_Shelby_Intro2[] = _("戦い方が あるのじゃ
 const u8 gText_MatchCallYoungster_Calvin_Strategy[] = _("できること やってやるぜ!");
 const u8 gText_MatchCallYoungster_Calvin_Pokemon[] = _("いろんな タイプで 勝負");
 const u8 gText_MatchCallYoungster_Calvin_Intro1[] = _("ジムリーダーに 勝つまで");
-const u8 gText_MatchCallYoungster_Calvin_Intro2[] = _("がんばるぜ!");
+const u8 gText_MatchCallYoungster_Calvin_Intro2[] = _("頑張るぜ!");
 
 const u8 gText_MatchCallFisherman_Elliot_Strategy[] = _("じっくり 戦う!");
 const u8 gText_MatchCallFisherman_Elliot_Pokemon[] = _("みずポケモンで 勝負!");
@@ -223,7 +223,7 @@ const u8 gText_MatchCallBirdKeeper_Robert_Pokemon[] = _("鳥ポケの 華麗な�
 const u8 gText_MatchCallBirdKeeper_Robert_Intro1[] = _("鳥ポケよ おれの 気持ち");
 const u8 gText_MatchCallBirdKeeper_Robert_Intro2[] = _("あの子に 届けておくれ");
 
-const u8 gText_MatchCallNinjaBoy_Lao_Strategy[] = _("どく 攻撃で くるしめる");
+const u8 gText_MatchCallNinjaBoy_Lao_Strategy[] = _("毒 攻撃で 苦しめる");
 const u8 gText_MatchCallNinjaBoy_Lao_Pokemon[] = _("どくどくしい ポケモン");
 const u8 gText_MatchCallNinjaBoy_Lao_Intro1[] = _("忍者に なるため");
 const u8 gText_MatchCallNinjaBoy_Lao_Intro2[] = _("毎日 修行で ござる");
@@ -263,7 +263,7 @@ const u8 gText_MatchCallSailor_Cory_Pokemon[] = _("みずポケモンが 好き�
 const u8 gText_MatchCallSailor_Cory_Intro1[] = _("大きな 声を 出すときは");
 const u8 gText_MatchCallSailor_Cory_Intro2[] = _("お腹で 空気を 吸うのだ!");
 
-const u8 gText_MatchCallCollector_Edwin_Strategy[] = _("ポケモンを キズつけないように");
+const u8 gText_MatchCallCollector_Edwin_Strategy[] = _("ポケモンを 傷つけないように");
 const u8 gText_MatchCallCollector_Edwin_Pokemon[] = _("珍しい ポケモン 大好き");
 const u8 gText_MatchCallCollector_Edwin_Intro1[] = _("世界中の 珍しい");
 const u8 gText_MatchCallCollector_Edwin_Intro2[] = _("ポケモンを 手に入れたい!");
@@ -285,7 +285,7 @@ const u8 gText_MatchCallPkmnBreeder_Gabrielle_Intro2[] = _("大切に して く
 
 const u8 gText_MatchCallPkmnRanger_Catherine_Strategy[] = _("ポケモンの 力を 信じる");
 const u8 gText_MatchCallPkmnRanger_Catherine_Pokemon[] = _("強い ポケモンが 好き");
-const u8 gText_MatchCallPkmnRanger_Catherine_Intro1[] = _("ポケモンと いっしょに");
+const u8 gText_MatchCallPkmnRanger_Catherine_Intro1[] = _("ポケモンと 一緒に");
 const u8 gText_MatchCallPkmnRanger_Catherine_Intro2[] = _("救助訓練を してるの");
 
 const u8 gText_MatchCallPkmnRanger_Jackson_Strategy[] = _("畳みかける ような 攻撃");
@@ -298,15 +298,15 @@ const u8 gText_MatchCallLass_Haley_Pokemon[] = _("かわいい ポケモン 大�
 const u8 gText_MatchCallLass_Haley_Intro1[] = _("戦った 後は ポケモンと");
 const u8 gText_MatchCallLass_Haley_Intro2[] = _("お風呂に 入りまーす");
 
-const u8 gText_MatchCallBugCatcher_James_Strategy[] = _("すばやく 攻撃だ!");
+const u8 gText_MatchCallBugCatcher_James_Strategy[] = _("素早く 攻撃だ!");
 const u8 gText_MatchCallBugCatcher_James_Pokemon[] = _("むしタイプが 一番!");
-const u8 gText_MatchCallBugCatcher_James_Intro1[] = _("むしポケモンを つかまえるなら");
+const u8 gText_MatchCallBugCatcher_James_Intro1[] = _("むしポケモンを 捕まえるなら");
 const u8 gText_MatchCallBugCatcher_James_Intro2[] = _("朝早く 起きないとね");
 
 const u8 gText_MatchCallHiker_Trent_Strategy[] = _("パワーで 勝負!");
 const u8 gText_MatchCallHiker_Trent_Pokemon[] = _("硬い 体の ポケモン!");
 const u8 gText_MatchCallHiker_Trent_Intro1[] = _("今日の 登山の ために");
-const u8 gText_MatchCallHiker_Trent_Intro2[] = _("ひとつきまえから 計画");
+const u8 gText_MatchCallHiker_Trent_Intro2[] = _("一月前から 計画");
 
 const u8 gText_MatchCallHiker_Sawyer_Strategy[] = _("熱く 戦うぞ!");
 const u8 gText_MatchCallHiker_Sawyer_Pokemon[] = _("熱い ポケモンだ!");
@@ -318,10 +318,10 @@ const u8 gText_MatchCallYoungCouple_LoisAndHal_Pokemon[] = _("ラブラブ ポ�
 const u8 gText_MatchCallYoungCouple_LoisAndHal_Intro1[] = _("わたしたち ラブラブ!");
 const u8 gText_MatchCallYoungCouple_LoisAndHal_Intro2[] = _("永遠に ラブラブ!");
 
-const u8 gText_MatchCallPkmnTrainer_Wally_Strategy[] = _("気持ちを すべて 出し切ります");
-const u8 gText_MatchCallPkmnTrainer_Wally_Pokemon[] = _("初めて つかまえた ポケモン");
+const u8 gText_MatchCallPkmnTrainer_Wally_Strategy[] = _("気持ちを 全て 出し切ります");
+const u8 gText_MatchCallPkmnTrainer_Wally_Pokemon[] = _("初めて 捕まえた ポケモン");
 const u8 gText_MatchCallPkmnTrainer_Wally_Intro1[] = _("ぼくと ポケモンは");
-const u8 gText_MatchCallPkmnTrainer_Wally_Intro2[] = _("いっしょに 強くなったんです");
+const u8 gText_MatchCallPkmnTrainer_Wally_Intro2[] = _("一緒に 強くなったんです");
 
 const u8 gText_MatchCallRockinWhiz_Roxanne_Strategy[] = _("いわタイプ パワーで 攻撃");
 const u8 gText_MatchCallRockinWhiz_Roxanne_Pokemon[] = _("がっしり タイプが 好み!");
@@ -333,7 +333,7 @@ const u8 gText_MatchCallTheBigHit_Brawly_Pokemon[] = _("かくとう ポケモ�
 const u8 gText_MatchCallTheBigHit_Brawly_Intro1[] = _("世界の ビッグウェーブが");
 const u8 gText_MatchCallTheBigHit_Brawly_Intro2[] = _("オレを 呼んでいるぜ!");
 
-const u8 gText_MatchCallSwellShock_Wattson_Strategy[] = _("ビリビリ しびれ させる");
+const u8 gText_MatchCallSwellShock_Wattson_Strategy[] = _("ビリビリ 痺れ させる");
 const u8 gText_MatchCallSwellShock_Wattson_Pokemon[] = _("電気の パワーを くらえ!");
 const u8 gText_MatchCallSwellShock_Wattson_Intro1[] = _("途中で 投げ出したら");
 const u8 gText_MatchCallSwellShock_Wattson_Intro2[] = _("いかんぞ ……ワシもな");
@@ -355,7 +355,7 @@ const u8 gText_MatchCallSkyTamer_Winona_Intro2[] = _("暮らすことが 一番"
 
 const u8 gText_MatchCallMysticDuo_TateAndLiza_Strategy[] = _("二人で 協力!");
 const u8 gText_MatchCallMysticDuo_TateAndLiza_Pokemon[] = _("いつも 仲よしの ポケモン!");
-const u8 gText_MatchCallMysticDuo_TateAndLiza_Intro1[] = _("おとうさんは わたしたちの");
+const u8 gText_MatchCallMysticDuo_TateAndLiza_Intro1[] = _("お父さんは わたしたちの");
 const u8 gText_MatchCallMysticDuo_TateAndLiza_Intro2[] = _("区別が つかなく なるのよ!");
 
 const u8 gText_MatchCallDandyCharm_Juan_Strategy[] = _("素晴らしき 水の 力");

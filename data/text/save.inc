@@ -1,6 +1,6 @@
 	.align 2
 gText_ConfirmSave::
-	.string "{JPN}ここまでの かつやくを\n"
+	.string "{JPN}ここまでの 活躍を\n"
 	.string "{JPN}ポケモンレポートに 書き込みますか?$"
 
 gText_AlreadySavedFile::
@@ -18,16 +18,16 @@ gText_PlayerSavedGame::
 gText_DifferentSaveFile::
 	.string "{JPN}注意!!\p"
 	.string "{JPN}『続きから 始める』で\n"
-	.string "{JPN}ぼうけん していた レポートが\l"
+	.string "{JPN}冒険 していた レポートが\l"
 	.string "{JPN}書かれています!\p"
-	.string "{JPN}そちらで プレイしていた ぼうけんや\n"
+	.string "{JPN}そちらで プレイしていた 冒険や\n"
 	.string "{JPN}すべての ポケモン 道具 などが\l"
-	.string "{JPN}きえてしまいます……\p"
+	.string "{JPN}消えてしまいます……\p"
 	.string "{JPN}本当に\n"
 	.string "{JPN}上から 書いても いいですか?$"
 
 gText_SaveError::
-	.string "{JPN}レポートが かけませんでした\p"
+	.string "{JPN}レポートが 書けませんでした\p"
 	.string "{JPN}バックアップカートリッジを\n"
 	.string "{JPN}交換してください!$"
 

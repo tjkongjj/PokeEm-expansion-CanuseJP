@@ -4,7 +4,7 @@ gText_WouldYouLikeToRestYourPkmn::
 	.string "{JPN}ここでは ポケモンの\n"
 	.string "{JPN}体力 回復を します\p"
 	.string "{JPN}あなたの ポケモンを\n"
-	.string "{JPN}やすませて あげますか?$"
+	.string "{JPN}休ませて あげますか?$"
 
 gText_IllTakeYourPkmn::
 	.string "それでは\n"
@@ -17,7 +17,7 @@ gText_RestoredPkmnToFullHealth::
 
 gText_WeHopeToSeeYouAgain::
 	.string "またの\n"
-	.string "{JPN}ごりようを お待ち してます!$"
+	.string "{JPN}ご利用を お待ち してます!$"
 
 gText_WelcomeCutShort::
 	.string "お疲れさまです!\n"
@@ -29,15 +29,15 @@ gText_WelcomeCutShort::
 gText_NoticesGoldCard::
 	.string "そ それは……\n"
 	.string "{JPN}ひょっとして ゴールドカード!?\p"
-	.string "{JPN}ああ…… 金色が まぶしい!\n"
-	.string "{JPN}4つの ほしが かがやかしい!\p"
+	.string "{JPN}ああ…… 金色が 眩しい!\n"
+	.string "{JPN}4つの 星が 輝かしい!\p"
 	.string "{JPN}わたしも これまでに\n"
 	.string "{JPN}シルバーカードの トレーナーさんなら\l"
-	.string "{JPN}なんにんか 見てきましたが\l"
-	.string "{JPN}ゴールドカードを おもちの かたは\l"
+	.string "{JPN}何人か 見てきましたが\l"
+	.string "{JPN}ゴールドカードを お持ちの 方は\l"
 	.string "{JPN}{PLAYER}さんが 初めて ですよ!\p"
 	.string "{JPN}さあ {PLAYER}さんの\n"
-	.string "{JPN}ポケモンを やすませて あげましょう!$"
+	.string "{JPN}ポケモンを 休ませて あげましょう!$"
 
 gText_YouWantTheUsual::
 	.string "{PLAYER}さん お疲れさまです!\n"
@@ -47,7 +47,7 @@ gText_IllTakeYourPkmn2::
 	.string "では お預かりさせて いただきます!$"
 
 gText_ThankYouForWaiting::
-	.string "大変 おまたせ いたしました!$"
+	.string "大変 お待たせ いたしました!$"
 
 gText_WeHopeToSeeYouAgain2::
 	.string "また いつでも お越しください!$"
