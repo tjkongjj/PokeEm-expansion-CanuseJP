@@ -65,29 +65,29 @@ FallarborTown_CozmosHouse_EventScript_CozmoIsHappy::
 	end
 
 FallarborTown_CozmosHouse_Text_MeteoriteWillNeverBeMineNow:
-	.string "ソライシ『ああ……\nマグマだんに だまされたからと いって\lいんせきが てに はいる ばしょを\lおしえてしまったら だめ だなあ……\pりゅうせいのたき の いんせき\nもう ぼくの モノには ならないよな……$"
+	.string "ソライシ『ああ……\nマグマだんに 騙されたからと 言って\l隕石が 手に 入る 場所を\l教えてしまったら 駄目 だなあ……\pりゅうせいのたき の 隕石\nもう 僕の モノには ならないよな……$"
 
 FallarborTown_CozmosHouse_Text_IsThatMeteoriteMayIHaveIt:
-	.string "おお! ええ?\pそれは……\pもしかして もしかすると……\pマグマだんが りゅうせいのたき から\nもっていった いんせき ですか……!?\pよかったら ぼくに ください!\pただで とは いいません\nかわりに この わざマシンを\lあげますから……$"
+	.string "おお! ええ?\pそれは……\pもしかして もしかすると……\pマグマだんが りゅうせいのたき から\n持っていった 隕石 ですか……!?\pよかったら 僕に ください!\pただで とは 言いません\n代わりに この わざマシンを\lあげますから……$"
 
 FallarborTown_CozmosHouse_Text_PleaseUseThisTM:
-	.string "ソライシ『この わざマシンは\nぼくの きもちです\lぜひ つかってください!$"
+	.string "ソライシ『この わざマシンは\n僕の 気持ちです\lぜひ 使ってください!$"
 
 FallarborTown_CozmosHouse_Text_ReallyGoingToHelpMyResearch:
-	.string "ソライシ『いやー すごく うれしいな\nこれで ぼくの けんきゅうも はかどります!$"
+	.string "ソライシ『いやー すごく 嬉しいな\nこれで 僕の 研究も 捗ります!$"
 
 FallarborTown_CozmosHouse_Text_CrushedWithDisappointment:
 	.string "ソライシ『そんな……\nものすごく がっかりだよ……$"
 
 FallarborTown_CozmosHouse_Text_MayIHaveMeteorite:
-	.string "ソライシ『その いんせき……\nよかったら ぼくに ください!\pただで とは いいません\nかわりに この わざマシンを\lあげますから……$"
+	.string "ソライシ『その 隕石……\nよかったら 僕に ください!\pただで とは 言いません\n代わりに この わざマシンを\lあげますから……$"
 
 FallarborTown_CozmosHouse_Text_CozmoWentToMeteorFalls:
-	.string "ソライシはかせは\nマグマだんの ひとと いっしょに\l114ばん どうろに ある\lりゅうせいのたきに いきましたよ$"
+	.string "ソライシ博士は\nマグマだんの 人と 一緒に\l114番 道路に ある\lりゅうせいのたきに 行きましたよ$"
 
 FallarborTown_CozmosHouse_Text_FeelSorryForCozmo:
-	.string "ソライシはかせ……\nあんなに おちこんで かわいそう!$"
+	.string "ソライシ博士……\nあんなに 落ち込んで かわいそう!$"
 
 FallarborTown_CozmosHouse_Text_CozmoIsSoHappy:
-	.string "ソライシはかせ ったら\nあんなに よろこんで かわいい!$"
+	.string "ソライシ博士 ったら\nあんなに 喜んで かわいい!$"
 

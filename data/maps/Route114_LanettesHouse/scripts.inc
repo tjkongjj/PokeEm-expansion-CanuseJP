@@ -46,44 +46,44 @@ Route114_LanettesHouse_EventScript_PC::
 	end
 
 Route114_LanettesHouse_Text_EverythingClutteredKeepThis:
-	.string "マユミ『あっ! {PLAYER}{KUN}\pちらかっていて ごめんなさい……\nけんきゅうに むちゅうに なると\lつい こう なっちゃうんです……\pはずかしいから ヒミツに してくださいね\nこれ あげますから……$"
+	.string "マユミ『あっ! {PLAYER}{KUN}\p散らかっていて ごめんなさい……\n研究に 夢中に なると\lつい こう なっちゃうんです……\p恥ずかしいから ヒミツに してくださいね\nこれ あげますから……$"
 
 Route114_LanettesHouse_Text_OrganizeYourBoxes:
-	.string "あずかりシステムを つくった\n"
+	.string "あずかりシステムを 作った\n"
 	.string "あたしからの アドバイス です\p"
 	.string "どの ボックスに どの ポケモンを\n"
-	.string "あずけたか わかるように\l"
-	.string "きちんと せいり したほうが いいですよ！$"
+	.string "預けたか わかるように\l"
+	.string "きちんと 整理 したほうが いいですよ!$"
 
 Route114_LanettesHouse_Text_ResearchNotesPage1:
-	.string "けんきゅう ようの ノートだ\n"
-	.string "ボックスに ついて かかれている！\p"
-	.string "ボックス1つに 30ぴきの\n"
-	.string "ポケモンを あずけられる ようにする\p"
-	.string "パソコンには ぜんぶで 420ひきの\n"
-	.string "ポケモンを あずけられる ようにする\p"
-	.string "つづきを よみますか？$"
+	.string "研究 用の ノートだ\n"
+	.string "ボックスに ついて 書かれている!\p"
+	.string "ボックス1つに 30匹の\n"
+	.string "ポケモンを 預けられる ようにする\p"
+	.string "パソコンには 全部で 420匹の\n"
+	.string "ポケモンを 預けられる ようにする\p"
+	.string "続きを 読みますか?$"
 
 Route114_LanettesHouse_Text_ResearchNotesPage2:
 	.string "ポケモンを マーキングすると ボックスが\n"
-	.string "せいり しやすくなる ようにする\p"
-	.string "ボックスの なまえ かべがみを\n"
-	.string "かえられる ようにして あずけられた\l"
-	.string "ポケモンが よろこぶ ようにする\p"
-	.string "つづきを よみますか？$"
+	.string "整理 しやすくなる ようにする\p"
+	.string "ボックスの 名前 壁紙を\n"
+	.string "変えられる ようにして 預けられた\l"
+	.string "ポケモンが 喜ぶ ようにする\p"
+	.string "続きを 読みますか?$"
 
 Route114_LanettesHouse_Text_ResearchNotesPage3:
-	.string "ポケモンが てんそう される ボックスは\n"
-	.string "さいごに みた ボックスにする\p"
+	.string "ポケモンが 転送 される ボックスは\n"
+	.string "最後に 見た ボックスにする\p"
 	.string "その ボックスが いっぱいの ときは\n"
-	.string "つぎの ボックスに てんそう する\p"
-	.string "つまり ボックスを みることで\n"
-	.string "ポケモンを てんそう したい ボックスに\l"
-	.string "きりかえられる ようにする$"
+	.string "次の ボックスに 転送 する\p"
+	.string "つまり ボックスを 見ることで\n"
+	.string "ポケモンを 転送 したい ボックスに\l"
+	.string "切り替えられる ようにする$"
 
 Route114_LanettesHouse_Text_ClosedTheNotebook:
-	.string "{PLAYER}は ノートを とじた$"
+	.string "{PLAYER}は ノートを 閉じた$"
 
 Route114_LanettesHouse_Text_EmailFromBill:
-	.string "パソコンを みると\nなんと でんしメールが きていた!\p「…… …… ……\pきみの あずかり システム\nなかなか べんり やな\pいろんな ところに\nじょせい らしい きくばりが あって\lつかってて たのしいし\pいっしょに かいはつ した\nなかま として うれしいわ!\pほな これからも あずかりシステムの\nけんきゅう がんばってな\p…… …… ……」$"
+	.string "パソコンを 見ると\nなんと 電子メールが 来ていた!\p「…… …… ……\p君の あずかり システム\nなかなか 便利 やな\pいろんな ところに\n女性 らしい 気配りが あって\l使ってて 楽しいし\p一緒に 開発 した\n仲間 として 嬉しいわ!\pほな これからも あずかりシステムの\n研究 頑張ってな\p…… …… ……」$"
 

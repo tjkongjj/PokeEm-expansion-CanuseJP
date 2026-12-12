@@ -274,7 +274,7 @@ LavaridgeTown_EventScript_HerbShopSign::
 	end
 
 LavaridgeTown_Text_MayNiceBadgesTakeThis:
-	.string "ハルカ『{PLAYER}{KUN}! ひさしぶり!\pあら? あたしが おんせんに\nはいったり してる あいだに\lフエンの ジムバッジ てに いれたんだ!\pかなり ポケモン あつめてる っていうか\nそだてて いるんだね!\pじゃあ これを あげても\nだいじょうぶ だよね"
+	.string "ハルカ『{PLAYER}{KUN}! 久しぶり!\pあら? あたしが 温泉に\n入ったり してる 間に\lフエンの ジムバッジ 手に 入れたんだ!\pかなり ポケモン 集めてる っていうか\n育てて いるんだね!\pじゃあ これを あげても\n大丈夫 だよね"
 	.string ""
 	.string ""
 	.string ""
@@ -284,10 +284,10 @@ LavaridgeTown_Text_MayNiceBadgesTakeThis:
 	.string "$"
 
 LavaridgeTown_Text_MayExplainGoGogglesChallengeDad:
-	.string "ハルカ『その ゴーゴーゴーグルが あると\n111ばん どうろの さばくにも\lはいれるように なるんだよ!\pそれにしても {PLAYER}{KUN}\nポケモンジムに ちょうせん だなんて……\pあたしに まけたくない からって\nがんばって いるのね!\pじゃあ あたし トウカで {PLAYER}{KUN}の\nおとうさんに ちょうせん しようかな?\p{PLAYER}{KUN} じゃあ またね!$"
+	.string "ハルカ『その ゴーゴーゴーグルが あると\n111番道路の 砂漠にも\l入れるように なるんだよ!\pそれにしても {PLAYER}{KUN}\nポケモンジムに 挑戦 だなんて……\pあたしに 負けたくない からって\n頑張って いるのね!\pじゃあ あたし トウカで {PLAYER}{KUN}の\nお父さんに 挑戦 しようかな?\p{PLAYER}{KUN} じゃあ またね!$"
 
 LavaridgeTown_Text_BrendanNiceBadgesTakeThis:
-	.string "ユウキ『{PLAYER} ひさしぶり だな\nちょうしは どう?\pふうん……\nバッジは けっこう あつめてるんだな\pじゃ\nこいつを やろうかな?"
+	.string "ユウキ『{PLAYER} 久しぶり だな\n調子は どう?\pふうん……\nバッジは 結構 集めてるんだな\pじゃ\nこいつを やろうかな?"
 	.string ""
 	.string ""
 	.string ""
@@ -295,7 +295,7 @@ LavaridgeTown_Text_BrendanNiceBadgesTakeThis:
 	.string "$"
 
 LavaridgeTown_Text_BrendanExplainGoGogglesChallengeDad:
-	.string "ユウキ『それを もっていれば\n111ばん どうろの さばくに はいれるよ\pさばくにしか いない\nポケモンも いるはず だから\lよかったら いけば……?\pオレは……\nトウカの ジムリーダー センリさんに\lちょうせん してみようかな……\p{PLAYER}の とうさん\n{PLAYER}と ちがって つよそうだからな\pじゃな!"
+	.string "ユウキ『それを 持っていれば\n111番道路の 砂漠に 入れるよ\p砂漠にしか いない\nポケモンも いるはず だから\lよかったら 行けば……?\pオレは……\nトウカの ジムリーダー センリさんに\l挑戦 してみようかな……\p{PLAYER}の 父さん\n{PLAYER}と 違って 強そうだからな\pじゃな!"
 	.string ""
 	.string ""
 	.string ""
@@ -309,7 +309,7 @@ LavaridgeTown_Text_BrendanExplainGoGogglesChallengeDad:
 	.string "$"
 
 LavaridgeTown_Text_HaveEggWillYouTakeIt:
-	.string "タマゴを かえそうと おもって\nすなぶろに いれて あたためていたが\lそれだけ じゃあ だめらしいの……\pなんでも げんきな ポケモンと いっしょに\nつれてあるいた ほうが いいそうな……\pおまえさん トレーナー じゃろ?\nしかも げんきな ポケモンを つれておる\pどうかね?\nタマゴを かえして みるかね?"
+	.string "タマゴを 孵そうと 思って\n砂風呂に 入れて 温めていたが\lそれだけ じゃあ だめらしいの……\pなんでも 元気な ポケモンと 一緒に\n連れて歩いた 方が いいそうな……\pおまえさん トレーナー じゃろ?\nしかも 元気な ポケモンを 連れておる\pどうかね?\nタマゴを 孵して みるかね?"
 	.string ""
 	.string ""
 	.string ""
@@ -322,28 +322,28 @@ LavaridgeTown_Text_HaveEggWillYouTakeIt:
 	.string "$"
 
 LavaridgeTown_Text_HopeYoullWalkPlentyWithEgg:
-	.string "タマゴと いっしょに\nたーっぷり あるいて おくれ!"
+	.string "タマゴと 一緒に\nたーっぷり 歩いて おくれ!"
 	.string "$"
 
 LavaridgeTown_Text_ReceivedTheEgg:
 	.string "{PLAYER}は\nタマゴを もらった!$"
 
 LavaridgeTown_Text_NoRoomForThisEgg:
-	.string "あれ? ポケモン いっぱいで\nタマゴを つれて あるけないよ……"
+	.string "あれ? ポケモン いっぱいで\nタマゴを 連れて 歩けないよ……"
 	.string "$"
 
 LavaridgeTown_Text_AsYouWishThen:
-	.string "そうかね……\pまあ タマゴを かえしたく なったら\nまた はなしかけて おくれよ"
+	.string "そうかね……\pまあ タマゴを 孵したく なったら\nまた 話しかけて おくれよ"
 	.string ""
 	.string "$"
 
 LavaridgeTown_Text_EverySoOftenEggFoundAtDayCare:
-	.string "ポケモンの タマゴは\nときどき そだてやさんで みつかる……\pそんな うわさを きいたよ"
+	.string "ポケモンの タマゴは\n時々 育て屋さんで 見つかる……\pそんな 噂を 聞いたよ"
 	.string ""
 	.string "$"
 
 LavaridgeTown_Text_HotSpringsNeverRunDry:
-	.string "くめども くめども おゆが でる\nポットでも ないのに おゆが でる\p……ふしぎ じゃろ?\pかざんが ちかくに あるところ では\nちかすいが ようがんの ねつで\lあたためられて いるのじゃよ!"
+	.string "汲めども 汲めども お湯が 出る\nポットでも ないのに お湯が 出る\p……不思議 じゃろ?\p火山が 近くに あるところ では\n地下水が 溶岩の 熱で\l温められて いるのじゃよ!"
 	.string ""
 	.string ""
 	.string ""
@@ -352,45 +352,45 @@ LavaridgeTown_Text_HotSpringsNeverRunDry:
 	.string "$"
 
 LavaridgeTown_Text_PokemonNippedBackside:
-	.string "こうして すなに うまっていると\nはあぁ……\pあたたかくって イイキモチ……\p……ん? イテテッ!\pしりを ポケモンに かまれた!"
+	.string "こうして 砂に 埋まっていると\nはあぁ……\p温かくって イイキモチ……\p……ん? イテテッ!\p尻を ポケモンに 噛まれた!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 LavaridgeTown_Text_OhYouLikeHotSprings:
-	.string "おや あんた\nおんせんが すき なのかい?\pまだ わかいのに めずらしいねえ……"
+	.string "おや あんた\n温泉が 好き なのかい?\pまだ 若いのに 珍しいねえ……"
 	.string ""
 	.string "$"
 
 LavaridgeTown_Text_BatheInHotSpringsEveryDay:
-	.string "あたし アスナさん みたいに\nすてきで つよい ジムリーダーに なるため\lまいにち おんせんに はいってるの!"
+	.string "あたし アスナさん みたいに\nすてきで 強い ジムリーダーに なるため\l毎日 温泉に 入ってるの!"
 	.string ""
 	.string "$"
 
 LavaridgeTown_Text_IfPokemonInHotSprings:
-	.string "おんせんに ポケモン いれると\nでんきぶろや あわぶろ はたまた\lようがんぶろに なって すごそうだわ"
+	.string "温泉に ポケモン 入れると\n電気風呂や 泡風呂 はたまた\l溶岩風呂に なって 凄そうだわ"
 	.string ""
 	.string ""
 	.string "$"
 
 LavaridgeTown_Text_HotSpringsClaims:
-	.string "この おんせんは……\pしんけいつう きんにくつう それから\nれんあいのなやみ おかねもうけ などに\lこうかてき なんだとさ……"
+	.string "この 温泉は……\p神経痛 筋肉痛 それから\n恋愛の悩み お金儲け などに\l効果的 なんだとさ……"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 LavaridgeTown_Text_TownSign:
-	.string "ここは フエン タウン\nポケセン おんせん よいところ"
+	.string "ここは フエン タウン\nポケセン 温泉 良いところ"
 	.string ""
 	.string "$"
 
 LavaridgeTown_Text_GymSign:
-	.string "フエン タウン ポケモンジム\nリーダー アスナ\lやけど しそうな じょうねつの ひと"
+	.string "フエン タウン ポケモンジム\nリーダー アスナ\l火傷 しそうな 情熱の 人"
 	.string ""
 	.string "$"
 
 LavaridgeTown_Text_HerbShopSign:
-	.string "「ポケモン かんぽうやく」\nりょうやく くちに にがし!"
+	.string "「ポケモン 漢方薬」\n良薬 口に 苦し!"
 	.string "$"

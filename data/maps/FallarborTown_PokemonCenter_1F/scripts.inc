@@ -82,11 +82,11 @@ FallarborTown_PokemonCenter_1F_Movement_LanetteExitWest:
 	step_end
 
 FallarborTown_PokemonCenter_1F_Text_LanetteGreeting:
-	.string "あなたは……?\p{PLAYER}{KUN} というのですか\nあなた トレーナー なんですね\pということは あたしの つくった\nあずかりシステム つかってますね?\pだって つかいたいから\nパソコンの まえに いる あたしに\lはなしかけてきた という わけですよね\lかんたんな すいり です\pあっ あたし マユミ といいます\pあずかりシステムを つかっている\nトレーナーに あえて すごく うれしいです\pよかったら あたしの いえにも\nあそびに きてください\l114ばんどうろに ありますから$"
+	.string "あなたは……?\p{PLAYER}{KUN} というのですか\nあなた トレーナー なんですね\pということは あたしの 作った\nあずかりシステム 使ってますね?\pだって 使いたいから\nパソコンの 前に いる あたしに\l話しかけてきた という わけですよね\l簡単な 推理 です\pあっ あたし マユミ といいます\pあずかりシステムを 使っている\nトレーナーに 会えて すごく 嬉しいです\pよかったら あたしの 家にも\n遊びに 来てください\l114番道路に ありますから$"
 
 FallarborTown_PokemonCenter_1F_Text_FossilManiacEdgeOfTown:
-	.string "おおむかしの ポケモンって\nどんな すがた だったのかしら?\pこの まちの はずれにいる\nかせきマニアなら おしえてくれるかも$"
+	.string "大昔の ポケモンって\nどんな 姿 だったのかしら?\pこの 町の 外れにいる\nかせきマニアなら 教えてくれるかも$"
 
 FallarborTown_PokemonCenter_1F_Text_PlantHardyTrees:
-	.string "この ハジツゲの はたけ ではな\nかざんばいの なかでも そだつような\lじょうぶな きの なえを うえてるんじゃ$"
+	.string "この ハジツゲの 畑 ではな\n火山灰の 中でも 育つような\l丈夫な 木の 苗を 植えてるんじゃ$"
 

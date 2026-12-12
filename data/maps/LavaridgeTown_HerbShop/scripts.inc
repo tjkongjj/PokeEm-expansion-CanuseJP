@@ -40,14 +40,14 @@ LavaridgeTown_HerbShop_EventScript_ExplainCharcoal::
 	end
 
 LavaridgeTown_HerbShop_Text_WelcomeToHerbShop:
-	.string "どうも!\nやすくて よく きく かんぽうや です$"
+	.string "どうも!\n安くて よく 効く 漢方屋 です$"
 
 LavaridgeTown_HerbShop_Text_YouveComeToLookAtHerbalMedicine:
-	.string "フエンの かんぽうやくを\nみにくるとは なかなか しぶいのう\pきにいった! これを もってけ!$"
+	.string "フエンの 漢方薬を\n見に来るとは なかなか 渋いのう\p気に入った! これを 持ってけ!$"
 
 LavaridgeTown_HerbShop_Text_ExplainCharcoal:
-	.string "おまえさんに あげた もくたんは\nかんぽうやくを つくるのに つかうが\lポケモンに もたせても すごいぞ!\pほのおタイプの わざの いりょくを\nたかめて くれるのじゃよ!$"
+	.string "おまえさんに あげた もくたんは\n漢方薬を 作るのに 使うが\lポケモンに 持たせても 凄いぞ!\pほのおタイプの 技の 威力を\n高めて くれるのじゃよ!$"
 
 LavaridgeTown_HerbShop_Text_HerbalMedicineWorksButMonWillDislike:
-	.string "かんぽうやくの ききめは すごいが\nポケモンに のませると きらわれるぞよ\lきっと すっごく にがいんじゃろうな!$"
+	.string "漢方薬の 効き目は 凄いが\nポケモンに 飲ませると 嫌われるぞよ\lきっと すっごく 苦いんじゃろうな!$"
 

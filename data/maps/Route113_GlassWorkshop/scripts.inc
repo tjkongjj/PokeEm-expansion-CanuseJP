@@ -292,68 +292,68 @@ Route113_GlassWorkshop_EventScript_NinjaBoy::
 	end
 
 Route113_GlassWorkshop_Text_GoCollectAshWithThis:
-	.string "この あたりは\n"
-	.string "かざんばい だらけ ペコペコ！\p"
+	.string "この 辺りは\n"
+	.string "火山灰 だらけ ペコペコ!\p"
 	.string "わたし すごいよ ペコペコ\p"
-	.string "かざんばいを ガラスに してね\n"
-	.string "それで どうぐ つくるよ ペコペコ！\p"
-	.string "きみも これで\n"
-	.string "かざんばいを あつめなさい ペコペコ！$"
+	.string "火山灰を ガラスに してね\n"
+	.string "それで 道具 作るよ ペコペコ!\p"
+	.string "君も これで\n"
+	.string "火山灰を 集めなさい ペコペコ!$"
 
 Route113_GlassWorkshop_Text_ExplainSootSack:
-	.string "その ふくろを もって\nはいの つもった ところを あるくと\lあら ふしぎ!\pふくろの なかに かざんばいが\nどんどん たまっていくよ ペコペコ!\pかざんばいが たまったと おもったら\nわたしの ところに きなさい ペコペコ!$"
+	.string "その 袋を 持って\n灰の 積もった ところを 歩くと\lあら 不思議!\p袋の 中に 火山灰が\nどんどん 溜まっていくよ ペコペコ!\p火山灰が 溜まったと 思ったら\nわたしの ところに 来なさい ペコペコ!$"
 
 Route113_GlassWorkshop_Text_LetsSeeCollectedAshes:
-	.string "かざんばい あるのかね ペコペコ！\n"
-	.string "どれどれ みせてごらん ペコポコ！$"
+	.string "火山灰 あるのかね ペコペコ!\n"
+	.string "どれどれ 見せてごらん ペコポコ!$"
 
 Route113_GlassWorkshop_Text_NotEnoughAshNeedX:
-	.string "うーん……\nかざんばいが すくないよ ペコペコ!\lガラスのどうぐ できないよ ペコペコ!\pあと {STR_VAR_1}ほ あるけば\nあおいビードロ つくれるよ ペコペコ!$"
+	.string "うーん……\n火山灰が 少ないよ ペコペコ!\lガラスの道具 できないよ ペコペコ!\pあと {STR_VAR_1}歩 歩けば\nあおいビードロ 作れるよ ペコペコ!$"
 
 Route113_GlassWorkshop_Text_WhichGlassItemWoudYouLike:
 	.string "おほっ\n"
-	.string "かざんばい あつまってるよ ペコペコ！\l"
-	.string "ガラスのどうぐ つくるよ ペコペコ！\p"
+	.string "火山灰 集まってるよ ペコペコ!\l"
+	.string "ガラスの道具 作るよ ペコペコ!\p"
 	.string "どれが いいかね ペコペコ$"
 
 Route113_GlassWorkshop_Text_IsThatTheItemForYou:
-	.string "{STR_VAR_1} だね ペコペコ！\n"
-	.string "ほんとうに それで いいんだね？ ペコペコ$"
+	.string "{STR_VAR_1} だね ペコペコ!\n"
+	.string "本当に それで いいんだね? ペコペコ$"
 
 Route113_GlassWorkshop_Text_WhichWouldYouLike:
 	.string "どれが いいかね ペコペコ$"
 
 Route113_GlassWorkshop_Text_IllMakeItemForYou:
-	.string "{STR_VAR_1} だね ペコペコ！\p"
-	.string "よしっ！ どうぐを つくるよ ペコペコ！\n"
-	.string "ちょっと まってなさいよ ペコペコ$"
+	.string "{STR_VAR_1} だね ペコペコ!\p"
+	.string "よしっ! 道具を 作るよ ペコペコ!\n"
+	.string "ちょっと 待ってなさいよ ペコペコ$"
 
 Route113_GlassWorkshop_Text_NotEnoughAshToMakeItem:
-	.string "{STR_VAR_1} だね ペコペコ！\p"
-	.string "だけど それを つくるには\n"
-	.string "かざんばいが たりないよ ペコペコ！\p"
-	.string "かざんばいの つもっている ところを\n"
-	.string "あと {STR_VAR_2}ほ あるかないと ペコペコ！\p"
+	.string "{STR_VAR_1} だね ペコペコ!\p"
+	.string "だけど それを 作るには\n"
+	.string "火山灰が 足りないよ ペコペコ!\p"
+	.string "火山灰の 積もっている ところを\n"
+	.string "あと {STR_VAR_2}歩 歩かないと ペコペコ!\p"
 	.string "どれが いいかね ペコペコ$"
 
 Route113_GlassWorkshop_Text_AllThatAshButDontWantAnything:
-	.string "せっかく かざんばいを あつめたのに\nほしい ものは ないのかね ペコペコ……$"
+	.string "せっかく 火山灰を 集めたのに\n欲しい ものは ないのかね ペコペコ……$"
 
 Route113_GlassWorkshop_Text_IveFinishedGlassItem:
 	.string "おお {STR_VAR_1} できたよ\n"
-	.string "もって いきなさいよ ペコペコ$"
+	.string "持って いきなさいよ ペコペコ$"
 
 Route113_GlassWorkshop_Text_NoRoomInBag:
-	.string "あら?\nそれいじょう もてないよ ペコペコ\pあずかって おくから\nこんど きなさい ペコペコ$"
+	.string "あら?\nそれ以上 持てないよ ペコペコ\p預かって おくから\n今度 来なさい ペコペコ$"
 
 Route113_GlassWorkshop_Text_NoRoomInPC:
-	.string "あら?\nパソコン いっぱい なのか ペコペコ\pあずかって おくから\nこんど きなさい ペコペコ$"
+	.string "あら?\nパソコン いっぱい なのか ペコペコ\p預かって おくから\n今度 来なさい ペコペコ$"
 
 Route113_GlassWorkshop_Text_HaventGotYourSootSack:
-	.string "あら?\nはいぶくろ もっていないのか ペコペコ\pもちあるかないと\nかざんばい たまらないよ ペコペコ$"
+	.string "あら?\nはいぶくろ 持っていないのか ペコペコ\p持ち歩かないと\n火山灰 溜まらないよ ペコペコ$"
 
 Route113_GlassWorkshop_Text_FunToBlowGlassFlute:
-	.string "おやかたが はなすのに あわせて\n"
-	.string "ビードロ ふくと たのしか！\p"
-	.string "ペコペコ！ ペコポコ！$"
+	.string "おやかたが 話すのに 合わせて\n"
+	.string "ビードロ ふくと 楽しか!\p"
+	.string "ペコペコ! ペコポコ!$"
 

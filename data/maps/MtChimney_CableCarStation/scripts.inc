@@ -83,10 +83,10 @@ MtChimney_CableCarStation_Movement_ExitCableCar:
 	step_end
 
 MtChimney_CableCarStation_Text_CableCarReadyGetOn:
-	.string "くだり ロープウェイ\nまもなく しゅっぱつ です\lごりように なられますか?$"
+	.string "下り ロープウェイ\nまもなく 出発 です\lご利用に なられますか?$"
 
 MtChimney_CableCarStation_Text_StepThisWay:
 	.string "では こちらに どうぞ!$"
 
 MtChimney_CableCarStation_Text_RideAnotherTime:
-	.string "またの ごりようを\nよろしく おねがい しまーす!$"
+	.string "またの ご利用を\nよろしく お願い しまーす!$"

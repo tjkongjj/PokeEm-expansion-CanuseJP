@@ -31,16 +31,16 @@ Route114_FossilManiacsHouse_EventScript_Bookshelf::
 	end
 
 Route114_FossilManiacsHouse_Text_HaveThisToDigLikeMyBrother:
-	.string "ぼくの にいちゃん かせきマニア……\nかせき だいすき ナイスガイ さ……\pちなみに あなを ほるのも だいすきで……\nこの あなも じぶんで ほったんだ……\pこれを あげるから……\nきみも にいちゃん みたいに\lあなを ほってみなよ……$"
+	.string "ぼくの にいちゃん かせきマニア……\n化石 大好き ナイスガイ さ……\pちなみに あなを ほるのも 大好きで……\nこの あなも 自分で ほったんだ……\pこれを あげるから……\nきみも にいちゃん みたいに\lあなを ほってみなよ……$"
 
 Route114_FossilManiacsHouse_Text_DigReturnsYouToEntrance:
-	.string "ちなみに ポケモンが あなをほると\nどうくつの いりぐち まで\lいっしゅんで もどれるんだ……$"
+	.string "ちなみに ポケモンが あなをほると\nどうくつの 入り口 まで\lいっしゅんで もどれるんだ……$"
 
 Route114_FossilManiacsHouse_Text_RocksFillDisplayCase:
-	.string "ケースのなかに かわった かたちの いしが\nいくつも かざってある……$"
+	.string "ケースの中に 変わった 形の 石が\nいくつも 飾ってある……$"
 
 Route114_FossilManiacsHouse_Text_CrammedWithBooks:
-	.string "『ちそうが できるまで』\n"
-	.string "『あめ ふって じめん かたまる』\l"
-	.string "『いしと つちと がんせきと』\p"
-	.string "たくさんの ほんが ならんでる！$"
+	.string "『地層が できるまで』\n"
+	.string "『雨 降って 地面 固まる』\l"
+	.string "『石と 土と 岩石と』\p"
+	.string "たくさんの 本が 並んでる!$"

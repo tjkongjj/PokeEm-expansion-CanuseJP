@@ -180,118 +180,118 @@ LavaridgeTown_Gym_1F_EventScript_GymStatue::
 	end
 
 LavaridgeTown_Gym_1F_Text_GymGuideAdvice:
-	.string "げんき しとぉや!!\nチャンピオンを めざす {PLAYER}!!\pフエンタウン ジムの リーダー アスナは\nほのおタイプ ポケモンの つかいてだ!\pポケモンに たいする じょうねつは\nかざん よりも はげしく あちィ!\pうっかり ちかづくと やけど するから\nみずで ひやしながら\lきばってこー な!!$"
+	.string "元気 しとぉや!!\nチャンピオンを 目指す {PLAYER}!!\pフエンタウン ジムの リーダー アスナは\nほのおタイプ ポケモンの 使い手だ!\pポケモンに 対する 情熱は\n火山 よりも 激しく あちィ!\pうっかり 近づくと 火傷 するから\n水で 冷やしながら\l気張ってこー な!!$"
 
 LavaridgeTown_Gym_1F_Text_GymGuidePostVictory:
-	.string "いやあー あちィ たたかい だった!$"
+	.string "いやあー あちィ 戦い だった!$"
 
 LavaridgeTown_Gym_1F_Text_ColeIntro:
-	.string "あちちちちちっ!\nぷはーっ! あつかったーっ!$"
+	.string "あちちちちちっ!\nぷはーっ! 暑かったーっ!$"
 
 LavaridgeTown_Gym_1F_Text_ColeDefeat:
-	.string "あせが めに しみるぜ……$"
+	.string "汗が 目に 染みるぜ……$"
 
 LavaridgeTown_Gym_1F_Text_ColePostBattle:
-	.string "{JPN}すなブロは けっこうが よくなって\nかんせつの いたみに こうかてき だぜ!$"
+	.string "{JPN}砂ブロは 血行が 良くなって\n関節の 痛みに 効果的 だぜ!$"
 
 LavaridgeTown_Gym_1F_Text_AxleIntro:
-	.string "ストレスを かいしょう する\nおれの ひとときを ジャマ するなーっ!$"
+	.string "ストレスを 解消 する\nおれの ひとときを 邪魔 するなーっ!$"
 
 LavaridgeTown_Gym_1F_Text_AxleDefeat:
-	.string "アスナさんに まけてしまえーっ!$"
+	.string "アスナさんに 負けてしまえーっ!$"
 
 LavaridgeTown_Gym_1F_Text_AxlePostBattle:
-	.string "はあ ふう……\pすなブロに ながく はいっていると\nけっこう つかれちゃう もんだよ……$"
+	.string "はあ ふう……\p砂ブロに 長く 入っていると\n結構 疲れちゃう もんだよ……$"
 
 LavaridgeTown_Gym_B1F_Text_KeeganIntro:
-	.string "さすがに つかれてきた ようだね\nすなブロで ひとやすみ したいだろう?\pだが きりょくを たもつ ことも\nトレーナーに ひつような さいのう だよ$"
+	.string "さすがに 疲れてきた ようだね\n砂ブロで 一休み したいだろう?\pだが 気力を 保つ ことも\nトレーナーに 必要な 才能 だよ$"
 
 LavaridgeTown_Gym_B1F_Text_KeeganDefeat:
-	.string "ひあそびは けがのもと だったか……$"
+	.string "火遊びは 怪我のもと だったか……$"
 
 LavaridgeTown_Gym_B1F_Text_KeeganPostBattle:
-	.string "きみの ちからは ほんものだ……\nでも リーダー アスナさんは つよいよ!\pあまく みていると おおやけど するぜ!$"
+	.string "君の 力は 本物だ……\nでも リーダー アスナさんは 強いよ!\p甘く 見ていると 大火傷 するぜ!$"
 
 LavaridgeTown_Gym_1F_Text_GeraldIntro:
-	.string "おまえの ポケモン\n200どの あつさに たえられるかよ!?$"
+	.string "おまえの ポケモン\n200度の 熱さに 耐えられるかよ!?$"
 
 LavaridgeTown_Gym_1F_Text_GeraldDefeat:
-	.string "もえかたが たりなかったか……$"
+	.string "燃え方が 足りなかったか……$"
 
 LavaridgeTown_Gym_1F_Text_GeraldPostBattle:
-	.string "200どの あつさ ってのは\nようがんの おんど!\pおまえの ポケモン おれに かてたんだから\nようがんの なかでも へいき だろうな!$"
+	.string "200度の 熱さ ってのは\n溶岩の 温度!\pおまえの ポケモン おれに 勝てたんだから\n溶岩の 中でも 平気 だろうな!$"
 
 LavaridgeTown_Gym_1F_Text_DanielleIntro:
-	.string "えーっと!\nじゃあ しょうぶの あいて しますね!$"
+	.string "えーっと!\nじゃあ 勝負の 相手 しますね!$"
 
 LavaridgeTown_Gym_1F_Text_DanielleDefeat:
-	.string "なんて つよいの!?$"
+	.string "なんて 強いの!?$"
 
 LavaridgeTown_Gym_1F_Text_DaniellePostBattle:
-	.string "あたしも アスナさんと いっしょに\nきれいで つよい トレーナーに なるんだ!$"
+	.string "あたしも アスナさんと 一緒に\n綺麗で 強い トレーナーに なるんだ!$"
 
 LavaridgeTown_Gym_B1F_Text_JaceIntro:
-	.string "ほら ほらっ!\nきもちが さめない うちに いくぜっ!$"
+	.string "ほら ほらっ!\n気持ちが 冷めない うちに 行くぜっ!$"
 
 LavaridgeTown_Gym_B1F_Text_JaceDefeat:
-	.string "こんなに あついのに\nおれの こころが さむい……$"
+	.string "こんなに 暑いのに\nおれの 心が 寒い……$"
 
 LavaridgeTown_Gym_B1F_Text_JacePostBattle:
-	.string "そのくらい とうしを もやして いれば\nもしかしたら リーダーにも かてるかもな$"
+	.string "そのくらい 闘志を 燃やして いれば\nもしかしたら リーダーにも 勝てるかもな$"
 
 LavaridgeTown_Gym_B1F_Text_JeffIntro:
-	.string "みよ この もえさかる ほのおを!\nオレの しょうりを よげんして いるのだ!$"
+	.string "見よ この 燃え盛る 炎を!\nオレの 勝利を 予言して いるのだ!$"
 
 LavaridgeTown_Gym_B1F_Text_JeffDefeat:
 	.string "おかしいなあ$"
 
 LavaridgeTown_Gym_B1F_Text_JeffPostBattle:
-	.string "いいもんね! オレなんて\nたきびの うえを はだしで はしれるぜ!\p…… おまえは まね するなよ$"
+	.string "いいもんね! オレなんて\n焚き火の 上を 裸足で 走れるぜ!\p…… おまえは 真似 するなよ$"
 
 LavaridgeTown_Gym_B1F_Text_EliIntro:
-	.string "やまの なかでも とくに\nかざんが だいすき でして……$"
+	.string "山の 中でも 特に\n火山が 大好き でして……$"
 
 LavaridgeTown_Gym_B1F_Text_EliDefeat:
-	.string "あれよ あれよと いうまに\nまけちまった わけでして$"
+	.string "あれよ あれよと 言う間に\n負けちまった わけでして$"
 
 LavaridgeTown_Gym_B1F_Text_EliPostBattle:
-	.string "アスナさんの つよさに ほれて\nわしは ここに いるわけ でして……\lへへへへ$"
+	.string "アスナさんの 強さに 惚れて\nわしは ここに いるわけ でして……\lへへへへ$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryIntro:
-	.string "ようこそ ……じゃなくて\pよくぞ ここまで きた ものだな!\pわたしは ここの ジムリーダーを\nつとめさせて いただく ……じゃなくて\pジムリーダーを まかされた アスナだ!\pくう……\nジムリーダーに なりたて だからって\lゆだん など しないことだ!\pおじいちゃん ゆずりの さいのうと\nこのとちで みがきあげた ホットな わざ\lあなたに みせてやる!$"
+	.string "ようこそ ……じゃなくて\pよくぞ ここまで 来た ものだな!\pわたしは ここの ジムリーダーを\n務めさせて いただく ……じゃなくて\pジムリーダーを 任された アスナだ!\pくう……\nジムリーダーに なりたて だからって\l油断 など しないことだ!\pおじいちゃん 譲りの 才能と\nこの土地で 磨き上げた ホットな 技\lあなたに 見せてやる!$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryDefeat:
-	.string "くう……\nかたに ちから はいっちゃって……\pあたし……\nジムリーダーに なりたて だからって\lちょっと むり していたのかな……\pやっぱ じぶんらしく でないと\nいっしょに たたかってくれる\lポケモンも こまっちゃうよね!\pそれを おしえてくれた\nあなたに これ あげる!$"
+	.string "くう……\n肩に 力 入っちゃって……\pあたし……\nジムリーダーに なりたて だからって\lちょっと 無理 していたのかな……\pやっぱ 自分らしく でないと\n一緒に 戦ってくれる\lポケモンも 困っちゃうよね!\pそれを 教えてくれた\nあなたに これ あげる!$"
 
 LavaridgeTown_Gym_1F_Text_ReceivedHeatBadge:
 	.string "{PLAYER}は アスナから\nヒートバッジを もらった!$"
 
 LavaridgeTown_Gym_1F_Text_ExplainHeatBadgeTakeThis:
-	.string "ヒートバッジが あれば\nレベル50 までなら\lひとから もらった ポケモンでも\lいうことを きいて くれるんだ!\pそれに ひでんわざの かいりき が\nつかえるようにも なるよ!\pこれは かんしゃの きもち\nえんりょ せずに もらって!$"
+	.string "ヒートバッジが あれば\nレベル50 までなら\l人から もらった ポケモンでも\l言うことを 聞いて くれるんだ!\pそれに 秘伝技の かいりき が\n使えるようにも なるよ!\pこれは 感謝の 気持ち\n遠慮 せずに もらって!$"
 
 LavaridgeTown_Gym_1F_Text_ExplainOverheat:
-	.string "わざマシン50 には\nオーバーヒートが はいってるよ!\pその わざは あいてに\nおおきな ダメージを あたえるんだ!\pだけど とくこうが\nがくっと さがっちゃう から\lながい しょうぶには むかないかも\p…… …… ……$"
+	.string "わざマシン50 には\nオーバーヒートが 入ってるよ!\pその 技は 相手に\n大きな ダメージを 与えるんだ!\pだけど 特攻が\nがくっと 下がっちゃう から\l長い 勝負には 向かないかも\p…… …… ……$"
 
 LavaridgeTown_Gym_1F_Text_RegisteredFlannery:
-	.string "ジムリーダー アスナを\nポケナビに とうろく した!$"
+	.string "ジムリーダー アスナを\nポケナビに 登録 した!$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryPostBattle:
-	.string "あなたの つよさ\nだれかを おもいださせるの よね……\pそうだ! トウカシティの ジムリーダー\nセンリさんに にているんだ!$"
+	.string "あなたの 強さ\n誰かを 思い出させるの よね……\pそうだ! トウカシティの ジムリーダー\nセンリさんに 似ているんだ!$"
 
 LavaridgeTown_Gym_1F_Text_GymStatue:
 	.string "フエンタウン ポケモンジム$"
 
 LavaridgeTown_Gym_1F_Text_GymStatueCertified:
-	.string "フエンタウン ポケモンジム\pアスナ にんてい トレーナー!\n{PLAYER}$"
+	.string "フエンタウン ポケモンジム\pアスナ 認定 トレーナー!\n{PLAYER}$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryPreRematch:
-	.string "アスナ『しょうぶに まけた ぐらいで\nあたしは へこたれたり しない!\pなぜなら あたしは ポケモンが すきで\nしょうぶを するのが すきで\lそれに…… このジムが すきだから!\pさあ もういちど いっしょに\nホットな わざを ぶつけあいましょう!$"
+	.string "アスナ『勝負に 負けた ぐらいで\nあたしは へこたれたり しない!\pなぜなら あたしは ポケモンが 好きで\n勝負を するのが 好きで\lそれに…… このジムが 好きだから!\pさあ もう一度 一緒に\nホットな 技を ぶつけ合いましょう!$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryRematchDefeat:
-	.string "ふぅ! ばくはつ すんぜん!$"
+	.string "ふぅ! 爆発 寸前!$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryPostRematch:
-	.string "アスナ『しょうぶには まけたけど\nこんなに ヒートする たたかいが できて\lあたしは まんぞくよ!\pそのうち また しょうぶ しましょうね!$"
+	.string "アスナ『勝負には 負けたけど\nこんなに ヒートする 戦いが できて\lあたしは 満足よ!\pそのうち また 勝負 しましょうね!$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryRematchNeedTwoMons:
-	.string "アスナ『しょうぶに まけた ぐらいで\nあたしは へこたれたり しない!\pなぜなら あたしは ポケモンが すきで\nしょうぶを するのが すきで\lそれに…… このジムが すきだから!\pさあ もういちど いっしょに\nホットな わざを ぶつけあいましょう!\p……あら? たたかえる ポケモンを\n1ひきしか もって いないんですね\pすみませんけど 2ひき いじょうの\nポケモンを もって きてください$"
+	.string "アスナ『勝負に 負けた ぐらいで\nあたしは へこたれたり しない!\pなぜなら あたしは ポケモンが 好きで\n勝負を するのが 好きで\lそれに…… このジムが 好きだから!\pさあ もう一度 一緒に\nホットな 技を ぶつけ合いましょう!\p……あら? 戦える ポケモンを\n1匹しか 持って いないんですね\pすみませんけど 2匹 以上の\nポケモンを 持って 来てください$"

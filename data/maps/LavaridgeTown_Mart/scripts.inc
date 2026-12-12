@@ -33,8 +33,8 @@ LavaridgeTown_Mart_EventScript_OldWoman::
 	end
 
 LavaridgeTown_Mart_Text_XSpeedFirstStrike:
-	.string "スピーダー つかって\nポケモンの すばやさ あげるんじゃ!\pそうすりゃ せんせいこうげき できて\nたたかいが ゆうりに なるからのう!$"
+	.string "スピーダー 使って\nポケモンの 素早さ 上げるんじゃ!\pそうすりゃ 先制攻撃 できて\n戦いが 有利に なるからのう!$"
 
 LavaridgeTown_Mart_Text_LocalSpecialtyOnMtChimney:
-	.string "えんとつやまの ちょうじょう だけで\nかうことが できる おみやげは\lポケモンに あげると よろこぶよ!$"
+	.string "えんとつやまの 頂上 だけで\n買うことが できる お土産は\lポケモンに あげると 喜ぶよ!$"
 

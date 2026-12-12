@@ -27,7 +27,7 @@ MeteorFalls_StevensCave_EventScript_Defeated::
 	end
 
 MeteorFalls_StevensCave_Text_ShouldKnowHowGoodIAmExpectWorst:
-	.string "ダイゴ『へぇ {PLAYER}{KUN}\nボクが ここにいるって よく わかったね\pもしかして きみ…… ボクを\nただの いしマニアだと おもってる?\p……いや トクサネの うちゅうセンターで\nいっしょに たたかったから\pボクが どれくらい つよいのか\nきみだって しってるはず だよね\pよし {PLAYER}{KUN}\pほんきで しょうぶ するなら\nかくごして くれよな!"
+	.string "ダイゴ『へぇ {PLAYER}{KUN}\nボクが ここにいるって よく 分かったね\pもしかして 君…… ボクを\nただの 石マニアだと 思ってる?\p……いや トクサネの 宇宙センターで\n一緒に 戦ったから\pボクが どれくらい 強いのか\n君だって 知ってるはず だよね\pよし {PLAYER}{KUN}\p本気で 勝負 するなら\n覚悟して くれよな!"
 	.string ""
 	.string ""
 	.string ""
@@ -40,11 +40,11 @@ MeteorFalls_StevensCave_Text_ShouldKnowHowGoodIAmExpectWorst:
 	.string "$"
 
 MeteorFalls_StevensCave_Text_StevenDefeat:
-	.string "きみは……\nこれほどまでに つよくなって いたのか"
+	.string "君は……\nこれほどまでに 強くなって いたのか"
 	.string "$"
 
 MeteorFalls_StevensCave_Text_MyPredictionCameTrue:
-	.string "ダイゴ『そういえば……\nムロ タウンの いしのどうくつで\lはじめて あった ときから\pいずれ きみは チャンピオンに\nなるような きが していた\pボクの よそうは\nだいたい いつも あたるんだよ\pじゃあ……\nつぎに きみが むかうのは……\p…… …… ……\n…… …… ……\pふふふ さすがの ボクも\nそんなこと までは わからないな"
+	.string "ダイゴ『そういえば……\nムロ タウンの いしのどうくつで\l初めて 会った ときから\pいずれ 君は チャンピオンに\nなるような 気が していた\pボクの 予想は\nだいたい いつも 当たるんだよ\pじゃあ……\n次に 君が 向かうのは……\p…… …… ……\n…… …… ……\pふふふ さすがの ボクも\nそんなこと までは 分からないな"
 	.string ""
 	.string ""
 	.string ""

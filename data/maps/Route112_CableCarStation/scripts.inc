@@ -84,10 +84,10 @@ Route112_CableCarStation_Movement_ExitCableCar:
 	step_end
 
 Route112_CableCarStation_Text_CableCarReadyGetOn:
-	.string "のぼり ロープウェイ\nまもなく しゅっぱつ です\lごりように なられますか?$"
+	.string "上り ロープウェイ\nまもなく 出発 です\lご利用に なられますか?$"
 
 Route112_CableCarStation_Text_StepThisWay:
 	.string "では こちらに どうぞ!$"
 
 Route112_CableCarStation_Text_RideAnotherTime:
-	.string "またの ごりようを\nよろしく おねがい しまーす!$"
+	.string "またの ご利用を\nよろしく お願い しまーす!$"
