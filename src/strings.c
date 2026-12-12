@@ -208,7 +208,7 @@ const u8 *const gPocketNamesStringsTable[] =
     [POCKET_ITEMS]      = COMPOUND_STRING("{JPN} 道 具   "),
     [POCKET_POKE_BALLS] = COMPOUND_STRING("{JPN}モンスターボール"),
     [POCKET_TM_HM]      = COMPOUND_STRING("{JPN} 技マシン   "),
-    [POCKET_BERRIES]    = COMPOUND_STRING("{JPN} 木 の 実  "),
+    [POCKET_BERRIES]    = COMPOUND_STRING("{JPN} き の み  "),
     [POCKET_KEY_ITEMS]  = COMPOUND_STRING("{JPN}大切なもの   ")
 };
 
