@@ -606,24 +606,6 @@ static void SetAffineData(struct Sprite *sprite, s16 xScale, s16 yScale, u16 rot
     gOamMatrices[matrixNum].d = dest.d;
 }
 
-static void HandleStartAffineAnim(struct Sprite *sprite)
-{
-    sprite->oam.affineMode = ST_OAM_AFFINE_DOUBLE;
-    sprite->affineAnims = sMonAffineAnims;
-
-    if (sIsSummaryAnim == TRUE)
-        InitSpriteAffineAnim(sprite);
-
-    if (!sprite->sDontFlip)
-        StartSpriteAffineAnim(sprite, 1);
-    else
-        StartSpriteAffineAnim(sprite, 0);
-
-    CalcCenterToCornerVec(sprite, sprite->oam.shape, sprite->oam.size, sprite->oam.affineMode);
-    sprite->affineAnimPaused = TRUE;
-}
-
-
 // Raid bosses are drawn at 1.5x for the whole battle. The intro
 // front/back animations drive the sprite matrix around a 1.0x base
 // (HandleSetAffineData / ResetSpriteAfterAnim), which used to shrink
@@ -639,6 +621,37 @@ static bool32 IsRaidBossSprite(struct Sprite *sprite)
         && IsActiveRaidBoss(battler);
 }
 
+static void HandleStartAffineAnim(struct Sprite *sprite)
+{
+    sprite->oam.affineMode = ST_OAM_AFFINE_DOUBLE;
+
+    if (IsRaidBossSprite(sprite))
+    {
+        // Keep the raid boss affine anim (1.5x hold) instead of the
+        // 1.0x sMonAffineAnims frame, which BeginAffineAnim would
+        // apply over the matrix HandleSetAffineData just wrote.
+        // The anim callbacks drive the matrix directly from here.
+        sprite->affineAnims = gAffineAnims_BattleSpriteOpponentSide;
+        sprite->affineAnimBeginning = FALSE;
+        CalcCenterToCornerVec(sprite, sprite->oam.shape, sprite->oam.size, sprite->oam.affineMode);
+        sprite->affineAnimPaused = TRUE;
+        return;
+    }
+
+    sprite->affineAnims = sMonAffineAnims;
+
+    if (sIsSummaryAnim == TRUE)
+        InitSpriteAffineAnim(sprite);
+
+    if (!sprite->sDontFlip)
+        StartSpriteAffineAnim(sprite, 1);
+    else
+        StartSpriteAffineAnim(sprite, 0);
+
+    CalcCenterToCornerVec(sprite, sprite->oam.shape, sprite->oam.size, sprite->oam.affineMode);
+    sprite->affineAnimPaused = TRUE;
+}
+
 static void HandleSetAffineData(struct Sprite *sprite, s16 xScale, s16 yScale, u16 rotation)
 {
     if (!sprite->sDontFlip)
@@ -649,8 +662,12 @@ static void HandleSetAffineData(struct Sprite *sprite, s16 xScale, s16 yScale, u
 
     if (IsRaidBossSprite(sprite))
     {
-        xScale = xScale * 3 / 2;
-        yScale = yScale * 3 / 2;
+        // ObjAffineSrcData scale params are inverse to the drawn size
+        // (0x100 = 1.0x, smaller = bigger; see Anim_Grow shrinking the
+        // param to grow), so divide by 1.5 to draw at 1.5x. Multiplying
+        // here drew the boss at 0.67x for the whole intro animation.
+        xScale = xScale * 2 / 3;
+        yScale = yScale * 2 / 3;
     }
 
     SetAffineData(sprite, xScale, yScale, rotation);

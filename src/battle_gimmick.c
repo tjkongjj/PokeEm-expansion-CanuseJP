@@ -562,6 +562,15 @@ void UpdateIndicatorVisibilityAndType(u32 healthboxId, bool32 invisible)
 
     if (palTag != TAG_NONE)
     {
+        // The indicator palettes are normally loaded at
+        // FIRST_TURN_EVENTS_START, after the intro healthboxes are
+        // drawn. A battler that starts the battle with a gimmick
+        // already active (raid boss Dynamax) got paletteNum 0xFF
+        // here and showed a garbled icon until the next screen
+        // switch redrew the healthbox. Load on demand instead;
+        // LoadSpritePalette is a no-op for already-loaded tags.
+        if (IndexOfSpritePaletteTag(palTag) == 0xFF)
+            LoadIndicatorSpritesGfx();
         sprite->oam.paletteNum = IndexOfSpritePaletteTag(palTag);
         sprite->invisible = invisible;
 

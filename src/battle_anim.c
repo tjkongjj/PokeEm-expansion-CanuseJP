@@ -18,6 +18,7 @@
 #include "m4a.h"
 #include "palette.h"
 #include "pokemon.h"
+#include "raid_den.h"
 #include "sound.h"
 #include "sprite.h"
 #include "task.h"
@@ -1242,6 +1243,17 @@ static void Task_InitUpdateMonBg(u8 taskId)
     DestroyAnimVisualTask(taskId);
 }
 
+// Raid bosses are drawn at 1.5x by sprite affine, but monbg copies the
+// mon pic onto a BG layer at 1.0x and hides the sprite, so the boss
+// shrank to normal size for every move animation that uses monbg
+// (over a thousand script uses, e.g. Aqua Jet / U-turn on the target).
+// Keep the boss as a sprite instead; effect layering/blending against
+// the BG copy is lost, but the size stays correct.
+static bool8 IsRaidBossBattler(enum BattlerId battler)
+{
+    return (gBattleTypeFlags & BATTLE_TYPE_RAID) && IsActiveRaidBoss(battler);
+}
+
 static void Cmd_monbg(void)
 {
     bool8 toBG_2;
@@ -1264,7 +1276,7 @@ static void Cmd_monbg(void)
         battler = gBattleAnimAttacker;
 
     // Move designated battler to background
-    if (IsBattlerSpriteVisible(battler))
+    if (IsBattlerSpriteVisible(battler) && !IsRaidBossBattler(battler))
     {
         enum BattlerPosition position = GetBattlerPosition(battler);
         if (position == B_POSITION_OPPONENT_LEFT || position == B_POSITION_PLAYER_RIGHT || BattleAnim_UseContestBgLayout())
@@ -1284,7 +1296,7 @@ static void Cmd_monbg(void)
 
     // Move battler's partner to background
     battler ^= BIT_FLANK;
-    if (IsBattlerSpriteVisible(battler))
+    if (IsBattlerSpriteVisible(battler) && !IsRaidBossBattler(battler))
     {
         enum BattlerPosition position = GetBattlerPosition(battler);
         if (position == B_POSITION_OPPONENT_LEFT || position == B_POSITION_PLAYER_RIGHT || BattleAnim_UseContestBgLayout())
@@ -1348,6 +1360,10 @@ void MoveBattlerSpriteToBG(enum BattlerId battler, bool8 toBG_2, bool8 setSprite
     u8 battlerSpriteId;
 
     if (!IsValidAnimBattlerSprite(battler))
+        return;
+
+    // See IsRaidBossBattler: the BG copy would be drawn at 1.0x.
+    if (IsRaidBossBattler(battler))
         return;
 
     if (!toBG_2)
