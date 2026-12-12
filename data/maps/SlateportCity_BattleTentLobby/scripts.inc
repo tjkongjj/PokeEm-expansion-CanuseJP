@@ -273,17 +273,17 @@ SlateportCity_BattleTentLobby_EventScript_ExitRules::
 	end
 
 SlateportCity_BattleTentLobby_Text_CouldntFindMonForMe:
-	.string "なかなか かりたい ポケモンが\nみつからねぇ からよぉ\lそこの にーさんに もんく いったけどよぉ\pちぃっとも あいて してくれねぇのさ\nくやしいったら ありゃ しねぇぜ！\pおい おまえ！\nだまって これを うけとれよぉ！$"
+	.string "なかなか 借りたい ポケモンが\n見つからねぇ からよぉ\lそこの 兄さんに 文句 言ったけどよぉ\pちぃっとも 相手 してくれねぇのさ\n悔しいったら ありゃ しねぇぜ!\pおい おまえ!\n黙って これを 受け取れよぉ!$"
 
 SlateportCity_BattleTentLobby_Text_ExplainTorment:
-	.string "わざマシン41は いちゃもん！\pあいてによぉ おなじ わざを つづけて\nださせねえように する わざ なんだよぉ！\pいっとくけどなぁ\nおれは いちゃもん つけてねぇぞ！$"
+	.string "わざマシン41は いちゃもん!\p相手によぉ 同じ 技を 続けて\n出させねえように する 技 なんだよぉ!\p言っとくけどなぁ\nおれは いちゃもん つけてねぇぞ!$"
 
 SlateportCity_BattleTentLobby_Text_IllTryUsingBugMons:
-	.string "たまには にがてな\nむしタイプの ポケモンでも\lつかって みようかな？\lスキに なるかも しれないし！$"
+	.string "たまには 苦手な\nむしタイプの ポケモンでも\l使って みようかな?\lスキに なるかも しれないし!$"
 
 SlateportCity_BattleTentLobby_Text_BattleEvenWithoutToughMons:
-	.string "つよい ポケモン もってなくても\nここでなら いっぱい しょうぶできるね！$"
+	.string "強い ポケモン 持ってなくても\nここでなら いっぱい しょうぶできるね!$"
 
 SlateportCity_BattleTentLobby_Text_NiceIfMoreSelection:
-	.string "ステキな トレーナーの おにいさんも\nかしだして くれれば いいのにぃ$"
+	.string "ステキな トレーナーの お兄さんも\n貸し出して くれれば いいのにぃ$"
 

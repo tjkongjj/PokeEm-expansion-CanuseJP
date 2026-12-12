@@ -302,32 +302,32 @@ Route110_TrickHousePuzzle3_EventScript_Alan::
 	end
 
 Route110_TrickHousePuzzle3_Text_WroteSecretCodeLockOpened:
-	.string "{PLAYER}は あいことばを\nとびらに かきつけた!\p「カラクリだいおう さま あこがれ」\p…… …… ……\pかぎの はずれる おとがした!$"
+	.string "{PLAYER}は 合言葉を\n扉に 書き付けた!\p「カラクリ大王 さま あこがれ」\p…… …… ……\p鍵の 外れる 音がした!$"
 
 Route110_TrickHousePuzzle3_Text_JustinIntro:
-	.string "なんども おなじ ところに\nもどって きちゃうよー!$"
+	.string "何度も 同じ ところに\nもどって 来ちゃうよー!$"
 
 Route110_TrickHousePuzzle3_Text_JustinDefeat:
-	.string "ぼくが こまってるのに\nダメおしで かつなんて ひどいよー!$"
+	.string "ぼくが こまってるのに\nダメ押しで 勝つなんて ひどいよー!$"
 
 Route110_TrickHousePuzzle3_Text_JustinPostBattle:
 	.string "とびら だらけで\nせまくて こわいよー!$"
 
 Route110_TrickHousePuzzle3_Text_MarthaIntro:
-	.string "なにが なんだか わからなくて\nかなしく なってきたわ……$"
+	.string "何が 何だか わからなくて\n悲しく なってきたわ……$"
 
 Route110_TrickHousePuzzle3_Text_MarthaDefeat:
 	.string "ひっ ひどいわ……$"
 
 Route110_TrickHousePuzzle3_Text_MarthaPostBattle:
-	.string "どうせ あたしは よわいし\nほうこうおんちよー!$"
+	.string "どうせ あたしは 弱いし\n方向おんちよー!$"
 
 Route110_TrickHousePuzzle3_Text_AlanIntro:
-	.string "いったい なんの ために\nこんな やしきが あるんだろう……?$"
+	.string "一体 何の ために\nこんな 屋敷が あるんだろう……?$"
 
 Route110_TrickHousePuzzle3_Text_AlanDefeat:
-	.string "いったい なぜ\nわしは まけて しまったんだろう……?$"
+	.string "一体 なぜ\nわしは 負けて しまったんだろう……?$"
 
 Route110_TrickHousePuzzle3_Text_AlanPostBattle:
-	.string "いったい どれくらいの しかけが\nこの やしきに あるんだろう…?\pきみなら わかるかもな$"
+	.string "一体 どれくらいの 仕掛けが\nこの 屋敷に あるんだろう…?\p君なら わかるかもな$"
 

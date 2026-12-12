@@ -315,59 +315,59 @@ Route110_TrickHousePuzzle7_EventScript_Everett::
 	end
 
 Route110_TrickHousePuzzle7_Text_WroteSecretCodeLockOpened::
-	.string "{PLAYER}は あいことばを\nとびらに かきつけた!\p「カラクリだいおう さま だきしめたい」\p…… …… ……\pかぎの はずれる おとがした!$"
+	.string "{PLAYER}は 合言葉を\n扉に 書き付けた!\p「カラクリ大王 さま だきしめたい」\p…… …… ……\p鍵の 外れる 音がした!$"
 
 Route110_TrickHousePuzzle7_Text_JoshuaIntro:
-	.string "いつも カラクリだいおうは パッと\nきえちゃうけど どう やってるんだろ?$"
+	.string "いつも カラクリ大王は パッと\n消えちゃうけど どう やってるんだろ?$"
 
 Route110_TrickHousePuzzle7_Text_JoshuaDefeat:
-	.string "ひえー\nなんで そんなに つよいの?$"
+	.string "ひえー\n何で そんなに 強いの?$"
 
 Route110_TrickHousePuzzle7_Text_JoshuaPostBattle:
-	.string "ぼくも じゆう じざいに\nきえたり あらわれたり してみたいな$"
+	.string "僕も 自由 自在に\n消えたり 現れたり してみたいな$"
 
 Route110_TrickHousePuzzle7_Text_PatriciaIntro:
-	.string "おなじところを つづけて\nなんども まわると ふきつなのよ……$"
+	.string "同じところを 続けて\n何度も 回ると 不吉なのよ……$"
 
 Route110_TrickHousePuzzle7_Text_PatriciaDefeat:
-	.string "まけた……!\nえんぎが わるいわ……!$"
+	.string "負けた……!\n縁起が 悪いわ……!$"
 
 Route110_TrickHousePuzzle7_Text_PatriciaPostBattle:
-	.string "わたしは もう 10かい いじょう\nまわってしまった…… ふきつだわ……$"
+	.string "わたしは もう 10回 以上\n回ってしまった…… 不吉だわ……$"
 
 Route110_TrickHousePuzzle7_Text_AlexisIntro:
-	.string "かった ほうが さきに このしかけを\nぬけられる よかんが するわ!$"
+	.string "勝った 方が 先に この仕かけを\nぬけられる よかんが するわ!$"
 
 Route110_TrickHousePuzzle7_Text_AlexisDefeat:
-	.string "あら!\nじゃあ おさきに どうぞ!$"
+	.string "あら!\nじゃあ お先に どうぞ!$"
 
 Route110_TrickHousePuzzle7_Text_AlexisPostBattle:
-	.string "あなたは カラクリやしきの しかけを\nすべて とく って よかんが するわ!$"
+	.string "あなたは カラクリ屋しきの 仕かけを\nすべて とく って よかんが するわ!$"
 
 Route110_TrickHousePuzzle7_Text_MarielaIntro:
-	.string "んっふっふっふ きたわねっ\nさあ しょうぶよ!$"
+	.string "んっふっふっふ 来たわねっ\nさあ 勝負よ!$"
 
 Route110_TrickHousePuzzle7_Text_MarielaDefeat:
-	.string "あっさり かってくれちゃって!$"
+	.string "あっさり 勝ってくれちゃって!$"
 
 Route110_TrickHousePuzzle7_Text_MarielaPostBattle:
-	.string "ふん べつに くやしく ないから!\nわたし!$"
+	.string "ふん 別に くやしく ないから!\nわたし!$"
 
 Route110_TrickHousePuzzle7_Text_AlvaroIntro:
-	.string "きみが どんどん\nちかづいて くるのを みていたぜ!$"
+	.string "君が どんどん\n近づいて 来るのを 見ていたぜ!$"
 
 Route110_TrickHousePuzzle7_Text_AlvaroDefeat:
-	.string "こんな けっかは\nみえなかった$"
+	.string "こんな 結果は\n見えなかった$"
 
 Route110_TrickHousePuzzle7_Text_AlvaroPostBattle:
-	.string "ま こんな ところで あったんだ\nものずき どうし おたがい がんばろうぜ!$"
+	.string "ま こんな ところで 会ったんだ\n物好き 同士 お互い 頑張ろうぜ!$"
 
 Route110_TrickHousePuzzle7_Text_EverettIntro:
-	.string "せ せまいな……\nここは……$"
+	.string "せ 狭いな……\nここは……$"
 
 Route110_TrickHousePuzzle7_Text_EverettDefeat:
-	.string "おお つよいつよい$"
+	.string "おお 強い強い$"
 
 Route110_TrickHousePuzzle7_Text_EverettPostBattle:
-	.string "もし かったら いれかわって やれと\nおもって いたんだけどね$"
+	.string "もし 勝ったら 入れ替わって やれと\n思って いたんだけどね$"
 

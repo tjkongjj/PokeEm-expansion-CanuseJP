@@ -28,32 +28,32 @@ Route110_TrickHousePuzzle4_EventScript_Paula::
 	end
 
 Route110_TrickHousePuzzle4_Text_WroteSecretCodeLockOpened:
-	.string "{PLAYER}は あいことばを\nとびらに かきつけた!\p「カラクリだいおう さま かっこいい」\p…… …… ……\pかぎの はずれる おとがした!$"
+	.string "{PLAYER}は 合言葉を\n扉に 書き付けた!\p「カラクリ大王 さま かっこいい」\p…… …… ……\p鍵の 外れる 音がした!$"
 
 Route110_TrickHousePuzzle4_Text_CoraIntro:
-	.string "こういうの かんがえるのって めんどう!\nわたしは しょうぶだけ したいのにー!$"
+	.string "こういうの 考えるのって めんどう!\nわたしは 勝負だけ したいのにー!$"
 
 Route110_TrickHousePuzzle4_Text_CoraDefeat:
-	.string "まけちゃった けど やっぱり\nしょうぶが いちばん たのしい!$"
+	.string "負けちゃった けど やっぱり\n勝負が 一番 楽しい!$"
 
 Route110_TrickHousePuzzle4_Text_CoraPostBattle:
-	.string "トレーナーが いそうな ところは\nどこにでも いきたく なるわよね!$"
+	.string "トレーナーが いそうな ところは\nどこにでも 行きたく なるわよね!$"
 
 Route110_TrickHousePuzzle4_Text_YujiIntro:
-	.string "このくらいの いわは\nゆび いっぽんで らくしょう だぜ!$"
+	.string "このくらいの 岩は\n指 一本で 楽勝 だぜ!$"
 
 Route110_TrickHousePuzzle4_Text_YujiDefeat:
-	.string "いわが おせても\nパズルが とけない……$"
+	.string "岩が 押せても\nパズルが 解けない……$"
 
 Route110_TrickHousePuzzle4_Text_YujiPostBattle:
-	.string "ちからが つよいだけじゃ ダメだね……\nアタマ つかわないと$"
+	.string "力が 強いだけじゃ ダメだね……\nアタマ 使わないと$"
 
 Route110_TrickHousePuzzle4_Text_PaulaIntro:
-	.string "カラクリやしきも だんだん\nむずかしく なってきたわね!$"
+	.string "カラクリ屋しきも だんだん\nむずかしく なってきたわね!$"
 
 Route110_TrickHousePuzzle4_Text_PaulaDefeat:
 	.string "ああっ!$"
 
 Route110_TrickHousePuzzle4_Text_PaulaPostBattle:
-	.string "さいごまで いった\nひとって いるのかしらね?$"
+	.string "さいごまで 行った\n人って いるのかしらね?$"
 

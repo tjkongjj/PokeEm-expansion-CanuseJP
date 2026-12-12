@@ -37,12 +37,12 @@ Route110_SeasideCyclingRoadSouthEntrance_EventScript_ClearCyclingRoad::
 	end
 
 Route110_SeasideCyclingRoadSouthEntrance_Text_GoAllOutOnCyclingRoad:
-	.string "サイクリング ロードでは\nおもいっきり スピードを だせるんだ!\pだれにも ぶつからずに かけぬけると\nすごく きもち いいよ!"
+	.string "サイクリング ロードでは\n思いっきり スピードを 出せるんだ!\p誰にも ぶつからずに 駆け抜けると\nすごく 気持ち いいよ!"
 	.string ""
 	.string ""
 	.string "$"
 
 Route110_SeasideCyclingRoadSouthEntrance_Text_TooDangerousToWalk:
-	.string "サイクリング ロードを\nあるいて すすむのは あぶない です!\lじてんしゃに のって きてください"
+	.string "サイクリング ロードを\n歩いて 進むのは 危ない です!\l自転車に 乗って 来てください"
 	.string ""
 	.string "$"

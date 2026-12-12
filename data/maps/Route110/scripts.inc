@@ -739,40 +739,40 @@ Route110_Movement_BirchExit4:
 	step_end
 
 Route110_Text_WeCantTalkAboutAquaActivities:
-	.string "アクアだんの かつどうは\nいまは まだ だれにも いえないのだ"
+	.string "アクア団の 活動は\n今は まだ 誰にも 言えないのだ"
 	.string "$"
 
 Route110_Text_KickUpARuckus:
-	.string "はやく カイナに いって\nひとあばれ したいんだよな"
+	.string "早く カイナに 行って\n一暴れ したいんだよな"
 	.string "$"
 
 Route110_Text_MyFirstJobInAqua:
-	.string "アクアだんに はいって\nはじめての しごと だぜ…… どきどき"
+	.string "アクア団に 入って\n初めての 仕事 だぜ…… どきどき"
 	.string "$"
 
 Route110_Text_AquaActionsBringSmiles:
-	.string "アクアだんの かつどうは\nきっと みんなを えがおに するだろう"
+	.string "アクア団の 活動は\nきっと みんなを 笑顔に するだろう"
 	.string "$"
 
 Route110_Text_MayLetsBattle:
-	.string "ハルカ『{PLAYER}{KUN} ひさしぶり!\pいろいろ ポケモン さがしてる あいだに\nあたしの ポケモンも つよくなったんだ!\pだから……\nちょっと しょうぶ しようよ!"
+	.string "ハルカ『{PLAYER}{KUN} 久しぶり!\p色々 ポケモン 探してる 間に\nあたしの ポケモンも 強くなったんだ!\pだから……\nちょっと 勝負 しようよ!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 Route110_Text_MayDefeated:
-	.string "あっちゃー!\nおもってたより つよいよ!"
+	.string "あっちゃー!\n思ってたより 強いよ!"
 	.string "$"
 
 Route110_Text_MayTakeThis:
-	.string "ハルカ『{PLAYER}{KUN}も\nポケモン そだててるんだね!\pうん じゃあ これは\nあたしからの プレゼントよ!"
+	.string "ハルカ『{PLAYER}{KUN}も\nポケモン 育ててるんだね!\pうん じゃあ これは\nあたしからの プレゼントよ!"
 	.string ""
 	.string ""
 	.string "$"
 
 Route110_Text_MayExplainItemfinder:
-	.string "ハルカ『それは ダウジングマシン!\pダウジングマシンを つかうと\nめには みえなくても おちている\lどうぐが あると はんのう して\lおとで おしえて くれるのよ!\pじゃあ {PLAYER}{KUN}\nまた どこかで あおうね!\pまけた あたしが いうのも なんだけど\nそのときまでに もっと ポケモン\lそだてて おいた ほうが いいかもよ!"
+	.string "ハルカ『それは ダウジングマシン!\pダウジングマシンを 使うと\n目には 見えなくても 落ちている\l道具が あると 反応 して\l音で 教えて くれるのよ!\pじゃあ {PLAYER}{KUN}\nまた どこかで 会おうね!\p負けた あたしが 言うのも なんだけど\nそのときまでに もっと ポケモン\l育てて おいた ほうが いいかもよ!"
 	.string ""
 	.string ""
 	.string ""
@@ -784,7 +784,7 @@ Route110_Text_MayExplainItemfinder:
 	.string "$"
 
 Route110_Text_BrendanLetsBattle:
-	.string "ユウキ『{PLAYER}か\nこんなところに いたんだ\lちょうしは どう?\pポケモン そだててるか どうか\nオレが たしかめて やるよ"
+	.string "ユウキ『{PLAYER}か\nこんなところに いたんだ\l調子は どう?\pポケモン 育ててるか どうか\nオレが 確かめて やるよ"
 	.string ""
 	.string ""
 	.string ""
@@ -795,13 +795,13 @@ Route110_Text_BrendanDefeated:
 	.string "$"
 
 Route110_Text_BrendanTakeThis:
-	.string "ユウキ『{PLAYER}も いつのまにか\nポケモン そだててたのか……\pよし!\nこれを やるよ"
+	.string "ユウキ『{PLAYER}も いつの間にか\nポケモン 育ててたのか……\pよし!\nこれを やるよ"
 	.string ""
 	.string ""
 	.string "$"
 
 Route110_Text_BrendanExplainItemfinder:
-	.string "ユウキ『そいつは ダウジングマシン\pつかうと めには みえなくても\nおちている どうぐが あると\lはんのう して おとで おしえてくれる\pじゃ オレ あたらしい\nポケモンを さがしに いくから"
+	.string "ユウキ『そいつは ダウジングマシン\p使うと 目には 見えなくても\n落ちている 道具が あると\l反応 して 音で 教えてくれる\pじゃ オレ 新しい\nポケモンを 探しに 行くから"
 	.string ""
 	.string ""
 	.string ""
@@ -809,16 +809,16 @@ Route110_Text_BrendanExplainItemfinder:
 	.string "$"
 
 Route110_Text_RideBikeAtFullSpeed:
-	.string "この サイクリング ロードを\nじてんしゃで はしりぬけたら\lだんぜん きもち よさそうだね!"
+	.string "この サイクリング ロードを\n自転車で 走りぬけたら\lだんぜん 気持ち よさそうだね!"
 	.string ""
 	.string "$"
 
 Route110_Text_HairStreamsBehindMe:
-	.string "どう? かぜになびく わたしの くろかみ!\pこのため だけに かみを のばしたの!"
+	.string "どう? 風になびく わたしの 黒髪!\pこのため だけに 髪を 伸ばしたの!"
 	.string "$"
 
 Route110_Text_YouGotBikeFromRydel:
-	.string "おっ! その じてんしゃ\nミスターカゼノに もらったんだね!\pみれば わかるよ\nだって きみの じてんしゃに……\pカゼノ カゼノ カゼノ カゼノ カゼノ\nカゼノ カゼノ カゼノ カゼノ カゼノ\pカゼノ カゼノ カゼノ カゼノ カゼノ\nカゼノ カゼノ カゼノ カゼノ カゼノ\pカゼノ カゼノ カゼノ カゼノ カゼノ\nカゼノ カゼノ カゼノ カゼノ カゼノ\pカゼノ カゼノ カゼノ カゼノ カゼノ\nカゼノ カゼノ カゼノ カゼノ カゼノ\pカゼノ カゼノ カゼノ カゼノ カゼノ\n……って かいて あるんだもん!\pあっちこっち のりまわして\nせんでん してあげると いいね!"
+	.string "おっ! その 自転車\nミスターカゼノに もらったんだね!\p見れば 分かるよ\nだって 君の 自転車に……\pカゼノ カゼノ カゼノ カゼノ カゼノ\nカゼノ カゼノ カゼノ カゼノ カゼノ\pカゼノ カゼノ カゼノ カゼノ カゼノ\nカゼノ カゼノ カゼノ カゼノ カゼノ\pカゼノ カゼノ カゼノ カゼノ カゼノ\nカゼノ カゼノ カゼノ カゼノ カゼノ\pカゼノ カゼノ カゼノ カゼノ カゼノ\nカゼノ カゼノ カゼノ カゼノ カゼノ\pカゼノ カゼノ カゼノ カゼノ カゼノ\n……って 書いて あるんだもん!\pあっちこっち 乗り回して\n宣伝 してあげると いいね!"
 	.string ""
 	.string ""
 	.string ""
@@ -836,70 +836,70 @@ Route110_Text_YouGotBikeFromRydel:
 	.string "$"
 
 Route110_Text_TwoRoads:
-	.string "うえと した 2つの どうろ……\pにんげんと ポケモン\nそれぞれの どうろ だと おもえば\lこれもあり なのかも しれんのう"
+	.string "上と 下 2つの 道路……\p人間と ポケモン\nそれぞれの 道路 だと 思えば\lこれもあり なのかも しれんのう"
 	.string ""
 	.string ""
 	.string "$"
 
 Route110_Text_WalkOnTheLowRoad:
-	.string "あたしは じてんしゃ もってない からねえ\nしたの みちを のんびり あるいて いくよ"
+	.string "あたしは 自転車 持ってない からねえ\n下の 道を のんびり 歩いて 行くよ"
 	.string "$"
 
 Route110_Text_BikeTechniques:
-	.string "いろんな テクニックを おぼえると\nますます じてんしゃが たのしくなる!\pテクニックを つかわないと\nすすめない ばしょも あるしね!"
+	.string "色んな テクニックを 覚えると\nますます 自転車が 楽しくなる!\pテクニックを 使わないと\n進めない 場所も あるしね!"
 	.string ""
 	.string ""
 	.string "$"
 
 Route110_Text_WhichShouldIChoose:
-	.string "サイクリングロードで キンセツを めざすか\nしたの みちで ポケモンを さがすか\lどっちに しようかな?"
+	.string "サイクリングロードで キンセツを めざすか\n下の 道で ポケモンを さがすか\lどっちに しようかな?"
 	.string ""
 	.string "$"
 
 Route110_Text_CyclingChallengeResultSummary:
-	.string "ぶつかった かいすう\n …… {STR_VAR_1}!\pかかった タイム\n …… {STR_VAR_2}!"
+	.string "ぶつかった 回数\n …… {STR_VAR_1}!\pかかった タイム\n …… {STR_VAR_2}!"
 	.string ""
 	.string ""
 	.string "$"
 
 Route110_Text_ChallengeReactionBest:
-	.string "ブラボー!! すばらしい!!\pきみは じてんしゃを こころから\nあいしている! たましいを ゆさぶられたよ!"
+	.string "ブラボー!! 素晴らしい!!\p君は 自転車を 心から\n愛している! 魂を 揺さぶられたよ!"
 	.string ""
 	.string "$"
 
 Route110_Text_ChallengeReactionGood:
-	.string "なかなかの テクニックを もってるな!\pまあ スピードを だしすぎて\nアクシデントを おこさないように しなよ!"
+	.string "なかなかの テクニックを 持ってるな!\pまあ スピードを 出しすぎて\nアクシデントを 起こさないように しなよ!"
 	.string ""
 	.string "$"
 
 Route110_Text_ChallengeReactionOk:
-	.string "まだ みじゅくな ぶぶんも あるようだが\nせっかくの じてんしゃを\lたのしむ きもちを わすれないで くれよ"
+	.string "まだ 未熟な 部分も あるようだが\nせっかくの 自転車を\l楽しむ 気持ちを 忘れないで くれよ"
 	.string ""
 	.string "$"
 
 Route110_Text_ChallengeReactionBad:
-	.string "おいおい なんだか\nあぶなっかしい うんてん してるなあ\lもっと れんしゅう しろよな"
+	.string "おいおい なんだか\n危なっかしい 運転 してるなあ\lもっと 練習 しろよな"
 	.string ""
 	.string "$"
 
 Route110_Text_ChallengeReactionWorst:
-	.string "うむむ…… うむむむ……\pきみには じてんしゃは むいていない かもな\nミスターカゼノに かえしたら どうだね?"
+	.string "うむむ…… うむむむ……\p君には 自転車は 向いていない かもな\nミスターカゼノに 返したら どうだね?"
 	.string ""
 	.string "$"
 
 Route110_Text_RatedForNumberOfCollisions:
-	.string "この サイクリングロード!\pキンセツから カイナに むかって\nマッハじてんしゃで はしりぬける\lレーサーの ぶつかった かいすうと\lかかった タイムを はかって いるんだ!"
+	.string "この サイクリングロード!\pキンセツから カイナに 向かって\nマッハじてんしゃで 走り抜ける\lレーサーの ぶつかった 回数と\lかかった タイムを 測って いるんだ!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 Route110_Text_AlwaysAimHigher:
-	.string "どんな けっか だろうが さらに\nうえを めざしての チャレンジ まってるよ!"
+	.string "どんな 結果 だろうが さらに\n上を 目指しての チャレンジ 待ってるよ!"
 	.string "$"
 
 Route110_Text_AcroBikesDoNotQualify:
-	.string "この サイクリング ロードでは\nマッハじてんしゃ で はしりぬけた\lレーサーの ぶつかった かいすうと\lかかった タイムを はかって いるんだ!\pダートじてんしゃ だと まがりやすいから\nきろくは はかって あげないよ!"
+	.string "この サイクリング ロードでは\nマッハじてんしゃ で 走り抜けた\lレーサーの ぶつかった 回数と\lかかった タイムを 測って いるんだ!\pダートじてんしゃ だと 曲がりやすいから\n記録は 測って あげないよ!"
 	.string ""
 	.string ""
 	.string ""
@@ -907,56 +907,56 @@ Route110_Text_AcroBikesDoNotQualify:
 	.string "$"
 
 Route110_Text_SlateportCitySign:
-	.string "ここは 110ばん どうろ\n{DOWN_ARROW} カイナシティ"
+	.string "ここは 110番 道路\n{DOWN_ARROW} カイナシティ"
 	.string "$"
 
 Route110_Text_CyclingRoadSign:
 	.string "「シーサイド サイクリング ロード」$"
 
 Route110_Text_AquaWasHere:
-	.string "「アクアだん さんじょう!」\p……と かんばんに らくがき されているが\nそのもじの うえに べつのペンキで\p「マグマだん さんじょう!」\n……と かかれている"
+	.string "「アクア団 参上!」\p……と 看板に 落書き されているが\nその文字の 上に 別のペンキで\p「マグマ団 参上!」\n……と 書かれている"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 Route110_Text_Route103Sign:
-	.string "ここは 110ばん どうろ\n{LEFT_ARROW} 103ばん どうろ"
+	.string "ここは 110番 道路\n{LEFT_ARROW} 103番 道路"
 	.string "$"
 
 Route110_Text_SeasideParkingSign:
 	.string "「シーサイド パーキング」$"
 
 Route110_Text_MauvilleCitySign:
-	.string "ここは 110ばん どうろ\n{UP_ARROW} キンセツシティ"
+	.string "ここは 110番 道路\n{UP_ARROW} キンセツシティ"
 	.string "$"
 
 Route110_Text_TrainerTipsPrlzSleep:
-	.string "おとくな けいじばん!!\pポケモンを ねむらせたり まひさせると\nあいての じゆうを うばえます!\pこれは ポケモンしょうぶの\nじゅうような テクニック です!"
+	.string "お得な 掲示板!!\pポケモンを 眠らせたり 麻痺させると\n相手の 自由を 奪えます!\pこれは ポケモン勝負の\n重要な テクニック です!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 Route110_Text_TrainerTipsRegisterItems:
-	.string "おとくな けいじばん!!\pバッグに いれた どうぐは\nセレクトボタンを おすと じゅんばんを\lいれかえる ことが できます!"
+	.string "お得な 掲示板!!\pバッグに 入れた 道具は\nセレクトボタンを 押すと 順番を\l入れ替える ことが できます!"
 	.string ""
 	.string ""
 	.string "$"
 
 Route110_Text_TrickHouseSign:
-	.string "ここより {RIGHT_ARROW}へ3ぽ {UP_ARROW}へ2ほ ゆけば\nそこは すてきな 「カラクリやしき」!"
+	.string "ここより {RIGHT_ARROW}へ3歩 {UP_ARROW}へ2歩 ゆけば\nそこは 素敵な 「カラクリ屋敷」!"
 	.string "$"
 
 Route110_Text_BestRecord:
-	.string "いままでの さいこう きろく……\pぶつかった かいすう\n …… {STR_VAR_1}!\pかかった タイム\n …… {STR_VAR_2}!"
+	.string "今までの 最高 記録……\pぶつかった 回数\n …… {STR_VAR_1}!\pかかった タイム\n …… {STR_VAR_2}!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 Route110_Text_ThereIsNoRecord:
-	.string "いままでの さいこう きろく……\p…… だれも ちょうせん していないのか\nなにも きろく されていない!"
+	.string "今までの 最高 記録……\p…… 誰も 挑戦 していないのか\n何も 記録 されていない!"
 	.string ""
 	.string "$"
 
@@ -966,7 +966,7 @@ Route110_Text_ImagineSeeingYouHere:
 	.string "$"
 
 Route110_Text_HeardYouInstallMatchCall:
-	.string "そうか!\nきみたちは べつこうどう なんだね\pまあ それは いいとして……\nそうそう! きみの ポケナビに\lエントリーコールが セットされたって?\pならば わたしも とうろく しておこう!\pそうすれば きみと はなれていても\nいつでも ポケモンずかんの ひょうかを\lしてあげられる からね!\p…… …… ……"
+	.string "そうか!\n君たちは 別行動 なんだね\pまあ それは いいとして……\nそうそう! 君の ポケナビに\lエントリーコールが セットされたって?\pならば わたしも 登録 しておこう!\pそうすれば 君と 離れていても\nいつでも ポケモン図鑑の 評価を\lしてあげられる からね!\p…… …… ……"
 	.string ""
 	.string ""
 	.string ""
@@ -978,11 +978,11 @@ Route110_Text_HeardYouInstallMatchCall:
 	.string "$"
 
 Route110_Text_RegisteredBirchInPokenav:
-	.string "オダマキはかせを\nポケナビに とうろく した!"
+	.string "オダマキ博士を\nポケナビに 登録 した!"
 	.string "$"
 
 Route110_Text_KeepAnEyeOutForRival:
-	.string "オダマキ『{PLAYER}{KUN}……\p{RIVAL}のこと よろしく たのむよ\n…… …… ……\pじゃあ わたしは これで しつれいする\nまたな {PLAYER}{KUN}!"
+	.string "オダマキ『{PLAYER}{KUN}……\p{RIVAL}のこと よろしく 頼むよ\n…… …… ……\pじゃあ わたしは これで 失礼する\nまたな {PLAYER}{KUN}!"
 	.string ""
 	.string ""
 	.string ""

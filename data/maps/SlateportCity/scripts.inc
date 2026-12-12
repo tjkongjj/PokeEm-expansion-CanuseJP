@@ -918,15 +918,15 @@ SlateportCity_EventScript_BerryCrushRankingsSign::
 	end
 
 SlateportCity_Text_EnergyGuruSellWhatYouNeed:
-	.string "わし がんばりや!\nがんばって いろいろ うりますよ!"
+	.string "わし 頑張り屋!\n頑張って 色々 売りますよ!"
 	.string "$"
 
 SlateportCity_Text_OhYourPokemon:
-	.string "あら?\nきみの {STR_VAR_1}……"
+	.string "あら?\n君の {STR_VAR_1}……"
 	.string "$"
 
 SlateportCity_Text_PleaseGiveItThisEffortRibbon:
-	.string "ものすごく がんばったのね!\pごほうびと して\nこの がんばリボンを つけてあげて!"
+	.string "物凄く 頑張ったのね!\pご褒美と して\nこの がんばリボンを 付けてあげて!"
 	.string ""
 	.string "$"
 
@@ -934,57 +934,57 @@ SlateportCity_Text_ReceivedEffortRibbon:
 	.string "{PLAYER}は がんばリボンを もらった!$"
 
 SlateportCity_Text_PutEffortRibbonOnMon:
-	.string "{PLAYER}は がんばリボンを\n{STR_VAR_1}に つけて あげた!"
+	.string "{PLAYER}は がんばリボンを\n{STR_VAR_1}に 付けて あげた!"
 	.string "$"
 
 SlateportCity_Text_GoForItLittleHarder:
-	.string "もっと がんばってみて!\pがんばれば わたしが ポケモンに\nいいもの あげるから!"
+	.string "もっと 頑張ってみて!\p頑張れば わたしが ポケモンに\nいいもの あげるから!"
 	.string ""
 	.string "$"
 
 SlateportCity_Text_EffortRibbonLooksGoodOnIt:
-	.string "あっ! きみの {STR_VAR_1}\nがんばリボン にあってるよ!"
+	.string "あっ! 君の {STR_VAR_1}\nがんばリボン 似合ってるよ!"
 	.string "$"
 
 SlateportCity_Text_WonderIfLighthouseStartlesPokemon:
-	.string "とうだいの あかりは\nすう10キロさき にも とどくんだ\pうみの なかの ポケモン\nまぶしくて おどろいて いないかな?"
+	.string "灯台の 明かりは\n数10キロ先 にも 届くんだ\p海の 中の ポケモン\n眩しくて 驚いて いないかな?"
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_Text_SeaweedFullOfLife:
-	.string "ほれ みてみろ!\pこのあたりで とれる かいそうは\nしんせん ピチピチ!\pいまにも おそい かかって きそうだ!"
+	.string "ほれ 見てみろ!\pこの辺りで 取れる 海藻は\n新鮮 ピチピチ!\p今にも 襲い かかって きそうだ!"
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_Text_HowTownIsBornAndGrows:
-	.string "みずの きれいな ところに\nたくさんの みのりが あつまり\pひとびとが やってくる ところに\nいちばが できる……\pこうして まちは おおきくなるのさ"
+	.string "水の 綺麗な ところに\nたくさんの 実りが 集まり\p人々が やってくる ところに\n市場が できる……\pこうして 町は 大きくなるのさ"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_Text_SlateportWonderfulPlace:
-	.string "うみの かおりが する ばしょで\nかいものが できるなんて……\pカイナって すてきな ところ!"
+	.string "海の 香りが する 場所で\n買い物が できるなんて……\pカイナって 素敵な ところ!"
 	.string ""
 	.string "$"
 
 SlateportCity_Text_BuyBricksSoDecorWontGetDirty:
-	.string "ぬいぐるみや クッションって\nゆかに おくと よごれちゃうでしょ?\pだから きれいなまま かざれるように\nぬいぐるみや クッションを おくための\lレンガを かいに きたの!"
+	.string "ぬいぐるみや クッションって\n床に 置くと 汚れちゃうでしょ?\pだから 綺麗なまま 飾れるように\nぬいぐるみや クッションを 置くための\lレンガを 買いに 来たの!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_Text_GoingToCompeteInBattleTent:
-	.string "うぉー! バトルテントに\nぼくも しゅつじょう するぞおー!\pと そのまえに!\nポケモン つかまえて こなくちゃ!"
+	.string "うぉー! バトルテントに\nぼくも 出場 するぞおー!\pと その前に!\nポケモン つかまえて こなくちゃ!"
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_Text_BushedHikingFromMauville:
-	.string "ふぅ ふぅ……\pおれは キンセツシティ から\nあるいて ここまで きたんだけど\lこの まちって ひろいなぁ……\pこんな ことなら じてんしゃに\nのって くれば よかったよ!"
+	.string "ふぅ ふぅ……\pおれは キンセツシティ から\n歩いて ここまで 来たんだけど\lこの 町って 広いなぁ……\pこんな ことなら 自転車に\n乗って くれば よかったよ!"
 	.string ""
 	.string ""
 	.string ""
@@ -992,7 +992,7 @@ SlateportCity_Text_BushedHikingFromMauville:
 	.string "$"
 
 SlateportCity_Text_EveryoneCallsHimCaptStern:
-	.string "この はくぶつかんを つくったのは\nクスノキさん といって\pかいていを たんさくする せんすいていの\nかんちょう でも あるんだ!\pせんすいていの かんちょうで\nはくぶつかんの かんちょう……\pまあ どっちにせよ\nクスノキかんちょう と よんでおけば\lまちがい ないよな!"
+	.string "この 博物館を 作ったのは\nクスノキさん といって\p海底を 探索する 潜水艇の\n館長 でも あるんだ!\p潜水艇の 館長で\n博物館の 館長……\pまあ どっちにせよ\nクスノキ館長 と 呼んでおけば\l間違い ないよな!"
 	.string ""
 	.string ""
 	.string ""
@@ -1003,164 +1003,164 @@ SlateportCity_Text_EveryoneCallsHimCaptStern:
 	.string "$"
 
 SlateportCity_Text_WhatsLongLineOverThere:
-	.string "なんなのかしら\nあの ぎょうれつ?"
+	.string "何なのかしら\nあの 行列?"
 	.string "$"
 
 SlateportCity_Text_VisitedMuseumOften:
-	.string "この はくぶつかん には\nこどもの ころ わたしも よく きました\pかんないの てんじひんを みて\nうみの しんぴに あこがれた ものです"
+	.string "この 博物館 には\n子供の 頃 わたしも よく 来ました\p館内の 展示品を 見て\n海の 神秘に 憧れた ものです"
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_Text_QuitPushing:
-	.string "ちょっと あんた! おさないでよ!\nじゅんばん なんだから!"
+	.string "ちょっと あんた! 押さないでよ!\n順番 なんだから!"
 	.string "$"
 
 SlateportCity_Text_AquaHasPolicy:
-	.string "おれたち アクアだんの ポリシーは\n「げんち しゅうごう」 そして\l「げんち かいさん」 なんだぜ!"
+	.string "おれたち アクア団の ポリシーは\n「現地 集合」 そして\l「現地 解散」 なんだぜ!"
 	.string ""
 	.string "$"
 
 SlateportCity_Text_BossIsBrilliant:
-	.string "リーダーほど あたまの いい ひとが\nいまさら はくぶつかんに\lなんの ようじが あるんだ……?"
+	.string "リーダーほど 頭の いい 人が\n今さら 博物館に\l何の 用事が あるんだ……?"
 	.string ""
 	.string "$"
 
 SlateportCity_Text_WhatsNewSchemeIWonder:
-	.string "こんどの さくせんは なんだろう?\pリーダーを おこらせると こわいから\nしっぱい したくないぜ……"
+	.string "今度の 作戦は 何だろう?\pリーダーを 怒らせると 怖いから\n失敗 したくないぜ……"
 	.string ""
 	.string "$"
 
 SlateportCity_Text_ShouldTakeItAll:
-	.string "はくぶつかんに ほしいもの あるなら\nまるごと うばっちゃえば いいのに……"
+	.string "博物館に 欲しいもの あるなら\n丸ごと 奪っちゃえば いいのに……"
 	.string "$"
 
 SlateportCity_Text_DontButtIn:
-	.string "おい こら!\nじゅんばん ぬかすなよ!"
+	.string "おい こら!\n順番 抜かすなよ!"
 	.string "$"
 
 SlateportCity_Text_RemindsMeOfLongLineForGames:
-	.string "ぎょうれつ というと\nだいにんきの ゲームを かったときを\lおもいだすなあ……"
+	.string "行列 というと\n大人気の ゲームを 買ったときを\l思い出すなあ……"
 	.string ""
 	.string "$"
 
 SlateportCity_Text_WhyAreWeLiningUp:
-	.string "まじめに おかね はらわずに\nむりやり はいれば いいのによ!"
+	.string "真面目に お金 払わずに\n無理やり 入れば いいのによ!"
 	.string "$"
 
 SlateportCity_Text_WhatDoYouWant:
-	.string "なんだ なんだ!?$"
+	.string "何だ 何だ!?$"
 
 SlateportCity_Text_IllReadSignForYou:
-	.string "おまえ このカンバンが よみたいのか?\nなら オレが かわりに よんでやらぁ!"
+	.string "おまえ このカンバンが 読みたいのか?\nなら オレが 代わりに 読んでやらぁ!"
 	.string "$"
 
 SlateportCity_Text_SaysSomethingLikeSeaIsEndless:
-	.string "えーと……\p『てしない それは の の』\p……って かいて あるぜ!"
+	.string "えーと……\p『てしない それは の の』\p……って 書いて あるぜ!"
 	.string ""
 	.string "$"
 
 SlateportCity_Text_ShouldveBroughtMyGameBoy:
-	.string "ぶつぶつぶつ……\pゲームボーイが あれば\nぎょうれつも たいくつ しないぜ\pぶつぶつぶつ……"
+	.string "ぶつぶつぶつ……\pゲームボーイが あれば\n行列も 退屈 しないぜ\pぶつぶつぶつ……"
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_Text_HotSpringsAfterOperation:
-	.string "このさくせんが おわったら\nおんせんに つれていって やる!\pって リーダーが いってたんだ\nたのしみ だなぁ……"
+	.string "この作戦が 終わったら\n温泉に 連れて行って やる!\pって リーダーが 言ってたんだ\n楽しみ だなぁ……"
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_Text_SeaIsSoWet:
-	.string "うみって おおきいなあ……\pひょっとして うみって\nポケモンが ながした なみだで\lできてるのかなあ……"
+	.string "海って 大きいなあ……\pひょっとして 海って\nポケモンが 流した 涙で\lできてるのかなあ……"
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_Text_SinkOldBoats:
-	.string "ふるく なって のれない ふねは\nどうするか しって いるかね?\pうみの そこに しずめて\nポケモンの すみかに してやるのだよ!"
+	.string "古く なって 乗れない 船は\nどうするか 知って いるかね?\p海の 底に 沈めて\nポケモンの 住処に してやるのだよ!"
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_Text_BuyTooMuch:
-	.string "ここに くると うれしくて\nつい たくさん かいもの しちゃう!"
+	.string "ここに 来ると 嬉しくて\nつい たくさん 買い物 しちゃう!"
 	.string "$"
 
 SlateportCity_Text_GetNameRaterToHelpYou:
-	.string "ポケモンの ニックネームを かえたいなら\nせいめい はんだんしに たのむんだね!"
+	.string "ポケモンの ニックネームを 変えたいなら\n姓名 判断士に 頼むんだね!"
 	.string "$"
 
 SlateportCity_Text_CantChangeTradeMonName:
-	.string "ひとと こうかんした ポケモンは\nニックネームを かえられないわよ!\pだって つけた ひとの きもちが\nこめられて いるんですもの!"
+	.string "人と 交換した ポケモンは\nニックネームを 変えられないわよ!\pだって 付けた 人の 気持ちが\n込められて いるんですもの!"
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_Text_BattleTentBuiltRecently:
-	.string "さいきん カイナには\nバトルテントが できたんだ\lジムも いいけど バトルテントも いいぜ!\pおまえも つよい ポケモン さがしに\nいって みなよ!"
+	.string "最近 カイナには\nバトルテントが できたんだ\lジムも いいけど バトルテントも いいぜ!\pおまえも 強い ポケモン 探しに\n行って みなよ!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_Text_CaptSternBeingInterviewed:
-	.string "ゆうめいな スターが きていたら\nサインを もらうつもり だったのに\pインタビュー されてるのは\nあれ…… クスノキさん でないかい?"
+	.string "有名な スターが 来ていたら\nサインを もらうつもり だったのに\pインタビュー されてるのは\nあれ…… クスノキさん でないかい?"
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_Text_InterviewerSoCool:
-	.string "あの インタビュアーの おねえさん\nかっこよくて びじん!\pあたしも おおきく なったら\nこくさい ジャーナリストに なるわ!"
+	.string "あの インタビュアーの お姉さん\nかっこよくて 美人!\pあたしも 大きく なったら\n国際 ジャーナリストに なるわ!"
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_Text_SternSaysDiscoveredSomething:
-	.string "クスノキかんちょうは うみの そこで\nなにかを はっけん したんだって!\pなんだろなー? なんだろなー?"
+	.string "クスノキ館長は 海の 底で\n何かを 発見 したんだって!\pなんだろなー? なんだろなー?"
 	.string ""
 	.string "$"
 
 SlateportCity_Text_CaptainComeBackWithBigFish:
-	.string "なんだ なんだ!?\pかんちょうは うみの そこから\nおおもの でも つりあげたのか?"
+	.string "何だ 何だ!?\p館長は 海の 底から\n大物 でも 釣り上げたのか?"
 	.string ""
 	.string "$"
 
 SlateportCity_Text_AmIOnTV:
-	.string "みんなー! みてるかー!\nおれも テレビに うつってるかー?"
+	.string "みんなー! 見てるかー!\nおれも テレビに 映ってるかー?"
 	.string "$"
 
 SlateportCity_Text_CaptainsACelebrity:
-	.string "テレビが しゅざいに くる なんて\nかんちょうも ゆうめいじん ですなあ!"
+	.string "テレビが 取材に 来る なんて\n館長も 有名人 ですなあ!"
 	.string "$"
 
 SlateportCity_Text_BigSmileForCamera:
-	.string "ダイ『はい クスノキさん\nそこで えがお!"
+	.string "ダイ『はい クスノキさん\nそこで 笑顔!"
 	.string "$"
 
 SlateportCity_Text_MostInvaluableExperience:
-	.string "マリ『なるほど なるほど それは\nきちょうな たいけんを なさいましたね……"
+	.string "マリ『なるほど なるほど それは\n貴重な 体験を なさいましたね……"
 	.string "$"
 
 SlateportCity_Text_SternMoveAheadWithExploration:
-	.string "クスノキ『……というわけで こんごも\nちょうさは つづけて いきますよ!"
+	.string "クスノキ『……というわけで 今後も\n調査は 続けて いきますよ!"
 	.string "$"
 
 SlateportCity_Text_GabbyWonderfulThanksForInterview:
-	.string "マリ『そうですか いやあ クスノキさん!\nきょうは おいそがしい ところ\lどうも ありがとう ございました!\pまた なにか はっけんが ありましたら\nぜひ しゅざい させて くださいね!"
+	.string "マリ『そうですか いやあ クスノキさん!\n今日は お忙しい ところ\lどうも ありがとう ございました!\pまた 何か 発見が ありましたら\nぜひ 取材 させて くださいね!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_Text_SternWhewFirstInterview:
-	.string "クスノキ『ふう……\pテレビカメラに うつされる なんて\nはじめて だったから きんちょう したよ!"
+	.string "クスノキ『ふう……\pテレビカメラに 映される なんて\n初めて だったから 緊張 したよ!"
 	.string ""
 	.string "$"
 
 SlateportCity_Text_OhPlayerWeMadeDiscovery:
-	.string "おっ! {PLAYER}{KUN}\nげんきそう だね!\pこんかいの かいてい ちょうさで\nすごい はっけんを したんだよ!\p128ばん すいどうで\nおおむかしに ぜつめつ したと いわれる\lポケモンの すみかと おもわれる\lかいてい どうくつを みつけた……"
+	.string "おっ! {PLAYER}{KUN}\n元気そう だね!\p今回の 海底 調査で\n凄い 発見を したんだよ!\p128番 水道で\n大昔に 絶滅 したと 言われる\lポケモンの 住処と 思われる\l海底 洞窟を 見つけた……"
 	.string ""
 	.string ""
 	.string ""
@@ -1170,7 +1170,7 @@ SlateportCity_Text_OhPlayerWeMadeDiscovery:
 	.string "$"
 
 SlateportCity_Text_AquaWillAssumeControlOfSubmarine:
-	.string "『フフフ……\nクスノキかんちょう とやら\pきみの せんすいていは\nわれわれ アクアだんが いただく!\pきみたちは われわれに だまって\nきょうりょく すれば いいのだよ!\pフフフ……\nこれから アクアだんが なにを するか\lたのしみに していたまえ!』"
+	.string "『フフフ……\nクスノキ館長 とやら\p君の 潜水艇は\n我々 アクア団が いただく!\p君たちは 我々に 黙って\n協力 すれば いいのだよ!\pフフフ……\nこれから アクア団が 何を するか\l楽しみに していたまえ!』"
 	.string ""
 	.string ""
 	.string ""
@@ -1181,73 +1181,73 @@ SlateportCity_Text_AquaWillAssumeControlOfSubmarine:
 	.string "$"
 
 SlateportCity_Text_SternWhatWasAllThat:
-	.string "クスノキ『いまの こえは……?\pだれかが かくせいきを つかって……\pどこから はなしてるんだ……?"
+	.string "クスノキ『今の 声は……?\p誰かが 拡声器を 使って……\pどこから 話してるんだ……?"
 	.string ""
 	.string "$"
 
 SlateportCity_Text_FromHarborTryingToTakeSub:
-	.string "ふねのりばの なか!\pせんすいていが…… うばわれる……?"
+	.string "船乗り場の 中!\p潜水艇が…… 奪われる……?"
 	.string "$"
 
 SlateportCity_Text_PleaseComeWithMe:
-	.string "{PLAYER}{KUN}!\nいっしょに きてくれ!"
+	.string "{PLAYER}{KUN}!\n一緒に 来てくれ!"
 	.string "$"
 
 SlateportCity_Text_BattleTentSign:
-	.string "バトルテント カイナシティ かいじょう\nさがせ! さいきょう ポケモン"
+	.string "バトルテント カイナシティ 会場\n探せ! 最強 ポケモン"
 	.string "$"
 
 SlateportCity_Text_SternsShipyardWantedSign:
-	.string "「クスノキ ぞうせんじょ」\pなみを じざいに あやつる ふなのり\nだいぼしゅう してます!"
+	.string "「クスノキ 造船所」\p波を 自在に 操る 船乗り\n大募集 してます!"
 	.string ""
 	.string "$"
 
 SlateportCity_Text_SternsShipyardNearsCompletion:
-	.string "「クスノキ ぞうせんじょ」\pカイナと ミナモを むすぶ\nれんらくせん タイドリップごうは\lかんせい まで あと わずか!"
+	.string "「クスノキ 造船所」\pカイナと ミナモを 結ぶ\n連絡船 タイドリップ号は\l完成 まで あと わずか!"
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_Text_SternsShipyardFerryComplete:
-	.string "「クスノキ ぞうせんじょ」\pれんらくせん タイドリップごうに\nじょうせんを きぼう される かたは\lふねのりば うけつけ まで どうぞ!"
+	.string "「クスノキ 造船所」\p連絡船 タイドリップ号に\n乗船を 希望 される 方は\l船乗り場 受付 まで どうぞ!"
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_Text_PokemonFanClubSign:
-	.string "「ポケモン だいすきクラブ」\nポケモンが すきなひと みんな あつまれ!"
+	.string "「ポケモン 大好きクラブ」\nポケモンが 好きな人 みんな 集まれ!"
 	.string "$"
 
 SlateportCity_Text_OceanicMuseumSign:
-	.string "はてしない うみ……\nそれは いのちの みなもと……\p「うみの かがく はくぶつかん」"
+	.string "果てしない 海……\nそれは 命の 源……\p「海の 科学 博物館」"
 	.string ""
 	.string "$"
 
 SlateportCity_Text_CitySign:
-	.string "ここは カイナ シティ\nヒトと ポケモンが いきかう みなと"
+	.string "ここは カイナ シティ\nヒトと ポケモンが 行き交う 港"
 	.string "$"
 
 SlateportCity_Text_MarketSign:
-	.string "「カイナ いちば」\nここでしか かえない もの たくさん!"
+	.string "「カイナ 市場」\nここでしか 買えない もの たくさん!"
 	.string "$"
 
 SlateportCity_Text_HarborFerryUnderConstruction:
-	.string "「カイナ シティ ふねのりば」\pれんらくせん タイドリップごう は\nぞうせんじょ にて けんぞう ちゅう!\pもう しばらく おまちください!"
+	.string "「カイナ シティ 船乗り場」\p連絡船 タイドリップ号 は\n造船所 にて 建造 中!\pもう しばらく お待ちください!"
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_Text_HarborSign:
-	.string "「カイナ シティ ふねのりば」\pれんらくせん タイドリップごうで\nふねの たびを おたのしみ ください!"
+	.string "「カイナ シティ 船乗り場」\p連絡船 タイドリップ号で\n船の 旅を お楽しみ ください!"
 	.string ""
 	.string "$"
 
 SlateportCity_Text_NameRatersHouseSign:
-	.string "「せいめい はんだんし の いえ」\nポケモンの なまえ うらないます"
+	.string "「姓名 判断士 の 家」\nポケモンの 名前 占います"
 	.string "$"
 
 SlateportCity_Text_ExplainBerries:
-	.string "きずついた やせいの ポケモンは\nきのみを かじって けがを なおすの\pしってた?\pそれを もくげきした だれかが\nきのみから くすりを つくることを\lおもいついたの\pしってた?\pきのみを くすりに するためには\nこなごなに くだいて こなにするの\pしってた?\pあなた……\nきのみに きょうみが ありそうね!\pいいものを あげるわ"
+	.string "傷ついた 野生の ポケモンは\nきのみを かじって 怪我を 治すの\p知ってた?\pそれを 目撃した 誰かが\nきのみから 薬を 作ることを\l思いついたの\p知ってた?\pきのみを 薬に するためには\n粉々に 砕いて 粉に するの\p知ってた?\pあなた……\nきのみに 興味が ありそうね!\pいいものを あげるわ"
 	.string ""
 	.string ""
 	.string ""
@@ -1262,7 +1262,7 @@ SlateportCity_Text_ExplainBerries:
 	.string "$"
 
 SlateportCity_Text_ExplainBerryPowder:
-	.string "さいきん ポケモンセンターの 2かいの\nダイレクト コーナー というところに\lきのみを つぶす きかいを\lおいて もらったの\pしってた?\pそこで きのみの こなを つくってきて!\pきのみの こなを\nたくさん つくって きてくれたら\lいろいろな くすりを あげるわ"
+	.string "最近 ポケモンセンターの 2階の\nダイレクト コーナー というところに\lきのみを 潰す 機械を\l置いて もらったの\p知ってた?\pそこで きのみの 粉を 作ってきて!\pきのみの 粉を\nたくさん 作って きてくれたら\l色々な 薬を あげるわ"
 	.string ""
 	.string ""
 	.string ""
@@ -1273,37 +1273,37 @@ SlateportCity_Text_ExplainBerryPowder:
 	.string "$"
 
 SlateportCity_Text_BroughtMeSomeBerryPowder:
-	.string "きのみの こなを もってきたの?$"
+	.string "きのみの 粉を 持ってきたの?$"
 
 SlateportCity_Text_ExchangeWhatWithIt:
-	.string "なにと こうかん しましょ?$"
+	.string "何と 交換 しましょ?$"
 
 SlateportCity_Text_ExchangeBerryPowderForItem:
-	.string "{STR_VAR_1} と\nこうかん するのね?$"
+	.string "{STR_VAR_1} と\n交換 するのね?$"
 
 SlateportCity_Text_DontHaveEnoughBerryPowder:
-	.string "あれま!?\nこなが たりない じゃないの!"
+	.string "あれま!?\n粉が 足りない じゃないの!"
 	.string "$"
 
 SlateportCity_Text_FineBerryPowderTradeSomethingElse:
-	.string "まあ いいこな だこと!\pあなたが くれた こなで\nまた いいくすりを つくれるわ!\pほかにも なにか こうかんする?"
+	.string "まあ いい粉 だこと!\pあなたが くれた 粉で\nまた いい薬を 作れるわ!\p他にも 何か 交換する?"
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_Text_WhenYouGetMoreBringItToMe:
-	.string "そう\nこなが できたら また よろしくね!"
+	.string "そう\n粉が できたら また よろしくね!"
 	.string "$"
 
 SlateportCity_Text_ComeBackToTradeBerryPowder:
-	.string "くすりと こうかん したくなったら\nまた ここに くるのよ\pわたしが いつも\nおみせ だしてるから ね\pしってた?"
+	.string "薬と 交換 したくなったら\nまた ここに 来るのよ\pわたしが いつも\nお店 出してるから ね\p知ってた?"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_Text_YouDroveTeamAquaAway:
-	.string "エニシダ『……あれ?\nきみとは まえに どこかで あったよね\pじこしょうかい したっけ?\nわたしは エニシダ って いうんだ\pいま ここから アクアだんが\nにげだして いったけど\lもしかして きみが やっつけたの かい?"
+	.string "エニシダ『……あれ?\n君とは 前に どこかで 会ったよね\p自己紹介 したっけ?\nわたしは エニシダ って 言うんだ\p今 ここから アクア団が\n逃げ出して いったけど\lもしかして 君が やっつけたの かい?"
 	.string ""
 	.string ""
 	.string ""
@@ -1316,18 +1316,18 @@ SlateportCity_Text_MaybeThisTrainer:
 	.string "$"
 
 SlateportCity_Text_LetsRegisterEachOther:
-	.string "エニシダ『……よっし!\nきみとは なかよく なれそう だから\lおたがい ポケナビに\lなまえを とうろく しておこう!\p…… …… ……"
+	.string "エニシダ『……よっし!\n君とは 仲良く なれそう だから\lお互い ポケナビに\l名前を 登録 しておこう!\p…… …… ……"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 SlateportCity_Text_RegisteredScott:
-	.string "エニシダ という ひとを\nポケナビに とうろく した!"
+	.string "エニシダ という 人を\nポケナビに 登録 した!"
 	.string "$"
 
 SlateportCity_Text_KeepEyeOnTrainersBeSeeingYou:
-	.string "エニシダ『ホントは きみに\nくっついて いきたい ところ だけど\lほかのひとの さいのうも きになるし\pもうすこし いろんな まちを\nたずね あるいて みるよ!\pじゃあね {PLAYER}{KUN}!"
+	.string "エニシダ『ホントは 君に\nくっついて いきたい ところ だけど\l他の人の 才能も 気になるし\pもう少し 色んな 町を\n訪ね 歩いて みるよ!\pじゃあね {PLAYER}{KUN}!"
 	.string ""
 	.string ""
 	.string ""
@@ -1335,7 +1335,7 @@ SlateportCity_Text_KeepEyeOnTrainersBeSeeingYou:
 	.string "$"
 
 SlateportCity_Text_TakingBattleTentChallenge:
-	.string "エニシダ『お おおっと\n{PLAYER}{KUN}か!\p……もしかして {PLAYER}{KUN}\nバトルテントに ちょうせん するのかい?\pうん! それは いいことだな!\nものすごく いいことだ!\lバトルテントには つよい トレーナーが\lとっても ふさわしい からね\pじゃ がんばってね!"
+	.string "エニシダ『お おおっと\n{PLAYER}{KUN}か!\p……もしかして {PLAYER}{KUN}\nバトルテントに 挑戦 するのかい?\pうん! それは いいことだな!\n物凄く いいことだ!\lバトルテントには 強い トレーナーが\lとっても ふさわしい からね\pじゃ 頑張ってね!"
 	.string ""
 	.string ""
 	.string ""

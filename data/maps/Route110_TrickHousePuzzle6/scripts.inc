@@ -43,32 +43,32 @@ Route110_TrickHousePuzzle6_EventScript_Sebastian::
 	end
 
 Route110_TrickHousePuzzle6_Text_WroteSecretCodeLockOpened:
-	.string "{PLAYER}は あいことばを\nとびらに かきつけた!\p「カラクリだいおう さま いのち」\p…… …… ……\pかぎの はずれる おとがした!$"
+	.string "{PLAYER}は 合言葉を\n扉に 書き付けた!\p「カラクリ大王 さま いのち」\p…… …… ……\p鍵の 外れる 音がした!$"
 
 Route110_TrickHousePuzzle6_Text_SophiaIntro:
-	.string "さいきん へんな やしきが あるって\nきいたから しらべに きたのよ!$"
+	.string "さいきん へんな 屋しきが あるって\n聞いたから しらべに 来たのよ!$"
 
 Route110_TrickHousePuzzle6_Text_SophiaDefeat:
-	.string "つよい トレーナーを はっけん!$"
+	.string "強い トレーナーを 発見!$"
 
 Route110_TrickHousePuzzle6_Text_SophiaPostBattle:
-	.string "やしきを しらべてたら おもしろくて\nなんかいも チャレンジ してるのよ!$"
+	.string "屋しきを しらべてたら おもしろくて\n何回も チャレンジ してるのよ!$"
 
 Route110_TrickHousePuzzle6_Text_BennyIntro:
-	.string "おいらの とりポケモンで\nかべを とびこえて いっちゃうか……?$"
+	.string "おいらの 鳥ポケモンで\n壁を 飛び越えて 行っちゃうか……?$"
 
 Route110_TrickHousePuzzle6_Text_BennyDefeat:
 	.string "わわっ しまった!$"
 
 Route110_TrickHousePuzzle6_Text_BennyPostBattle:
-	.string "てへへ… ズルしようと したから\nまけちゃったの かな……$"
+	.string "てへへ… ズルしようと したから\n負けちゃったの かな……$"
 
 Route110_TrickHousePuzzle6_Text_SebastianIntro:
-	.string "かいてん する とびらで\nめが まわってきた……$"
+	.string "回転 する とびらで\n目が 回ってきた……$"
 
 Route110_TrickHousePuzzle6_Text_SebastianDefeat:
 	.string "くーるくる くーるくる\nおれは もう ダメだ……$"
 
 Route110_TrickHousePuzzle6_Text_SebastianPostBattle:
-	.string "キミは ぜんぜん へいき みたいだね\nそれとも ポーカーフェイス なの?$"
+	.string "キミは 全然 平気 みたいだね\nそれとも ポーカーフェイス なの?$"
 

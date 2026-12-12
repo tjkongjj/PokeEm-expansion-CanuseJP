@@ -28,32 +28,32 @@ Route110_TrickHousePuzzle8_EventScript_Leroy::
 	end
 
 Route110_TrickHousePuzzle8_Text_WroteSecretCodeLockOpened::
-	.string "{PLAYER}は あいことばを\nとびらに かきつけた!\p「カラクリだいおう さま あいしてる」\p…… …… ……\pかぎの はずれる おとがした!$"
+	.string "{PLAYER}は 合言葉を\n扉に 書き付けた!\p「カラクリ大王 さま あいしてる」\p…… …… ……\p鍵の 外れる 音がした!$"
 
 Route110_TrickHousePuzzle8_Text_VincentIntro:
-	.string "ここまで こられる トレーナーは\nそうは いないよな!$"
+	.string "ここまで 来られる トレーナーは\nそうは いないよな!$"
 
 Route110_TrickHousePuzzle8_Text_VincentDefeat:
 	.string "つまり キミも\nすごいって ことだよな…$"
 
 Route110_TrickHousePuzzle8_Text_VincentPostBattle:
-	.string "えっ ポケモンリーグの チャンピオンに\nかったって? す すごい……!$"
+	.string "えっ ポケモンリーグの チャンピオンに\n勝ったって? す すごい……!$"
 
 Route110_TrickHousePuzzle8_Text_KeiraIntro:
-	.string "わたしと しょうぶ できるなんて\nあなた しあわせよ!$"
+	.string "わたしと 勝負 できるなんて\nあなた 幸せよ!$"
 
 Route110_TrickHousePuzzle8_Text_KeiraDefeat:
-	.string "そんな わたしが\nまけるなんて……!$"
+	.string "そんな わたしが\n負けるなんて……!$"
 
 Route110_TrickHousePuzzle8_Text_KeiraPostBattle:
-	.string "わたしに かつなんて きせきよ!\nじまん できる ことだわ!$"
+	.string "わたしに 勝つなんて 奇跡よ!\n自慢 できる ことだわ!$"
 
 Route110_TrickHousePuzzle8_Text_LeroyIntro:
-	.string "あなたも カラクリやしきに\nちょうせん しつづけて いるんですね!$"
+	.string "あなたも カラクリ屋敷に\n挑戦 し続けて いるんですね!$"
 
 Route110_TrickHousePuzzle8_Text_LeroyDefeat:
-	.string "なるほど……\nすばらしい センスですね!$"
+	.string "なるほど……\n素晴らしい センスですね!$"
 
 Route110_TrickHousePuzzle8_Text_LeroyPostBattle:
-	.string "あなた みたいな ひとが きてくれて\nカラクリだいおうも まんぞく でしょうね!$"
+	.string "あなた みたいな 人が 来てくれて\nカラクリ大王も 満足 でしょうね!$"
 

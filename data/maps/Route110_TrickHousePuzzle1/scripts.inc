@@ -37,32 +37,32 @@ Route110_TrickHousePuzzle1_EventScript_Robin::
 	end
 
 Route110_TrickHousePuzzle1_Text_WroteSecretCodeLockOpened::
-	.string "{PLAYER}は あいことばを\nとびらに かきつけた!\p「カラクリだいおう さま すてき」\p…… …… ……\pかぎの はずれる おとがした!$"
+	.string "{PLAYER}は 合言葉を\n扉に 書き付けた!\p「カラクリ大王 さま すてき」\p…… …… ……\p鍵の 外れる 音がした!$"
 
 Route110_TrickHousePuzzle1_Text_SallyIntro:
-	.string "おぼえさせた ばかりの いあいぎりで\nきって きって きりまくりよ!$"
+	.string "おぼえさせた ばかりの いあいぎりで\n切って 切って 切りまくりよ!$"
 
 Route110_TrickHousePuzzle1_Text_SallyDefeat:
-	.string "ほんき ださないでよー!$"
+	.string "本気 出さないでよー!$"
 
 Route110_TrickHousePuzzle1_Text_SallyPostBattle:
-	.string "きっても きっても あきないわ!$"
+	.string "切っても 切っても あきないわ!$"
 
 Route110_TrickHousePuzzle1_Text_EddieIntro:
-	.string "へんな やしきに\nまよいこんじゃった……$"
+	.string "へんな 屋しきに\nまよいこんじゃった……$"
 
 Route110_TrickHousePuzzle1_Text_EddieDefeat:
-	.string "おまけに まけちゃった……$"
+	.string "おまけに 負けちゃった……$"
 
 Route110_TrickHousePuzzle1_Text_EddiePostBattle:
-	.string "さらに まよっちゃった……\nでられない……$"
+	.string "さらに まよっちゃった……\n出られない……$"
 
 Route110_TrickHousePuzzle1_Text_RobinIntro:
-	.string "カラクリだいおう って\nなにもの なのかしら?$"
+	.string "カラクリ大王 って\n何もの なのかしら?$"
 
 Route110_TrickHousePuzzle1_Text_RobinDefeat:
-	.string "きを とられていたら\nまけちゃったわ!$"
+	.string "木を 取られていたら\n負けちゃったわ!$"
 
 Route110_TrickHousePuzzle1_Text_RobinPostBattle:
-	.string "つよいわ!\nあなたも なにもの なの?$"
+	.string "強いわ!\nあなたも 何もの なの?$"
 

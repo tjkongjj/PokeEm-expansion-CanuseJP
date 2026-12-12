@@ -10,8 +10,8 @@ SlateportCity_House_EventScript_Girl::
 	end
 
 SlateportCity_House_Text_NatureToDoWithStatGains:
-	.string "わたしの ポケモン せっかちでね\nほかの ポケモンと くらべると\lすばやさが たかいんだわ\pせいかくで そだちやすい のうりょくに\nちがいが あるのかもな?$"
+	.string "わたしの ポケモン せっかちでね\nほかの ポケモンと 比べると\l素早さが 高いんだわ\p性格で 育ちやすい 能力に\n違いが あるのかもな?$"
 
 SlateportCity_House_Text_MustBeGoingToBattleTent:
-	.string "あなた ポケモントレーナーね\nカイナシティに きた っていうことは\lとうぜん バトルテントに いくのね!$"
+	.string "あなた ポケモントレーナーね\nカイナシティに 来た っていうことは\lとうぜん バトルテントに 行くのね!$"
 
