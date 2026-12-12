@@ -43,15 +43,15 @@ VerdanturfTown_BattleTentCorridor_Movement_AttendantEnterDoor:
 @ Leftover text from when this was a Contest Hall in R/S
 @ Unused
 VerdanturfTown_ContestHall_Text_WhichContestYouEntering:
-	.string "{JPN}きみ なにコンテストに でるの?\nひとつ アドバイス してあげるよ!\pたとえば かわいさコンテスト でも\n1じしんさで かわいさ だけが\lみられてる わけじゃ ないみたいなんだ\pそだてかたを くふう したほうが いいよ!$"
+	.string "{JPN}君 何コンテストに 出るの?\nひとつ アドバイス してあげるよ!\p例えば かわいさコンテスト でも\n1次審査で かわいさ だけが\l見られてる わけじゃ ないみたいなんだ\p育て方を 工夫 したほうが いいよ!$"
 
 @ Unused
 VerdanturfTown_ContestHall_Text_RaisedMonToBeCute:
-	.string "{JPN}ポケモンが かわいく なるように\nそだてて いたんだけど\pコンテストって かわいらしさも\nきそう ことが できるのね!\pだいじに そだてて よかった……$"
+	.string "{JPN}ポケモンが かわいく なるように\n育てて いたんだけど\pコンテストって かわいらしさも\n競う ことが できるのね!\p大事に 育てて よかった……$"
 
 @ Unused
 VerdanturfTown_ContestHall_Text_MyMonRules:
-	.string "{JPN}おれの ポケモン……\pそりゃあ もう かっこよくて\nたくましくて うつくしくて\lかわいくて かしこいんだけど さ\pこうなったら ぜんぶの コンテストで\nかたっぱし から ゆうしょう ねらうか!$"
+	.string "{JPN}俺の ポケモン……\pそりゃあ もう かっこよくて\n逞しくて 美しくて\lかわいくて 賢いんだけど さ\pこうなったら 全部の コンテストで\n片っ端 から 優勝 狙うか!$"
 
 @ Unused
 VerdanturfTown_ContestHall_Text_NormalRankStage:

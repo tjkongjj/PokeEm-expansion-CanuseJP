@@ -460,18 +460,18 @@ MauvilleCity_EventScript_RegisterWallyCall::
 	end
 
 MauvilleCity_Text_UncleHesTooPeppy:
-	.string "おじさん『このこは ポケモンの おかげで\nげんきに なれたような もんだけど\lちょっと げんきに なりすぎ なんだ……"
+	.string "おじさん『この子は ポケモンの おかげで\n元気に なれたような もんだけど\lちょっと 元気に なりすぎ なんだ……"
 	.string ""
 	.string "$"
 
 MauvilleCity_Text_WallyWantToChallengeGym:
-	.string "ミツル『おじさん おねがい だから!\pじぶんが どれくらい つよくなったか\nこのジムで ためして みたいんだ!\pね ね いいでしょう!?"
+	.string "ミツル『おじさん お願い だから!\p自分が どれくらい 強くなったか\nこのジムで 試して みたいんだ!\pね ね いいでしょう!?"
 	.string ""
 	.string ""
 	.string "$"
 
 MauvilleCity_Text_UncleYourePushingIt:
-	.string "おじさん『まあまあ ミツルくん!\pたしかに ポケモンと いっしょに\nくらすように なってから\lきみは ずいぶん げんきに なった!\pだからって いきなり ポケモンジムに\nちょうせん なんて むり してないかい?"
+	.string "おじさん『まあまあ ミツルくん!\pたしかに ポケモンと 一緒に\n暮らすように なってから\l君は ずいぶん 元気に なった!\pだからって いきなり ポケモンジムに\n挑戦 なんて 無理 してないかい?"
 	.string ""
 	.string ""
 	.string ""
@@ -479,12 +479,12 @@ MauvilleCity_Text_UncleYourePushingIt:
 	.string "$"
 
 MauvilleCity_Text_WallyWeCanBeatAnyone:
-	.string "ミツル『むり なんか してません\pぼくと ラルトスが ちからを あわせれば\nだれにだって かてる はずです!"
+	.string "ミツル『無理 なんか してません\p僕と ラルトスが 力を 合わせれば\n誰にだって 勝てる はずです!"
 	.string ""
 	.string "$"
 
 MauvilleCity_Text_WallyWillYouBattleMe:
-	.string "ミツル『あっ! {PLAYER}さん!\pぼく あれから つよくなったんだ!\pそれを {PLAYER}さんにも\nおじさんにも わかって もらいたいんです!\p{PLAYER}さん おねがいです!\nぼくと しょうぶ してください"
+	.string "ミツル『あっ! {PLAYER}さん!\p僕 あれから 強くなったんだ!\pそれを {PLAYER}さんにも\nおじさんにも 分かって もらいたいんです!\p{PLAYER}さん お願いです!\n僕と 勝負 してください"
 	.string ""
 	.string ""
 	.string ""
@@ -492,44 +492,44 @@ MauvilleCity_Text_WallyWillYouBattleMe:
 	.string "$"
 
 MauvilleCity_Text_WallyMyUncleWontKnowImStrong:
-	.string "ミツル『{PLAYER}さんが\nぼくと しょうぶ してくれないと……\pおじさんに ぼくが つよくなったこと\nわかって もらえないよ……"
+	.string "ミツル『{PLAYER}さんが\n僕と 勝負 してくれないと……\pおじさんに 僕が 強くなったこと\n分かって もらえないよ……"
 	.string ""
 	.string ""
 	.string "$"
 
 MauvilleCity_Text_UncleCanYouBattleWally:
-	.string "おじさん『{PLAYER}{KUN}とやら\nわるいけど ミツルくんと\lしょうぶ してあげて くれないかな?\pこのままだと なにを いっても\nきいて もらえそうに ないよ"
+	.string "おじさん『{PLAYER}{KUN}とやら\n悪いけど ミツルくんと\l勝負 してあげて くれないかな?\pこのままだと 何を 言っても\n聞いて もらえそうに ないよ"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 MauvilleCity_Text_WallyPleaseBattleMe:
-	.string "ミツル『{PLAYER}さん おねがいです!\nぼくと しょうぶ してください"
+	.string "ミツル『{PLAYER}さん お願いです!\n僕と 勝負 してください"
 	.string "$"
 
 MauvilleCity_Text_WallyHereICome:
-	.string "ミツル『ありがとう {PLAYER}さん\pそれでは…… いきますね!"
+	.string "ミツル『ありがとう {PLAYER}さん\pそれでは…… 行きますね!"
 	.string "$"
 
 MauvilleCity_Text_WallyDefeat:
-	.string "ミツル『…… …… …… ……\p…… …… …… ……\pぼくの まけ です……"
+	.string "ミツル『…… …… …… ……\p…… …… …… ……\p僕の 負け です……"
 	.string ""
 	.string "$"
 
 MauvilleCity_Text_WallyIllGoBackToVerdanturf:
-	.string "ミツル『おじさん……\nぼく シダケに もどります"
+	.string "ミツル『おじさん……\n僕 シダケに 戻ります"
 	.string "$"
 
 MauvilleCity_Text_ThankYouNotEnoughToBattle:
-	.string "{PLAYER}さん ありがとう\nやっぱり トレーナーって すごいんですね\pただ ポケモンを もっていて\nたたかわせる だけじゃ ほんとうの いみで\lトレーナーには なれないんだ……"
+	.string "{PLAYER}さん ありがとう\nやっぱり トレーナーって すごいんですね\pただ ポケモンを 持っていて\n戦わせる だけじゃ 本当の 意味で\lトレーナーには なれないんだ……"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 MauvilleCity_Text_UncleNoNeedToBeDown:
-	.string "おじさん『ミツルくん\nそんなに しょげることは ないよ\pこれから もっともっと\nつよくなれば いいじゃないか!\pさあ うちに かえろう\nみんな まってるよ"
+	.string "おじさん『ミツルくん\nそんなに しょげることは ないよ\pこれから もっともっと\n強くなれば いいじゃないか!\pさあ 家に 帰ろう\nみんな 待ってるよ"
 	.string ""
 	.string ""
 	.string ""
@@ -537,7 +537,7 @@ MauvilleCity_Text_UncleNoNeedToBeDown:
 	.string "$"
 
 MauvilleCity_Text_UncleVisitUsSometime:
-	.string "おじさん『なるほど ミツルくんが\nポケモンを つかまえるのを\lみまもって くれたのは {PLAYER}{KUN}!\lきみ だったんだね\pよかったら シダケにも\nあそびに きてくれないか?\lミツルくん きっと よろこぶから"
+	.string "おじさん『なるほど ミツルくんが\nポケモンを 捕まえるのを\l見守って くれたのは {PLAYER}{KUN}!\l君 だったんだね\pよかったら シダケにも\n遊びに 来てくれないか?\lミツルくん きっと 喜ぶから"
 	.string ""
 	.string ""
 	.string ""
@@ -547,7 +547,7 @@ MauvilleCity_Text_UncleVisitUsSometime:
 
 
 MauvilleCity_Text_WallyPokenavCall:
-	.string "{JPN}…… …… ……\n…… …… …… ピッ!\pミツル『あっ {PLAYER}さん!\nあのね おじさんが ぼくのために\lポケナビを てにいれて くれたんです!\pこれで いつでも {PLAYER}さんと\nれんらくが とれますね!\p…… …… ……\n…… …… …… ツー"
+	.string "{JPN}…… …… ……\n…… …… …… ピッ!\pミツル『あっ {PLAYER}さん!\nあのね おじさんが 僕のために\lポケナビを 手に入れて くれたんです!\pこれで いつでも {PLAYER}さんと\n連絡が 取れますね!\p…… …… ……\n…… …… …… ツー"
 	.string ""
 	.string ""
 	.string ""
@@ -558,11 +558,11 @@ MauvilleCity_Text_WallyPokenavCall:
 	.string "$"
 
 MauvilleCity_Text_RegisteredWally:
-	.string "ミツルを\nポケナビに とうろく した!"
+	.string "ミツルを\nポケナビに 登録 した!"
 	.string "$"
 
 MauvilleCity_Text_ScottYouDidntHoldBack:
-	.string "エニシダ『へへ……\nいまの しょうぶ みていたよ!\pきみは あの ミツルくん とかいう\nしょうねんと ともだち なんだろう?\pそれなのに てかげん せずに たたかい\nみごとに うちまかした……\pうん! それでこそ ほんとうの\nポケモン しょうぶ と いうものだ!\pわたしは そういう トレーナーが\nだいすきだなー!\p…… …… ……\nこれからも おうえん しているよ!"
+	.string "エニシダ『へへ……\n今の 勝負 見ていたよ!\p君は あの ミツルくん とかいう\n少年と 友達 なんだろう?\pそれなのに 手加減 せずに 戦い\n見事に うち負かした……\pうん! それでこそ 本当の\nポケモン 勝負 と いうものだ!\pわたしは そういう トレーナーが\n大好きだなー!\p…… …… ……\nこれからも 応援 しているよ!"
 	.string ""
 	.string ""
 	.string ""
@@ -576,7 +576,7 @@ MauvilleCity_Text_ScottYouDidntHoldBack:
 	.string "$"
 
 MauvilleCity_Text_WattsonNeedFavorTakeKey:
-	.string "テッセン『おお {PLAYER}{KUN}\nげんきそうに しておるのう\lわっはははは! いいこと じゃよ!\pよしっ! きめた!\n{PLAYER}{KUN}に おねがいを するぞい!\pじつは この キンセツには\nニューキンセツ という ちかとしが ある\pで {PLAYER}{KUN} には\nそこの はつでんそうちの スイッチを\lきってきて ほしいんじゃよ!\pさいきん はつでんそうちが\nぼうそうぎみで なにかと あぶないからのう\pほら これが ニューキンセツの\nとびらを あける カギじゃ!"
+	.string "テッセン『おお {PLAYER}{KUN}\n元気そうに しておるのう\lわっはははは! いいこと じゃよ!\pよしっ! 決めた!\n{PLAYER}{KUN}に お願いを するぞい!\p実は この キンセツには\nニューキンセツ という 地下都市が ある\pで {PLAYER}{KUN} には\nそこの 発電装置の スイッチを\l切ってきて ほしいんじゃよ!\p最近 発電装置が\n暴走気味で 何かと 危ないからのう\pほら これが ニューキンセツの\n扉を 開ける カギじゃ!"
 	.string ""
 	.string ""
 	.string ""
@@ -592,7 +592,7 @@ MauvilleCity_Text_WattsonNeedFavorTakeKey:
 	.string "$"
 
 MauvilleCity_Text_WattsonWontBeChallenge:
-	.string "テッセン『なーに\nおまえさんなら だいじょうぶ じゃ\pちなみに ニューキンセツの いりぐちは\n110ばんどうろで なみのりを して\lすぐの ところに あるからのう\pでは よろしく たのんだぞ!\nわっはははは!"
+	.string "テッセン『なーに\nおまえさんなら 大丈夫 じゃ\pちなみに ニューキンセツの 入り口は\n110番道路で なみのりを して\lすぐの ところに あるからのう\pでは よろしく 頼んだぞ!\nわっはははは!"
 	.string ""
 	.string ""
 	.string ""
@@ -601,7 +601,7 @@ MauvilleCity_Text_WattsonWontBeChallenge:
 	.string "$"
 
 MauvilleCity_Text_WattsonThanksTakeTM:
-	.string "テッセン『わっはははは!\pさすがは {PLAYER}{KUN}! おまえさんに\nたのんで せいかい じゃったよ!\pこれは おれいじゃ\n10まんボルトの わざマシン\lえんりょせずに もっていくが いいぞ!"
+	.string "テッセン『わっはははは!\pさすがは {PLAYER}{KUN}! おまえさんに\n頼んで 正解 じゃったよ!\pこれは お礼じゃ\n10まんボルトの わざマシン\l遠慮せずに 持っていくが いいぞ!"
 	.string ""
 	.string ""
 	.string ""
@@ -609,50 +609,50 @@ MauvilleCity_Text_WattsonThanksTakeTM:
 	.string "$"
 
 MauvilleCity_Text_WattsonYoungTakeCharge:
-	.string "テッセン『わっはははは!\pわかものの たのもしい すがたを みるのは\nよろこばしい こと じゃな!"
+	.string "テッセン『わっはははは!\p若者の 頼もしい 姿を 見るのは\n喜ばしい こと じゃな!"
 	.string ""
 	.string "$"
 
 MauvilleCity_Text_NurseHurtMonBackToHealth:
-	.string "ポケモンしょうぶを するのも いいけど\pもしも じぶんの ポケモンが\nたたかいで きずついたり したなら\lやさしく いたわって あげなきゃね!"
+	.string "ポケモン勝負を するのも いいけど\pもしも じぶんの ポケモンが\nたたかいで 傷ついたり したなら\lやさしく いたわって あげなきゃね!"
 	.string ""
 	.string ""
 	.string "$"
 
 MauvilleCity_Text_AllSortsOfPeopleComeThrough:
-	.string "この まちは とうざい なんぼく に\nみちが つうじて いるから\lいろんな ひとが やってきます!"
+	.string "この 町は 東西南北 に\n道が 通じて いるから\lいろんな 人が やってきます!"
 	.string ""
 	.string "$"
 
 MauvilleCity_Text_RydelVeryGenerous:
-	.string "あなた サイクルショップ には\nもう いってみた?\pあそこの ごしゅじんの カゼノさんは\nすごく きまえが いいのよね!"
+	.string "あなた サイクルショップ には\nもう 行ってみた?\pあそこの ご主人の カゼノさんは\nすごく 気前が いいのよね!"
 	.string ""
 	.string ""
 	.string "$"
 
 MauvilleCity_Text_PokemonCanJumpYouOnBike:
-	.string "じてんしゃに のっていても\nやせいの ポケモンは とびだしてくるよ!"
+	.string "じてんしゃに 乗っていても\n野生の ポケモンは 飛び出してくるよ!"
 	.string "$"
 
 MauvilleCity_Text_CitySign:
-	.string "ここは キンセツ シティ\nあかるく かがやく たのしい まち"
+	.string "ここは キンセツ シティ\n明るく 輝く 楽しい 町"
 	.string "$"
 
 MauvilleCity_Text_GymSign:
-	.string "キンセツ シティ ポケモンジム\nリーダー テッセン\lあっかるい でんげき オヤジ!"
+	.string "キンセツ シティ ポケモンジム\nリーダー テッセン\lあっかるい 電撃 オヤジ!"
 	.string ""
 	.string "$"
 
 MauvilleCity_Text_BikeShopSign:
-	.string "じゃりみち はしれば こころも はずむ!\n「サイクルショップ カゼノ」"
+	.string "砂利道 走れば 心も 弾む!\n「サイクルショップ カゼノ」"
 	.string "$"
 
 MauvilleCity_Text_GameCornerSign:
-	.string "だれもが あそべる すてきな スポット!\n「キンセツ ゲームコーナー」"
+	.string "誰もが 遊べる 素敵な スポット!\n「キンセツ ゲームコーナー」"
 	.string "$"
 
 MauvilleCity_Text_ExplainTV:
-	.string "ねえ きみ\nテレビって チェック してるかい?\pさいきんに なって おもしろい\nばんぐみが きゅうに ふえたんだぜ!\pいいよね テレビって\nいきなり ともだちの ことが\lしょうかい されたり\pしらない うちに じぶんが\nテレビに でていたり するんだよ\pこんど ぼくも テレビに\nうつんない かなー\pきみも こんどから\nちゃんと チェックを してみなよ!"
+	.string "ねえ きみ\nテレビって チェック してるかい?\p最近に なって おもしろい\n番組が 急に 増えたんだぜ!\pいいよね テレビって\nいきなり 友達の ことが\l紹介 されたり\p知らない うちに じぶんが\nテレビに 出ていたり するんだよ\p今度 ぼくも テレビに\n映んない かなー\pきみも 今度から\nちゃんと チェックを してみなよ!"
 	.string ""
 	.string ""
 	.string ""

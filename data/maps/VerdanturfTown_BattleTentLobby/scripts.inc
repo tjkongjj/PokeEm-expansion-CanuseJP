@@ -323,40 +323,40 @@ VerdanturfTown_BattleTentLobby_EventScript_ExitRules::
 	end
 
 VerdanturfTown_BattleTentLobby_Text_MonsReluctantToUseDislikedMoves:
-	.string "どんなに つよい ポケモンも\n"
-	.string "きらいな わざは できるだけ\l"
-	.string "つかいたく ない みたい\p"
-	.string "たとえば おとなしい せいかくの\n"
-	.string "ポケモンは あいてを いため つけたり\l"
-	.string "するのは すきじゃ ない だろうね\p"
-	.string "きっと じぶんの ちからを はっき できない\n"
-	.string "とき って きらいな わざを むりに\l"
-	.string "だそう として しっぱい してるんだよ$"
+	.string "どんなに 強い ポケモンも\n"
+	.string "嫌いな 技は できるだけ\l"
+	.string "使いたく ない みたい\p"
+	.string "例えば おとなしい 性格の\n"
+	.string "ポケモンは 相手を いため つけたり\l"
+	.string "するのは 好きじゃ ない だろうね\p"
+	.string "きっと じぶんの 力を 発揮 できない\n"
+	.string "とき って 嫌いな 技を 無理に\l"
+	.string "出そう として 失敗 してるんだよ$"
 
 VerdanturfTown_BattleTentLobby_Text_GentleMonsScaryIfAngry:
-	.string "でもでも ぼくの おねえちゃん って\n"
+	.string "でもでも ぼくの お姉ちゃん って\n"
 	.string "ふだんは とっても おとなしい けど\l"
-	.string "おこると すっごーーーく こわーーーいよ！\p"
+	.string "怒ると すっごーーーく こわーーーいよ!\p"
 	.string "だから おとなしい ポケモン だって\n"
-	.string "おこったら きっと こわーーーいよ！！$"
+	.string "怒ったら きっと こわーーーいよ!!$"
 
 VerdanturfTown_BattleTentLobby_Text_AttractionRunsDeep:
-	.string "あたしの ポケモンへの きもち……\nそれは まさに メロメロなのよ……\pあら へんなところ みられちゃった\pまあ いいわ\nあなたの ポケモンに\lこの わざマシンは いかが?$"
+	.string "あたしの ポケモンへの 気持ち……\nそれは まさに メロメロなのよ……\pあら 変なところ 見られちゃった\pまあ いいわ\nあなたの ポケモンに\lこの わざマシンは いかが?$"
 
 VerdanturfTown_BattleTentLobby_Text_AttractionMutual:
-	.string "ポケモンの あたしへの きもちも……\nやっぱり メロメロに ちがいないわ!\pだって あたしの おもう とおりに\nたたかって くれるもの!$"
+	.string "ポケモンの あたしへの 気持ちも……\nやっぱり メロメロに 違いないわ!\pだって あたしの 思う 通りに\n戦って くれるもの!$"
 
 VerdanturfTown_BattleTentLobby_Text_TaughtWhatKindsOfMoves:
 	.string "きみの ポケモンには\n"
-	.string "どんなわざを もたせて いるんだい？\p"
-	.string "やっぱり じぶんを かいふくしたり\n"
-	.string "ぼうぎょを あげたり するわざが あると\l"
-	.string "ゆうり だと おもうんだよ$"
+	.string "どんな技を 持たせて いるんだい?\p"
+	.string "やっぱり じぶんを 回復したり\n"
+	.string "防御を 上げたり する技が あると\l"
+	.string "有利 だと 思うんだよ$"
 
 VerdanturfTown_BattleTentLobby_Text_ScottCanMeetToughTrainers:
-	.string "エニシダ『これは これは\n{PLAYER}{KUN} あえると おもってたよ!\pバトルテント って いうのはさ!\nどんな ルール だって\lどんな たたかいかた だって\lかんけいなく つよい トレーナーと\lであえる ばしょだと おもうよ!\p{PLAYER}{KUN}も めいっぱい\nがんばってよ!$"
+	.string "エニシダ『これは これは\n{PLAYER}{KUN} 会えると 思ってたよ!\pバトルテント って 言うのはさ!\nどんな ルール だって\lどんな 戦い方 だって\l関係なく 強い トレーナーと\l出会える 場所だと 思うよ!\p{PLAYER}{KUN}も めいっぱい\n頑張ってよ!$"
 
 VerdanturfTown_BattleTentLobby_Text_ScottVisitRegularly:
-	.string "エニシダ『どんな ときにも つよい\n"
-	.string "トレーナーに あいたくって\l"
-	.string "わたしは ここに かよって いるんだよね$"
+	.string "エニシダ『どんな ときにも 強い\n"
+	.string "トレーナーに 会いたくって\l"
+	.string "わたしは ここに 通って いるんだよね$"

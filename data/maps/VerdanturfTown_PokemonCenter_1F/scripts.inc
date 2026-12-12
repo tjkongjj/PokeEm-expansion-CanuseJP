@@ -25,8 +25,8 @@ VerdanturfTown_PokemonCenter_1F_EventScript_ExpertM::
 	end
 
 VerdanturfTown_PokemonCenter_1F_Text_FaithInYourPokemon:
-	.string "ポケモンを しんじられない ようでは\nいちにんまえ とは いえないね\pたたかう ポケモンたちを\nさいごまで しんじる ものだけが\lかちぬく ことが できるんだ$"
+	.string "ポケモンを 信じられない ようでは\n一人前 とは 言えないね\p戦う ポケモンたちを\n最後まで 信じる ものだけが\l勝ち抜く ことが できるんだ$"
 
 VerdanturfTown_PokemonCenter_1F_Text_VisitForBattleTent:
-	.string "シダケにくる りゆうと いえば\nずばり バトルテントじゃろ?\pそれとも だれか あいたい ひとでも\nいるのかね?$"
+	.string "シダケに来る 理由と 言えば\nずばり バトルテントじゃろ?\pそれとも 誰か 会いたい 人でも\nいるのかね?$"
 

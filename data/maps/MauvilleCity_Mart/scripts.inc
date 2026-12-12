@@ -36,8 +36,8 @@ MauvilleCity_Mart_EventScript_Man::
 	end
 
 MauvilleCity_Mart_Text_ItemsToTemporarilyElevateStats:
-	.string "ポケモンが たたかっているとき\nのうりょくを いちじてきに\lたかめる どうぐが あるのじゃ\pわしが しっているのは\nプラスパワー\lディフェンダー……\pたしか ほかにも あったのう……$"
+	.string "ポケモンが 戦っているとき\n能力を 一時的に\l高める 道具が あるのじゃ\pわしが 知っているのは\nプラスパワー\lディフェンダー……\p確か 他にも あったのう……$"
 
 MauvilleCity_Mart_Text_DecisionsDetermineBattle:
-	.string "わざを くりだすのか\nそれとも どうぐを つかうのか……\pトレーナーの はんだんで\nしょうぶが きまるのかも しれないな!$"
+	.string "技を 繰り出すのか\nそれとも 道具を 使うのか……\pトレーナーの 判断で\n勝負が 決まるのかも しれないな!$"
 

@@ -34,11 +34,11 @@ MauvilleCity_PokemonCenter_1F_EventScript_Youngster::
 	end
 
 MauvilleCity_PokemonCenter_1F_Text_ManOverThereSaysWeirdThings:
-	.string "あそこに いる オヤジ\nへんなこと いったり するの!\pなんだか おもしろくって\nわすれられない そんざい だわ!$"
+	.string "あそこに いる オヤジ\n変なこと 言ったり するの!\pなんだか 面白くって\n忘れられない 存在 だわ!$"
 
 MauvilleCity_PokemonCenter_1F_Text_MyDataUpdatedFromRecordCorner:
-	.string "レコードコーナーを つかったらね\nムロタウンで はやっている ものが\lともだちと いっしょに なったのよ!$"
+	.string "レコードコーナーを 使ったらね\nムロタウンで 流行っている ものが\l友達と 一緒に なったのよ!$"
 
 MauvilleCity_PokemonCenter_1F_Text_RecordCornerSoundsFun:
-	.string "ポケモンセンターの 2かいに\nレコードコーナーが できたんだってさ!\pよく わからないけど おもしろそうだろ?\nとにかく やってみるよ!$"
+	.string "ポケモンセンターの 2階に\nレコードコーナーが できたんだってさ!\pよく 分からないけど 面白そうだろ?\nとにかく やってみるよ!$"
 

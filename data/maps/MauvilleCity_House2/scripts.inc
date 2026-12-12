@@ -42,23 +42,23 @@ MauvilleCity_House2_EventScript_DeclineTrade::
 	end
 
 MauvilleCity_House2_Text_BuyHarborMailAtSlateport:
-	.string "あたしが じてんしゃに のれたら\nカイナに いくのも すぐなのに……\pそして カイナの フレンドリィショップで\nハーバーメールを かえるのに……"
+	.string "あたしが 自転車に 乗れたら\nカイナに 行くのも すぐなのに……\pそして カイナの フレンドリィショップで\nハーバーメールを 買えるのに……"
 	.string ""
 	.string ""
 	.string "$"
 
 MauvilleCity_House2_Text_TradeHarborMailForCoinCase:
-	.string "それ! ハーバーメールでしょ!\nコインケースと こうかん してくれない?"
+	.string "それ! ハーバーメールでしょ!\nコインケースと 交換 してくれない?"
 	.string "$"
 
 MauvilleCity_House2_Text_IllTradeYouCoinCase:
-	.string "うれしい!\nじゃ コインケースと こうかんね!$"
+	.string "嬉しい!\nじゃ コインケースと 交換ね!$"
 
 MauvilleCity_House2_Text_UseCoinCaseAtGameCorner:
-	.string "コインケースが あれば ゲームコーナーで\nルーレットや スロットを たのしめるわ!"
+	.string "コインケースが あれば ゲームコーナーで\nルーレットや スロットを 楽しめるわ!"
 	.string "$"
 
 MauvilleCity_House2_Text_ThatsDisappointing:
-	.string "そう…… ざんねん ね\pコインケースが あれば ゲームコーナーで\nルーレットや スロットを たのしめるのに……"
+	.string "そう…… 残念 ね\pコインケースが あれば ゲームコーナーで\nルーレットや スロットを 楽しめるのに……"
 	.string ""
 	.string "$"

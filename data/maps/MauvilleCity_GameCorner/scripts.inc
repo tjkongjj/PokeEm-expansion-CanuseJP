@@ -685,25 +685,25 @@ MauvilleCity_GameCorner_Text_ThisIsMauvilleGameCorner:
 	.string "いらっしゃいませ!\nキンセツ ゲームコーナー です!$"
 
 MauvilleCity_GameCorner_Text_NeedCoinCaseForCoins:
-	.string "ゲームよう コイン ですね?\pあら? コインを いれる\nコインケースが ありませんよ$"
+	.string "ゲーム用 コイン ですね?\pあら? コインを 入れる\nコインケースが ありませんよ$"
 
 MauvilleCity_GameCorner_Text_WereYouLookingForCoins:
-	.string "ゲームよう コイン ですね?\p50まい 1000えんに なります!\nコインを かいますか?$"
+	.string "ゲーム用 コイン ですね?\p50枚 1000円に なります!\nコインを 買いますか?$"
 
 MauvilleCity_GameCorner_Text_ThankYouHereAreYourCoins:
 	.string "はい ありがとう ございます!\nコイン です! どうぞ!$"
 
 MauvilleCity_GameCorner_Text_DontHaveEnoughMoney:
-	.string "あの……\nおかねが たりないようです$"
+	.string "あの……\nお金が 足りないようです$"
 
 MauvilleCity_GameCorner_Text_CoinCaseIsFull:
-	.string "あら?\nコインケースが まんたん ですね$"
+	.string "あら?\nコインケースが 満タン ですね$"
 
 MauvilleCity_GameCorner_Text_DontNeedCoinsThen:
-	.string "…… いりませんか!\nそれでは また きてくださいね!$"
+	.string "…… いりませんか!\nそれでは また 来てくださいね!$"
 
 MauvilleCity_GameCorner_Text_ExchangeCoinsForPrizes:
-	.string "いらっしゃいませ!\pこちらでは ゲームで ためた コインを\nおすきな けいひんと こうかん します!$"
+	.string "いらっしゃいませ!\pこちらでは ゲームで 貯めた コインを\nお好きな 景品と 交換 します!$"
 
 MauvilleCity_GameCorner_Text_WhichPrize:
 	.string "どれが いいですか?$"
@@ -712,17 +712,17 @@ MauvilleCity_GameCorner_Text_SoYourChoiceIsTheTMX:
 	.string "{STR_VAR_1}「{STR_VAR_2}」で\nいいですね?$"
 
 MauvilleCity_GameCorner_Text_SendToYourHomePC:
-	.string "どうも ありがとう!\nじたくの パソコンに おくって おきますね!$"
+	.string "どうも ありがとう!\n自宅の パソコンに 送って おきますね!$"
 
 MauvilleCity_GameCorner_Text_NotEnoughCoins:
-	.string "コインが たりませんね$"
+	.string "コインが 足りませんね$"
 
 @ Unused
 MauvilleCity_GameCorner_Text_NoRoomForPlacingDecor:
-	.string "{JPN}{STR_VAR_1} を\nいれる ばしょが いっぱいですよ$"
+	.string "{JPN}{STR_VAR_1} を\n入れる 場所が いっぱいですよ$"
 
 MauvilleCity_GameCorner_Text_OhIsThatSo:
-	.string "あら そうですか\nコイン ためて きてくださいね!$"
+	.string "あら そうですか\nコイン 貯めて 来てくださいね!$"
 
 MauvilleCity_GameCorner_Text_SoYourChoiceIsX:
 	.string "{STR_VAR_1}で\nいいですね?$"
@@ -732,53 +732,53 @@ MauvilleCity_GameCorner_Text_HereYouGo:
 
 @ Unused
 MauvilleCity_GameCorner_Text_CantCarryAnyMore:
-	.string "{JPN}それいじょう もてない ですよ$"
+	.string "{JPN}それ以上 持てない ですよ$"
 
 MauvilleCity_GameCorner_Text_GotTwoOfSameDollWantOne:
-	.string "うっかり おんなじ\nぬいぐるみを もらっちゃった!\pひとつ あなたに わけてあげようか?$"
+	.string "うっかり おんなじ\nぬいぐるみを もらっちゃった!\pひとつ あなたに 分けてあげようか?$"
 
 MauvilleCity_GameCorner_Text_HereYouGo2:
 	.string "はい どうぞ!$"
 
 MauvilleCity_GameCorner_Text_YouWantItButNotNow:
-	.string "えー ほしいけど\nいまは ダメなのー?$"
+	.string "えー ほしいけど\n今は ダメなのー?$"
 
 MauvilleCity_GameCorner_Text_DontBeNegative:
-	.string "そんなこと いわずに もらってよ!$"
+	.string "そんなこと 言わずに もらってよ!$"
 
 MauvilleCity_GameCorner_Text_CantWinJackpot:
-	.string "ほしい けいひんが あるから\nおおあたり ねらってるのよ!$"
+	.string "ほしい けいひんが あるから\n大当たり ねらってるのよ!$"
 
 MauvilleCity_GameCorner_Text_NeedCoinCaseGoNextDoor:
-	.string "ここで あそぶには\nコインケースが ひつよう だぞ!\pほしかったら となりの いえの\nおねえさんに いってみたら どうだ?$"
+	.string "ここで 遊ぶには\nコインケースが 必要 だぞ!\pほしかったら 隣の 家の\nおねえさんに 言ってみたら どうだ?$"
 
 MauvilleCity_GameCorner_Text_LuckOnlyLastSoLongTakeCoins:
-	.string "きょうは かちまくって いるからな!\nきみにも コインを わけて あげよう!$"
+	.string "今日は 勝ちまくって いるからな!\n君にも コインを 分けて あげよう!$"
 
 MauvilleCity_GameCorner_Text_MauvilleSomethingForEveryone:
-	.string "おじさんは キンセツに くると\nいつも ゲームコーナーで あそぶんだ\pなんだか ほかに くらべて\nでやすいような きが するんだな$"
+	.string "おじさんは キンセツに 来ると\nいつも ゲームコーナーで 遊ぶんだ\pなんだか ほかに 比べて\n出やすいような 気が するんだな$"
 
 MauvilleCity_GameCorner_Text_RouletteTablesDifferentRates:
-	.string "ルーレットは あそぶ テーブルで\nレートが ちがうんじゃよ\pもっている コインの かずで\nあそぶ テーブルを えらぶと いいぞ!$"
+	.string "ルーレットは 遊ぶ テーブルで\nレートが 違うんじゃよ\p持っている コインの 数で\n遊ぶ テーブルを 選ぶと いいぞ!$"
 
 MauvilleCity_GameCorner_Text_EasyToLoseTrackOfTime:
-	.string "ひー スロットを してると\nしごとを わすれてしまうー$"
+	.string "ひー スロットを してると\n仕事を 忘れてしまうー$"
 
 MauvilleCity_GameCorner_Text_CoinsAreNeededToPlay:
-	.string "この ゲームコーナーでは\nコインを つかって あそぶのよ$"
+	.string "この ゲームコーナーでは\nコインを 使って 遊ぶのよ$"
 
 MauvilleCity_GameCorner_Text_RouletteOnlyLuck:
-	.string "この ルーレット という やつは\nおおきく ねらおうと すると\lなかなか かてないくせに\lなかなか やめられない こまった やつだよ$"
+	.string "この ルーレット という やつは\n大きく 狙おうと すると\lなかなか 勝てないくせに\lなかなか やめられない 困った やつだよ$"
 
 MauvilleCity_GameCorner_Text_UpTo3CoinsCanBeUsed:
-	.string "スロットは コイン 1まいから あそべるけど\n3まい かけた ほうが いいんじゃない?\pおおあたりの かくりつが アップするからね!$"
+	.string "スロットは コイン 1枚から 遊べるけど\n3枚 かけた 方が いいんじゃない?\p大当たりの 確率が アップするからね!$"
 
 MauvilleCity_GameCorner_Text_DifficultToStopOn7:
-	.string "キミは 「7」を ねらって とめられる?\pBDタイム っていう チャンスゲームのとき\n「7」を ねらって ばっちり とめられれば\lコインを たくさん ふやせるよ$"
+	.string "キミは 「7」を 狙って 止められる?\pBDタイム っていう チャンスゲームのとき\n「7」を 狙って ばっちり 止められれば\lコインを たくさん 増やせるよ$"
 
 MauvilleCity_GameCorner_Text_HeresSomeSlotsInfo:
-	.string "スロットの おとくな じょうほう\nあなたに おしえて あげるわね!\pイナズマが たくさん たまっているほど\nBDタイムの かいすうが ふえやすいの!\pさいこう 5かいの BDタイムの ゲームで\nレギュラーボーナスを 4かい あててから\pビッグボーナスを あてることが できれば\nコインを 660まいも かせげるわ!$"
+	.string "スロットの お得な 情報\nあなたに 教えて あげるわね!\pイナズマが たくさん 貯まっているほど\nBDタイムの 回数が 増えやすいの!\p最高 5回の BDタイムの ゲームで\nレギュラーボーナスを 4回 当ててから\pビッグボーナスを 当てることが できれば\nコインを 660枚も 稼げるわ!$"
 
 MauvilleCity_GameCorner_Text_CantPlayWithNoCoinCase:
-	.string "コインケースを\nもっていないので あそべません!$"
+	.string "コインケースを\n持っていないので 遊べません!$"
 

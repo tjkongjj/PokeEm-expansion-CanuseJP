@@ -62,32 +62,32 @@ VerdanturfTown_EventScript_RusturfTunnelSign::
 	end
 
 VerdanturfTown_Text_ManTryingToDigTunnel:
-	.string "わたしの パパが いってたの\pこの トンネルって おーきな おとに\nはんのうして さわぎだす おくびょうな\lポケモンが いっぱい なんだって!\pだから かいはつ こうじ やめたんだけど\nおとこの ひとが ひとりで\lトンネルを ほろうと してるんだって!$"
+	.string "わたしの パパが 言ってたの\pこの トンネルって おーきな 音に\n反応して さわぎだす おくびょうな\lポケモンが いっぱい なんだって!\pだから 開発 工事 やめたんだけど\n男の 人が 一人で\lトンネルを ほろうと してるんだって!$"
 
 VerdanturfTown_Text_ManDugTunnelForLove:
-	.string "あいする ひとの ために\nどうくつを ほっていた ひとが いるの!\pなんだか すごーい!$"
+	.string "愛する 人の ために\n洞窟を ほっていた 人が いるの!\pなんだか すごーい!$"
 
 VerdanturfTown_Text_AirCleanHere:
-	.string "かざむきの かんけいで このまち には\nかざんばいが とんでくることは ない!\pくうきの おいしい このまちで くらせば\nからだが じょうぶでない ひとでも\lきっと げんきに なれる はずさ!$"
+	.string "風向きの 関係で この町 には\n火山灰が 飛んでくることは ない!\p空気の 美味しい この町で 暮らせば\n体が 丈夫でない 人でも\lきっと 元気に なれる はずさ!$"
 
 VerdanturfTown_Text_MakeBattleTentDebut:
-	.string "ぼくと ぼくの ポケモン\nさいきん すごく ちょうしが よくてね\pバトルテント デビュー させたくて\nこの まちに きたんだ!$"
+	.string "ぼくと ぼくの ポケモン\n最近 すごく 調子が よくてね\pバトルテント デビュー させたくて\nこの 町に 来たんだ!$"
 
 VerdanturfTown_Text_GuyTryingToBustThroughCave:
-	.string "フレンドリィ ショップの となりに\nどうくつが あるだろ?\pなかを ふさいでいる いわを こわし\nとおれるように しようと がんばっている\lやつが いるらしいんだ!\pとおれるように なると いいのに……\nカナズミにも いきやすく なるから!$"
+	.string "フレンドリィ ショップの となりに\n洞窟が あるだろ?\p中を ふさいでいる 岩を こわし\n通れるように しようと 頑張っている\lやつが いるらしいんだ!\p通れるように なると いいのに……\nカナズミにも 行きやすく なるから!$"
 
 VerdanturfTown_Text_EasyToGetToRustboroNow:
-	.string "フレンドリィ ショップの となりの\nどうくつが とおれるように なっただろ!\pカナズミまで デボンの しんせいひんを\nかいに いきやすくなって うれしいよ!$"
+	.string "フレンドリィ ショップの となりの\n洞窟が 通れるように なっただろ!\pカナズミまで デボンの 新製品を\n買いに 行きやすくなって うれしいよ!$"
 
 VerdanturfTown_Text_TownSign:
-	.string "ここは シダケ タウン\nくさの においの かぜふく こうげん$"
+	.string "ここは シダケ タウン\n草の 匂いの 風吹く 高原$"
 
 VerdanturfTown_Text_WandasHouse:
-	.string "「ミチルの いえ」$"
+	.string "「ミチルの 家」$"
 
 VerdanturfTown_Text_BattleTentSign:
-	.string "バトルテント シダケタウン かいじょう\nみまもれ! ポケモンバトル$"
+	.string "バトルテント シダケタウン 会場\n見守れ! ポケモンバトル$"
 
 VerdanturfTown_Text_RusturfTunnelSign:
-	.string "カナズミと シダケを むすぶ\n「カナシダ トンネル」\pかいつう こうじは ちゅうしに なりました$"
+	.string "カナズミと シダケを 結ぶ\n「カナシダ トンネル」\p開通 工事は 中止に なりました$"
 

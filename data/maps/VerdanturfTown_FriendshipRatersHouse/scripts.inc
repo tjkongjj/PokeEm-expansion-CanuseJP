@@ -63,28 +63,28 @@ VerdanturfTown_FriendshipRatersHouse_EventScript_Pikachu::
 	end
 
 VerdanturfTown_FriendshipRatersHouse_Text_SeeHowMuchPokemonLikesYou:
-	.string "あなたの ポケモンが\nどれくらい なついているか みてあげる\pあら……\nあなたの ポケモン$"
+	.string "あなたの ポケモンが\nどれくらい 懐いているか 見てあげる\pあら……\nあなたの ポケモン$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_AdoresYou:
-	.string "これいじょうは ない ってぐらい\nあなたに なついているわね\lみている こっちも しあわせに なるわ!$"
+	.string "これ以上は ない ってぐらい\nあなたに 懐いているわね\l見ている こっちも 幸せに なるわ!$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_VeryHappy:
-	.string "なんだか しあわせそう\nすごく あなたに なついているわね$"
+	.string "なんだか 幸せそう\nすごく あなたに 懐いているわね$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_LikesYouQuiteALot:
-	.string "かなり なついているわね\nあなたに あまえたそうに しているわよ$"
+	.string "かなり 懐いているわね\nあなたに 甘えたそうに しているわよ$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_GettingUsedToYou:
-	.string "ちょっと なついてきた って かんじ かな\nあなたのこと しんじている みたい$"
+	.string "ちょっと 懐いてきた って 感じ かな\nあなたのこと 信じている みたい$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_NotUsedToYou:
-	.string "まだ あなたに なれていない ようね\nふつうの かんけい って かんじが するわ$"
+	.string "まだ あなたに 慣れていない ようね\n普通の 関係 って 感じが するわ$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_VeryWary:
-	.string "…… なんだか けいかい しているみたい\nめつきも ちょっと こわいし\lぜんぜん あなたに なついていないわ$"
+	.string "…… なんだか 警戒 しているみたい\n目つきも ちょっと 怖いし\l全然 あなたに 懐いていないわ$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_DetestsYou:
-	.string "…… ちょっと いいづらいんだけど\pあなた じぶんの ポケモンに\nそんなに きらわれていて だいじょうぶ?$"
+	.string "…… ちょっと 言いづらいんだけど\pあなた 自分の ポケモンに\nそんなに 嫌われていて 大丈夫?$"
 
 VerdanturfTown_FriendshipRatersHouse_Text_Pikachu:
 	.string "ピカチュウ『ピカピカッ!$"

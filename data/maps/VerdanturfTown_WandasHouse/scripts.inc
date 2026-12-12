@@ -83,38 +83,38 @@ VerdanturfTown_WandasHouse_EventScript_WallysAuntEverGrande::
 	end
 
 VerdanturfTown_WandasHouse_Text_StrongerSpeech:
-	.string "ミツル『{PLAYER}さんに まけたけど\nもう おちこんでないよ\pだって ラルトスと いっしょに\nあちこちの ジムで うでだめし して\lすごい トレーナーに なるって\lもくひょうが できたから!\pいつか {PLAYER}さん よりも\nつよくなって もういちど\lポケモンしょうぶを おねがい するからね!$"
+	.string "ミツル『{PLAYER}さんに 負けたけど\nもう 落ち込んでないよ\pだって ラルトスと 一緒に\nあちこちの ジムで 腕試し して\l凄い トレーナーに なるって\l目標が できたから!\pいつか {PLAYER}さん よりも\n強くなって もう一度\lポケモン勝負を お願い するからね!$"
 
 VerdanturfTown_WandasHouse_Text_StrongerSpeechShort:
-	.string "ミツル『いつか {PLAYER}さん よりも\nつよくなって もういちど\lポケモンしょうぶを おねがい するからね!$"
+	.string "ミツル『いつか {PLAYER}さん よりも\n強くなって もう一度\lポケモン勝負を お願い するからね!$"
 
 VerdanturfTown_WandasHouse_Text_WallysNextDoor:
-	.string "おじさん『おお! {PLAYER}{KUN}\nミツルくんは となりに いるよ!\pしかし たいした もんだね!\pしぜんに かこまれた かんきょうが\nミツルくんを げんきに させている!\p……いや もしかすると\nあのこに きぼうを あたえて いるのは\pポケモンなのかも しれないな……$"
+	.string "おじさん『おお! {PLAYER}{KUN}\nミツルくんは 隣に いるよ!\pしかし 大した もんだね!\p自然に 囲まれた 環境が\nミツルくんを 元気に させている!\p……いや もしかすると\nあの子に 希望を 与えて いるのは\pポケモンなのかも しれないな……$"
 
 VerdanturfTown_WandasHouse_Text_WallySlippedOff:
-	.string "ミツルくん……\nいつのまにか いなくなっちゃった……$"
+	.string "ミツルくん……\nいつの間にか 居なくなっちゃった……$"
 
 VerdanturfTown_WandasHouse_Text_WallyGoneThatFar:
-	.string "おじさん『そうですか……\nあの ミツルくんが\lひとりで そんな とおくまで……\pさすがは わたしの おとうとの むすこだ!$"
+	.string "おじさん『そうですか……\nあの ミツルくんが\l一人で そんな 遠くまで……\pさすがは わたしの 弟の 息子だ!$"
 
 VerdanturfTown_WandasHouse_Text_MeetWanda:
-	.string "ミチル『あなたは……?\n……あ そうか!\pミツルくんが いってた\n{PLAYER}さんって あなたの ことね!\pわたしは ミツルくんの いとこ なの!\pどう? あのこ こっちに きてから\nずいぶん げんきに なったでしょう?$"
+	.string "ミチル『あなたは……?\n……あ そうか!\pミツルくんが 言ってた\n{PLAYER}さんって あなたの ことね!\pわたしは ミツルくんの いとこ なの!\pどう? あの子 こっちに 来てから\n随分 元気に なったでしょう?$"
 
 VerdanturfTown_WandasHouse_Text_DontWorryAboutWally:
-	.string "ミチル『ミツルくんの ことなら\nだいじょうぶ! しんぱい ないわよ!\pだって わたしの いとこ だし\nなにより ポケモンが いっしょ ですもの!$"
+	.string "ミチル『ミツルくんの ことなら\n大丈夫! 心配 ないわよ!\pだって わたしの いとこ だし\n何より ポケモンが 一緒 ですもの!$"
 
 VerdanturfTown_WandasHouse_Text_CanSeeGirlfriendEveryDay:
-	.string "きみの おかげで\nまいにち かのじょに あえて\lおれは ハッピーだよ!$"
+	.string "君の お陰で\n毎日 彼女に 会えて\l俺は ハッピーだよ!$"
 
 VerdanturfTown_WandasHouse_Text_DaughtersBoyfriendDriven:
-	.string "うちの むすめの こいびとは\nずいぶん じょうねつてきな ひとでね\pむすめに あうため だけに\nひたすら トンネルを ほってるってよ!\pむすめも しんぱい なのか\nいつも トンネルに あしを はこんでるよ$"
+	.string "うちの 娘の 恋人は\n随分 情熱的な 人でね\p娘に 会うため だけに\nひたすら トンネルを 掘ってるってよ!\p娘も 心配 なのか\nいつも トンネルに 足を 運んでるよ$"
 
 VerdanturfTown_WandasHouse_Text_DaughtersBoyfriendWasDigging:
-	.string "なんと! むすめの こいびと ときたら\nすでで トンネルを ほっていたって!\pそりゃあ たまげた もんだ!$"
+	.string "何と! 娘の 恋人 ときたら\n素手で トンネルを 掘っていたって!\pそりゃあ たまげた もんだ!$"
 
 VerdanturfTown_WandasHouse_Text_IfAnythingHappenedToWally:
-	.string "ミツルくんに もしものことが あったら\nあたしゃ トウカにいる ごりょうしんに\lあわせる かおが ないよ……$"
+	.string "ミツルくんに もしものことが あったら\nあたしゃ トウカにいる ご両親に\l合わせる 顔が ないよ……$"
 
 VerdanturfTown_WandasHouse_Text_WallyWasInEverGrande:
-	.string "ミツルくんが サイユウに いたって!?\pそりゃ トウカの ごりょうしんも\nびっくり するだろうねぇ$"
+	.string "ミツルくんが サイユウに いたって!?\pそりゃ トウカの ご両親も\nびっくり するだろうねぇ$"
 

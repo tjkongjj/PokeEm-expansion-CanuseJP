@@ -57,34 +57,34 @@ Route111_WinstrateFamilysHouse_EventScript_FaceOriginalDirection::
 	end
 
 Route111_WinstrateFamilysHouse_Text_MySonIsStrongerThanYou:
-	.string "きみほど ポケモンを じょうずに\n"
-	.string "つかいこなす トレーナーは はじめてだ！\p"
-	.string "だが きみよりも\n"
-	.string "わたしの むすこの ほうが つよいぞ！\p"
+	.string "君ほど ポケモンを 上手に\n"
+	.string "使いこなす トレーナーは 初めてだ!\p"
+	.string "だが 君よりも\n"
+	.string "わたしの 息子の 方が 強いぞ!\p"
 	.string "なんたって ポケモン リーグへ\n"
-	.string "ちょうせんに いった ぐらい だからな！$"
+	.string "挑戦に 行った ぐらい だからな!$"
 
 Route111_WinstrateFamilysHouse_Text_LikeYouToHaveMachoBrace:
-	.string "この きょうせいギプスを つかって\n"
-	.string "わたしたち かぞくは\l"
-	.string "ポケモンを きたえて います！\p"
-	.string "わたしたち かぞく ぜんいんに かった\n"
-	.string "あなたには ひつようない かもしれませんが\l"
-	.string "ぜひ うけとって くださいな！$"
+	.string "この きょうせいギプスを 使って\n"
+	.string "わたしたち 家族は\l"
+	.string "ポケモンを 鍛えて います!\p"
+	.string "わたしたち 家族 全員に 勝った\n"
+	.string "あなたには 必要ない かもしれませんが\l"
+	.string "ぜひ 受け取って くださいな!$"
 
 Route111_WinstrateFamilysHouse_Text_PassionateAboutBattles:
-	.string "わたしたちは ポケモンでの しょうぶに\n"
-	.string "じょうねつを そそいで います！$"
+	.string "わたしたちは ポケモンでの 勝負に\n"
+	.string "情熱を 注いで います!$"
 
 Route111_WinstrateFamilysHouse_Text_StrongerFamilyMembers:
-	.string "パパより ママが つよくて\p"
-	.string "ママより あたしが つよくて\p"
-	.string "あたしより おばあちゃんが つよくて\p"
-	.string "でも おばあちゃんより つよかったのが\n"
-	.string "あたしの あにき なの！$"
+	.string "パパより ママが 強くて\p"
+	.string "ママより あたしが 強くて\p"
+	.string "あたしより おばあちゃんが 強くて\p"
+	.string "でも おばあちゃんより 強かったのが\n"
+	.string "あたしの あにき なの!$"
 
 Route111_WinstrateFamilysHouse_Text_GrandsonStrong:
-	.string "あんたが いくら つよくても\nわしの まごに あったら\lかてなくて なきだすこと じゃろう……\pわしら かぞくが しってる トレーナーの\nだれよりも つよかった からのう!\pまごの やつも いまごろは\nポケモンリーグの チャンピオンに\lちょうせん しているの じゃろうか?\pそれとも わしの まご じゃから\nもう チャンピオン かもな…… ウヒヒ!$"
+	.string "あんたが いくら 強くても\nわしの 孫に 会ったら\l勝てなくて 泣き出すこと じゃろう……\pわしら 家族が 知ってる トレーナーの\n誰よりも 強かった からのう!\p孫の やつも 今ごろは\nポケモンリーグの チャンピオンに\l挑戦 しているの じゃろうか?\pそれとも わしの 孫 じゃから\nもう チャンピオン かもな…… ウヒヒ!$"
 
 Route111_WinstrateFamilysHouse_Text_GrandsonStrongShort:
-	.string "まごの やつも いまごろは\nポケモンリーグの チャンピオンに\lちょうせん しているの じゃろうか?\pそれとも わしの まご じゃから\nもう チャンピオン かもな…… ウヒヒ!$"
+	.string "孫の やつも 今ごろは\nポケモンリーグの チャンピオンに\l挑戦 しているの じゃろうか?\pそれとも わしの 孫 じゃから\nもう チャンピオン かもな…… ウヒヒ!$"

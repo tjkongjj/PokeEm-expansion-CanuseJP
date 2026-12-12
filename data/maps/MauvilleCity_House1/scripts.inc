@@ -19,7 +19,7 @@ MauvilleCity_House1_EventScript_ReceivedRockSmash::
 	end
 
 MauvilleCity_House1_Text_ImRockSmashDudeTakeThis:
-	.string "ほっほう!\pぼくのことを いわくだきオヤジ\nなんて よぶひとが いるらしいけど\lしつれい しちゃうね!\pぼくは まだ オヤジ じゃないよ\nせめて いわくだきにいさん と\lよんでほしい ものだね!\pほっほう!\pそれはそれとして きみの ポケモン\nなかなか つよそうだな!\pよし きにいった!\nこの ひでんマシンを あげよう!"
+	.string "ほっほう!\p僕のことを 岩砕きオヤジ\nなんて 呼ぶ人が いるらしいけど\l失礼 しちゃうね!\p僕は まだ オヤジ じゃないよ\nせめて 岩砕き兄さん と\l呼んでほしい ものだね!\pほっほう!\pそれはそれとして 君の ポケモン\nなかなか 強そうだな!\pよし 気に入った!\nこの ひでんマシンを あげよう!"
 	.string ""
 	.string ""
 	.string ""
@@ -33,7 +33,7 @@ MauvilleCity_House1_Text_ImRockSmashDudeTakeThis:
 	.string "$"
 
 MauvilleCity_House1_Text_ExplainRockSmash:
-	.string "それは ひでんマシン「いわくだき」!\pきみの いくてを ふさぐ\nじゃまな おおいわが あっても\pその ひでんを つかうことで\nくだいて しまえるのだ!\pがんばって いわを くだきたまえ!\nほっほう!"
+	.string "それは ひでんマシン「いわくだき」!\p君の 行く手を 塞ぐ\n邪魔な 大岩が あっても\pその 秘伝を 使うことで\n砕いて しまえるのだ!\p頑張って 岩を 砕きたまえ!\nほっほう!"
 	.string ""
 	.string ""
 	.string ""
@@ -42,7 +42,7 @@ MauvilleCity_House1_Text_ExplainRockSmash:
 	.string "$"
 
 MauvilleCity_House1_Text_MonCanFlyOutOfSmashedRock:
-	.string "そうそう\nいわを くだくと かくれていた\lポケモンが とびでることも あるからね!\pほっほう!"
+	.string "そうそう\n岩を 砕くと 隠れていた\lポケモンが 飛び出ることも あるからね!\pほっほう!"
 	.string ""
 	.string ""
 	.string "$"
