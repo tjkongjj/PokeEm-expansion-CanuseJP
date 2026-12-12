@@ -87,46 +87,46 @@ MauvilleCity_PokemonCenter_1F_EventScript_TeachWord::
 
 @ Trader
 MauvilleCity_PokemonCenter_1F_Text_WantToTradeDecor:
-	.string "わし グッズこうかんオヤジ\nわしと グッズの こうかん する?$"
+	.string "わし グッズ交換オヤジ\nわしと グッズの 交換 する?$"
 
 MauvilleCity_PokemonCenter_1F_Text_TraderFeelingTheBlues:
-	.string "そう……\nわし ざんねん……$"
+	.string "そう……\nわし 残念……$"
 
 MauvilleCity_PokemonCenter_1F_Text_WeveAlreadyTraded:
-	.string "でも きみとは このまえ\nグッズの こうかん したよね$"
+	.string "でも 君とは この前\nグッズの 交換 したよね$"
 
 MauvilleCity_PokemonCenter_1F_Text_PickADecorItem:
-	.string "これ わしが もってる グッズ\nなにか ほしいの あったら いってね$"
+	.string "これ わしが 持ってる グッズ\n何か 欲しいの あったら 言ってね$"
 
 MauvilleCity_PokemonCenter_1F_Text_YouDontWantAnything:
-	.string "ほしい グッズ ないの?\nわし ざんねん……$"
+	.string "欲しい グッズ ないの?\nわし 残念……$"
 
 MauvilleCity_PokemonCenter_1F_Text_OnceBelongedToPlayerDoYouWantIt:
-	.string "それは {STR_VAR_1}さんが\nつかってた グッズ だよ\pこれに するかい?$"
+	.string "それは {STR_VAR_1}さんが\n使ってた グッズ だよ\pこれに するかい?$"
 
 MauvilleCity_PokemonCenter_1F_Text_YouDontHaveAnyDecor:
-	.string "……って きみ グッズ\nひとつも もってない じゃん!$"
+	.string "……って 君 グッズ\n一つも 持ってない じゃん!$"
 
 MauvilleCity_PokemonCenter_1F_Text_PickTheDecorToTrade:
-	.string "じゃあ こうかんに だしてくれる\nグッズを えらんで!$"
+	.string "じゃあ 交換に 出してくれる\nグッズを 選んで!$"
 
 MauvilleCity_PokemonCenter_1F_Text_YouDontWantToTrade:
-	.string "こうかん して くれないの?\nわし ざんねん……$"
+	.string "交換 して くれないの?\nわし 残念……$"
 
 MauvilleCity_PokemonCenter_1F_Text_YouveNoRoomForThis:
-	.string "きみ {STR_VAR_2}が いっぱいで\nもう もてないよ$"
+	.string "君 {STR_VAR_2}が いっぱいで\nもう 持てないよ$"
 
 MauvilleCity_PokemonCenter_1F_Text_SoWellTradeTheseDecor:
-	.string "じゃあ わしの {STR_VAR_3}と\nきみの {STR_VAR_2}を こうかんするよ?$"
+	.string "じゃあ わしの {STR_VAR_3}と\n君の {STR_VAR_2}を 交換するよ?$"
 
 MauvilleCity_PokemonCenter_1F_Text_ThatDecorIsInUse:
-	.string "きみ いま そのグッズ かざってるね\nかざってる グッズは こうかん できないよ$"
+	.string "君 今 そのグッズ 飾ってるね\n飾ってる グッズは 交換 できないよ$"
 
 MauvilleCity_PokemonCenter_1F_Text_SendDecorToYourPC:
-	.string "じゃあ こうかん!\lきみの パソコンに\nグッズを おくっておくよ$"
+	.string "じゃあ 交換!\l君の パソコンに\nグッズを 送っておくよ$"
 
 MauvilleCity_PokemonCenter_1F_Text_CantTradeThatOne:
-	.string "ああ! ごめん!\nそれ とっても レアな グッズ だから\lこうかん できないんだ!\pほかに ほしい グッズ ある?$"
+	.string "ああ! ごめん!\nそれ とっても レアな グッズ だから\l交換 できないんだ!\p他に 欲しい グッズ ある?$"
 
 MauvilleCity_PokemonCenter_1F_EventScript_Trader::
 	lock
@@ -214,152 +214,152 @@ MauvilleCity_PokemonCenter_1F_EventScript_NoRoomForDecor::
 
 @ Storyteller
 MauvilleCity_PokemonCenter_1F_Text_WillYouHearMyTale:
-	.string "わし でんせつおやじ\nでんせつの トレーナーの はなし するよ\pわしの ハナシ ききたい?$"
+	.string "わし 伝説おやじ\n伝説の トレーナーの 話 するよ\pわしの ハナシ 聞きたい?$"
 
 MauvilleCity_PokemonCenter_1F_Text_StorytellerFeelingTheBlues:
-	.string "そう……\nわし ざんねん……$"
+	.string "そう……\nわし 残念……$"
 
 MauvilleCity_PokemonCenter_1F_Text_WhichTaleToTell:
-	.string "わしが しってる でんせつは これだけ\nどの でんせつが ききたい?$"
+	.string "わしが 知ってる 伝説は これだけ\nどの 伝説が 聞きたい?$"
 
 MauvilleCity_PokemonCenter_1F_Text_IKnowNoTales:
-	.string "でも わし……\nでんせつの トレーナーの はなし\lなにも しらない\pどこかに でんせつに のこる\nトレーナーは いないかなあ$"
+	.string "でも わし……\n伝説の トレーナーの 話\l何も 知らない\pどこかに 伝説に 残る\nトレーナーは いないかなあ$"
 
 MauvilleCity_PokemonCenter_1F_Text_YouDidStatXTimes:
-	.string "……え!!!\pきみ {STR_VAR_1}かい も\n{STR_VAR_2} の!?\p……ううむ それは すごい!\nあたらしい でんせつの はじまりだ!$"
+	.string "……え!!!\p君 {STR_VAR_1}回 も\n{STR_VAR_2} の!?\p……ううむ それは 凄い!\n新しい 伝説の 始まりだ!$"
 
 MauvilleCity_PokemonCenter_1F_Text_CouldThereBeOtherLegends:
-	.string "これより もっとすごい\nでんせつを もってる トレーナー\lどこかに いない かなあ…$"
+	.string "これより もっと凄い\n伝説を 持ってる トレーナー\lどこかに いない かなあ…$"
 
 MauvilleCity_PokemonCenter_1F_Text_HaveYouAnyLegendaryTales:
-	.string "……きみ トレーナー?\pだったら なにか でんせつっぽい はなし\nきかせてよ$"
+	.string "……君 トレーナー?\pだったら 何か 伝説っぽい 話\n聞かせてよ$"
 
 @ Unused
 MauvilleCity_PokemonCenter_1F_Text_HearAnotherLegendaryTale:
-	.string "{JPN}ところで…\nまだ でんせつ ききたい?$"
+	.string "{JPN}ところで…\nまだ 伝説 聞きたい?$"
 
 MauvilleCity_PokemonCenter_1F_Text_NotWorthyOfLegend:
-	.string "……うーん ものたりない なあ\pもっと すごい はなしを\nきかせて ほしいなあ$"
+	.string "……うーん 物足りない なあ\pもっと 凄い 話を\n聞かせて 欲しいなあ$"
 
 MauvilleCity_PokemonCenter_1F_Text_IWishMorePeopleWereInterested:
-	.string "もっと たくさんの ひとに\nでんせつの トレーナーの はなし\lきいて ほしいなあ$"
+	.string "もっと たくさんの 人に\n伝説の トレーナーの 話\l聞いて 欲しいなあ$"
 
 MauvilleCity_PokemonCenter_1F_Text_SavedGameTitle::
-	.string "{JPN}レポートを かきまくった トレーナー$"
+	.string "{JPN}レポートを 書きまくった トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_SavedGameAction::
-	.string "{JPN}レポートを かいた$"
+	.string "{JPN}レポートを 書いた$"
 
 MauvilleCity_PokemonCenter_1F_Text_SavedGameStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\p{STR_VAR_1}かいも\nレポートを かいた らしい!\p{STR_VAR_3}ほど ようじん ぶかい\nトレーナーは いない だろう!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\p{STR_VAR_1}回も\nレポートを 書いた らしい!\p{STR_VAR_3}ほど 用心 深い\nトレーナーは いない だろう!$"
 
 MauvilleCity_PokemonCenter_1F_Text_TrendsStartedTitle::
-	.string "{JPN}りゅうこう はっしん トレーナー$"
+	.string "{JPN}流行 発信 トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_TrendsStartedAction::
-	.string "{JPN}りゅうこうを つくった$"
+	.string "{JPN}流行を 作った$"
 
 MauvilleCity_PokemonCenter_1F_Text_TrendsStartedStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\p{STR_VAR_1}かいも\nりゅうこうを うみだした らしい!\p{STR_VAR_3}こそが つぎつぎと\nホウエンの りゅうこうを うみだしている!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\p{STR_VAR_1}回も\n流行を 生み出した らしい!\p{STR_VAR_3}こそが 次々と\nホウエンの 流行を 生み出している!$"
 
 MauvilleCity_PokemonCenter_1F_Text_BerriesPlantedTitle::
-	.string "{JPN}きのみを うえまくった トレーナー$"
+	.string "{JPN}きのみを 植えまくった トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_BerriesPlantedAction::
-	.string "{JPN}きのみを うえた$"
+	.string "{JPN}きのみを 植えた$"
 
 MauvilleCity_PokemonCenter_1F_Text_BerriesPlantedStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\p{STR_VAR_1}かいも\nきのみを うめた そうだ!\p{STR_VAR_3}は でんせつの\nきのみ ずき だな!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\p{STR_VAR_1}回も\nきのみを 埋めた そうだ!\p{STR_VAR_3}は 伝説の\nきのみ 好き だな!$"
 
 MauvilleCity_PokemonCenter_1F_Text_BikeTradesTitle::
-	.string "{JPN}じてんしゃ だいすき トレーナー$"
+	.string "{JPN}自転車 大好き トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_BikeTradesAction::
-	.string "{JPN}じてんしゃを こうかんした$"
+	.string "{JPN}自転車を 交換した$"
 
 MauvilleCity_PokemonCenter_1F_Text_BikeTradesStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nじてんしゃを こうかんした そうだ!\p{STR_VAR_3}は よほどの\nじてんしゃ だいすき トレーナー だな!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\n自転車を 交換した そうだ!\p{STR_VAR_3}は よほどの\n自転車 大好き トレーナー だな!$"
 
 MauvilleCity_PokemonCenter_1F_Text_InterviewsTitle::
-	.string "{JPN}インタビューに こたえまくった トレーナー$"
+	.string "{JPN}インタビューに 答えまくった トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_InterviewsAction::
-	.string "{JPN}インタビューに こたえた$"
+	.string "{JPN}インタビューに 答えた$"
 
 MauvilleCity_PokemonCenter_1F_Text_InterviewsStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nインタビューを うけた そうだ!\p{STR_VAR_3}は とても\nちゅうもく される トレーナー だろう!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\nインタビューを 受けた そうだ!\p{STR_VAR_3}は とても\n注目 される トレーナー だろう!$"
 
 MauvilleCity_PokemonCenter_1F_Text_TrainerBattlesTitle::
-	.string "{JPN}しょうぶ だいすき トレーナー$"
+	.string "{JPN}勝負 大好き トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_TrainerBattlesAction::
-	.string "{JPN}しょうぶ した$"
+	.string "{JPN}勝負 した$"
 
 MauvilleCity_PokemonCenter_1F_Text_TrainerBattlesStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nポケモン しょうぶを した そうだ!\p{STR_VAR_3}は トレーナーを みると\nしょうぶ せずに おれない トレーナーだ!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\nポケモン 勝負を した そうだ!\p{STR_VAR_3}は トレーナーを 見ると\n勝負 せずに おれない トレーナーだ!$"
 
 MauvilleCity_PokemonCenter_1F_Text_PokemonCaughtTitle::
-	.string "{JPN}つかまえまくった トレーナー$"
+	.string "{JPN}捕まえまくった トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_PokemonCaughtAction::
-	.string "{JPN}ポケモンを つかまえた$"
+	.string "{JPN}ポケモンを 捕まえた$"
 
 MauvilleCity_PokemonCenter_1F_Text_PokemonCaughtStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}ひき もの\nポケモンを つかまえた そうだ!\p{STR_VAR_3}こそ でんせつの\nポケモン つかまえ じょうず だ!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}匹 もの\nポケモンを 捕まえた そうだ!\p{STR_VAR_3}こそ 伝説の\nポケモン 捕まえ 上手 だ!$"
 
 MauvilleCity_PokemonCenter_1F_Text_FishingPokemonCaughtTitle::
-	.string "{JPN}つりまくった トレーナー$"
+	.string "{JPN}釣りまくった トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_FishingPokemonCaughtAction::
-	.string "{JPN}ポケモンを つった$"
+	.string "{JPN}ポケモンを 釣った$"
 
 MauvilleCity_PokemonCenter_1F_Text_FishingPokemonCaughtStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}ひき もの\nポケモンを つった そうだ!\p{STR_VAR_3}こそ でんせつの\nつり めいじん だ!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}匹 もの\nポケモンを 釣った そうだ!\p{STR_VAR_3}こそ 伝説の\n釣り 名人 だ!$"
 
 MauvilleCity_PokemonCenter_1F_Text_EggsHatchedTitle::
-	.string "{JPN}タマゴを あたため つづけた トレーナー$"
+	.string "{JPN}タマゴを 温め 続けた トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_EggsHatchedAction::
-	.string "{JPN}タマゴを かえした$"
+	.string "{JPN}タマゴを 孵した$"
 
 MauvilleCity_PokemonCenter_1F_Text_EggsHatchedStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\p{STR_VAR_1}こ もの タマゴを\nかえした そうだ!\p{STR_VAR_3}こそ でんせつの\nタマゴ あたため トレーナーだ!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\p{STR_VAR_1}個 もの タマゴを\n孵した そうだ!\p{STR_VAR_3}こそ 伝説の\nタマゴ 温め トレーナーだ!$"
 
 MauvilleCity_PokemonCenter_1F_Text_PokemonEvolvedTitle::
-	.string "{JPN}しんか させまくった トレーナー$"
+	.string "{JPN}進化 させまくった トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_PokemonEvolvedAction::
-	.string "{JPN}ポケモンを しんか させた$"
+	.string "{JPN}ポケモンを 進化 させた$"
 
 MauvilleCity_PokemonCenter_1F_Text_PokemonEvolvedStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}ひきもの\nポケモンを しんか させたそうだ!\p{STR_VAR_3}こそ さいこうの\nポケモン しんか マスターだ!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}匹もの\nポケモンを 進化 させたそうだ!\p{STR_VAR_3}こそ 最高の\nポケモン 進化 マスターだ!$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedPokemonCenterTitle::
-	.string "{JPN}ポケモンセンター だいすき トレーナー$"
+	.string "{JPN}ポケモンセンター 大好き トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedPokemonCenterAction::
-	.string "{JPN}ポケモンセンターで かいふくした$"
+	.string "{JPN}ポケモンセンターで 回復した$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedPokemonCenterStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nポケモンセンターで かいふく したのだ!\p{STR_VAR_3}ほど ポケモンセンターが\nすきな トレーナーも いない だろう!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\nポケモンセンターで 回復 したのだ!\p{STR_VAR_3}ほど ポケモンセンターが\n好きな トレーナーも いない だろう!$"
 
 MauvilleCity_PokemonCenter_1F_Text_RestedAtHomeTitle::
-	.string "{JPN}さとがえり だいすき トレーナー$"
+	.string "{JPN}里帰り 大好き トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_RestedAtHomeAction::
-	.string "{JPN}じぶんの いえで かいふくした$"
+	.string "{JPN}自分の 家で 回復した$"
 
 MauvilleCity_PokemonCenter_1F_Text_RestedAtHomeStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nじぶんの いえで かいふく したのだ!\p{STR_VAR_3}ほど さとがえりが\nすきな トレーナーも いないだろう!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\n自分の 家で 回復 したのだ!\p{STR_VAR_3}ほど 里帰りが\n好きな トレーナーも いないだろう!$"
 
 MauvilleCity_PokemonCenter_1F_Text_SafariGamesTitle::
-	.string "{JPN}サファリゾーンに いりびたった トレーナー$"
+	.string "{JPN}サファリゾーンに 入り浸った トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_SafariGamesAction::
-	.string "{JPN}サファリゾーンに はいった$"
+	.string "{JPN}サファリゾーンに 入った$"
 
 MauvilleCity_PokemonCenter_1F_Text_SafariGamesStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nサファリゾーンに はいった そうだ!\p{STR_VAR_3}は サファリゾーンでは\nやせいの ちが さわぐ トレーナーだ!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\nサファリゾーンに 入った そうだ!\p{STR_VAR_3}は サファリゾーンでは\n野生の 血が 騒ぐ トレーナーだ!$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedCutTitle::
 	.string "{JPN}いあいぎりを しまくった トレーナー$"
@@ -368,205 +368,205 @@ MauvilleCity_PokemonCenter_1F_Text_UsedCutAction::
 	.string "{JPN}いあいぎり した$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedCutStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nいあいぎりを つかった そうだ!\p{STR_VAR_3}は いあいぎりが\nすきで しょうがない トレーナー なのだ!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\nいあいぎりを 使った そうだ!\p{STR_VAR_3}は いあいぎりが\n好きで しょうがない トレーナー なのだ!$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedRockSmashTitle::
-	.string "{JPN}いわを くだかずに おれない トレーナー$"
+	.string "{JPN}岩を 砕かずに おれない トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedRockSmashAction::
 	.string "{JPN}いわくだき した$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedRockSmashStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nいわくだきを つかった そうだ!\p{STR_VAR_3}は いわを みたら\nくだかずに おれない トレーナー なのだ!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\nいわくだきを 使った そうだ!\p{STR_VAR_3}は 岩を 見たら\n砕かずに おれない トレーナー なのだ!$"
 
 MauvilleCity_PokemonCenter_1F_Text_MovedBasesTitle::
-	.string "{JPN}ひっこし だいすき トレーナー$"
+	.string "{JPN}引越し 大好き トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_MovedBasesAction::
-	.string "{JPN}ひっこし した$"
+	.string "{JPN}引越し した$"
 
 MauvilleCity_PokemonCenter_1F_Text_MovedBasesStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nひみつきちを ひっこし したそうだ!\p{STR_VAR_3}は ひっこしが\nとっても すきな トレーナー なのだ!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\nひみつきちを 引越し したそうだ!\p{STR_VAR_3}は 引越しが\nとっても 好きな トレーナー なのだ!$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedSplashTitle::
-	.string "{JPN}はねまくり トレーナー$"
+	.string "{JPN}跳ねまくり トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedSplashAction::
-	.string "{JPN}はねるを つかった$"
+	.string "{JPN}はねるを 使った$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedSplashStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nはねるを つかった らしい!\p{STR_VAR_3}は はねる のが\nとっても すきな トレーナー なのだ!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\nはねるを 使った らしい!\p{STR_VAR_3}は はねる のが\nとっても 好きな トレーナー なのだ!$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedStruggleTitle::
-	.string "{JPN}あきらめない トレーナー$"
+	.string "{JPN}諦めない トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedStruggleAction::
 	.string "{JPN}わるあがき した$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedStruggleStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nわるあがきを した らしい!\p{STR_VAR_3}は どんな じょうきょう でも\nけっして あきらめない トレーナーだ!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\nわるあがきを した らしい!\p{STR_VAR_3}は どんな 状況 でも\n決して 諦めない トレーナーだ!$"
 
 MauvilleCity_PokemonCenter_1F_Text_SlotJackpotsTitle::
-	.string "{JPN}スロットの めいじん$"
+	.string "{JPN}スロットの 名人$"
 
 MauvilleCity_PokemonCenter_1F_Text_SlotJackpotsAction::
-	.string "{JPN}スロットで おおあたり した$"
+	.string "{JPN}スロットで 大当たり した$"
 
 MauvilleCity_PokemonCenter_1F_Text_SlotJackpotsStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nスロットで おおあたり した らしい!\p{STR_VAR_3}は スロットマシンを\nしりつくして いる トレーナーだ!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\nスロットで 大当たり した らしい!\p{STR_VAR_3}は スロットマシンを\n知り尽くして いる トレーナーだ!$"
 
 MauvilleCity_PokemonCenter_1F_Text_RouletteWinsTitle::
-	.string "{JPN}ルーレットの めいじん$"
+	.string "{JPN}ルーレットの 名人$"
 
 MauvilleCity_PokemonCenter_1F_Text_RouletteWinsAction::
-	.string "{JPN}ルーレットを れんぞくで あてた$"
+	.string "{JPN}ルーレットを 連続で 当てた$"
 
 MauvilleCity_PokemonCenter_1F_Text_RouletteWinsStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nルーレットを れんぞくで あてた らしい!\p{STR_VAR_3}は はっきり いって\nルーレットを みきっている トレーナーだ!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\nルーレットを 連続で 当てた らしい!\p{STR_VAR_3}は はっきり 言って\nルーレットを 見切っている トレーナーだ!$"
 
 MauvilleCity_PokemonCenter_1F_Text_BattleTowerChallengesTitle::
-	.string "{JPN}バトルタワーの ちょうせんしゃ$"
+	.string "{JPN}バトルタワーの 挑戦者$"
 
 MauvilleCity_PokemonCenter_1F_Text_BattleTowerChallengesAction::
-	.string "{JPN}バトルタワーに ちょうせん した$"
+	.string "{JPN}バトルタワーに 挑戦 した$"
 
 MauvilleCity_PokemonCenter_1F_Text_BattleTowerChallengesStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nバトルタワーに いどんだ そうだ!\p{STR_VAR_3}は バトルタワーに\nこだわりを もっている トレーナーだ!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\nバトルタワーに 挑んだ そうだ!\p{STR_VAR_3}は バトルタワーに\nこだわりを 持っている トレーナーだ!$"
 
 MauvilleCity_PokemonCenter_1F_Text_MadePokeblocksTitle::
-	.string "{JPN}ブレンド だいすき トレーナー$"
+	.string "{JPN}ブレンド 大好き トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_MadePokeblocksAction::
-	.string "{JPN}ポロックを つくった$"
+	.string "{JPN}ポロックを 作った$"
 
 MauvilleCity_PokemonCenter_1F_Text_MadePokeblocksStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\p{STR_VAR_1}かいも\nポロックを つくった そうだ!\p{STR_VAR_3}に きのみブレンダーを\nつかわせたら みぎに でるものは ないな!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\p{STR_VAR_1}回も\nポロックを 作った そうだ!\p{STR_VAR_3}に きのみブレンダーを\n使わせたら 右に 出るものは ないな!$"
 
 MauvilleCity_PokemonCenter_1F_Text_EnteredContestsTitle::
-	.string "{JPN}コンテスト だいすき トレーナー$"
+	.string "{JPN}コンテスト 大好き トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_EnteredContestsAction::
-	.string "{JPN}コンテストに さんか した$"
+	.string "{JPN}コンテストに 参加 した$"
 
 MauvilleCity_PokemonCenter_1F_Text_EnteredContestsStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\p{STR_VAR_1}かいも\nコンテストに さんか した そうだ!\p{STR_VAR_3}は じぶんの ポケモンを\nひとに みせるのが だいすき なんだろう!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\p{STR_VAR_1}回も\nコンテストに 参加 した そうだ!\p{STR_VAR_3}は 自分の ポケモンを\n人に 見せるのが 大好き なんだろう!$"
 
 MauvilleCity_PokemonCenter_1F_Text_WonContestsTitle::
-	.string "{JPN}コンテストの たつじん$"
+	.string "{JPN}コンテストの 達人$"
 
 MauvilleCity_PokemonCenter_1F_Text_WonContestsAction::
-	.string "{JPN}コンテストで ゆうしょう した$"
+	.string "{JPN}コンテストで 優勝 した$"
 
 MauvilleCity_PokemonCenter_1F_Text_WonContestsStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nコンテストで ゆうしょう した そうだ!\p{STR_VAR_3}は とてつも ない\nコンテスト マスター だろう!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\nコンテストで 優勝 した そうだ!\p{STR_VAR_3}は とてつも ない\nコンテスト マスター だろう!$"
 
 MauvilleCity_PokemonCenter_1F_Text_TimesShoppedTitle::
-	.string "{JPN}かいもの だいすき トレーナー$"
+	.string "{JPN}買い物 大好き トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_TimesShoppedAction::
-	.string "{JPN}かいものを した$"
+	.string "{JPN}買い物を した$"
 
 MauvilleCity_PokemonCenter_1F_Text_TimesShoppedStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nおみせで かいものを した らしい!\p{STR_VAR_3}は おみせに はいると\nついつい かいもの する トレーナーだな!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\nお店で 買い物を した らしい!\p{STR_VAR_3}は お店に 入ると\nついつい 買い物 する トレーナーだな!$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedItemFinderTitle::
-	.string "{JPN}ダウジング だいすき トレーナー$"
+	.string "{JPN}ダウジング 大好き トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedItemFinderAction::
-	.string "{JPN}ダウジングマシンを つかった$"
+	.string "{JPN}ダウジングマシンを 使った$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedItemFinderStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nダウジングマシンを つかった らしい!\p{STR_VAR_3}は\nさがしものが だいすきな トレーナーだな!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\nダウジングマシンを 使った らしい!\p{STR_VAR_3}は\n探しものが 大好きな トレーナーだな!$"
 
 MauvilleCity_PokemonCenter_1F_Text_TimesRainedTitle::
-	.string "{JPN}あめに ふられた トレーナー$"
+	.string "{JPN}雨に 降られた トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_TimesRainedAction::
-	.string "{JPN}あめに ふられた$"
+	.string "{JPN}雨に 降られた$"
 
 MauvilleCity_PokemonCenter_1F_Text_TimesRainedStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nあめで ずぶぬれに なった らしい!\p{STR_VAR_3}は みずも したたる\nいい トレーナーっていう かんじ だな!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\n雨で ずぶ濡れに なった らしい!\p{STR_VAR_3}は 水も 滴る\nいい トレーナーっていう 感じ だな!$"
 
 MauvilleCity_PokemonCenter_1F_Text_CheckedPokedexTitle::
-	.string "{JPN}ずかんで しらべまくった トレーナー$"
+	.string "{JPN}図鑑で 調べまくった トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_CheckedPokedexAction::
-	.string "{JPN}ずかんを みた$"
+	.string "{JPN}図鑑を 見た$"
 
 MauvilleCity_PokemonCenter_1F_Text_CheckedPokedexStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nずかんを みた そうだ!\p{STR_VAR_3}は ずかんで ポケモンを\nしらべるのが だいすきな トレーナーだな!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\n図鑑を 見た そうだ!\p{STR_VAR_3}は 図鑑で ポケモンを\n調べるのが 大好きな トレーナーだな!$"
 
 MauvilleCity_PokemonCenter_1F_Text_ReceivedRibbonsTitle::
-	.string "{JPN}リボンを たくさん あつめた トレーナー$"
+	.string "{JPN}リボンを たくさん 集めた トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_ReceivedRibbonsAction::
 	.string "{JPN}リボンを もらった$"
 
 MauvilleCity_PokemonCenter_1F_Text_ReceivedRibbonsStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nリボンを もらった らしい!\p{STR_VAR_3}は リボンを あつめるのが\nとても だいすきな トレーナーだな!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\nリボンを もらった らしい!\p{STR_VAR_3}は リボンを 集めるのが\nとても 大好きな トレーナーだな!$"
 
 MauvilleCity_PokemonCenter_1F_Text_LedgesJumpedTitle::
-	.string "{JPN}だんさを とびおりまくった トレーナー$"
+	.string "{JPN}段差を 飛び降りまくった トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_LedgesJumpedAction::
-	.string "{JPN}だんさを とびおりた$"
+	.string "{JPN}段差を 飛び降りた$"
 
 MauvilleCity_PokemonCenter_1F_Text_LedgesJumpedStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nだんさを とびおりた らしい!\p{STR_VAR_3}は だんさを みると\nとびおりずに おれない トレーナーだな!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\n段差を 飛び降りた らしい!\p{STR_VAR_3}は 段差を 見ると\n飛び降りずに おれない トレーナーだな!$"
 
 MauvilleCity_PokemonCenter_1F_Text_TVWatchedTitle::
-	.string "{JPN}でんせつの テレビ ウォッチャー$"
+	.string "{JPN}伝説の テレビ ウォッチャー$"
 
 MauvilleCity_PokemonCenter_1F_Text_TVWatchedAction::
-	.string "{JPN}テレビを みた$"
+	.string "{JPN}テレビを 見た$"
 
 MauvilleCity_PokemonCenter_1F_Text_TVWatchedStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nテレビを みた らしい!\p{STR_VAR_3}は\nテレビ だいすき トレーナーだな!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\nテレビを 見た らしい!\p{STR_VAR_3}は\nテレビ 大好き トレーナーだな!$"
 
 MauvilleCity_PokemonCenter_1F_Text_CheckedClockTitle::
-	.string "{JPN}じかんを きに する トレーナー$"
+	.string "{JPN}時間を 気に する トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_CheckedClockAction::
-	.string "{JPN}とけいを みた$"
+	.string "{JPN}時計を 見た$"
 
 MauvilleCity_PokemonCenter_1F_Text_CheckedClockStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nとけいを みた らしい!\p{STR_VAR_3}は じかんを きに する\nきちょうめんな トレーナーだな!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\n時計を 見た らしい!\p{STR_VAR_3}は 時間を 気に する\n几帳面な トレーナーだな!$"
 
 MauvilleCity_PokemonCenter_1F_Text_WonLotteryTitle::
-	.string "{JPN}ポケモンくじに あたりまくった トレーナー$"
+	.string "{JPN}ポケモンくじに 当たりまくった トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_WonLotteryAction::
-	.string "{JPN}ポケモンくじで あたった$"
+	.string "{JPN}ポケモンくじで 当たった$"
 
 MauvilleCity_PokemonCenter_1F_Text_WonLotteryStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nポケモンくじで あたった らしい!\p{STR_VAR_3}は ポケモンを こうかん する\nともだちが とても おおい トレーナーだ!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\nポケモンくじで 当たった らしい!\p{STR_VAR_3}は ポケモンを 交換 する\n友達が とても 多い トレーナーだ!$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedDaycareTitle::
-	.string "{JPN}そだてやを つかいこなす トレーナー$"
+	.string "{JPN}育て屋を 使いこなす トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedDaycareAction::
-	.string "{JPN}そだてやに ポケモンを あずけた$"
+	.string "{JPN}育て屋に ポケモンを 預けた$"
 
 MauvilleCity_PokemonCenter_1F_Text_UsedDaycareStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nそだてやに あずけた らしい!\p{STR_VAR_3}は とにかく そだてまくる\nモーレツな トレーナーに ちがいない!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\n育て屋に 預けた らしい!\p{STR_VAR_3}は とにかく 育てまくる\nモーレツな トレーナーに 違いない!$"
 
 MauvilleCity_PokemonCenter_1F_Text_RodeCableCarTitle::
-	.string "{JPN}ロープウェイ だいすき トレーナー$"
+	.string "{JPN}ロープウェイ 大好き トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_RodeCableCarAction::
-	.string "{JPN}ロープウェイに のった$"
+	.string "{JPN}ロープウェイに 乗った$"
 
 MauvilleCity_PokemonCenter_1F_Text_RodeCableCarStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nロープウェイに のった らしい!\p{STR_VAR_3}は うえに したにと\nおおいそがしの トレーナーだな!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\nロープウェイに 乗った らしい!\p{STR_VAR_3}は 上に 下にと\n大忙しの トレーナーだな!$"
 
 MauvilleCity_PokemonCenter_1F_Text_HotSpringsTitle::
-	.string "{JPN}おんせんに かよいづめの トレーナー$"
+	.string "{JPN}温泉に 通い詰めの トレーナー$"
 
 MauvilleCity_PokemonCenter_1F_Text_HotSpringsAction::
-	.string "{JPN}おんせんに はいった$"
+	.string "{JPN}温泉に 入った$"
 
 MauvilleCity_PokemonCenter_1F_Text_HotSpringsStory::
-	.string "{JPN}{STR_VAR_3}という\nトレーナーの はなし だが……\pなんと {STR_VAR_1}かいも\nおんせんに はいった らしい!\p{STR_VAR_3}は きっと\nおはだが ツルツルの トレーナー だろう!$"
+	.string "{JPN}{STR_VAR_3}という\nトレーナーの 話 だが……\pなんと {STR_VAR_1}回も\n温泉に 入った らしい!\p{STR_VAR_3}は きっと\nお肌が ツルツルの トレーナー だろう!$"
 
 
 MauvilleCity_PokemonCenter_1F_EventScript_Storyteller::
@@ -635,16 +635,16 @@ MauvilleCity_PokemonCenter_1F_EventScript_StorytellerEnd::
 
 @ Giddy
 MauvilleCity_PokemonCenter_1F_Text_HearMyStory:
-	.string "わし メルヘンおやじ\nとても いい はなし するよ\pわしの ハナシ ききたい?$"
+	.string "わし メルヘンおやじ\nとても いい 話 するよ\pわしの ハナシ 聞きたい?$"
 
 MauvilleCity_PokemonCenter_1F_Text_GiddyFeelingTheBlues:
-	.string "そう…\nわし ざんねん…$"
+	.string "そう…\nわし 残念…$"
 
 MauvilleCity_PokemonCenter_1F_Text_AlsoIWasThinking:
-	.string "あと おもったんだけどさ…$"
+	.string "あと 思ったんだけどさ…$"
 
 MauvilleCity_PokemonCenter_1F_Text_WeShouldChatAgain:
-	.string "そのぐらい かな・・・\pまた はなし しようね!\nばいばい!$"
+	.string "そのぐらい かな・・・\pまた 話 しようね!\nばいばい!$"
 
 MauvilleCity_PokemonCenter_1F_EventScript_Giddy::
 	lock
@@ -693,37 +693,37 @@ MauvilleCity_PokemonCenter_1F_EventScript_ToldEnoughTales::
 	end
 
 MauvilleCity_PokemonCenter_1F_Text_WouldYouLikeToHearMySong:
-	.string "わし シンガーソングおやじ\nわしの うた きいてくれる?$"
+	.string "わし シンガーソングおやじ\nわしの 歌 聞いてくれる?$"
 
 MauvilleCity_PokemonCenter_1F_Text_BardFeelingTheBlues1:
-	.string "そう……\nわし ざんねん……$"
+	.string "そう……\nわし 残念……$"
 
 MauvilleCity_PokemonCenter_1F_Text_WishICouldPlaySongForOthers:
-	.string "あぁ いい うた だなぁ\nほかの ひとにも きかせて みたいなあ$"
+	.string "あぁ いい 歌 だなぁ\n他の 人にも 聞かせて みたいなあ$"
 
 MauvilleCity_PokemonCenter_1F_Text_WouldYouLikeToWriteSomeLyrics:
-	.string "どう? わしの うた?\pでも ちょっと かしが きにいらない\pだから きみ ちょっと かえてくれる?$"
+	.string "どう? わしの 歌?\pでも ちょっと 歌詞が 気に入らない\pだから 君 ちょっと 変えてくれる?$"
 
 MauvilleCity_PokemonCenter_1F_Text_BardFeelingTheBlues2:
-	.string "そう……\nわし ざんねん……$"
+	.string "そう……\nわし 残念……$"
 
 MauvilleCity_PokemonCenter_1F_Text_LetMeSingItForYou:
-	.string "ありがとう!\nじゃあ うたって みるぞ!$"
+	.string "ありがとう!\nじゃあ 歌って みるぞ!$"
 
 MauvilleCity_PokemonCenter_1F_Text_ThatHowYouWantedSongToGo:
-	.string "こんな かんじで いいの?$"
+	.string "こんな 感じで いいの?$"
 
 MauvilleCity_PokemonCenter_1F_Text_IllSingThisSongForAWhile:
-	.string "よし わかった!\nしばらく このうたを うたって みるよ!$"
+	.string "よし 分かった!\nしばらく この歌を 歌って みるよ!$"
 
 MauvilleCity_PokemonCenter_1F_Text_TeachWhatsHipAndHappening:
-	.string "わし ナウイおやじ\nいまどきの ナウイことば おしえるよ$"
+	.string "わし ナウイおやじ\n今時の ナウイ言葉 教えるよ$"
 
 MauvilleCity_PokemonCenter_1F_Text_IAlreadyTaughtYou:
-	.string "でも きみには このまえ おしえたよね\pこんどは ほかの ひとに おしえたいなぁ$"
+	.string "でも 君には この前 教えたよね\p今度は 他の 人に 教えたいなぁ$"
 
 MauvilleCity_PokemonCenter_1F_Text_IveGotNothingNewToTeach:
-	.string "でも きみ ことば たくさん しってるね\nおしえること ぜんぜん ないよ$"
+	.string "でも 君 言葉 たくさん 知ってるね\n教えること 全然 ないよ$"
 
 MauvilleCity_PokemonCenter_1F_Text_HaveYouHeardOfWord:
-	.string "きみ {STR_VAR_1}って\nことば しってる?\pいみ? それはね……\nおとうさんか おかあさんに きいてみて$"
+	.string "君 {STR_VAR_1}って\n言葉 知ってる?\p意味? それはね……\nお父さんか お母さんに 聞いてみて$"

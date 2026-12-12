@@ -61,18 +61,18 @@ ApricornTree_EventScript_CancelPickingApricorn::
 	end
 
 ApricornTree_Text_Intro:
-	.string "ぼんぐりの なる きだ!$"
+	.string "ぼんぐりの なる 木だ!$"
 
 ApricornTree_Text_Empty:
 	.string "ぼんぐりは なっていない……$"
 
 ApricornTree_Text_WantToPick:
-	.string "{STR_VAR_1}が {STR_VAR_2}こ なっている!\n"
-	.string "{STR_VAR_1}を とりますか?$"
+	.string "{STR_VAR_1}が {STR_VAR_2}個 なっている!\n"
+	.string "{STR_VAR_1}を 取りますか?$"
 
 ApricornTree_Text_PickedTheApricorn:
 	.string "{PLAYER}は {STR_VAR_1}を\n"
-	.string "{STR_VAR_2}こ とった!$"
+	.string "{STR_VAR_2}個 取った!$"
 
 ApricornTree_Text_PutAwayApricorn:
 	.string "{PLAYER}は {STR_VAR_1}を\n"

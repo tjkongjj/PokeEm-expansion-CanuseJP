@@ -7,6 +7,6 @@ Debug_FlagsAndVarNotSetBattleConfigMessage::
 	end
 
 Debug_FlagsAndVarNotSetBattleConfigMessage_Text:
-	.string "きのうが つかえません!\n"
-	.string "つかえるフラグとへんすうを\lせっていしてください:\l"
+	.string "機能が 使えません!\n"
+	.string "使えるフラグと変数を\l設定してください:\l"
 	.string "コンフィグ バトル!$"

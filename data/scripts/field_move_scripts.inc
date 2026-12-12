@@ -44,14 +44,14 @@ EventScript_CancelCut::
 	end
 
 Text_WantToCut:
-	.string "{JPN}……このきは なんだか\nきれそうだ!\pいあいぎりで きりますか?$"
+	.string "{JPN}……この木は 何だか\n切れそうだ!\pいあいぎりで 切りますか?$"
 
 Text_MonUsedFieldMove:
-	.string "{STR_VAR_1} は\n{STR_VAR_2}を つかった！$"
+	.string "{STR_VAR_1} は\n{STR_VAR_2}を 使った!$"
 
 Text_CantCut:
-	.string "このきは なんだか\n"
-	.string "きれそうだ！$"
+	.string "この木は 何だか\n"
+	.string "切れそうだ!$"
 
 @ Use rock smash from party menu
 EventScript_UseRockSmash::
@@ -227,10 +227,10 @@ EventScript_CancelSmash::
 	end
 
 Text_WantToSmash:
-	.string "{JPN}ポケモンの わざで こわせそうだ！\n"
-	.string "{0xB0}{0xB0}いわくだきを つかいますか？$"
+	.string "{JPN}ポケモンの 技で 壊せそうだ!\n"
+	.string "{0xB0}{0xB0}いわくだきを 使いますか?$"
 Text_CantSmash:
-	.string "{JPN}かたそうな いわ だけど……\nポケモンの わざで こわせるかも?$"
+	.string "{JPN}硬そうな 岩 だけど……\nポケモンの 技で 壊せるかも?$"
 
 EventScript_StrengthBoulder::
 	lockall
@@ -275,23 +275,23 @@ EventScript_CancelStrength::
 	end
 
 Text_WantToStrength:
-	.string "{JPN}おおきな いわ だけど{0xB0}{0xB0}\n"
-	.string "ポケモンの わざで おせるかも？\p"
-	.string "かいりきを つかいますか？$"
+	.string "{JPN}大きな 岩 だけど{0xB0}{0xB0}\n"
+	.string "ポケモンの 技で 押せるかも?\p"
+	.string "かいりきを 使いますか?$"
 
 Text_MonUsedStrength:
 	.string "{STR_VAR_1} は\n"
-	.string "かいりきを はっきした！\p"
+	.string "かいりきを 発揮した!\p"
 	.string "{STR_VAR_1}の かいりきの おかげで\n"
-	.string "いわを おせるように なった！$"
+	.string "岩を 押せるように なった!$"
 
 Text_CantStrength:
-	.string "{JPN}おおきな いわ だけど{0xB0}{0xB0}\n"
-	.string "ポケモンの わざで おせるかも？$"
+	.string "{JPN}大きな 岩 だけど{0xB0}{0xB0}\n"
+	.string "ポケモンの 技で 押せるかも?$"
 
 Text_StrengthActivated:
 	.string "かいりきの おかげで\n"
-	.string "いわを おして うごかせる！$"
+	.string "岩を 押して 動かせる!$"
 
 EventScript_UseWaterfall::
 	lockall
@@ -318,15 +318,15 @@ EventScript_EndWaterfall::
 	end
 
 Text_CantWaterfall:
-	.string "おおきな おとを たてて\n"
-	.string "みずが ながれおちている！$"
+	.string "大きな 音を 立てて\n"
+	.string "水が 流れ落ちている!$"
 
 Text_WantToWaterfall:
-	.string "{JPN}おおきな たきだ！\n"
-	.string "{0xB0}{0xB0}たきのぼりを つかいますか？$"
+	.string "{JPN}大きな 滝だ!\n"
+	.string "{0xB0}{0xB0}たきのぼりを 使いますか?$"
 
 Text_MonUsedWaterfall:
-	.string "{STR_VAR_1} は\nたきのぼりを つかった！$"
+	.string "{STR_VAR_1} は\nたきのぼりを 使った!$"
 
 EventScript_UseDive::
 	lockall
@@ -412,30 +412,30 @@ EventScript_UseCutGrass::
 	goto EventScript_CutGrassCommon
 
 Text_CantDive:
-	.string "ふかい うみだ！\n"
-	.string "ポケモンの わざで もぐれるかも？$"
+	.string "深い 海だ!\n"
+	.string "ポケモンの 技で 潜れるかも?$"
 
 Text_WantToDive:
-	.string "ふかい うみだ！\n"
-	.string "ダイビングを つかいますか？$"
+	.string "深い 海だ!\n"
+	.string "ダイビングを 使いますか?$"
 
 Text_MonUsedDive:
-	.string "{STR_VAR_1} は ダイビングを つかった！$"
+	.string "{STR_VAR_1} は ダイビングを 使った!$"
 
 Text_CantSurface:
-	.string "うえから ひかりが さしこんでいる！\n"
-	.string "ポケモンの わざで ふじょうできるかも？$"
+	.string "上から 光が 差し込んでいる!\n"
+	.string "ポケモンの 技で 浮上できるかも?$"
 
 Text_WantToSurface:
-	.string "うえから ひかりが さしこんでいる！\n"
-	.string "ダイビングを つかいますか？$"
+	.string "上から 光が 差し込んでいる!\n"
+	.string "ダイビングを 使いますか?$"
 
 EventScript_FailSweetScent::
 	msgbox Text_FailSweetScent, MSGBOX_SIGN
 	end
 
 Text_FailSweetScent:
-	.string "{JPN}ここには\nなにも いないようだ{0xB0}{0xB0}$"
+	.string "{JPN}ここには\n何も いないようだ{0xB0}{0xB0}$"
 
 EventScript_UseDefog::
 	lockall
@@ -477,12 +477,12 @@ EventScript_EndRockClimb::
 	end
 
 Text_WantToRockClimb:
-	.string "{JPN}いわはだが ゴツゴツ している{0xB0}{0xB0}\n"
-	.string "ロッククライムを つかいますか？$"
+	.string "{JPN}岩肌が ゴツゴツ している{0xB0}{0xB0}\n"
+	.string "ロッククライムを 使いますか?$"
 
 Text_MonUsedRockClimb:
-	.string "{STR_VAR_1} は\nロッククライムを つかった！$"
+	.string "{STR_VAR_1} は\nロッククライムを 使った!$"
 
 Text_CantRockClimb:
-	.string "{JPN}いわはだが ゴツゴツ している{0xB0}{0xB0}\n"
-	.string "ポケモンの わざで いどう できるかも？$"
+	.string "{JPN}岩肌が ゴツゴツ している{0xB0}{0xB0}\n"
+	.string "ポケモンの 技で 移動 できるかも?$"

@@ -29,19 +29,19 @@ EventScript_TooDark::
 	end
 
 sText_NotFoundNearby:
-	.string "ちかくには いないようだ\n"
-	.string "べつの ばしょを さがしてみよう!$"
+	.string "近くには いないようだ\n"
+	.string "別の 場所を 探してみよう!$"
 
 sText_TryMovingSlower:
-	.string "ポケモンに にげられた!\n"
-	.string "もっと ゆっくり うごいてみよう$"
+	.string "ポケモンに 逃げられた!\n"
+	.string "もっと ゆっくり 動いてみよう$"
 
 sText_PokemonGotAway:
-	.string "ポケモンに にげられた!$"
+	.string "ポケモンに 逃げられた!$"
 
 sText_LostSignal:
-	.string "はんのうが なくなった!\n"
-	.string "みうしなって しまったようだ$"
+	.string "反応が なくなった!\n"
+	.string "見失って しまったようだ$"
 
 sText_TooDark:
-	.string "くらすぎて ポケモンを\nさがすことが できない!$"
+	.string "暗すぎて ポケモンを\n探すことが できない!$"

@@ -1,26 +1,26 @@
 SecretBase_Text_TreeCanBeClimbed:
-	.string "ツルを おとせば うえに のぼれそう"
+	.string "ツルを 落とせば 上に 登れそう"
 	.string "$"
 
 SecretBase_Text_TreeUseSecretPower:
-	.string "ツルを おとせば うえに のぼれそう\pひみつのちからを つかいますか?"
+	.string "ツルを 落とせば 上に 登れそう\pひみつのちからを 使いますか?"
 	.string ""
 	.string "$"
 
 SecretBase_Text_VineDroppedDown:
-	.string "ふといツルが おちてきた!$"
+	.string "太いツルが 落ちてきた!$"
 
 SecretBase_Text_ClumpOfGrass:
-	.string "くさのかたまりを どければ\nなかへ はいれそう"
+	.string "草の塊を どければ\n中へ 入れそう"
 	.string "$"
 
 SecretBase_Text_ClumpUseSecretPower:
-	.string "くさのかたまりを どければ\nなかへ はいれそう\pひみつのちからを つかいますか?"
+	.string "草の塊を どければ\n中へ 入れそう\pひみつのちからを 使いますか?"
 	.string ""
 	.string "$"
 
 SecretBase_Text_DiscoveredSmallEntrance:
-	.string "ちいさな いりぐちを はっけん!$"
+	.string "小さな 入り口を 発見!$"
 
 	.include "data/text/secret_base_trainers.inc"
 
@@ -671,37 +671,37 @@ SecretBase_EventScript_CushionInteract::
 	end
 
 SecretBase_Text_AllDecorationsWillBeReturned:
-	.string "ひみつきちの グッズは すべて\nパソコンに もどります\pそれでも よろしいですか?"
+	.string "ひみつきちの グッズは 全て\nパソコンに 戻ります\pそれでも よろしいですか?"
 	.string ""
 	.string "$"
 
 SecretBase_Text_WantToRegisterSecretBase:
-	.string "{STR_VAR_1}の ひみつきちを\nとうろく しますか?"
+	.string "{STR_VAR_1}の ひみつきちを\n登録 しますか?"
 	.string "$"
 
 SecretBase_Text_AlreadyRegisteredDelete:
-	.string "すでに とうろくされています\nとうろくを かいじょ しますか?"
+	.string "すでに 登録されています\n登録を 解除 しますか?"
 	.string "$"
 
 SecretBase_Text_TooManyBasesDeleteSome:
-	.string "とうろく できる かずは\n10かしょ まで です\pどれか かいじょ すれば\nとうろく できます"
+	.string "登録 できる 数は\n10か所 まで です\pどれか 解除 すれば\n登録 できます"
 	.string ""
 	.string "$"
 
 SecretBase_Text_RegistrationCompleted:
-	.string "とうろく しました!$"
+	.string "登録 しました!$"
 
 SecretBase_Text_DataUnregistered:
-	.string "とうろくを かいじょ しました!$"
+	.string "登録を 解除 しました!$"
 
 SecretBase_Text_BootUpPC:
-	.string "{PLAYER}は\nパソコンの スイッチを いれた$"
+	.string "{PLAYER}は\nパソコンの スイッチを 入れた$"
 
 SecretBase_Text_WhatWouldYouLikeToDo:
-	.string "なにを しますか?$"
+	.string "何を しますか?$"
 
 SecretBase_Text_RegistryInfo:
-	.string "とうろくした ひみつきちは\nあいてが ひっこしを しないかぎり\lなくなる ことは ありません\pとうろく リストから さくじょすると\nほかの ひみつきちに\lかわることが あります\pとうろくは 10かしょ まで できます"
+	.string "登録した ひみつきちは\n相手が 引っ越しを しない限り\lなくなる ことは ありません\p登録 リストから 削除すると\nほかの ひみつきちに\l変わることが あります\p登録は 10か所 まで できます"
 	.string ""
 	.string ""
 	.string ""
@@ -711,26 +711,26 @@ SecretBase_Text_RegistryInfo:
 	.string "$"
 
 SecretBase_Text_BattleTowerShield:
-	.string "バトルタワーで {STR_VAR_1}にん かちぬいた\nきねんの {STR_VAR_2}の たて"
+	.string "バトルタワーで {STR_VAR_1}人 勝ち抜いた\n記念の {STR_VAR_2}の 盾"
 	.string "$"
 
 SecretBase_Text_ToyTV:
-	.string "ほんもの そっくりの オモチャのテレビ\nしらない ひとが みたら まちがうかも!?"
+	.string "本物 そっくりの オモチャのテレビ\n知らない 人が 見たら 間違うかも!?"
 	.string "$"
 
 SecretBase_Text_SeedotTV:
-	.string "タネボー みたいな オモチャのテレビ\nなんだか ころがりだしそう!?"
+	.string "タネボー みたいな オモチャのテレビ\n何だか 転がり出しそう!?"
 	.string "$"
 
 SecretBase_Text_SkittyTV:
-	.string "エネコ みたいな オモチャのテレビ\nなんだか あるきだしそう!?"
+	.string "エネコ みたいな オモチャのテレビ\n何だか 歩き出しそう!?"
 	.string "$"
 
 SecretBase_Text_WouldYouLikeToMoveBases:
-	.string "ひみつきちは ひとつしか つくれません!\p{STR_VAR_1} にある\nひみつきちを ひっこし しますか?"
+	.string "ひみつきちは 一つしか 作れません!\p{STR_VAR_1} にある\nひみつきちを 引っ越し しますか?"
 	.string ""
 	.string "$"
 
 SecretBase_Text_MovingCompletedUseSecretPower:
-	.string "ひっこし かんりょう!\pひみつのちからを つかいますか?"
+	.string "引っ越し 完了!\pひみつのちからを 使いますか?"
 	.string "$"

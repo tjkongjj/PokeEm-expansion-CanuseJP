@@ -106,7 +106,7 @@ PartyBathExpansion_Text_CallMaxie::
 	.string "大地を増やすよりは\n"
 	.string "よほど 有意義な仕事だろう？』$"
 PartyBathExpansion_Text_CallArchie::
-	.string "{JPN}アオギリ『よう！ おれだ！\n"
+	.string "{JPN}アオギリ『よう! おれだ!\n"
 	.string "でっけえ風呂を 掘ってやったぜ！\p"
 	.string "潜れるくらい 深くしてある。\n"
 	.string "これなら 思いっきり泳げるだろ！\p"

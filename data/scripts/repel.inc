@@ -137,16 +137,16 @@ EventScript_UseSpray::
 
 
 Text_SprayWoreOff::
-	.string "{STR_VAR_1}のこうかが きれた$"
+	.string "{STR_VAR_1}の効果が 切れた$"
 
 Text_SprayWoreOffAskUseAnother::
-	.string "{STR_VAR_1}の こうかが きれた!\n"
-	.string "つづけて つかいますか?$"
+	.string "{STR_VAR_1}の 効果が 切れた!\n"
+	.string "続けて 使いますか?$"
 
 Text_SprayWoreOffAskUseX::
-	.string "{STR_VAR_1}の こうかが きれた!\n"
-	.string "つづけて {STR_VAR_2}を つかいますか?$"
+	.string "{STR_VAR_1}の 効果が 切れた!\n"
+	.string "続けて {STR_VAR_2}を 使いますか?$"
 
 Text_SprayWoreOffUseX::
 	.string "{PLAYER}は\n"
-	.string "{STR_VAR_2}を つかった!$"
+	.string "{STR_VAR_2}を 使った!$"

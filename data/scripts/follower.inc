@@ -1,14 +1,14 @@
 gText_FollowerLovesYou::
-	.string "{STR_VAR_1}は うれしそうに\nこちらを みている!$"
+	.string "{STR_VAR_1}は 嬉しそうに\nこちらを 見ている!$"
 
 gText_FollowerLostInThought::
-	.string "{JPN}{STR_VAR_1}は なにか かんがえている$"
+	.string "{JPN}{STR_VAR_1}は 何か 考えている$"
 
 gText_FollowerDefault::
-	.string "{JPN}エラー: スクリプトが\nみつかりません$"
+	.string "{JPN}エラー: スクリプトが\n見つかりません$"
 
 gText_WantsToFly::
-	.string "{JPN}{STR_VAR_1}は そわそわしながら\nそらを みあげている\pそらをとぶを つかいますか?$"
+	.string "{JPN}{STR_VAR_1}は そわそわしながら\n空を 見上げている\pそらをとぶを 使いますか?$"
 
 EventScript_Follower::
 	lock
