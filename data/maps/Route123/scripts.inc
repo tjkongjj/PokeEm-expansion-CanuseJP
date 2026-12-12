@@ -171,27 +171,27 @@ Route123_EventScript_RematchFernando::
 	end
 
 Route123_Text_LoveGrassMonsHaveAny:
-	.string "あたし くさタイプの ポケモン\nだいすき なの！\pあなたは くさタイプの ポケモン\nもって いないの……？"
+	.string "あたし くさタイプの ポケモン\n大好き なの!\pあなたは くさタイプの ポケモン\n持って いないの……?"
 	.string "$"
 
 Route123_Text_YouLikeGrassMonsTooHaveThis:
-	.string "あら！？\pあなたも くさタイプの ポケモンが\nだいすき なのね！\pうれしいから これ あげちゃう！\nともだちの しるし よ！"
+	.string "あら!?\pあなたも くさタイプの ポケモンが\n大好き なのね!\pうれしいから これ あげちゃう!\n友達の しるし よ!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 Route123_Text_CheckTreesWithMyGrassMon:
-	.string "くさポケモンと いっしょに\nきの ようすを みてまわってるの\lいってみれば きの おいしゃさんね"
+	.string "くさポケモンと 一緒に\n木の 様子を 見てまわってるの\lいってみれば 木の お医者さんね"
 	.string "$"
 
 Route123_Text_RouteSign:
-	.string "{RIGHT_ARROW} 123ばん どうろ\n{LEFT_ARROW} 118ばん どうろ"
+	.string "{RIGHT_ARROW} 123番 道路\n{LEFT_ARROW} 118番 道路"
 	.string "$"
 
 Route123_Text_RouteSignMtPyre:
-	.string "{UP_ARROW}…… おくりびやま\nこころ よわきもの ちかよる べからず"
+	.string "{UP_ARROW}…… おくりびやま\n心 弱きもの 近寄る べからず"
 	.string "$"
 
 Route123_Text_BerryMastersHouse:
-	.string "「きのみ めいじんの いえ」$"
+	.string "「きのみ 名人の 家」$"

@@ -87,40 +87,40 @@ AquaHideout_B2F_EventScript_Grunt8::
 	end
 
 AquaHideout_B2F_Text_MattIntro:
-	.string "ウヒョヒョ……\pもう ここまで きたのか!\nおもって いたより やるな!\pだが ここまでだ!\nおれは これまでの したっぱども とは\lひとあじ ちがう!\pじかんかせぎ なんか しねえで\nおまえを コテンパンに してやるぜ!$"
+	.string "ウヒョヒョ……\pもう ここまで 来たのか!\n思って いたより やるな!\pだが ここまでだ!\nおれは これまでの 下っ端ども とは\l一味 違う!\p時間稼ぎ なんか しねえで\nおまえを コテンパンに してやるぜ!$"
 
 AquaHideout_B2F_Text_MattDefeat:
-	.string "ウヒョヒョ……\nまけちまったか……$"
+	.string "ウヒョヒョ……\n負けちまったか……$"
 
 AquaHideout_B2F_Text_OurBossGotThroughHisPreparations:
-	.string "ウヒョヒョ……!\pおれが おまえと\nあそんで やっている あいだに\lリーダーの じゅんびが ととのったぜ!$"
+	.string "ウヒョヒョ……!\pおれが おまえと\n遊んで やっている 間に\lリーダーの 準備が 整ったぜ!$"
 
 AquaHideout_B2F_Text_MattPostBattle:
-	.string "ウヒョヒョ……!\pリーダーは どこかの かいていにある\nどうくつへ しゅっぱつ したぜ!\pおいかける つもりなら ミナモの さきに\nひろがる でっかい うみを\lさがしまわって みるが いいぜ!\pそれで みつかれば いいけどな……\nウヒョヒョヒョ!$"
+	.string "ウヒョヒョ……!\pリーダーは どこかの 海底にある\n洞窟へ 出発 したぜ!\p追いかける つもりなら ミナモの 先に\n広がる でっかい 海を\l探し回って みるが いいぜ!\pそれで 見つかれば いいけどな……\nウヒョヒョヒョ!$"
 
 AquaHideout_B2F_Text_Grunt4Intro:
-	.string "わっはっは まちくたびれたぞ!\nおいらとも しょうぶ してもらおうか!$"
+	.string "わっはっは 待ちくたびれたぞ!\nおいらとも 勝負 してもらおうか!$"
 
 AquaHideout_B2F_Text_Grunt4Defeat:
-	.string "まちくたびれて\nまけて やぶれて……$"
+	.string "待ちくたびれて\n負けて 破れて……$"
 
 AquaHideout_B2F_Text_Grunt4PostBattle:
 	.string "リーダーぁ……\nこんなもんで どうでしょー!$"
 
 AquaHideout_B2F_Text_Grunt6Intro:
-	.string "アジト じまんの ワープパネル!\pいま じぶんが どこに いるのか\nわかって ないでしょ!\pそうやって つかれはてた あいてを\nたおすのが さくせん なのよ!$"
+	.string "アジト 自慢の ワープパネル!\p今 自分が どこに いるのか\n分かって ないでしょ!\pそうやって 疲れ果てた 相手を\n倒すのが 作戦 なのよ!$"
 
 AquaHideout_B2F_Text_Grunt6Defeat:
-	.string "なによっ!\nちっとも つかれてない じゃない!$"
+	.string "何よっ!\nちっとも 疲れてない じゃない!$"
 
 AquaHideout_B2F_Text_Grunt6PostBattle:
-	.string "そういえば…… マスターボールを\nどこに おいたのか わすれちゃったわ\pあれを まもっていないと\nリーダーに おこられるのよ……$"
+	.string "そういえば…… マスターボールを\nどこに 置いたのか 忘れちゃったわ\pあれを 守っていないと\nリーダーに 怒られるのよ……$"
 
 AquaHideout_B2F_Text_Grunt8Intro:
-	.string "オレが アクアだんに はいって\nまっさきに おぼえ させられたのが\lこの ワープパネルの はいれつだ!$"
+	.string "オレが アクアだんに 入って\n真っ先に 覚え させられたのが\lこの ワープパネルの 配列だ!$"
 
 AquaHideout_B2F_Text_Grunt8Defeat:
-	.string "ワープパネルの ことで\nあたまが いっぱい だったから……$"
+	.string "ワープパネルの ことで\n頭が 一杯 だったから……$"
 
 AquaHideout_B2F_Text_Grunt8PostBattle:
-	.string "これからは ポケモンしょうぶの\nコツも おぼえて おかないと なあ……$"
+	.string "これからは ポケモン勝負の\nコツも 覚えて おかないと なあ……$"

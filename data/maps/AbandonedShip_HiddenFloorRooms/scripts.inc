@@ -112,5 +112,5 @@ AbandonedShip_HiddenFloorRooms_EventScript_Trash::
 	end
 
 AbandonedShip_HiddenFloorRooms_Text_BrightShinyTrash:
-	.string "ひかっているだけの\nただの ゴミ だった……$"
+	.string "光っているだけの\nただの ゴミ だった……$"
 

@@ -26,21 +26,21 @@ MtPyre_1F_EventScript_Man::
 	end
 
 MtPyre_1F_Text_TakeThisForYourOwnGood:
-	.string "この おくりびやま には\nいろんな ものが さまよっておる……\pなにが おきるか わからん\nねんのため これを もっていきなされ"
+	.string "この おくりびやま には\n色んな ものが 彷徨っておる……\p何が 起きるか 分からん\n念のため これを 持っていきなされ"
 	.string ""
 	.string ""
 	.string "$"
 
 MtPyre_1F_Text_ExplainCleanseTag:
-	.string "きよめのおふだ をな\nポケモンに もたせて おく\pすると やせいの ポケモンが\nあんまり とびだして こなくなるぞよ"
+	.string "きよめのおふだ をな\nポケモンに 持たせて おく\pすると 野生の ポケモンが\nあんまり 飛び出して 来なくなるぞよ"
 	.string ""
 	.string "$"
 
 MtPyre_1F_Text_ComeToPayRespects:
-	.string "あなたも おはか まいりに きたの?\nずいぶんと ポケモン おもい なのね"
+	.string "あなたも お墓 参りに 来たの?\n随分と ポケモン 想い なのね"
 	.string ""
 	.string "$"
 
 MtPyre_1F_Text_RestingPlaceOfZigzagoon:
-	.string "ここには ぼくが たいせつに していた\nジグザグマが やすらかに ねむってる……"
+	.string "ここには 僕が 大切に していた\nジグザグマが 安らかに 眠ってる……"
 	.string "$"

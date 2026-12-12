@@ -370,157 +370,157 @@ MossdeepCity_Gym_EventScript_RedFloorSwitch::
 	end
 
 MossdeepCity_Gym_Text_GymGuideAdvice:
-	.string "げんき しとぉや!!\nチャンピオンを めざす {PLAYER}!!\pこのジムの ジムリーダーは\nエスパータイプの ポケモンつかい!\pかくとうタイプや どくタイプの\nポケモンで いどむと\lものすごい ダメージを くらうぞ!\pしかも ばつぐんの\nコンビネーションで せめてくる!\pだから きみも かつために ポケモンとの\nきずなを きばって みせて やれ!$"
+	.string "元気 しとぉや!!\nチャンピオンを 目指す {PLAYER}!!\pこのジムの ジムリーダーは\nエスパータイプの ポケモン使い!\pかくとうタイプや どくタイプの\nポケモンで 挑むと\lものすごい ダメージを くらうぞ!\pしかも 抜群の\nコンビネーションで 攻めてくる!\pだから 君も 勝つために ポケモンとの\n絆を 気張って みせて やれ!$"
 
 MossdeepCity_Gym_Text_GymGuidePostVictory:
-	.string "こりゃあ たまげた!!\nきみは すごか トレーナーだ!$"
+	.string "こりゃあ たまげた!!\n君は すごか トレーナーだ!$"
 
 MossdeepCity_Gym_Text_PrestonIntro:
-	.string "しょうぶは こころの つよさで きまる\nこころ よわき ものは かてない!$"
+	.string "勝負は 心の 強さで 決まる\n心 弱き ものは 勝てない!$"
 
 MossdeepCity_Gym_Text_PrestonDefeat:
-	.string "まけたか!\nオレも きたえ なおさねばっ!$"
+	.string "負けたか!\nオレも 鍛え 直さねばっ!$"
 
 MossdeepCity_Gym_Text_PrestonPostBattle:
-	.string "まよった ほうが まける\nオレからの ちゅうこくだ!$"
+	.string "迷った ほうが 負ける\nオレからの 忠告だ!$"
 
 MossdeepCity_Gym_Text_VirgilIntro:
-	.string "キミの さいのうを みせて もらおうか!$"
+	.string "キミの 才能を 見せて もらおうか!$"
 
 MossdeepCity_Gym_Text_VirgilDefeat:
-	.string "すばらしい さいのうの もちぬしだ!$"
+	.string "素晴らしい 才能の 持ち主だ!$"
 
 MossdeepCity_Gym_Text_VirgilPostBattle:
-	.string "よのなかに てんさいが いるならば\nここの ジムリーダーが そうだ……\pだが もしかすると キミの ほうが\nさいのうは うえかも しれない……$"
+	.string "世の中に 天才が いるならば\nここの ジムリーダーが そうだ……\pだが もしかすると キミの ほうが\n才能は 上かも しれない……$"
 
 MossdeepCity_Gym_Text_BlakeIntro:
-	.string "ふふふ……\nねんりきで モンスターボールを\lくうちゅうに うかせて みせよう……\pうおおぉぉぉぉぉ……!\p…… …… ……\n…… …… ……\pちょうしの わるい ときも ある……$"
+	.string "ふふふ……\n念力で モンスターボールを\l空中に 浮かせて みせよう……\pうおおぉぉぉぉぉ……!\p…… …… ……\n…… …… ……\p調子の 悪い ときも ある……$"
 
 MossdeepCity_Gym_Text_BlakeDefeat:
-	.string "ポケモン しょうぶも\nちょうし わりーっ!$"
+	.string "ポケモン 勝負も\n調子 わりーっ!$"
 
 MossdeepCity_Gym_Text_BlakePostBattle:
-	.string "モンスターボールは おおきすぎた\nこの わたぼこり なら ぜったいに……\pふううううううっ……!\p…… …… ……\n…… …… ……\pちがうぞ!\nはないきで とばして なんか いないぞ!$"
+	.string "モンスターボールは 大きすぎた\nこの 綿ぼこり なら 絶対に……\pふううううううっ……!\p…… …… ……\n…… …… ……\p違うぞ!\n鼻息で 飛ばして なんか いないぞ!$"
 
 MossdeepCity_Gym_Text_HannahIntro:
-	.string "あなたが アタシに まけた としても\nおちこまない ことね!\pあなたが よわい わけじゃ なくて\nアタシが つよすぎる からよ!$"
+	.string "あなたが アタシに 負けた としても\n落ち込まない ことね!\pあなたが 弱い わけじゃ なくて\nアタシが 強すぎる からよ!$"
 
 MossdeepCity_Gym_Text_HannahDefeat:
-	.string "あなたは さらに つよすぎた!$"
+	.string "あなたは さらに 強すぎた!$"
 
 MossdeepCity_Gym_Text_HannahPostBattle:
-	.string "まけたから って クヨクヨ しないわ\nもっと しゅぎょう すれば いいんだもの!\pまえむきな ところが アタシの とりえ!$"
+	.string "負けたから って クヨクヨ しないわ\nもっと 修行 すれば いいんだもの!\p前向きな ところが アタシの 取り柄!$"
 
 MossdeepCity_Gym_Text_SamanthaIntro:
-	.string "みえる……\nあなたの みらいが みえる……\pわたくしに かてたら\nあなたの みらいを おしえて あげる!$"
+	.string "見える……\nあなたの 未来が 見える……\pわたくしに 勝てたら\nあなたの 未来を 教えて あげる!$"
 
 MossdeepCity_Gym_Text_SamanthaDefeat:
-	.string "まいりました……!$"
+	.string "参りました……!$"
 
 MossdeepCity_Gym_Text_SamanthaPostBattle:
-	.string "あなたと ジムリーダーさまの しょうぶ……\nものすごく はげしい てんかい……\pけっかは……\nわたくしの くちからは いえない……!$"
+	.string "あなたと ジムリーダーさまの 勝負……\nものすごく 激しい 展開……\p結果は……\nわたくしの 口からは 言えない……!$"
 
 MossdeepCity_Gym_Text_MauraIntro:
-	.string "あなたが これまで あゆんできた みちのり\nあなたが けいけん してきた ことがら\pすべてを ぶつけて きなさい!$"
+	.string "あなたが これまで 歩んできた 道のり\nあなたが 経験 してきた 事柄\pすべてを ぶつけて きなさい!$"
 
 MossdeepCity_Gym_Text_MauraDefeat:
-	.string "すばらしい みちのり だわ……!$"
+	.string "素晴らしい 道のり だわ……!$"
 
 MossdeepCity_Gym_Text_MauraPostBattle:
-	.string "がんばった ものには あかるい みらいが\nなまけた ものには ぜつぼうの あしたが\pいんがおうほう……\nすべては じぶんに はねかえる ものよ……$"
+	.string "頑張った ものには 明るい 未来が\n怠けた ものには 絶望の 明日が\p因果応報……\nすべては 自分に 跳ね返る ものよ……$"
 
 MossdeepCity_Gym_Text_SylviaIntro:
-	.string "いのちを けずって でも\nこの しょうぶ かってみせるわ……!$"
+	.string "命を 削って でも\nこの 勝負 勝ってみせるわ……!$"
 
 MossdeepCity_Gym_Text_SylviaDefeat:
-	.string "あなたは\nおそろしい ことを……$"
+	.string "あなたは\n恐ろしい ことを……$"
 
 MossdeepCity_Gym_Text_SylviaPostBattle:
-	.string "あたしに かったわね……\nなにが おきても しらないわよ……!$"
+	.string "あたしに 勝ったわね……\n何が 起きても 知らないわよ……!$"
 
 MossdeepCity_Gym_Text_NateIntro:
-	.string "ほっほっほ\pエスパータイプの てごわさを\nあなたに おしえて さしあげましょう$"
+	.string "ほっほっほ\pエスパータイプの 手強さを\nあなたに 教えて さしあげましょう$"
 
 MossdeepCity_Gym_Text_NateDefeat:
-	.string "こ これは これは!\nすばらしい たたかいかた ですな$"
+	.string "こ これは これは!\n素晴らしい 戦い方 ですな$"
 
 MossdeepCity_Gym_Text_NatePostBattle:
-	.string "わ わたくしは どんなに まけても\nとりみだしは しませんから$"
+	.string "わ わたくしは どんなに 負けても\n取り乱しは しませんから$"
 
 MossdeepCity_Gym_Text_KathleenIntro:
-	.string "おそろしいめに あわせて やろうかーっ!$"
+	.string "恐ろしい目に 遭わせて やろうかーっ!$"
 
 MossdeepCity_Gym_Text_KathleenDefeat:
 	.string "いやあああーっ!$"
 
 MossdeepCity_Gym_Text_KathleenPostBattle:
-	.string "あなたの げんきが うつるわ\nはやく いっちゃいなさいよ!$"
+	.string "あなたの 元気が 移るわ\n早く 行っちゃいなさいよ!$"
 
 MossdeepCity_Gym_Text_CliffordIntro:
-	.string "としより だからと いって\nあまく みて もらっては こまりますよ$"
+	.string "年寄り だからと 言って\n甘く 見て もらっては 困りますよ$"
 
 MossdeepCity_Gym_Text_CliffordDefeat:
-	.string "あふれる わかさを かんじる!$"
+	.string "溢れる 若さを 感じる!$"
 
 MossdeepCity_Gym_Text_CliffordPostBattle:
-	.string "この ジムの リーダーも そりゃもう!\nわかくて げんき はつらつ ですぞ$"
+	.string "この ジムの リーダーも そりゃもう!\n若くて 元気 はつらつ ですぞ$"
 
 MossdeepCity_Gym_Text_MaceyIntro:
-	.string "まだよ\nまだ ジムリーダーには あわせないわよ!$"
+	.string "まだよ\nまだ ジムリーダーには 会わせないわよ!$"
 
 MossdeepCity_Gym_Text_MaceyDefeat:
-	.string "ちょっと! なんなの その つよさ!$"
+	.string "ちょっと! 何なの その 強さ!$"
 
 MossdeepCity_Gym_Text_MaceyPostBattle:
-	.string "フン あんたは つよいけど\nエスパーむき では ないわ!\lなんだか たたかいかたが がさつ だもん!$"
+	.string "フン あんたは 強いけど\nエスパー向き では ないわ!\l何だか 戦い方が がさつ だもん!$"
 
 MossdeepCity_Gym_Text_NicholasIntro:
-	.string "うぉーっし! おれの\nスーパーポケモンしょうぶつよいパワー を\lうけて みろーっ!$"
+	.string "うぉーっし! おれの\nスーパーポケモン勝負強いパワー を\l受けて みろーっ!$"
 
 MossdeepCity_Gym_Text_NicholasDefeat:
 	.string "やられたあああ!$"
 
 MossdeepCity_Gym_Text_NicholasPostBattle:
-	.string "よし! つぎは\nスペシャルポケモンまけないパワー でも\lかいはつ するかな?$"
+	.string "よし! 次は\nスペシャルポケモン負けないパワー でも\l開発 するかな?$"
 
 MossdeepCity_Gym_Text_TateAndLizaIntro:
-	.string "フウ『へへへ…… ジムリーダーが\pラン『ふふふ…… ジムリーダーが\pフウ『ふたりも いるんで おどろいた?\nラン『ふたりも いるんで おどろいた?\pフウ『ぼくたち ふたご!\nラン『あたしたち ふたご!\pフウ『なにも ことばに しなくても\nラン『おたがいの かんがえて いることが\pフウ『あたまの なかに うかぶから\nラン『つうじあうことが できるのヨ!\pフウ『そんな ぼくたちの コンビネーション\nラン『きみに やぶることが できる?$"
+	.string "フウ『へへへ…… ジムリーダーが\pラン『ふふふ…… ジムリーダーが\pフウ『二人も いるんで おどろいた?\nラン『二人も いるんで おどろいた?\pフウ『ぼくたち ふたご!\nラン『あたしたち ふたご!\pフウ『何も 言葉に しなくても\nラン『おたがいの 考えて いることが\pフウ『頭の 中に うかぶから\nラン『通じ合うことが できるのヨ!\pフウ『そんな ぼくたちの コンビネーション\nラン『きみに やぶることが できる?$"
 
 MossdeepCity_Gym_Text_TateAndLizaDefeat:
-	.string "フウ『ぼっ ぼくたちの\nラン『コンビネーションが……!\pフウ『やぶれた からには しかたない\nラン『まけを みとめて これを あげるヨ!$"
+	.string "フウ『ぼっ ぼくたちの\nラン『コンビネーションが……!\pフウ『やぶれた からには しかたない\nラン『負けを みとめて これを あげるヨ!$"
 
 MossdeepCity_Gym_Text_ReceivedMindBadge:
 	.string "{PLAYER}は フウと ランから\nマインドバッジを もらった!$"
 
 MossdeepCity_Gym_Text_ExplainMindBadgeTakeThis:
-	.string "フウ『マインドバッジには ポケモンの\nとくこうと とくぼうを たかめる\lこうかが ひめられている!\pラン『それから ダイビング という\nひでんわざも つかえるように なるヨ!\pフウ『あと これも もっていきなよ!$"
+	.string "フウ『マインドバッジには ポケモンの\nとくこうと とくぼうを 高める\lこうかが ひめられている!\pラン『それから ダイビング という\nひでんわざも 使えるように なるヨ!\pフウ『あと これも 持っていきなよ!$"
 
 MossdeepCity_Gym_Text_ExplainCalmMind:
-	.string "フウ『その わざマシン04には\nラン『めいそうが はいってるヨ!\pフウ『ポケモンの とくこうと\nラン『ポケモンの とくぼうを\pフウ『たかめてくれる わざ なんだ!\nラン『エスパーポケモンに ぴったりだヨ!\p…… …… ……$"
+	.string "フウ『その わざマシン04には\nラン『めいそうが 入ってるヨ!\pフウ『ポケモンの とくこうと\nラン『ポケモンの とくぼうを\pフウ『高めてくれる わざ なんだ!\nラン『エスパーポケモンに ぴったりだヨ!\p…… …… ……$"
 
 MossdeepCity_Gym_Text_RegisteredTateAndLiza:
-	.string "ジムリーダー フウとランを\nポケナビに とうろく した!$"
+	.string "ジムリーダー フウとランを\nポケナビに 登録 した!$"
 
 MossdeepCity_Gym_Text_TateAndLizaPostBattle:
-	.string "フウ『きょうだいの きずな より\nきみと ポケモンとの きずなの ほうが\lはるかに つよかった みたいだね……\pラン『あなたなら もっと つよくなれる!\nたたかった あたしたちには わかるわ!$"
+	.string "フウ『兄弟の きずな より\nきみと ポケモンとの きずなの ほうが\lはるかに 強かった みたいだね……\pラン『あなたなら もっと 強くなれる!\n戦った あたしたちには 分かるわ!$"
 
 MossdeepCity_Gym_Text_TateAndLizaNeedTwoMons:
-	.string "フウ『へへへ…… ジムリーダーが\pラン『ふたりも いるんで おどろいた?\pフウ『あら? たたかえる ポケモンが\nラン『いっぴき しか いないヨ!\pフウ『それでは たたかえないね!\nラン『しょうぶを たのしみたいから\lもっと ポケモン つれてきてヨ!$"
+	.string "フウ『へへへ…… ジムリーダーが\pラン『二人も いるんで おどろいた?\pフウ『あら? 戦える ポケモンが\nラン『いっぴき しか いないヨ!\pフウ『それでは 戦えないね!\nラン『しょうぶを 楽しみたいから\lもっと ポケモン 連れてきてヨ!$"
 
 MossdeepCity_Gym_Text_GymStatue:
 	.string "トクサネシティ ポケモンジム$"
 
 MossdeepCity_Gym_Text_GymStatueCertified:
-	.string "トクサネシティ ポケモンジム\pフウ ラン にんてい トレーナー!\n{PLAYER}$"
+	.string "トクサネシティ ポケモンジム\pフウ ラン 認定 トレーナー!\n{PLAYER}$"
 
 MossdeepCity_Gym_Text_TateAndLizaPreRematch:
-	.string "フウ『ポケモンは……\nラン『ポケモンは……\pフウ『くみあわせを かえると\nラン『たたかいかたも かわるよね\pフウ『でも ぼくは……\nラン『でも あたしは……\pフウ『いつでも ランと いっしょ!\nラン『いつでも フウと いっしょ!\pフウ『ぼくたちの コンビネーション\nラン『なんどでも みせて あげるわ!$"
+	.string "フウ『ポケモンは……\nラン『ポケモンは……\pフウ『組み合わせを 変えると\nラン『戦い方も 変わるよね\pフウ『でも ぼくは……\nラン『でも あたしは……\pフウ『いつでも ランと いっしょ!\nラン『いつでも フウと いっしょ!\pフウ『ぼくたちの コンビネーション\nラン『なんどでも 見せて あげるわ!$"
 
 MossdeepCity_Gym_Text_TateAndLizaRematchDefeat:
-	.string "フウ『きみと ポケモンって\nラン『まるで きょうだい みたい!$"
+	.string "フウ『きみと ポケモンって\nラン『まるで 兄弟 みたい!$"
 
 MossdeepCity_Gym_Text_TateAndLizaPostRematch:
-	.string "フウ『なんど たおされたって\nまた たちなおって みせるからね!\pラン『だって あたしたち ふたり\nちからを あわせて がんばれるもの!$"
+	.string "フウ『なんど たおされたって\nまた 立ち直って みせるからね!\pラン『だって あたしたち 二人\n力を 合わせて がんばれるもの!$"
 
 MossdeepCity_Gym_Text_TateAndLizaRematchNeedTwoMons:
-	.string "フウ『また ぼくたちと……\nラン『また あたしたちと……\pフウ『しょうぶを しに きてくれたんだね\nラン『しょうぶを しに きてくれたんだね\pフウ『でも……\nラン『あなた たたかえる ポケモンを\pフウ『1ひきしか もって いないよ!\nラン『1ひきしか もって いないわ!\pフウ『できれば 2ひき いじょうの\nラン『ポケモンを もって また きてね!$"
+	.string "フウ『また ぼくたちと……\nラン『また あたしたちと……\pフウ『しょうぶを しに 来てくれたんだね\nラン『しょうぶを しに 来てくれたんだね\pフウ『でも……\nラン『あなた 戦える ポケモンを\pフウ『1ひきしか 持って いないよ!\nラン『1ひきしか 持って いないわ!\pフウ『できれば 2ひき 以上の\nラン『ポケモンを 持って また 来てね!$"

@@ -33,39 +33,39 @@ MtPyre_3F_EventScript_RematchGabrielle::
 	end
 
 MtPyre_3F_Text_WilliamIntro:
-	.string "れいげん あらたかな やまの ちからで\nサイコパワーの アップした わたしに\lこどもの おまえが かてるかな!?$"
+	.string "霊験 あらたかな 山の 力で\nサイコパワーの アップした わたしに\l子供の おまえが 勝てるかな!?$"
 
 MtPyre_3F_Text_WilliamDefeat:
 	.string "アップ アップ……$"
 
 MtPyre_3F_Text_WilliamPostBattle:
-	.string "わたしの サイコパワーは かくじつに\nつよく なっている はずなのに……"
+	.string "わたしの サイコパワーは 確実に\n強く なっている はずなのに……"
 	.string "$"
 
 MtPyre_3F_Text_KaylaIntro:
-	.string "おほほほほっ!\pここは あなたの ような こどもが\nくる ばしょ では ないのよっ!"
+	.string "おほほほほっ!\pここは あなたの ような 子供が\n来る 場所 では ないのよっ!"
 	.string ""
 	.string "$"
 
 MtPyre_3F_Text_KaylaDefeat:
-	.string "あっさり まけたわっ……!$"
+	.string "あっさり 負けたわっ……!$"
 
 MtPyre_3F_Text_KaylaPostBattle:
-	.string "まだまだ しゅぎょうが たりないのね……\nさんちょうを めざすわよ……!\pファイト! わたし!"
+	.string "まだまだ 修行が 足りないのね……\n山頂を 目指すわよ……!\pファイト! わたし!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 MtPyre_3F_Text_GabrielleIntro:
-	.string "あなたは なぜ ここへ……?$"
+	.string "あなたは 何故 ここへ……?$"
 
 MtPyre_3F_Text_GabrielleDefeat:
-	.string "すごいわ!\nあなたは すてきな トレーナーさんね"
+	.string "すごいわ!\nあなたは 素敵な トレーナーさんね"
 	.string "$"
 
 MtPyre_3F_Text_GabriellePostBattle:
-	.string "いまはもう いない ポケモン\nいま いっしょに いる ポケモン\pそれに\nこれから であう ポケモン……\pすべて たいせつな ポケモン なのよ\nおぼえて おいて くださいね"
+	.string "今はもう いない ポケモン\n今 一緒に いる ポケモン\pそれに\nこれから 出会う ポケモン……\pすべて 大切な ポケモン なのよ\n覚えて おいて くださいね"
 	.string ""
 	.string ""
 	.string ""
@@ -73,21 +73,21 @@ MtPyre_3F_Text_GabriellePostBattle:
 	.string "$"
 
 MtPyre_3F_Text_GabrielleRegister:
-	.string "あなたの ポケモンが そだったら\nみてみたいわ……\lさあ ポケナビを だして"
+	.string "あなたの ポケモンが 育ったら\n見てみたいわ……\lさあ ポケナビを 出して"
 	.string ""
 	.string "$"
 
 MtPyre_3F_Text_GabrielleRematchIntro:
-	.string "あら あなたは……\nそだてた ポケモン みせてくれるの?"
+	.string "あら あなたは……\n育てた ポケモン 見せてくれるの?"
 	.string ""
 	.string "$"
 
 MtPyre_3F_Text_GabrielleRematchDefeat:
-	.string "ほんとうに すごいわ!\nあなたは すてきね"
+	.string "本当に すごいわ!\nあなたは 素敵ね"
 	.string "$"
 
 MtPyre_3F_Text_GabriellePostRematch:
-	.string "いまはもう いない ポケモン\nいま いっしょに いる ポケモン\pそれに\nこれから であう ポケモン……\pすべて たいせつな ポケモン なのよ\nおぼえて くれて いたのね"
+	.string "今はもう いない ポケモン\n今 一緒に いる ポケモン\pそれに\nこれから 出会う ポケモン……\pすべて 大切な ポケモン なのよ\n覚えて くれて いたのね"
 	.string ""
 	.string ""
 	.string ""

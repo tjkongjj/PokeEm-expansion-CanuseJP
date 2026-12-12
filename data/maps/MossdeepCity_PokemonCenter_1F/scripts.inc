@@ -24,7 +24,7 @@ MossdeepCity_PokemonCenter_1F_EventScript_Girl::
 	end
 
 MossdeepCity_PokemonCenter_1F_Text_GymLeaderDuoFormidable:
-	.string "この まちの ジムリーダー\nなんといっても あの コンビネーションは\lさいこう! さすが! って かんじよ$"
+	.string "この 町の ジムリーダー\n何といっても あの コンビネーションは\l最高! さすが! って 感じよ$"
 
 MossdeepCity_PokemonCenter_1F_Text_AbilitiesMightChangeMoves:
-	.string "ポケモンの とくせいに よっては\nわざの いりょくが かわったり\lまったく きかなかったり するよ!$"
+	.string "ポケモンの とくせいに よっては\nわざの 威力が 変わったり\l全く きかなかったり するよ!$"

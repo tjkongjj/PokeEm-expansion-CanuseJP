@@ -9,16 +9,16 @@ MtPyre_4F_EventScript_Tasha::
 	end
 
 MtPyre_4F_Text_TashaIntro:
-	.string "こわいものが すきで……\nすきで すきで たまらない……\pあたし ここに いると\nこわくて ふるえるの……"
+	.string "怖いものが 好きで……\n好きで 好きで たまらない……\pあたし ここに いると\n怖くて 震えるの……"
 	.string ""
 	.string ""
 	.string "$"
 
 MtPyre_4F_Text_TashaDefeat:
-	.string "まけるのは きらい……$"
+	.string "負けるのは 嫌い……$"
 
 MtPyre_4F_Text_TashaPostBattle:
-	.string "こわいもの みたさで\nここから はなれられないの……\pねえ……\nあなたも いっしょに いない……?"
+	.string "怖いもの 見たさで\nここから 離れられないの……\pねえ……\nあなたも 一緒に いない……?"
 	.string ""
 	.string ""
 	.string "$"

@@ -28,17 +28,17 @@ PacifidlogTown_House4_EventScript_No::
 	end
 
 PacifidlogTown_House4_Text_PeopleSawHighFlyingPokemon:
-	.string "ホウエンの そらたかくを とんでいく\nポケモンを みた! って ひとが いるけど\pずっと とびまわって いるのかしら?\nどこかで やすんだり しそうだけど$"
+	.string "ホウエンの 空高くを 飛んでいく\nポケモンを 見た! って 人が いるけど\pずっと 飛び回って いるのかしら?\nどこかで 休んだり しそうだけど$"
 
 PacifidlogTown_House4_Text_SkyPokemon:
-	.string "おそらの ポケモン!\nおそらの ポケモン!$"
+	.string "お空の ポケモン!\nお空の ポケモン!$"
 
 PacifidlogTown_House4_Text_WhereDidYouComeFrom:
-	.string "きみ どこから きたの?$"
+	.string "きみ どこから 来たの?$"
 
 PacifidlogTown_House4_Text_YesTown:
-	.string "はい……?\nハイ… タウン……?\pしらないなぁ そんな まち$"
+	.string "はい……?\nハイ… タウン……?\p知らないなぁ そんな 町$"
 
 PacifidlogTown_House4_Text_YouHaveToComeFromSomewhere:
-	.string "いいえ って そんな……\nどこからも きてない はずが ないでしょ\pま まさか きみ……\nうみの そこで うまれた とか……?$"
+	.string "いいえ って そんな……\nどこからも 来てない はずが ないでしょ\pま まさか きみ……\n海の 底で 生まれた とか……?$"
 

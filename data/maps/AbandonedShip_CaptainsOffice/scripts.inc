@@ -23,11 +23,11 @@ AbandonedShip_CaptainsOffice_EventScript_ThisIsSSCactus::
 	end
 
 AbandonedShip_CaptainsOffice_Text_NoSuccessFindingScanner:
-	.string "クスノキ かんちょうに たのまれてね\nこのふねの ちょうさを しているんだ\pついでに たんちきを さがしてきて\nほしいって いわれたんだけど\lみあたらないなあ……$"
+	.string "クスノキ 艦長に 頼まれてね\nこの船の 調査を しているんだ\pついでに たんちきを 探してきて\n欲しいって 言われたんだけど\l見当たらないなあ……$"
 
 AbandonedShip_CaptainsOffice_Text_OhCanYouDeliverScanner:
-	.string "あ! たんちき じゃないか!\p……よかったら それ\nクスノキ かんちょうに\lわたしてきて くれないかなあ\pもうすこし このふね しらべたいんだ$"
+	.string "あ! たんちき じゃないか!\p……良かったら それ\nクスノキ 艦長に\l渡してきて くれないかなあ\pもう少し この船 調べたいんだ$"
 
 AbandonedShip_CaptainsOffice_Text_ThisIsSSCactus:
-	.string "この ふねは カクタスごうと いってね\nちょいと むかしの ふね らしいんだ$"
+	.string "この 船は カクタス号と 言ってね\nちょいと 昔の 船 らしいんだ$"
 

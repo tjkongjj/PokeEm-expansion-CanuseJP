@@ -132,17 +132,17 @@ AbandonedShip_HiddenFloorCorridors_EventScript_TheDoorIsOpen::
 	end
 
 AbandonedShip_HiddenFloorCorridors_Text_Rm1DoorIsLocked:
-	.string "カギが かかっている\pとびらには 1ごうしつと かかれている$"
+	.string "カギが かかっている\p扉には 1号室と 書かれている$"
 
 AbandonedShip_HiddenFloorCorridors_Text_Rm2DoorIsLocked:
-	.string "カギが かかっている\pとびらには 2ごうしつと かかれている$"
+	.string "カギが かかっている\p扉には 2号室と 書かれている$"
 
 AbandonedShip_HiddenFloorCorridors_Text_Rm4DoorIsLocked:
-	.string "カギが かかっている\pとびらには 4ごうしつと かかれている$"
+	.string "カギが かかっている\p扉には 4号室と 書かれている$"
 
 AbandonedShip_HiddenFloorCorridors_Text_Rm6DoorIsLocked:
-	.string "カギが かかっている\pとびらには 6ごうしつと かかれている$"
+	.string "カギが かかっている\p扉には 6号室と 書かれている$"
 
 AbandonedShip_HiddenFloorCorridors_Text_InsertedKey:
-	.string "{PLAYER}は\nカギを つかった!\pさしこんだ カギは ぬけなくなったが\nとびらは ひらいた!$"
+	.string "{PLAYER}は\nカギを 使った!\p差し込んだ カギは 抜けなくなったが\n扉は 開いた!$"
 

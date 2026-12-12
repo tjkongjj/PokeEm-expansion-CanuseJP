@@ -11,5 +11,5 @@ AbandonedShip_Rooms_B1F_EventScript_FatMan::
 	end
 
 AbandonedShip_Rooms_B1F_Text_GettingQueasy:
-	.string "うぅ……\pなんだか ふねの なかに いるだけで\nよってきちゃった……\pふねは ちっとも うごいてないのに……$"
+	.string "うぅ……\p何だか 船の 中に いるだけで\n酔ってきちゃった……\p船は ちっとも 動いてないのに……$"
 

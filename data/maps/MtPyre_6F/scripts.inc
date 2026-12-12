@@ -28,41 +28,41 @@ MtPyre_6F_EventScript_Cedric::
 	end
 
 MtPyre_6F_Text_ValerieIntro:
-	.string "ここに いると……\nなにかの ちからが はいってくるの……"
+	.string "ここに いると……\n何かの 力が 入ってくるの……"
 	.string "$"
 
 MtPyre_6F_Text_ValerieDefeat:
-	.string "ちからが ぬけていく……$"
+	.string "力が 抜けていく……$"
 
 MtPyre_6F_Text_ValeriePostBattle:
-	.string "ここに ねむっている ポケモンたちの\nちからが はいって くるのかもよ……?"
+	.string "ここに 眠っている ポケモンたちの\n力が 入って くるのかもよ……?"
 	.string "$"
 
 MtPyre_6F_Text_ValerieRegister:
-	.string "ふふふふ しょうぶには まけたけど\nわたし…… こんな ことが できるの……\pあなたの ポケナビに いっさい てを\nふれなくても…… きえーいっ……!"
+	.string "ふふふふ 勝負には 負けたけど\nわたし…… こんな ことが できるの……\pあなたの ポケナビに 一切 手を\n触れなくても…… きえーいっ……!"
 	.string ""
 	.string ""
 	.string "$"
 
 MtPyre_6F_Text_ValerieRematchIntro:
-	.string "あなたの うしろ……\nなにが いるの……?"
+	.string "あなたの 後ろ……\n何が いるの……?"
 	.string "$"
 
 MtPyre_6F_Text_ValerieRematchDefeat:
-	.string "なにかが きえたわ……$"
+	.string "何かが 消えたわ……$"
 
 MtPyre_6F_Text_ValeriePostRematch:
-	.string "ここに ねむっている ポケモンたち……\nときどき あそんでいる みたいなの……"
+	.string "ここに 眠っている ポケモンたち……\n時々 遊んでいる みたいなの……"
 	.string "$"
 
 MtPyre_6F_Text_CedricIntro:
-	.string "きみ まいごなのか?\nおれが きた からには あんしんだ!"
+	.string "君 迷子なのか?\nおれが 来た からには 安心だ!"
 	.string "$"
 
 MtPyre_6F_Text_CedricDefeat:
-	.string "まいご じゃ なかったか?$"
+	.string "迷子 じゃ なかったか?$"
 
 MtPyre_6F_Text_CedricPostBattle:
-	.string "まいごの トレーナーは あわてて いるから\nかてる きが するんだよな\pずるいから もう やめとくよ……"
+	.string "迷子の トレーナーは 慌てて いるから\n勝てる 気が するんだよな\p狡いから もう やめとくよ……"
 	.string ""
 	.string "$"

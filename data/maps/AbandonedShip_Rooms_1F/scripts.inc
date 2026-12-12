@@ -32,35 +32,35 @@ AbandonedShip_Rooms_1F_EventScript_ThaliaRematch::
 	end
 
 AbandonedShip_Rooms_1F_Text_TakingALookAround:
-	.string "こういった ふねは めずらしいので\nけんがく しておるのですよ\pフムフム……\nほかにも へやが ありそうですな$"
+	.string "こういった 船は 珍しいので\n見学 しておるのですよ\pフムフム……\n他にも 部屋が ありそうですな$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaIntro:
-	.string "あら こんな ところまで きて\nキミも ものずきね!$"
+	.string "あら こんな ところまで 来て\nキミも 物好きね!$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaDefeat:
-	.string "ものずき だけじゃ なくて\nつよいのか……$"
+	.string "物好き だけじゃ なくて\n強いのか……$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaPostBattle:
-	.string "となりのへやの おじさん\nけんがく だなんて あやしいわ\pわたしに きが あるんじゃない かしら$"
+	.string "隣の部屋の おじさん\n見学 だなんて 怪しいわ\pわたしに 気が あるんじゃない かしら$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaRegister:
-	.string "つよい トレーナーの キミを\nきねんに とうろく させて ちょうだいね!$"
+	.string "強い トレーナーの キミを\n記念に 登録 させて ちょうだいね!$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaRematchIntro:
-	.string "こんな ところまで なんども きて\nほんとに ものずきね キミって!$"
+	.string "こんな ところまで 何度も 来て\n本当に 物好きね キミって!$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaRematchDefeat:
-	.string "ちょっと つよすぎない?$"
+	.string "ちょっと 強すぎない?$"
 
 AbandonedShip_Rooms_1F_Text_ThaliaPostRematch:
-	.string "あの おじさん ぜったい\nわたしの ことを みているのよ!\lわざとらしすぎるわ!$"
+	.string "あの おじさん 絶対\nわたしの ことを 見ているのよ!\lわざとらしすぎるわ!$"
 
 AbandonedShip_Rooms_1F_Text_DemetriusIntro:
-	.string "わーっ!\nみつかった…… って あれ?$"
+	.string "わーっ!\n見つかった…… って あれ?$"
 
 AbandonedShip_Rooms_1F_Text_DemetriusDefeat:
-	.string "なんだ\nかあちゃん じゃ なかったのか$"
+	.string "何だ\nかあちゃん じゃ なかったのか$"
 
 AbandonedShip_Rooms_1F_Text_DemetriusPostBattle:
-	.string "かあちゃんに しかられて\nここまで にげて きたんだ\lボクが ここに いるのは ないしょだぞ!$"
+	.string "かあちゃんに しかられて\nここまで 逃げて 来たんだ\lボクが ここに いるのは ないしょだぞ!$"
 

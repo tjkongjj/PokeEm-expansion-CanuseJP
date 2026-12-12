@@ -91,35 +91,35 @@ PacifidlogTown_House2_EventScript_UnhappyAzurill::
 	end
 
 PacifidlogTown_House2_Text_ChairmansYoungerBrotherOnVacation:
-	.string "ウォッホン!!\pわしが ポケモン だいすきクラブで\nいちばーん えらい かいちょうの……\pおとうと ですぞ!\pまあ ここで ポケモンと いっしょに\nバカンスを たのしんで おるのですな!$"
+	.string "ウォッホン!!\pわしが ポケモン 大好きクラブで\nいちばーん 偉い 会長の……\p弟 ですぞ!\pまあ ここで ポケモンと 一緒に\nバカンスを 楽しんで おるのですな!$"
 
 PacifidlogTown_House2_Text_AhYourPokemon:
-	.string "ほう!\nきみの ポケモン……$"
+	.string "ほう!\n君の ポケモン……$"
 
 PacifidlogTown_House2_Text_AdoringPokemonTakeThis:
-	.string "とっても なついて いますなあ\pそんな かわいらしい ポケモンには\nこの わざマシン どうですかな?$"
+	.string "とっても 懐いて いますなあ\pそんな かわいらしい ポケモンには\nこの わざマシン どうですかな?$"
 
 PacifidlogTown_House2_Text_PutInSomeMoreEffort:
-	.string "ふむう……\nわるくは ないんだが よくもない……\pおやの トレーナーである きみの\nどりょくが ひつよう ですな!$"
+	.string "ふむう……\n悪くは ないんだが 良くもない……\p親の トレーナーである 君の\n努力が 必要 ですな!$"
 
 PacifidlogTown_House2_Text_ViciousPokemonTakeThis:
-	.string "なんだか めつきが わるいですのう\pそんな こわそうな ポケモンには\nこの わざマシン どうですかな?$"
+	.string "何だか 目つきが 悪いですのう\pそんな 怖そうな ポケモンには\nこの わざマシン どうですかな?$"
 
 PacifidlogTown_House2_Text_ExplainReturnFrustration:
-	.string "ポケモンの なつきぐあいが たかいと\nおんがえしの いりょくも たかくなる\pなつきぐあいが ひくいと\nやつあたりの いりょくが つよまるんだよ!$"
+	.string "ポケモンの 懐き具合が 高いと\nおんがえしの 威力も 高くなる\p懐き具合が 低いと\nやつあたりの 威力が 強まるんだよ!$"
 
 PacifidlogTown_House2_Text_GetGoodTMInXDays:
-	.string "そうそう あと{STR_VAR_1}にち たてば\nいい わざマシンが てに はいるんだよ!\pそのとき また あそびに きたまえ!\nきみの ポケモンに あった\lすてきな わざマシンを あげるから$"
+	.string "そうそう 後{STR_VAR_1}日 経てば\nいい わざマシンが 手に 入るんだよ!\pそのとき また 遊びに 来たまえ!\n君の ポケモンに 合った\l素敵な わざマシンを あげるから$"
 
 PacifidlogTown_House2_Text_Rurii:
 	.string "ルリリ『るりー$"
 
 PacifidlogTown_House2_Text_VeryFriendlyWithTrainer:
-	.string "とっても なついて いるようだ$"
+	.string "とっても 懐いて いるようだ$"
 
 PacifidlogTown_House2_Text_Rururi:
 	.string "ルリリ『ルルリッ!!$"
 
 PacifidlogTown_House2_Text_DoesntLikeTrainerVeryMuch:
-	.string "あんまり なついて いないようだ……$"
+	.string "あんまり 懐いて いないようだ……$"
 

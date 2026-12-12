@@ -13,8 +13,8 @@ PacifidlogTown_House5_EventScript_Gentleman::
 	end
 
 PacifidlogTown_House5_Text_MirageIslandComesAndGoes:
-	.string "マボロシじまは きえたり あらわれたり するのじゃ$"
+	.string "マボロシじまは 消えたり 現れたり するのじゃ$"
 
 PacifidlogTown_House5_Text_MirageIslandAppearDependingOnWeather:
-	.string "マボロシじま……\nおそらく しんきろうの かんけいで\lみえたり みえなかったり するんだろう\pいや ひょっとしたら ほんとうに\nあらわれたり きえたり しているのか……?$"
+	.string "マボロシじま……\nおそらく 蜃気楼の 関係で\l見えたり 見えなかったり するんだろう\pいや ひょっとしたら 本当に\n現れたり 消えたり しているのか……?$"
 

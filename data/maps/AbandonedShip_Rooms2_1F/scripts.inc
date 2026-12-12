@@ -50,70 +50,70 @@ AbandonedShip_Rooms2_1F_EventScript_Garrison::
 	end
 
 AbandonedShip_Rooms2_1F_Text_DanIntro:
-	.string "フミ『おたから さがしていたら\nトレーナー はっけん!$"
+	.string "フミ『お宝 探していたら\nトレーナー 発見!$"
 
 AbandonedShip_Rooms2_1F_Text_DanDefeat:
-	.string "フミ『ぼくたち ふたりの ちからでも\nかてなかったのか……$"
+	.string "フミ『僕たち 二人の 力でも\n勝てなかったのか……$"
 
 AbandonedShip_Rooms2_1F_Text_DanPostBattle:
-	.string "フミ『おたから みつからないんだよね……\nもう だれかが もっていったのかな?$"
+	.string "フミ『お宝 見つからないんだよね……\nもう 誰かが 持っていったのかな?$"
 
 AbandonedShip_Rooms2_1F_Text_DanNotEnoughMons:
-	.string "フミ『ポケモン 2ひき いないんだね\nそれだと ぼくたちには かてないよ!$"
+	.string "フミ『ポケモン 2匹 いないんだね\nそれだと 僕たちには 勝てないよ!$"
 
 AbandonedShip_Rooms2_1F_Text_KiraIntro:
-	.string "ナツ『あら? おたから さがしていたのに\nトレーナー はっけん しちゃった!$"
+	.string "ナツ『あら? お宝 探していたのに\nトレーナー 発見 しちゃった!$"
 
 AbandonedShip_Rooms2_1F_Text_KiraDefeat:
-	.string "ナツ『つよいんだ!$"
+	.string "ナツ『強いんだ!$"
 
 AbandonedShip_Rooms2_1F_Text_KiraPostBattle:
-	.string "ナツ『おたから どこかな?\nみつかったら なに かおうか きめてるのよ!$"
+	.string "ナツ『お宝 どこかな?\n見つかったら 何 買おうか 決めてるのよ!$"
 
 AbandonedShip_Rooms2_1F_Text_KiraNotEnoughMons:
-	.string "ナツ『あら ポケモン 2ひき いないの?\nじゃあ しょうぶは おあずけね!$"
+	.string "ナツ『あら ポケモン 2匹 いないの?\nじゃあ 勝負は お預けね!$"
 
 AbandonedShip_Rooms2_1F_Text_KiraRegister:
-	.string "ナツ『もう くやしいな!\nあなたなんて とうろく しちゃうんだから!$"
+	.string "ナツ『もう 悔しいな!\nあなたなんて 登録 しちゃうんだから!$"
 
 AbandonedShip_Rooms2_1F_Text_DanRematchIntro:
-	.string "フミ『ずっと おたから さがしていて\nポケモンも つよく なったんだよねー!\lちょっと あいて してみてよ$"
+	.string "フミ『ずっと お宝 探していて\nポケモンも 強く なったんだよねー!\lちょっと 相手 してみてよ$"
 
 AbandonedShip_Rooms2_1F_Text_DanRematchDefeat:
-	.string "フミ『あいかわらず つよいな!$"
+	.string "フミ『相変わらず 強いな!$"
 
 AbandonedShip_Rooms2_1F_Text_DanPostRematch:
-	.string "フミ『おたからは みつからないし\nポケモンは まけるし いえに かえりたいよ\pでも そんなこと いうと\nかのじょ おこりだすからな……$"
+	.string "フミ『お宝は 見つからないし\nポケモンは 負けるし 家に 帰りたいよ\pでも そんなこと 言うと\n彼女 怒りだすからな……$"
 
 AbandonedShip_Rooms2_1F_Text_DanRematchNotEnoughMons:
-	.string "フミ『ポケモン 2ひき いないんだね\nそれだと ぼくたちには かてないよ!$"
+	.string "フミ『ポケモン 2匹 いないんだね\nそれだと 僕たちには 勝てないよ!$"
 
 AbandonedShip_Rooms2_1F_Text_KiraRematchIntro:
-	.string "ナツ『あら? また であったわね!\nあたしたちと いっしょで あきらめずに\lおたから さがしているのね!\pしょうぶして まけた ほうは\nあきらめることに しない?$"
+	.string "ナツ『あら? また 出会ったわね!\nあたしたちと 一緒で 諦めずに\lお宝 探しているのね!\p勝負して 負けた 方は\n諦めることに しない?$"
 
 AbandonedShip_Rooms2_1F_Text_KiraRematchDefeat:
-	.string "ナツ『また まけちゃった……$"
+	.string "ナツ『また 負けちゃった……$"
 
 AbandonedShip_Rooms2_1F_Text_KiraPostRematch:
-	.string "ナツ『もっと ポケモン そだてて\nおたから みつけるまで かえらないわよ!$"
+	.string "ナツ『もっと ポケモン 育てて\nお宝 見つけるまで 帰らないわよ!$"
 
 AbandonedShip_Rooms2_1F_Text_KiraRematchNotEnoughMons:
-	.string "ナツ『あら ポケモン 2ひき いないの?\nじゃあ しょうぶは おあずけね!$"
+	.string "ナツ『あら ポケモン 2匹 いないの?\nじゃあ 勝負は お預けね!$"
 
 AbandonedShip_Rooms2_1F_Text_JaniIntro:
-	.string "およぐの ヘタだけど\nしょうぶは つよいもーん$"
+	.string "泳ぐの ヘタだけど\n勝負は 強いもーん$"
 
 AbandonedShip_Rooms2_1F_Text_JaniDefeat:
 	.string "あれ だめだったかあ$"
 
 AbandonedShip_Rooms2_1F_Text_JaniPostBattle:
-	.string "ふねの なかを はだしで あるくと\nちょっと きもちわるいなあ$"
+	.string "船の 中を はだしで 歩くと\nちょっと 気持ち悪いなあ$"
 
 AbandonedShip_Rooms2_1F_Text_GarrisonIntro:
-	.string "つよさも やさしさも\nこれ トレーナーの たから!$"
+	.string "強さも 優しさも\nこれ トレーナーの 宝!$"
 
 AbandonedShip_Rooms2_1F_Text_GarrisonDefeat:
-	.string "おお あなたには\nキラリと ひかるものが あるな$"
+	.string "おお あなたには\nキラリと 光るものが あるな$"
 
 AbandonedShip_Rooms2_1F_Text_GarrisonPostBattle:
-	.string "ふねの どこかの へやに\nキラリと ひかるものが あったんだが……$"
+	.string "船の どこかの 部屋に\nキラリと 光るものが あったんだが……$"

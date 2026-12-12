@@ -52,10 +52,10 @@ MossdeepCity_House2_Movement_WingullExitEast:
 	step_end
 
 MossdeepCity_House2_Text_SisterMailsBoyfriendInFortree:
-	.string "おれの いもうとは ヒワマキの\nボーイフレンドと ぶんつう してる\pちっとも うらやましく ないぞ!$"
+	.string "おれの 妹は ヒワマキの\nボーイフレンドと 文通 してる\pちっとも 羨ましく ないぞ!$"
 
 MossdeepCity_House2_Text_PokemonCarriesMailBackAndForth:
-	.string "ヒワマキの おともだちに あえなくても\nポケモンが おてがみを はこんでくれるの\lはなれていても さみしくないわ!$"
+	.string "ヒワマキの お友達に 会えなくても\nポケモンが お手紙を 運んでくれるの\lはなれていても さみしくないわ!$"
 
 MossdeepCity_House2_Text_Wingull:
 	.string "キャモメ『ぴひょー!$"

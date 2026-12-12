@@ -37,10 +37,10 @@ MossdeepCity_Mart_EventScript_Sailor::
 	end
 
 MossdeepCity_Mart_Text_ReviveIsFantastic:
-	.string "げんきのかけら って すごい!\pこれを あたえると\nひんしの ポケモンも めざめるの!\pでも パワーポイントは\nかいふく しないから きをつけて!$"
+	.string "げんきのかけら って すごい!\pこれを 与えると\nひんしの ポケモンも 目覚めるの!\pでも パワーポイントは\n回復 しないから 気を付けて!$"
 
 MossdeepCity_Mart_Text_MaxRepelLastsLongest:
-	.string "ゴールドスプレーは\nよわい ポケモンを よせつけない\pかずある スプレーの なかで\nいちばん ながもち するんだ!$"
+	.string "ゴールドスプレーは\n弱い ポケモンを よせつけない\p数ある スプレーの 中で\n一番 長持ち するんだ!$"
 
 MossdeepCity_Mart_Text_NetAndDiveBallsRare:
-	.string "ネットボールと ダイブボールは\nここ トクサネでしか つくっていない\lめずらしい モンスターボール!\pネットボールは むしタイプや\nみずタイプの ポケモンに こうかてき!\pダイブボールは かいていに いる\nポケモンを つかまえ やすいんだ!$"
+	.string "ネットボールと ダイブボールは\nここ トクサネでしか 作っていない\l珍しい モンスターボール!\pネットボールは むしタイプや\nみずタイプの ポケモンに 効果的!\pダイブボールは 海底に いる\nポケモンを 捕まえ やすいんだ!$"

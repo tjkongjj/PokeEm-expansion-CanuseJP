@@ -148,29 +148,29 @@ MossdeepCity_StevensHouse_EventScript_DiveItemBall::
 	end
 
 MossdeepCity_StevensHouse_Text_YouveEarnedHMDive:
-	.string "ダイゴ『{PLAYER}{KUN}……\pみてのとおり なにも ないけど\nここが ボクの いえなんだ\p……そうだ さっきは ありがとう\nこれは ボクからの おれいの きもち\lひでんマシンの ダイビングだ\pえんりょ しないで もっていきなよ$"
+	.string "ダイゴ『{PLAYER}{KUN}……\p見てのとおり 何も ないけど\nここが ボクの 家なんだ\p……そうだ さっきは ありがとう\nこれは ボクからの お礼の 気持ち\lひでんマシンの ダイビングだ\p遠慮 しないで 持っていきなよ$"
 
 MossdeepCity_StevensHouse_Text_ExplainDive:
-	.string "ダイゴ『なみのりを していると\nみずの いろが こい ばしょが ある\pそこで ダイビングを つかうと\nうみの そこに もぐれるから\pうかびたい ときは\nもういちど ダイビングを つかうんだ\pばしょに よっては\nうかべない ばあいも あるけど$"
+	.string "ダイゴ『なみのりを していると\n水の 色が 濃い 場所が ある\pそこで ダイビングを 使うと\n海の 底に 潜れるから\p浮かびたい ときは\nもう一度 ダイビングを 使うんだ\p場所に よっては\n浮かべない 場合も あるけど$"
 
 MossdeepCity_StevensHouse_Text_UnderwateCavernBetweenMossdeepSootopolis:
-	.string "ダイゴ『トクサネと ルネの あいだには\nかいていどうくつが あるらしい\pほら たしか…… クスノキかんちょうが\nはっけんした という あれだよ$"
+	.string "ダイゴ『トクサネと ルネの 間には\n海底洞窟が あるらしい\pほら 確か…… クスノキ館長が\n発見した という あれだよ$"
 
 MossdeepCity_StevensHouse_Text_TakeBallContainingBeldum:
-	.string "{PLAYER}は\nモンスターボールを しらべた!\pなかには ポケモンの\nダンバルが はいっている!\pモンスターボールを もって いきますか?$"
+	.string "{PLAYER}は\nモンスターボールを 調べた!\p中には ポケモンの\nダンバルが 入っている!\pモンスターボールを 持って いきますか?$"
 
 MossdeepCity_StevensHouse_Text_ObtainedBeldum:
-	.string "{PLAYER}は\nダンバルを てにいれた!$"
+	.string "{PLAYER}は\nダンバルを 手に入れた!$"
 
 @ Unused
 MossdeepCity_StevensHouse_Text_NoSpaceForAnotherMon:
-	.string "{JPN}これいじょう ポケモンを もてない!$"
+	.string "{JPN}これ以上 ポケモンを 持てない!$"
 
 MossdeepCity_StevensHouse_Text_LeftPokeBallWhereItWas:
 	.string "{PLAYER}は モンスターボールを\nそのままに しておいた$"
 
 MossdeepCity_StevensHouse_Text_LetterFromSteven:
-	.string "てがみが ある!\p…… …… ……\n…… …… ……\p{PLAYER}{KUN}へ\pボクは おもうことが あって\nしばらく しゅぎょうを つづける\lとうぶん いえに かえらない\pそこで おねがいだ\pつくえの うえにある\nモンスターボールを うけとって ほしい\pなかに いるのは ダンバルといって\nボクの おきにいりの ポケモンだから\pよろしく たのむよ\pでは また いつか あおう!\n      ツワブキ ダイゴより$"
+	.string "手紙が ある!\p…… …… ……\n…… …… ……\p{PLAYER}{KUN}へ\pボクは 思うことが あって\nしばらく 修行を 続ける\l当分 家に 帰らない\pそこで お願いだ\p机の 上にある\nモンスターボールを 受け取って ほしい\p中に いるのは ダンバルといって\nボクの お気に入りの ポケモンだから\pよろしく 頼むよ\pでは また いつか 会おう!\n      ツワブキ ダイゴより$"
 
 MossdeepCity_StevensHouse_Text_CollectionOfRareRocks:
-	.string "ダイゴの あつめた\nめずらしい いしが かざってある!$"
+	.string "ダイゴの 集めた\n珍しい 石が 飾ってある!$"

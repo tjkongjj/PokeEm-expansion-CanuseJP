@@ -40,16 +40,16 @@ MossdeepCity_House4_EventScript_Skitty::
 	end
 
 MossdeepCity_House4_Text_BrotherLikesToFindBases:
-	.string "おとうと ったら\nひとの ひみつきちを さがすのが\lたのしみ なんだって!$"
+	.string "弟 ったら\n人の ひみつきちを 探すのが\l楽しみ なんだって!$"
 
 MossdeepCity_House4_Text_BrotherLikesToVisitBasesAndBattle:
-	.string "おとうと ったら\nともだちの ひみつきちに いって\lポケモンしょうぶを するのが\lたのしみ なんだって!$"
+	.string "弟 ったら\n友達の ひみつきちに 行って\lポケモン勝負を するのが\l楽しみ なんだって!$"
 
 MossdeepCity_House4_Text_YouMadeSecretBaseNearX:
-	.string "ひょっとして {STR_VAR_1} に\nひみつきち つくったの きみ?$"
+	.string "ひょっとして {STR_VAR_1} に\nひみつきち 作ったの きみ?$"
 
 MossdeepCity_House4_Text_MakeSecretBase:
-	.string "きみ どこかに ひみつきち つくりなよ!\nぼくが さがしだして みせるからさ$"
+	.string "きみ どこかに ひみつきち 作りなよ!\nぼくが さがしだして みせるからさ$"
 
 MossdeepCity_House4_Text_Skitty:
 	.string "エネコ『みゃあん?$"

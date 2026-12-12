@@ -26,16 +26,16 @@ MossdeepCity_House3_EventScript_DeclineSuperRod::
 	end
 
 MossdeepCity_House3_Text_YouWantSuperRod:
-	.string "おーい! トレーナーよお!\nすごいつりざおは ほんとうに すごいぞお\pなんたって かいていに いる\nポケモンも つりあげられる からのお!\pどお? ほしく なった?$"
+	.string "おーい! トレーナーよお!\nすごいつりざおは 本当に すごいぞお\pなんたって 海底に いる\nポケモンも 釣り上げられる からのお!\pどお? 欲しく なった?$"
 
 MossdeepCity_House3_Text_SuperRodIsSuper:
-	.string "そうだろ そうだろ! すごいつりざおは\nほんとうに すごい からのお!$"
+	.string "そうだろ そうだろ! すごいつりざおは\n本当に すごい からのお!$"
 
 MossdeepCity_House3_Text_TryDroppingRodInWater:
-	.string "みずの ある ところなら\nどこでも つりざお つかうと いいぞお!$"
+	.string "水の ある ところなら\nどこでも つりざお 使うと いいぞお!$"
 
 MossdeepCity_House3_Text_DontYouLikeToFish:
-	.string "あら?\nつりは きらい なのかね?$"
+	.string "あら?\n釣りは 嫌い なのかね?$"
 
 MossdeepCity_House3_Text_GoAfterSeafloorPokemon:
-	.string "すごいつりざおで\nかいていの ポケモンも つりあげろお!$"
+	.string "すごいつりざおで\n海底の ポケモンも 釣り上げろお!$"

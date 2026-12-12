@@ -47,8 +47,8 @@ ShoalCave_LowTideLowerRoom_EventScript_ReceivedFocusBand::
 	end
 
 ShoalCave_LowTideLowerRoom_Text_CanOvercomeColdWithFocus:
-	.string "このあたりは からだが ひえきって\nしゅぎょう するのも ままならぬ……\pだが きあいが あれば だいじょうぶッ!\pおぬしも この きあいのハチマキで\nさむさに たえてみせるのだッ!$"
+	.string "この辺りは 体が 冷え切って\n修行 するのも ままならぬ……\pだが 気合いが あれば 大丈夫ッ!\pおぬしも この きあいのハチマキで\n寒さに 耐えてみせるのだッ!$"
 
 ShoalCave_LowTideLowerRoom_Text_EverythingStartsWithFocus:
-	.string "なにごとも きあい なのだーッ!!$"
+	.string "何事も 気合い なのだーッ!!$"
 

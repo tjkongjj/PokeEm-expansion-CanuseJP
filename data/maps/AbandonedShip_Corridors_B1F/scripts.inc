@@ -54,23 +54,23 @@ AbandonedShip_Corridors_B1F_EventScript_Duncan::
 	end
 
 AbandonedShip_Corridors_B1F_Text_DuncanIntro:
-	.string "ふなのりは ふねに のるとき\nかならず ポケモンを もっている!\lちょいと しょうぶ してくれ!$"
+	.string "船乗りは 船に 乗るとき\n必ず ポケモンを 持っている!\lちょいと 勝負 してくれ!$"
 
 AbandonedShip_Corridors_B1F_Text_DuncanDefeat:
-	.string "こりゃ まいった$"
+	.string "こりゃ 参った$"
 
 AbandonedShip_Corridors_B1F_Text_DuncanPostBattle:
-	.string "ふなぞこが みずの なかに\nしずんで いるんだよ\pポケモンが みずに もぐれる わざを\nつかえたら さきに すすめるんだがな……$"
+	.string "船底が 水の 中に\n沈んで いるんだよ\pポケモンが 水に 潜れる 技を\n使えたら 先に 進めるんだがな……$"
 
 AbandonedShip_Corridors_B1F_Text_YayItsAShip:
-	.string "わーい!\nふね だぞー!$"
+	.string "わーい!\n船 だぞー!$"
 
 AbandonedShip_Corridors_B1F_Text_DoorIsLocked:
-	.string "カギが かかっている\pとびらには そうこ と かかれている$"
+	.string "カギが かかっている\p扉には 倉庫 と 書かれている$"
 
 AbandonedShip_Corridors_B1F_Text_InsertedStorageKey:
-	.string "{PLAYER}は\nそうこのカギを つかった!\pさしこんだ カギは ぬけなくなったが\nとびらは ひらいた!$"
+	.string "{PLAYER}は\nそうこのカギを 使った!\p差し込んだ カギは 抜けなくなったが\n扉は 開いた!$"
 
 AbandonedShip_Text_TheDoorIsOpen:
-	.string "とびらは あいている!$"
+	.string "扉は 開いている!$"
 

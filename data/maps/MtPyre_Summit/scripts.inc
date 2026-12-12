@@ -422,20 +422,20 @@ MtPyre_Summit_EventScript_Grunt4::
 	end
 
 MtPyre_Summit_Text_Grunt1Intro:
-	.string "くっそー! マグマだんの れんちゅうに\nさきを こされて しまったが\pオレたちだって まけちゃ いないぜ!"
+	.string "くっそー! マグマだんの 連中に\n先を 越されて しまったが\pオレたちだって 負けちゃ いないぜ!"
 	.string ""
 	.string "$"
 
 MtPyre_Summit_Text_Grunt1Defeat:
-	.string "おまえ…… にげていった マグマだんが\nもどって きたのかと おもったんだよ"
+	.string "おまえ…… 逃げていった マグマだんが\n戻って 来たのかと 思ったんだよ"
 	.string "$"
 
 MtPyre_Summit_Text_Grunt1PostBattle:
-	.string "たしかに おまえは つよいな……\nだけど おれたちは たくさん いるんだぞ!"
+	.string "確かに おまえは 強いな……\nだけど おれたちは 沢山 いるんだぞ!"
 	.string "$"
 
 MtPyre_Summit_Text_Grunt2Intro:
-	.string "おっ ざんねん だったな!\pもうすこし はやく ここにくれば\nあの よわっちょろい マグマだんとの\lしょうぶで すんだ はずなのに\pいまごろ きた おかげで\nつよい オレたちが あいてだぜ!"
+	.string "おっ 残念 だったな!\pもう少し 早く ここに来れば\nあの 弱っちょろい マグマだんとの\l勝負で 済んだ はずなのに\p今頃 来た おかげで\n強い オレたちが 相手だぜ!"
 	.string ""
 	.string ""
 	.string ""
@@ -443,46 +443,46 @@ MtPyre_Summit_Text_Grunt2Intro:
 	.string "$"
 
 MtPyre_Summit_Text_Grunt2Defeat:
-	.string "うーむ…… マグマだんに\nあいてを させれば よかった……"
+	.string "うーむ…… マグマだんに\n相手を させれば 良かった……"
 	.string "$"
 
 MtPyre_Summit_Text_Grunt2PostBattle:
-	.string "なにも しらないくせに\nオレたちの じゃまを するんじゃないぜ!"
+	.string "何も 知らないくせに\nオレたちの 邪魔を するんじゃないぜ!"
 	.string "$"
 
 MtPyre_Summit_Text_Grunt3Intro:
-	.string "おまえ…… えんとつやまで あったな!\pどっちの だんいん でもないのに\nなぜ こんな ところに いるんだ!?"
+	.string "おまえ…… えんとつやまで 会ったな!\pどっちの 団員 でもないのに\n何故 こんな ところに いるんだ!?"
 	.string ""
 	.string ""
 	.string "$"
 
 MtPyre_Summit_Text_Grunt3Defeat:
-	.string "ぐぐぐ……\nじゃまを するなら マグマだんに しろ……"
+	.string "ぐぐぐ……\n邪魔を するなら マグマだんに しろ……"
 	.string "$"
 
 MtPyre_Summit_Text_Grunt3PostBattle:
-	.string "まあいいさ じかんは かせげた!\pリーダーの もくてきの もの\nうばえた はずだぜ!"
+	.string "まあいいさ 時間は 稼げた!\pリーダーの 目的の もの\n奪えた はずだぜ!"
 	.string ""
 	.string ""
 	.string "$"
 
 MtPyre_Summit_Text_Grunt4Intro:
-	.string "あっ わかった!\nあんた マグマだんに はいろうと したけど\lいれて もらえなかったんでしょ!\pはん! うちら アクアだんに だって\nいれてやんないよ!"
+	.string "あっ 分かった!\nあんた マグマだんに 入ろうと したけど\l入れて もらえなかったんでしょ!\pはん! うちら アクアだんに だって\n入れてやんないよ!"
 	.string ""
 	.string ""
 	.string ""
 	.string "$"
 
 MtPyre_Summit_Text_Grunt4Defeat:
-	.string "そうしたら アクアだんに いれて\nやらない ことも ないよ……"
+	.string "そうしたら アクアだんに 入れて\nやらない ことも ないよ……"
 	.string "$"
 
 MtPyre_Summit_Text_Grunt4PostBattle:
-	.string "リーダーと あたしたち だんいんとの\nみごとな コンビネーション ってわけさ!"
+	.string "リーダーと あたしたち 団員との\n見事な コンビネーション ってわけさ!"
 	.string "$"
 
 MtPyre_Summit_Text_ArchieWeGotTheOrbLetsGo:
-	.string "アオギリ『マグマだんの マツブサに\nさきを こされて しまったが\lわれわれも ようじは すませたぜ!\pおくりびやまに まつられて いた\nべにいろのたま……\lたしかに アオギリが いただいた!\pふふふ……\nこれで われわれの もくてきも\lはたせると いうものだ……\pさあ!\nここは ひきあげるぞ!"
+	.string "アオギリ『マグマだんの マツブサに\n先を 越されて しまったが\l我々も 用事は 済ませたぜ!\pおくりびやまに 祀られて いた\nべにいろのたま……\l確かに アオギリが 頂いた!\pふふふ……\nこれで 我々の 目的も\l果たせると いうものだ……\pさあ!\nここは 引き上げるぞ!"
 	.string ""
 	.string ""
 	.string ""
@@ -492,7 +492,7 @@ MtPyre_Summit_Text_ArchieWeGotTheOrbLetsGo:
 	.string "$"
 
 MtPyre_Summit_Text_BothOrbsTakenMagmaLeftThis:
-	.string "ああ なんという ことだ……!\pあいいろのたま だけではなく\nべにいろのたま までもが\lうばわれて しまうとは……\pあいいろのたまと べにいろのたまが\nはなればなれに なって しまうなど\lけっして あっては ならないこと……\pあの おとこたちは ふたつのたまで\nいったい なにを するきなのか……\p…… …… ……\n…… …… ……\pそういえば さいしょに あらわれて\nあいいろのたまを うばって いった\lマグマだん とやらが\lこんなものを おとしていった……\pこれが なんなのか わたしには わからん\pおまえさん よかったら こいつを\nもらって おくれ……\pもしかすると なにかの やくに\nたつのでは ないだろうか……!"
+	.string "ああ 何という ことだ……!\pあいいろのたま だけではなく\nべにいろのたま までもが\l奪われて しまうとは……\pあいいろのたまと べにいろのたまが\n離れ離れに なって しまうなど\l決して あっては ならないこと……\pあの 男たちは 二つのたまで\n一体 何を する気なのか……\p…… …… ……\n…… …… ……\pそういえば 最初に 現れて\nあいいろのたまを 奪って いった\lマグマだん とやらが\lこんなものを 落としていった……\pこれが 何なのか わたしには 分からん\pおまえさん 良かったら こいつを\nもらって おくれ……\pもしかすると 何かの 役に\n立つのでは ないだろうか……!"
 	.string ""
 	.string ""
 	.string ""
@@ -512,13 +512,13 @@ MtPyre_Summit_Text_BothOrbsTakenMagmaLeftThis:
 	.string "$"
 
 MtPyre_Summit_Text_OrbsHaveBeenTaken:
-	.string "あやしげな ふたりの おとこに うばわれた\nあいいろのたまと べにいろのたま……\pふたつが はなればなれ では\nきっと よくないことが おこる……"
+	.string "怪しげな 二人の 男に 奪われた\nあいいろのたまと べにいろのたま……\p二つが 離れ離れ では\nきっと 良くないことが 起こる……"
 	.string ""
 	.string ""
 	.string "$"
 
 MtPyre_Summit_Text_GroudonKyogreAwakened:
-	.string "なんと……\nグラードンと カイオーガが\lめざめて しまったと いうのか……\pかつて 2ひきの ポケモンの\nいかりを しずめたのが\lあいいろのたまと べにいろのたまだと\lそう いわれておる……\pそして そのたまの しんの もちぬしが\nどこかに いると いうのだが……\pそれが ひと なのか\nあるいは ポケモン なのか\pこればっかりは\nだれにも わからんのだよ……"
+	.string "何と……\nグラードンと カイオーガが\l目覚めて しまったと いうのか……\pかつて 2匹の ポケモンの\n怒りを 鎮めたのが\lあいいろのたまと べにいろのたまだと\lそう 言われておる……\pそして そのたまの 真の 持ち主が\nどこかに いると いうのだが……\pそれが 人 なのか\nあるいは ポケモン なのか\pこればっかりは\n誰にも 分からんのだよ……"
 	.string ""
 	.string ""
 	.string ""
@@ -532,13 +532,13 @@ MtPyre_Summit_Text_GroudonKyogreAwakened:
 	.string "$"
 
 MtPyre_Summit_Text_ThoseTwoMenReturnedOrbs:
-	.string "ふたつのたまを うばった おとこたちが\nみずから かえしに くるとは……\pあの ふたり……\nあんがい わるいやつでは ないのかもな"
+	.string "二つのたまを 奪った 男たちが\n自ら 返しに 来るとは……\pあの 二人……\n案外 悪いやつでは ないのかもな"
 	.string ""
 	.string ""
 	.string "$"
 
 MtPyre_Summit_Text_SuperAncientPokemonTaughtUs:
-	.string "だいちと うみと おおぞらの けしん……\pそれが ちょうこだいポケモンの\nしょうたい とも いわれておる……\pわしら にんげんや ポケモンに\nいのちが あるように\lこの せかいだって いきている……\pちょうこだいポケモンは わしたちに\nそのことを おしえて くれたのさ……"
+	.string "大地と 海と 大空の 化身……\pそれが 超古代ポケモンの\n正体 とも 言われておる……\pわしら 人間や ポケモンに\n命が あるように\lこの 世界だって 生きている……\p超古代ポケモンは わしたちに\nそのことを 教えて くれたのさ……"
 	.string ""
 	.string ""
 	.string ""
@@ -549,7 +549,7 @@ MtPyre_Summit_Text_SuperAncientPokemonTaughtUs:
 	.string "$"
 
 MtPyre_Summit_Text_WillYouHearOutMyTale:
-	.string "おくりびやまは ポケモンの たましいを\nなぐさめる ための ところ……\pここは たかい ばしょに あって\nホウエンを みわたす ことが できるから\lポケモンたちの たましいも\lやすらぎを おぼえるの じゃろう……\pおまえさんが ここに きたのも\nなにかの えん……\pホウエンちほうに つたわる はなしを\nきいて いきなされ……"
+	.string "おくりびやまは ポケモンの 魂を\n慰める ための ところ……\pここは 高い 場所に あって\nホウエンを 見渡す ことが できるから\lポケモンたちの 魂も\l安らぎを 覚えるの じゃろう……\pおまえさんが ここに 来たのも\n何かの 縁……\pホウエン地方に 伝わる 話を\n聞いて いきなされ……"
 	.string ""
 	.string ""
 	.string ""
@@ -560,7 +560,7 @@ MtPyre_Summit_Text_WillYouHearOutMyTale:
 	.string "$"
 
 MtPyre_Summit_Text_GroudonKyogreTale:
-	.string "とおい とおい おおむかしの こと……\pせかいでは りくと うみの ポケモンが\nはげしい たたかいを くりひろげていた\pりくの ポケモンは\nだいちを もりあげ じめんを ひろげ\pうみの ポケモンは\nあらなみを おこして うみを ひろげた\p2ひきの たたかいは おわることなく\nこの せかいは もえさかる ほのおと\lふきあれる あらしで うめつくされた\pそれを しずめたのが\nあいいろのたま と べにいろのたま……\pふたつの たまから ひろがる ひかりが\n2ひきの いかりを しずめた\pそして おとなしくなった 2ひきは\nかいてい ふかく もぐっていき\lやがて そのすがたを けしたのじゃ……"
+	.string "遠い 遠い 大昔の こと……\p世界では 陸と 海の ポケモンが\n激しい 戦いを 繰り広げていた\p陸の ポケモンは\n大地を 盛り上げ 地面を 広げ\p海の ポケモンは\n荒波を 起こして 海を 広げた\p2匹の 戦いは 終わることなく\nこの 世界は 燃え盛る 炎と\l吹き荒れる 嵐で 埋め尽くされた\pそれを 鎮めたのが\nあいいろのたま と べにいろのたま……\p二つの たまから 広がる 光が\n2匹の 怒りを 鎮めた\pそして 大人しくなった 2匹は\n海底 深く 潜っていき\lやがて その姿を 消したのじゃ……"
 	.string ""
 	.string ""
 	.string ""
@@ -580,7 +580,7 @@ MtPyre_Summit_Text_GroudonKyogreTale:
 	.string "$"
 
 MtPyre_Summit_Text_WellThatTooIsFine:
-	.string "そうかね……\nまあ それも よいじゃろう……"
+	.string "そうかね……\nまあ それも 良いじゃろう……"
 	.string "$"
 
 MtPyre_Summit_Text_MaxieSilence:
@@ -589,7 +589,7 @@ MtPyre_Summit_Text_MaxieSilence:
 	.string "$"
 
 MtPyre_Summit_Text_HearTheNewLegendOfHoenn:
-	.string "ホウエンに のこされた いいつたえを\nかたりつぐのが わたしの やくめ\pそして いま\nルネで おこった じけんは まくを とじ\lいいつたえは また ぬりかえられた……\pあらたな ホウエンの いいつたえを\nきいて いきなされ……"
+	.string "ホウエンに 残された 言い伝えを\n語り継ぐのが わたしの 役目\pそして 今\nルネで 起こった 事件は 幕を 閉じ\l言い伝えは また 塗り替えられた……\p新たな ホウエンの 言い伝えを\n聞いて いきなされ……"
 	.string ""
 	.string ""
 	.string ""
@@ -597,4 +597,4 @@ MtPyre_Summit_Text_HearTheNewLegendOfHoenn:
 	.string "$"
 
 MtPyre_Summit_Text_HoennTrioTale:
-	.string "とおい とおい おおむかしの こと……\pせかいでは りくと うみの ポケモンが\nはげしい たたかいを くりひろげていた\pりくの ポケモンは\nだいちを もりあげ じめんを ひろげ\pうみの ポケモンは\nあらなみを おこして うみを ひろげた\p2ひきの たたかいは おわることなく\nこの せかいは もえさかる ほのおと\lふきあれる あらしで うめつくされた\pそのとき!\nあらしの なかから まいおりて きたのが\lおおぞらの ポケモン……\pその みどりに かがやく ポケモンは\n2ひきの いかりを しずめると\lまた どこかへと とびさって いった\pどこか とおい\nそらの かなたへ……$"
+	.string "遠い 遠い 大昔の こと……\p世界では 陸と 海の ポケモンが\n激しい 戦いを 繰り広げていた\p陸の ポケモンは\n大地を 盛り上げ 地面を 広げ\p海の ポケモンは\n荒波を 起こして 海を 広げた\p2匹の 戦いは 終わることなく\nこの 世界は 燃え盛る 炎と\l吹き荒れる 嵐で 埋め尽くされた\pそのとき!\n嵐の 中から 舞い降りて 来たのが\l大空の ポケモン……\pその 緑に 輝く ポケモンは\n2匹の 怒りを 鎮めると\lまた どこかへと 飛び去って いった\pどこか 遠い\n空の 彼方へ……$"

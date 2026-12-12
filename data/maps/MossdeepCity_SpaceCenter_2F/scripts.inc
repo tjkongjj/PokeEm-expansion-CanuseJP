@@ -340,85 +340,85 @@ MossdeepCity_SpaceCenter_2F_EventScript_BrendanRayquazaCall::
 	return
 
 MossdeepCity_SpaceCenter_2F_Text_MossdeepIdealForRockets:
-	.string "トクサネは てんきの よい ひが おおい\nかぜの むきも あんてい している\pロケットを うちあげる には\nもってこいの ばしょ なんですな$"
+	.string "トクサネは 天気の 良い 日が 多い\n風の 向きも 安定 している\pロケットを 打ち上げる には\nもってこいの 場所 なんですな$"
 
 MossdeepCity_SpaceCenter_2F_Text_WhyWouldMagmaStealRocketFuel:
-	.string "ロケットの ねんりょうなんか うばって\nマグマだんは なにする つもりだ！?$"
+	.string "ロケットの 燃料なんか 奪って\nマグマ団は 何する つもりだ!?$"
 
 MossdeepCity_SpaceCenter_2F_Text_WouldveLikedToBeAstronaut:
-	.string "わしも もうすこし わかければ\nうちゅう ひこうしに なりたかった……\pいや いまからでも おそくない！\nよーし がんばるぞー！！$"
+	.string "わしも もう少し 若ければ\n宇宙 飛行士に なりたかった……\pいや 今からでも 遅くない!\nよーし 頑張るぞー!!$"
 
 MossdeepCity_SpaceCenter_2F_Text_MagmaCantGetAwayWithThis:
-	.string "マグマだんに ねんりょうを うばわれたら\nわしが うちゅうに いけなくなる！\pそんなこと させて たまるかー！$"
+	.string "マグマ団に 燃料を 奪われたら\nわしが 宇宙に 行けなくなる!\pそんなこと させて たまるかー!$"
 
 MossdeepCity_SpaceCenter_2F_Text_WishOrdinaryPeopleCouldGoIntoSpace:
-	.string "いつか ふつーの ひとも\nうちゅうに いけると いいのにな……$"
+	.string "いつか ふつーの 人も\nうちゅうに 行けると いいのにな……$"
 
 MossdeepCity_SpaceCenter_2F_Text_DoesMagmaWantToGoToSpace:
-	.string "マグマだんも……\nうちゅうに いきたいの かな?$"
+	.string "マグマ団も……\nうちゅうに 行きたいの かな?$"
 
 MossdeepCity_SpaceCenter_2F_Text_YoureOutnumberedTakeUsOn:
-	.string "なんだ おまえ！\pおれたち 3にんに かこまれてるのに\nやろうってのか！?$"
+	.string "なんだ おまえ!\p俺たち 3人に 囲まれてるのに\nやろうってのか!?$"
 
 MossdeepCity_SpaceCenter_2F_Text_GoodAnswer:
-	.string "だよな！\nそのほうが おりこうさん だぜ！$"
+	.string "だよな!\nそのほうが お利口さん だぜ!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt5Intro:
-	.string "むてっぽうな やつめ……\nまずは オレからだ！$"
+	.string "無鉄砲な 奴め……\nまずは オレからだ!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt5Defeat:
-	.string "オレは まけたが しかし！$"
+	.string "オレは 負けたが しかし!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt6Intro:
-	.string "あんしん するのは まだ はやい\nつぎは オレが あいてだ！$"
+	.string "安心 するのは まだ 早い\n次は オレが 相手だ!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt6Defeat:
-	.string "オレも まけたが だけど！$"
+	.string "オレも 負けたが だけど!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt7Intro:
-	.string "ひとやすみ したいだろう けど\nそんな わけには いきませーん！$"
+	.string "一休み したいだろう けど\nそんな わけには いきませーん!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt7Defeat:
-	.string "オレたちが ひとやすみ\nしておけば…… よかった……$"
+	.string "オレたちが 一休み\nしておけば…… 良かった……$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt6PostBattle:
-	.string "3にんも いて このザマか！$"
+	.string "3人も いて このザマか!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt7PostBattle:
-	.string "3にんがかりで まけると\nいつもの 3ばい かっこわるいぜ！$"
+	.string "3人がかりで 負けると\nいつもの 3倍 かっこ悪いぜ!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt5PostBattle:
-	.string "オレたち リーダーの\nやくに たってるのかな……?$"
+	.string "オレたち リーダーの\n役に 立ってるのかな……?$"
 
 MossdeepCity_SpaceCenter_2F_Text_WellTakeCareOfYou:
-	.string "ウヒョヒョ！ せっかく\nねんりょうを いただきに きたのに\lジャマが はいっちまった！\pおまえも オレたちの ジャマを するなら\nいっしょに かたづけて やろうか！$"
+	.string "ウヒョヒョ! せっかく\n燃料を いただきに 来たのに\l邪魔が 入っちまった!\pおまえも オレたちの 邪魔を するなら\n一緒に 片付けて やろうか!$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieDontInterfere:
-	.string "マツブサ『えーい そこをどけ！\nわれわれの ジャマを するんじゃない！$"
+	.string "マツブサ『えーい そこを退け!\n我々の 邪魔を するんじゃない!$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenWhyStealRocketFuel:
-	.string "ダイゴ『マグマだん……\nロケットの ねんりょうなんか ぬすんで\lいったい なにをする つもりなんだ！$"
+	.string "ダイゴ『マグマ団……\nロケットの 燃料なんか 盗んで\lいったい 何を する つもりなんだ!$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieUseFuelToEruptVolcano:
-	.string "マツブサ『ふふふ……\nそんなに しりたけりゃ おしえてやろう\pえんとつやまの かこうに\nぜんぶ なげこんで やるのさ！\pグラードンも きえてしまった ことだし\nもう あんなやまに ようはない\pだから ねんりょうの ちからを りようして\nかざんを ふんか させて やるのさ\lズドドーン とな！$"
+	.string "マツブサ『ふふふ……\nそんなに 知りたけりゃ 教えてやろう\pえんとつやまの 火口に\n全部 投げ込んで やるのさ!\pグラードンも 消えてしまった ことだし\nもう あんな山に 用はない\pだから 燃料の 力を 利用して\n火山を 噴火 させて やるのさ\lズドドーン とな!$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenAreYouReadyToBattle:
-	.string "ダイゴ『{PLAYER}{KUN}！\nちからを かして くれるのかい！?\pボクと いっしょに たたかおう！\nじゅんびは いいね?$"
+	.string "ダイゴ『{PLAYER}{KUN}!\n力を 貸して くれるのかい!?\pボクと 一緒に 戦おう!\n準備は いいね?$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenHurryGetReadyQuickly:
-	.string "ダイゴ『じゃあ いそいで\nじゅんびを ととのえて くるんだ！$"
+	.string "ダイゴ『じゃあ 急いで\n準備を 整えて くるんだ!$"
 
 MossdeepCity_SpaceCenter_2F_Text_JustWantToExpandLand:
-	.string "{JPN}わたしは ただ……\nりくちを ふやしたい だけなのに……$"
+	.string "{JPN}わたしは ただ……\n陸地を 増やしたい だけなのに……$"
 
 MossdeepCity_SpaceCenter_Text_TabithaDefeat:
-	.string "{JPN}みぎに おなじ だ……$"
+	.string "{JPN}右に 同じ だ……$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieWeFailedIsAquaAlsoMisguided:
-	.string "マツブサ『われわれは かざんを\nふんか させられ なかった……\pねむりから めざめた グラードンも\nコントロール できなかった……\pりくちをふやす という かんがえは\nまちがって いるのか?\p…… …… ……\n…… …… ……\pもしも…… われわれ マグマだんが\nまちがっていると いうのなら\l…… …… ……\pまさか アクアだんの\nうみをふやす という かんがえも……$"
+	.string "マツブサ『我々は 火山を\n噴火 させられ なかった……\p眠りから 目覚めた グラードンも\nコントロール できなかった……\p陸地を増やす という 考えは\n間違って いるのか?\p…… …… ……\n…… …… ……\pもしも…… 我々 マグマ団が\n間違っていると いうのなら\l…… …… ……\pまさか アクア団の\n海を増やす という 考えも……$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieWeWillGiveUp:
-	.string "マツブサ『わかった……\nねんりょうは あきらめよう……\pわたしには ほかに たしかめ なければ\nならない ことが あるようだ……$"
+	.string "マツブサ『分かった……\n燃料は 諦めよう……\pわたしには 他に 確かめ なければ\nならない ことが あるようだ……$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenThankYouComeSeeMeAtHome:
-	.string "ダイゴ『ふう あぶない ところ だった\n{PLAYER}{KUN} ありがとう\pちからを かしてくれた おれいに\nいいものを あげるから\lあとで いえまで きておくれ\pボクのいえは カナズミ じゃないよ\nこのしまに あるんだ$"
+	.string "ダイゴ『ふう 危ない ところ だった\n{PLAYER}{KUN} ありがとう\p力を 貸してくれた お礼に\nいいものを あげるから\l後で 家まで 来ておくれ\pボクの家は カナズミ じゃないよ\nこの島に あるんだ$"

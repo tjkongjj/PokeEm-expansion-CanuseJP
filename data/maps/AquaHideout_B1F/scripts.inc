@@ -107,37 +107,37 @@ AquaHideout_B1F_EventScript_Grunt7::
 	end
 
 AquaHideout_B1F_Text_Grunt2Intro:
-	.string "アジトの ひみつを しりたけりゃ\nおれを たおす ことだな!$"
+	.string "アジトの 秘密を 知りたけりゃ\nおれを 倒す ことだな!$"
 
 AquaHideout_B1F_Text_Grunt2Defeat:
-	.string "ぜんぜん かてません……!$"
+	.string "全然 勝てません……!$"
 
 AquaHideout_B1F_Text_Grunt2PostBattle:
-	.string "アジトの ひみつ?\pそれはな…… いちばん おくに\nせんすいていが あるって ことよ!\pだが いまごろは いひひひ……!$"
+	.string "アジトの 秘密?\pそれはな…… 一番 奥に\n潜水艇が あるって ことよ!\pだが 今頃は いひひひ……!$"
 
 AquaHideout_B1F_Text_Grunt3Intro:
-	.string "ねんりょうの ほきゅう オッケイ!\nおやつも ほきゅう オッケイ!\pあとは ジャマものを ぶっとばす だけ!$"
+	.string "燃料の 補給 オッケイ!\nおやつも 補給 オッケイ!\p後は ジャマものを ぶっ飛ばす だけ!$"
 
 AquaHideout_B1F_Text_Grunt3Defeat:
 	.string "こっぴどく やられたーっ!$"
 
 AquaHideout_B1F_Text_Grunt3PostBattle:
-	.string "ふん! これで いいんだ\pおまえの ジャマをする というのが\nおれの にんむ だったのさ$"
+	.string "ふん! これで いいんだ\pおまえの ジャマをする というのが\nおれの 任務 だったのさ$"
 
 AquaHideout_B1F_Text_Grunt5Intro:
-	.string "はーあ アジトで るすばんも\nたいくつ だから あいて してあげるわー$"
+	.string "はーあ アジトで 留守番も\n退屈 だから 相手 してあげるわー$"
 
 AquaHideout_B1F_Text_Grunt5Defeat:
-	.string "はーあ まけたわー$"
+	.string "はーあ 負けたわー$"
 
 AquaHideout_B1F_Text_Grunt5PostBattle:
-	.string "あんまり うろちょろ してると\nほかの アクアだんに やられるかもよー$"
+	.string "あんまり うろちょろ してると\n他の アクアだんに やられるかもよー$"
 
 AquaHideout_B1F_Text_Grunt7Intro:
-	.string "ちょっと そこの あんた!\pアクアだんと マグマだんの ユニフォーム\nどっちが かっこいいと おもう?$"
+	.string "ちょっと そこの あんた!\pアクアだんと マグマだんの ユニフォーム\nどっちが かっこいいと 思う?$"
 
 AquaHideout_B1F_Text_Grunt7Defeat:
-	.string "かっこよく まけたわ……$"
+	.string "かっこよく 負けたわ……$"
 
 AquaHideout_B1F_Text_Grunt7PostBattle:
-	.string "ユニフォームが かっこいいと\nしょうぶに まけても えになる でしょ?$"
+	.string "ユニフォームが かっこいいと\n勝負に 負けても 絵になる でしょ?$"

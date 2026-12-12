@@ -9,13 +9,13 @@ MtPyre_5F_EventScript_Atsushi::
 	end
 
 MtPyre_5F_Text_AtsushiIntro:
-	.string "おししょうさま……\nいまの わたしの じつりょく\lみていて ください!"
+	.string "お師匠さま……\n今の わたしの 実力\l見ていて ください!"
 	.string "$"
 
 MtPyre_5F_Text_AtsushiDefeat:
-	.string "おししょうさま……\nすんません……"
+	.string "お師匠さま……\nすんません……"
 	.string "$"
 
 MtPyre_5F_Text_AtsushiPostBattle:
-	.string "もっと つよくならないと\nここに ねむる おししょうさまも\lあんしん できないよな……"
+	.string "もっと 強くならないと\nここに 眠る お師匠さまも\l安心 できないよな……"
 	.string "$"

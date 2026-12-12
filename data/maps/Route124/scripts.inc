@@ -100,5 +100,5 @@ Route124_EventScript_Isabella::
 	end
 
 Route124_Text_HuntersHouse:
-	.string "「トレジャーハンターの こや」$"
+	.string "「トレジャーハンターの 小屋」$"
 

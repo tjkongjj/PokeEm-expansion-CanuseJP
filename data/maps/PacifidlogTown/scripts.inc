@@ -28,14 +28,14 @@ PacifidlogTown_EventScript_TownSign::
 	end
 
 PacifidlogTown_Text_FastRunningCurrent:
-	.string "キナギから カイナへは\nしおの ながれが とても はげしいの\pうかつに なみのり すると\nおもわぬ ほうこうに ながされちゃう$"
+	.string "キナギから カイナへは\n潮の 流れが とても はげしいの\pうかつに なみのり すると\n思わぬ 方向に 流されちゃう$"
 
 PacifidlogTown_Text_NeatHousesOnWater:
-	.string "ね! ね! すごいでしょ!\nみずの うえに おうちが たってるの!\pぼく ここで うまれたんだよ!$"
+	.string "ね! ね! すごいでしょ!\n水の 上に おうちが 建ってるの!\pぼく ここで 生まれたんだよ!$"
 
 PacifidlogTown_Text_SkyPillarTooScary:
-	.string "そらのはしら?\p……ああ このさきに たっている\nたかーーい とうの ことだね\pあんな たかい ところ\nおっかなくて のぼれないなー\pぼくは やっぱり キナギでの\nすいめん スレスレな せいかつが\lはだに あうんだよねえー$"
+	.string "そらのはしら?\p……ああ この先に 立っている\n高ーーい 塔の ことだね\pあんな 高い ところ\nおっかなくて 登れないなー\p僕は やっぱり キナギでの\n水面 スレスレな 生活が\l肌に 合うんだよねえー$"
 
 PacifidlogTown_Text_TownSign:
-	.string "ここは キナギ タウン\nあさひが みずべを てらす まち$"
+	.string "ここは キナギ タウン\n朝日が 水辺を 照らす 町$"
 

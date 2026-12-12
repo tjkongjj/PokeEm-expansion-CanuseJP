@@ -10,8 +10,8 @@ PacifidlogTown_House1_EventScript_Woman::
 	end
 
 PacifidlogTown_House1_Text_RegiStory:
-	.string "ホウエンちほう には\nいわ…… こおり…… はがね……\pそれぞれの ちからを つかさどる\n3びきの ポケモンが\lそれぞれ どこかの どうくつに いる……\pおれ ちいさな ころに\nそんな はなしを きいたことが あるよ$"
+	.string "ホウエン地方 には\n岩…… 氷…… 鋼……\pそれぞれの 力を 司る\n3匹の ポケモンが\lそれぞれ どこかの 洞窟に いる……\p俺 小さな 頃に\nそんな 話を 聞いたことが あるよ$"
 
 PacifidlogTown_House1_Text_SixDotsOpenThreeDoors:
-	.string "「むっつの てんが\n みっつの とびらを あける」\pおじいちゃんが よく いっていたけど\nいまだに なんのことだか わからないわ$"
+	.string "「六つの 点が\n 三つの 扉を 開ける」\pおじいちゃんが よく 言っていたけど\n未だに 何のことだか 分からないわ$"
 

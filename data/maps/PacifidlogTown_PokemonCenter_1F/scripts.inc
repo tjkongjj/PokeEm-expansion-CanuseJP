@@ -28,11 +28,11 @@ PacifidlogTown_PokemonCenter_1F_EventScript_OldMan::
 	end
 
 PacifidlogTown_PokemonCenter_1F_Text_WhatColorTrainerCard:
-	.string "きみの トレーナーカードは なにいろ?\nあたしのは カッパー なんだよ!$"
+	.string "きみの トレーナーカードは 何色?\nあたしのは カッパー なんだよ!$"
 
 PacifidlogTown_PokemonCenter_1F_Text_OnColonyOfCorsola:
-	.string "キナギタウンって サニーゴたちの\nあつまりの うえに うかんでいるの\p……なんて いったら\nあなたは しんじるかしら?$"
+	.string "キナギタウンって サニーゴたちの\n集まりの 上に 浮かんでいるの\p……なんて 言ったら\nあなたは 信じるかしら?$"
 
 PacifidlogTown_PokemonCenter_1F_Text_AncestorsLivedOnBoats:
-	.string "キナギで くらす ひとびとの せんぞは\nふねの うえで うまれて\lそして ふねの うえで しんだ という\pなにかを さがすために\nそんな いきかたを していたそうじゃ$"
+	.string "キナギで 暮らす 人々の 先祖は\n船の 上で 生まれて\lそして 船の 上で 死んだ という\p何かを 探すために\nそんな 生き方を していたそうじゃ$"
 

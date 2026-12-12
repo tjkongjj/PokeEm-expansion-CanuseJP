@@ -304,58 +304,58 @@ MossdeepCity_Movement_ScottExitEast:
 	step_end
 
 MossdeepCity_Text_WantKingsRockStevenGaveMe:
-	.string "これ…… ダイゴさんに もらったけど\nなんだか よく わかんないや!\pおうじゃのしるし って いうらしいけど\nおまえ ほしい?$"
+	.string "これ…… ダイゴさんに もらったけど\nなんだか よく 分かんないや!\pおうじゃのしるし って 言うらしいけど\nおまえ ほしい?$"
 
 MossdeepCity_Text_YouCanKeepIt:
-	.string "これが ほしいなんて\nおまえも かわってるよな!\pやるけど そのかわり\nダイゴさんには ないしょ だぜ!$"
+	.string "これが ほしいなんて\nおまえも 変わってるよな!\pやるけど その代わり\nダイゴさんには ないしょ だぜ!$"
 
 MossdeepCity_Text_StevensHouseOverThere:
-	.string "ダイゴさんの いえなら すぐそこだよ!$"
+	.string "ダイゴさんの 家なら すぐそこだよ!$"
 
 MossdeepCity_Text_WhatToDoWithWeirdRock:
-	.string "そうだろ! へんてこな いしを\nもらっても こまっちゃうよな!$"
+	.string "そうだろ! へんてこな 石を\nもらっても こまっちゃうよな!$"
 
 MossdeepCity_Text_WailmerWatching:
-	.string "この トクサネの しゅうへん では\nやせいの ホエルコが けんぶつ できるんだ\pそーいうのを えーと……\nなんて いったっけ かな……\pホエ ホエ ホエ……\pホエルコ ウオッチング だ!$"
+	.string "この トクサネの しゅうへん では\n野生の ホエルコが 見物 できるんだ\pそーいうのを えーと……\n何て 言ったっけ かな……\pホエ ホエ ホエ……\pホエルコ ウオッチング だ!$"
 
 MossdeepCity_Text_SpaceCenterReceivedLetter:
-	.string "しまの うちゅうセンター では\nすんごい ロケット とばしとるけど……\pさいきん あそこに\nおかしなてがみ が とどいた とかで\lちょっとした さわぎに なっとるのよ$"
+	.string "島の 宇宙センター では\nすんごい ロケット 飛ばしとるけど……\p最近 あそこに\nおかしな手紙が 届いた とかで\lちょっとした 騒ぎに なっとるのよ$"
 
 MossdeepCity_Text_SpaceCenterLaunchingRockets:
-	.string "しまの うちゅうセンター では\nすんごい ロケット とばしとるのよ!$"
+	.string "島の 宇宙センター では\nすんごい ロケット 飛ばしとるのよ!$"
 
 MossdeepCity_Text_MossdeepTargetedByMagma:
-	.string "ふなのりの なかまから きいたんだけど\nミナモに すみついていた アクアだん\lだれかが やっつけたんだってな!\pでも こっちの トクサネは\nマグマだんに ねらわれてるんだよ……\pあいつらが なにをするき なのかは\nうちゅうセンターに いけば わかるさ$"
+	.string "船乗りの 仲間から 聞いたんだけど\nミナモに 住みついていた アクアだん\l誰かが やっつけたんだってな!\pでも こっちの トクサネは\nマグマだんに 狙われてるんだよ……\pあいつらが 何をする気 なのかは\n宇宙センターに 行けば 分かるさ$"
 
 MossdeepCity_Text_FeelReliefOnLand:
-	.string "おれは ふなのり だから\nやっぱり うみのほうが だいじさ!\pでも ひさしぶりに りくに あがると\nやっぱり ホッと するんだよな!$"
+	.string "おれは 船乗り だから\nやっぱり 海のほうが 大事さ!\pでも 久しぶりに 陸に 上がると\nやっぱり ホッと するんだよな!$"
 
 MossdeepCity_Text_NiceIfWorldCoveredByFlowers:
-	.string "せかいじゅうの すべてが!\pこのしま みたいに くさばなで\nいっぱいに なれば いいのにね!$"
+	.string "世界中の すべてが!\pこの島 みたいに 草花で\nいっぱいに なれば いいのにね!$"
 
 MossdeepCity_Text_LifeNeedsSeaToLive:
-	.string "いのちの みなもとは うみから うまれて\nりくに あがって きた\pやくめを おえた いのちは\nつち となって だいちに かえって いく\pそして うみと だいちは\nいつでも つながって いる……\pそう この かいがんせんの ようにな$"
+	.string "命の 源は 海から 生まれて\n陸に 上がって きた\p役目を 終えた 命は\n土 となって 大地に 帰って いく\pそして 海と 大地は\nいつでも つながって いる……\pそう この 海岸線の ように な$"
 
 MossdeepCity_Text_SurfExhilarating:
-	.string "ふねのたびも いいけどな\pポケモンと ともに なみのりで\nうみを わたるのは なんとも いえない\lきもちよさが あるよな……\pそう おもわないか? わかものよ$"
+	.string "船の旅も いいけどな\pポケモンと ともに なみのりで\n海を 渡るのは 何とも 言えない\l気持ちよさが あるよな……\pそう 思わないか? 若者よ$"
 
 MossdeepCity_Text_SpecialSpaceCenterRock:
-	.string "この いわ って\nうちゅうセンターの みんなに とって\lだいじな いわ なの\pロケットが ぶじに とぶように ねがって\nここに おいたんだって!\pあなたは ねがいごとを かなえたいとき\nどうするの?\lながれぼしに ねがうの?\pあたしなら たんざくに\nおねがいごとを かくかな やっぱ!$"
+	.string "この 岩 って\n宇宙センターの みんなに とって\l大事な 岩 なの\pロケットが 無事に 飛ぶように 願って\nここに 置いたんだって!\pあなたは 願い事を 叶えたいとき\nどうするの?\l流れ星に 願うの?\pあたしなら 短冊に\nお願い事を 書くかな やっぱ!$"
 
 MossdeepCity_Text_ItsAWhiteRock:
-	.string "しろい いわ だ!$"
+	.string "白い 岩 だ!$"
 
 MossdeepCity_Text_GymSign:
-	.string "トクサネ シティ ポケモンジム\nリーダー フウ ラン\lしんぴの コンビネーション!!$"
+	.string "トクサネ シティ ポケモンジム\nリーダー フウ ラン\l神秘の コンビネーション!!$"
 
 MossdeepCity_Text_CitySign:
-	.string "ここは トクサネ シティ\n「ポケモンを たいせつに!」が あいことば$"
+	.string "ここは トクサネ シティ\n「ポケモンを 大切に!」が 合い言葉$"
 
 MossdeepCity_Text_SpaceCenterSign:
-	.string "「トクサネ うちゅうセンター」\nうちゅうに いちばん ちかい ばしょ$"
+	.string "「トクサネ 宇宙センター」\n宇宙に 一番 近い 場所$"
 
 MossdeepCity_Text_ScottSomethingWrongWithTown:
-	.string "エニシダ『{PLAYER}{KUN} げんき?\nわたしは げんきさ!\pトクサネシティの ジムリーダーが\nかなり つよいって きいてね\lのぞいてみようと きて みたら\lまちの ようすが なんだか ヘンなんだ\pよこくじょうが どうした とか\nうちゅうセンターが どうした とか……\pわたしには かんけい なさそうだなあ$"
+	.string "エニシダ『{PLAYER}{KUN} 元気?\nわたしは 元気さ!\pトクサネシティの ジムリーダーが\nかなり 強いって 聞いてね\l覗いてみようと 来て みたら\l町の 様子が 何だか ヘンなんだ\p予告状が どうした とか\n宇宙センターが どうした とか……\pわたしには 関係 なさそうだなあ$"
 
 MossdeepCity_Text_SootopolisNewGymLeader:
-	.string "あー あしもとが じゃぶじゃぶして\nきもちが いい……\pそうだ! じゃぶじゃぶ といえば\nルネシティ だけど\pあそこの ジム\nリーダーが かわった らしいね\pなんでも ミクリさんの\nおししょうさん だとか……$"
+	.string "あー 足元が じゃぶじゃぶして\n気持ちが いい……\pそうだ! じゃぶじゃぶ といえば\nルネシティ だけど\pあそこの ジム\nリーダーが 変わった らしいね\p何でも ミクリさんの\nお師匠さん だとか……$"

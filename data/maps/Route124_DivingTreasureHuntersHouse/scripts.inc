@@ -284,46 +284,46 @@ Route124_DivingTreasureHuntersHouse_EventScript_ShardTradeBoard::
 	end
 
 Route124_DivingTreasureHuntersHouse_Text_Greeting:
-	.string "オレは ダイビング トレジャーハンター！\p"
-	.string "ふかい うみに もぐっては\n"
-	.string "かいていに ねむる おたからを あつめる\l"
-	.string "すげえ やろう なのさ！$"
+	.string "オレは ダイビング トレジャーハンター!\p"
+	.string "深い 海に 潜っては\n"
+	.string "海底に 眠る お宝を 集める\l"
+	.string "すげえ 野郎 なのさ!$"
 
 Route124_DivingTreasureHuntersHouse_Text_HaveYouSeenAnyShards:
-	.string "おおむかしに つくられた という\n"
-	.string "いろいろな かけら みつかったかい？$"
+	.string "大昔に 作られた という\n"
+	.string "色々な かけら 見つかったかい?$"
 
 Route124_DivingTreasureHuntersHouse_Text_YouHaventGotAnyShards:
-	.string "きみ おたから もってないのか……\pあかいかけら とか\nいろいろな かけらを みつけたら\lこうかん してくれよな!$"
+	.string "君 お宝 持ってないのか……\pあかいかけら とか\n色々な かけらを 見つけたら\l交換 してくれよな!$"
 
 Route124_DivingTreasureHuntersHouse_Text_ThatsAShardIllTradeYou:
-	.string "おおっ！ それは！\n"
-	.string "オレが さがしている かけら！！\p"
-	.string "なっ なっ！\n"
-	.string "きみの もってる おたからと\l"
-	.string "オレの おたから こうかん してくれよ！$"
+	.string "おおっ! それは!\n"
+	.string "オレが 探している かけら!!\p"
+	.string "なっ なっ!\n"
+	.string "君の 持ってる お宝と\l"
+	.string "オレの お宝 交換 してくれよ!$"
 
 Route124_DivingTreasureHuntersHouse_Text_WhatDoYouWantToTrade:
-	.string "どれを こうかん するんだい？$"
+	.string "どれを 交換 するんだい?$"
 
 Route124_DivingTreasureHuntersHouse_Text_YoullTradeShardForStone:
 	.string "{STR_VAR_1} を {STR_VAR_2}に\n"
-	.string "こうかん するんだな？$"
+	.string "交換 するんだな?$"
 
 Route124_DivingTreasureHuntersHouse_Text_ItsADeal:
-	.string "とりひき せいりつ！\n"
-	.string "だいじに つかって くれよな！$"
+	.string "取引 成立!\n"
+	.string "大事に 使って くれよな!$"
 
 Route124_DivingTreasureHuntersHouse_Text_TradeSomethingElse:
-	.string "まだ こうかん するかい？$"
+	.string "まだ 交換 するかい?$"
 
 Route124_DivingTreasureHuntersHouse_Text_BagFull:
 	.string "おっと バッグが いっぱい だぜ\n"
-	.string "どうぐを へらして きなよ$"
+	.string "道具を 減らして きなよ$"
 
 Route124_DivingTreasureHuntersHouse_Text_ComeBackIfYouChangeMind:
 	.string "そいつは がっかりだ\n"
-	.string "きが むいたら また きてくれよな！$"
+	.string "気が 向いたら また 来てくれよな!$"
 
 Route124_DivingTreasureHuntersHouse_Text_ShardTradeBoard:
-	.string "ほしいモノ       あげるモノ\n あかいかけら   {LEFT_ARROW}{RIGHT_ARROW} ほのおのいし\pほしいモノ       あげるモノ\n きいろいかけら  {LEFT_ARROW}{RIGHT_ARROW} かみなりのいし\pほしいモノ       あげるモノ\n あおいかけら   {LEFT_ARROW}{RIGHT_ARROW} みずのいし\pほしいモノ       あげるモノ\n みどりのかけら  {LEFT_ARROW}{RIGHT_ARROW} リーフのいし$"
+	.string "欲しいモノ       あげるモノ\n あかいかけら   {LEFT_ARROW}{RIGHT_ARROW} ほのおのいし\p欲しいモノ       あげるモノ\n きいろいかけら  {LEFT_ARROW}{RIGHT_ARROW} かみなりのいし\p欲しいモノ       あげるモノ\n あおいかけら   {LEFT_ARROW}{RIGHT_ARROW} みずのいし\p欲しいモノ       あげるモノ\n みどりのかけら  {LEFT_ARROW}{RIGHT_ARROW} リーフのいし$"

@@ -23,4 +23,4 @@ MossdeepCity_PokemonCenter_2F_EventScript_Woman5::
 	end
 
 MossdeepCity_PokemonCenter_2F_Text_Woman5:
-	.string "つうしん たいせんで かちまくって\nみんなに あたしの みりょくを\lアピールしたら ファンが ふえちゃうかな!$"
+	.string "通信 対戦で 勝ちまくって\nみんなに あたしの 魅力を\lアピールしたら ファンが 増えちゃうかな!$"

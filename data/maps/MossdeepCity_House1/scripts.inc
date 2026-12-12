@@ -22,13 +22,13 @@ MossdeepCity_House1_EventScript_Woman::
 	end
 
 MossdeepCity_House1_Text_HmmYourPokemon:
-	.string "ムムムッ!\nきみの {STR_VAR_1}……$"
+	.string "ムムムッ!\n君の {STR_VAR_1}……$"
 
 MossdeepCity_House1_Text_ItLikesXPokeblocks:
-	.string "{STR_VAR_1} が すきだろう!\pいや まちがいなく\n{STR_VAR_1} が すきだ!$"
+	.string "{STR_VAR_1} が 好きだろう!\pいや 間違いなく\n{STR_VAR_1} が 好きだ!$"
 
 MossdeepCity_House1_Text_DoesntLikeOrDislikePokeblocks:
-	.string "ポロックの すききらいは ないみたいだな$"
+	.string "ポロックの 好き嫌いは ないみたいだな$"
 
 MossdeepCity_House1_Text_HusbandCanTellPokeblockMonLikes:
-	.string "だんなったら みただけで\nポケモンが すきな ポロック わかるのよ$"
+	.string "旦那ったら 見ただけで\nポケモンが 好きな ポロック 分かるのよ$"

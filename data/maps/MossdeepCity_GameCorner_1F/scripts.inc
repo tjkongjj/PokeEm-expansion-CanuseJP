@@ -39,31 +39,31 @@ RS_MysteryEventsHouse_EventScript_Door::
 	end
 
 RS_MysteryEventsHouse_Text_OldManGreeting:
-	.string "{JPN}わしも わかいころは\nポケモン トレーナーとして\lせかいじゅうを たび していたのじゃ\pジジイとなった いまでは\nわかい トレーナーの しょうぶを みるのが\lゆいいつの たのしみ じゃ$"
+	.string "{JPN}わしも 若い頃は\nポケモン トレーナーとして\l世界中を 旅 していたのじゃ\pジジイとなった 今では\n若い トレーナーの 勝負を 見るのが\l唯一の 楽しみ じゃ$"
 
 RS_MysteryEventsHouse_Text_DoorIsLocked:
-	.string "とびらには かぎが かかって いるようだ!$"
+	.string "扉には 鍵が かかって いるようだ!$"
 
 RS_MysteryEventsHouse_Text_ChallengeVisitingTrainer:
-	.string "{JPN}いまは {STR_VAR_1} という トレーナーが\nわしの いえに きておる!\p{STR_VAR_1}と しょうぶ してみたいのじゃな?$"
+	.string "{JPN}今は {STR_VAR_1} という トレーナーが\nわしの 家に 来ておる!\p{STR_VAR_1}と 勝負 してみたいのじゃな?$"
 
 RS_MysteryEventsHouse_Text_YouWontBattle:
-	.string "{JPN}しょうぶ せんのか……\nしょうぶを みられなくて ガッカリ……$"
+	.string "{JPN}勝負 せんのか……\n勝負を 見られなくて ガッカリ……$"
 
 RS_MysteryEventsHouse_Text_KeepItToA3On3:
-	.string "{JPN}おお そうか そうか!\pじゃが この いえは\nあんまり がんじょう じゃないから\pせめて 3たい3の\nしょうぶに して くれんかのう?$"
+	.string "{JPN}おお そうか そうか!\pじゃが この 家は\nあんまり 頑丈 じゃないから\pせめて 3対3の\n勝負に して くれんかのう?$"
 
 RS_MysteryEventsHouse_Text_SaveYourProgress:
-	.string "{JPN}じゃあ しょうぶの まえに\nレポートを かいて おいたほうが よいぞ$"
+	.string "{JPN}じゃあ 勝負の 前に\nレポートを 書いて おいたほうが よいぞ$"
 
 RS_MysteryEventsHouse_Text_HopeToSeeAGoodMatch:
-	.string "{JPN}よい しょうぶを きたい しておるぞ!$"
+	.string "{JPN}よい 勝負を 期待 しておるぞ!$"
 
 RS_MysteryEventsHouse_Text_BattleTie:
-	.string "{JPN}ひきわけ じゃったか!\pおたがい いっぽも ゆずらぬ\nすばらしい しょうぶ じゃったぞ!$"
+	.string "{JPN}引き分け じゃったか!\pお互い 一歩も 譲らぬ\n素晴らしい 勝負 じゃったぞ!$"
 
 RS_MysteryEventsHouse_Text_BattleWon:
-	.string "{JPN}みごと じゃったぞ!\pまるで わしの わかい ころを\nみている ようじゃわい!$"
+	.string "{JPN}見事 じゃったぞ!\pまるで わしの 若い 頃を\n見ている ようじゃわい!$"
 
 RS_MysteryEventsHouse_Text_BattleLost:
-	.string "{JPN}ざんねん じゃったのう\nじゃが よい しょうぶ じゃったぞ!\lつぎこそは かてると よいのう$"
+	.string "{JPN}残念 じゃったのう\nじゃが よい 勝負 じゃったぞ!\l次こそは 勝てると よいのう$"

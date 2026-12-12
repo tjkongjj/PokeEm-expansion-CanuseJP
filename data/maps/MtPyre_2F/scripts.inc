@@ -43,29 +43,29 @@ MtPyre_2F_EventScript_Zander::
 	end
 
 MtPyre_2F_Text_MemoriesOfSkitty:
-	.string "かわいかった エネコとの おもいで……\nおもいだすだけで なみだが あふれる……"
+	.string "かわいかった エネコとの 思い出……\n思い出すだけで 涙が 溢れる……"
 	.string "$"
 
 MtPyre_2F_Text_TumbledFromFloorAbove:
-	.string "アイタタタ…… ゆかの そこかしこに\nあなが あいているのに きづかないで\lおじさん うえから おちてしまったよ"
+	.string "アイタタタ…… 床の そこかしこに\n穴が 開いているのに 気づかないで\lおじさん 上から 落ちてしまったよ"
 	.string ""
 	.string ""
 	.string "$"
 
 MtPyre_2F_Text_MarkIntro:
-	.string "おまえも ポケモン さがしに きたのか?\nあとから きた くせに なまいきだ!"
+	.string "おまえも ポケモン 探しに 来たのか?\n後から 来た くせに 生意気だ!"
 	.string "$"
 
 MtPyre_2F_Text_MarkDefeat:
-	.string "ふええええええっ!\nゆるして くださいーっ!"
+	.string "ふええええええっ!\n許して くださいーっ!"
 	.string "$"
 
 MtPyre_2F_Text_MarkPostBattle:
-	.string "めったに ひとが はいらない やま だから\nめずらしい ポケモンが いると おもってさ"
+	.string "滅多に 人が 入らない 山 だから\n珍しい ポケモンが いると 思ってさ"
 	.string "$"
 
 MtPyre_2F_Text_LukeIntro:
-	.string "テル『きもだめし するんだ!\nぼくの かっこいい ところ みれば\lかのじょ もっと ほれるからね!\pそうだ! きみを たおして\nかっこいい ところ みせちゃおう!"
+	.string "テル『肝試し するんだ!\n僕の かっこいい ところ 見れば\l彼女 もっと 惚れるからね!\pそうだ! 君を 倒して\nかっこいい ところ 見せちゃおう!"
 	.string ""
 	.string ""
 	.string ""
@@ -75,18 +75,18 @@ MtPyre_2F_Text_LukeDefeat:
 	.string "テル『あっちゃー$"
 
 MtPyre_2F_Text_LukePostBattle:
-	.string "テル『まけちゃったけど だいじょうぶ!\nぼくが いるからさ\lきもだめし なんて へっちゃら だよ!"
+	.string "テル『負けちゃったけど 大丈夫!\n僕が いるからさ\l肝試し なんて へっちゃら だよ!"
 	.string ""
 	.string "$"
 
 MtPyre_2F_Text_LukeNotEnoughMons:
-	.string "テル『ぼくと しょうぶ するなら\nもっと ポケモン つれてきなよ!\pそうでないと かのじょの まえで\nいいところ みせられない じゃないか!"
+	.string "テル『僕と 勝負 するなら\nもっと ポケモン 連れてきなよ!\pそうでないと 彼女の 前で\nいいところ 見せられない じゃないか!"
 	.string ""
 	.string ""
 	.string "$"
 
 MtPyre_2F_Text_DezIntro:
-	.string "マコ『かれしと きもだめしに きたの\nすっごく こわいけど\lかれしが いるから だいじょうぶ!\pそうだ! あなたを たおす\nかれしの かっこいい ところ みせて!"
+	.string "マコ『彼氏と 肝試しに 来たの\nすっごく 怖いけど\l彼氏が いるから 大丈夫!\pそうだ! あなたを 倒す\n彼氏の かっこいい ところ 見せて!"
 	.string ""
 	.string ""
 	.string ""
@@ -94,28 +94,28 @@ MtPyre_2F_Text_DezIntro:
 	.string "$"
 
 MtPyre_2F_Text_DezDefeat:
-	.string "マコ『あーん こわーい!$"
+	.string "マコ『あーん 怖ーい!$"
 
 MtPyre_2F_Text_DezPostBattle:
-	.string "マコ『あたしたち ラブラブだから\nまけても へいき なんだもん!"
+	.string "マコ『あたしたち ラブラブだから\n負けても 平気 なんだもん!"
 	.string "$"
 
 MtPyre_2F_Text_DezNotEnoughMons:
-	.string "マコ『あたしたちと たたかいたいなら\nせめて 2ひきは ポケモン いないと\pあたしの かれし つよいんだから\nいっぴきじゃ はなしに ならないわ"
+	.string "マコ『あたしたちと 戦いたいなら\nせめて 2匹は ポケモン いないと\pあたしの 彼氏 強いんだから\n1匹じゃ 話に ならないわ"
 	.string ""
 	.string ""
 	.string "$"
 
 MtPyre_2F_Text_LeahIntro:
-	.string "みかけぬ かおね……\nなにも おきない うちに かえりなさい!"
+	.string "見かけぬ 顔ね……\n何も 起きない うちに 帰りなさい!"
 	.string "$"
 
 MtPyre_2F_Text_LeahDefeat:
-	.string "むん…… てごわいのね"
+	.string "むん…… 手強いのね"
 	.string "$"
 
 MtPyre_2F_Text_LeahPostBattle:
-	.string "ひい おばあさまの だい から\nここで トレーナーを やっているの……\lこの やまを まもっていくわ……"
+	.string "ひい おばあさまの 代 から\nここで トレーナーを やっているの……\lこの 山を 守っていくわ……"
 	.string ""
 	.string ""
 	.string "$"
@@ -125,10 +125,10 @@ MtPyre_2F_Text_ZanderIntro:
 	.string "$"
 
 MtPyre_2F_Text_ZanderDefeat:
-	.string "ま まけたああああっ!"
+	.string "ま 負けたああああっ!"
 	.string "$"
 
 MtPyre_2F_Text_ZanderPostBattle:
-	.string "な なにかが うごく たびに\nビクっと するよ\lここで しゅぎょう するんじゃ なかったよ"
+	.string "な 何かが 動く 度に\nビクっと するよ\lここで 修行 するんじゃ なかったよ"
 	.string ""
 	.string "$"
