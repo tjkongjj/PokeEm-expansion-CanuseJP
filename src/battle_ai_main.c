@@ -723,6 +723,95 @@ static u32 ChooseOrdinaryDynamaxFallback(enum BattlerId battler, u32 previousMov
     return ChooseMoveOrAction_Singles(battler, previousMove).moveIndex;
 }
 
+// The gym leader who unlocks Z-Moves (Brawly) shows it off with the ace:
+// prefer a damaging Z-Move over the scored move choice so the showcase
+// happens on the ace's first turn instead of depending on move scoring.
+static void PreferShowcaseZMove(enum BattlerId battler, struct ChosenAction *chosen)
+{
+    if (!IsGymLeaderGimmickShowcase(GIMMICK_Z_MOVE))
+        return;
+    if ((battler & BIT_SIDE) != B_SIDE_OPPONENT)
+        return;
+    if (gBattleStruct->gimmick.usableGimmick[battler] != GIMMICK_Z_MOVE)
+        return;
+    if (HasTrainerUsedGimmick(battler, GIMMICK_Z_MOVE))
+        return;
+
+    enum BattlerId battlerDef = GetOppositeBattler(battler);
+    if (!IsBattlerAlive(battlerDef))
+        return;
+
+    for (u32 moveIndex = 0; moveIndex < MAX_MON_MOVES; moveIndex++)
+    {
+        enum Move move = gBattleMons[battler].moves[moveIndex];
+        if (move == MOVE_NONE || gBattleMons[battler].pp[moveIndex] == 0)
+            continue;
+        if (gAiLogicData->moveLimitations[battler] & (1u << moveIndex))
+            continue;
+        if (GetMovePower(move) == 0 || !IsViableZMove(battler, move))
+            continue;
+        if (AI_GetMoveEffectiveness(move, battler, battlerDef) == 0)
+            continue;
+        if (!ShouldUseZMove(battler, battlerDef, move))
+            continue;
+
+        chosen->moveIndex = moveIndex;
+        chosen->target = battlerDef;
+        SetAIUsingGimmick(battler, USE_GIMMICK);
+        return;
+    }
+}
+
+// Flannery's ace Dynamaxes on its first turn by default (no SMART_DYNAMAX
+// flag to save it), but move scoring runs before activation, so a status
+// move such as Coil can be chosen and would turn into Max Guard. Keep the
+// showcase an attack: swap a chosen status move for the hardest-hitting
+// damaging move.
+static void PreferShowcaseDynamaxMove(enum BattlerId battler, struct ChosenAction *chosen)
+{
+    if (!IsGymLeaderGimmickShowcase(GIMMICK_DYNAMAX))
+        return;
+    if ((battler & BIT_SIDE) != B_SIDE_OPPONENT)
+        return;
+    if (gBattleStruct->gimmick.usableGimmick[battler] != GIMMICK_DYNAMAX)
+        return;
+    if (HasTrainerUsedGimmick(battler, GIMMICK_DYNAMAX))
+        return;
+    if (!IsBattleMoveStatus(gBattleMons[battler].moves[chosen->moveIndex]))
+        return;
+
+    enum BattlerId battlerDef = GetOppositeBattler(battler);
+    if (!IsBattlerAlive(battlerDef))
+        return;
+
+    u32 bestIndex = MAX_MON_MOVES;
+    u32 bestDamage = 0;
+    for (u32 moveIndex = 0; moveIndex < MAX_MON_MOVES; moveIndex++)
+    {
+        enum Move move = gBattleMons[battler].moves[moveIndex];
+        if (move == MOVE_NONE || gBattleMons[battler].pp[moveIndex] == 0)
+            continue;
+        if (gAiLogicData->moveLimitations[battler] & (1u << moveIndex))
+            continue;
+        if (GetMovePower(move) == 0 || IsBattleMoveStatus(move))
+            continue;
+        if (AI_GetMoveEffectiveness(move, battler, battlerDef) == 0)
+            continue;
+        u32 damage = gAiLogicData->simulatedDmg[battler][battlerDef][moveIndex].median;
+        if (bestIndex == MAX_MON_MOVES || damage > bestDamage)
+        {
+            bestIndex = moveIndex;
+            bestDamage = damage;
+        }
+    }
+    if (bestIndex == MAX_MON_MOVES)
+        return;
+
+    chosen->moveIndex = bestIndex;
+    chosen->target = battlerDef;
+    SetAIUsingGimmick(battler, USE_GIMMICK);
+}
+
 enum MoveSlot BattleAI_ChooseMoveIndex(enum BattlerId battler)
 {
     SetAIUsingGimmick(battler, USE_GIMMICK);
@@ -731,6 +820,8 @@ enum MoveSlot BattleAI_ChooseMoveIndex(enum BattlerId battler)
     DecideTerastal(battler);
 
     struct ChosenAction chosen = ChooseMoveOrAction(battler);
+    PreferShowcaseZMove(battler, &chosen);
+    PreferShowcaseDynamaxMove(battler, &chosen);
     gAiBattleData->chosenTarget[battler] = chosen.target;
 
     enum Gimmick usableGimmick = gBattleStruct->gimmick.usableGimmick[battler];
