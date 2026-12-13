@@ -899,6 +899,8 @@ LittlerootTown_EventScript_GiveRunningShoes::
 	waitfanfare
 	setflag FLAG_RECEIVED_RUNNING_SHOES
 	msgbox LittlerootTown_Text_ExplainRunningShoes, MSGBOX_DEFAULT
+	msgbox LittlerootTown_Text_ExplainTips, MSGBOX_DEFAULT
+	setflag FLAG_TIPS_UNLOCKED
 	msgbox LittlerootTown_Text_ComeHomeIfAnythingHappens, MSGBOX_DEFAULT
 	closemessage
 	delay 30
@@ -944,6 +946,14 @@ LittlerootTown_Text_ExplainRunningShoes:
 	.string "{JPN} 速く 走れるように なります!\p"
 	.string "{JPN} ランニングシューズを 履いて\n"
 	.string "{JPN} 思いっきり 外を 走ろう!」$"
+
+LittlerootTown_Text_ExplainTips:
+	.string "ママ『それとね {PLAYER}!\n"
+	.string "{JPN}メニューに TIPSが あるの\p"
+	.string "{JPN}冒険の ヒントが\n"
+	.string "{JPN}いろいろ 読めるのよ!\p"
+	.string "{JPN}困ったときは\n"
+	.string "{JPN}見てみてね!$"
 
 LittlerootTown_Text_ComeHomeIfAnythingHappens:
 	.string "…… …… ……\n"

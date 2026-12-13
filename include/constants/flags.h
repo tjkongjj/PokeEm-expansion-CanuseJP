@@ -814,6 +814,8 @@
 #define FLAG_RECEIVED_DYNAMAX_BAND                    FLAG_UNUSED_0x27F
 #define FLAG_RECEIVED_TERA_ORB                        FLAG_UNUSED_0x280
 #define FLAG_RECEIVED_FIGHTINIUM_Z                    FLAG_UNUSED_0x281
+#define FLAG_TIPS_UNLOCKED                            FLAG_UNUSED_0x282
+#define FLAG_ENTERED_VERDANTURF_CONTEST_HALL          FLAG_UNUSED_0x283
 
 // Compatibility aliases for the verification ROM/debug menu wording.
 #define FLAG_EXPANSION_DEXNAV_DISPLAY                 FLAG_EXPANSION_DEXNAV_GET

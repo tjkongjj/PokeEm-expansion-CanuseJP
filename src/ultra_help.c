@@ -1,5 +1,6 @@
 #include "global.h"
 #include "ultra_help.h"
+#include "battle_gimmick.h"
 #include "battle_main.h"
 #include "bg.h"
 #include "config/battle.h"
@@ -78,6 +79,146 @@ static void PushInfoViewerHistory(u16 infoId);
 static void ReturnToPreviousInfoViewerEntry(u8 taskId);
 static void SelectInfoViewerChoice(u8 taskId);
 static void DrawInfoViewerBannedSpecies(void);
+static bool32 IsInfoViewerChoiceLocked(u16 nextInfoId);
+static const u8 *GetInfoViewerPageText(u16 infoId, u16 page);
+
+// TIPS entries unlock in step with the story: the basic references are
+// readable from the start, each gimmick's pages open when that gimmick is
+// unlocked, contest pages open at the Verdanturf contest hall, and the
+// Frontier material opens on entering the Battle Frontier. Locked choices
+// are shown as "？？？" and cannot be selected. The hub and resort entries
+// are omitted from the TIPS list entirely (see sInfoViewerChoices_Tips).
+enum TipsUnlock
+{
+    TIPS_UNLOCK_ALWAYS,
+    TIPS_UNLOCK_Z_MOVE,
+    TIPS_UNLOCK_DYNAMAX,
+    TIPS_UNLOCK_MEGA,
+    TIPS_UNLOCK_TERA,
+    TIPS_UNLOCK_CONTEST_HALL,
+    TIPS_UNLOCK_FRONTIER,
+};
+
+static bool32 IsTipsUnlocked(enum TipsUnlock unlock)
+{
+    switch (unlock)
+    {
+    case TIPS_UNLOCK_ALWAYS:
+        return TRUE;
+    case TIPS_UNLOCK_Z_MOVE:
+        return HasPlayerUnlockedGimmick(GIMMICK_Z_MOVE);
+    case TIPS_UNLOCK_DYNAMAX:
+        return HasPlayerUnlockedGimmick(GIMMICK_DYNAMAX);
+    case TIPS_UNLOCK_MEGA:
+        return HasPlayerUnlockedGimmick(GIMMICK_MEGA);
+    case TIPS_UNLOCK_TERA:
+        return HasPlayerUnlockedGimmick(GIMMICK_TERA);
+    case TIPS_UNLOCK_CONTEST_HALL:
+        return FlagGet(FLAG_ENTERED_VERDANTURF_CONTEST_HALL);
+    case TIPS_UNLOCK_FRONTIER:
+        return VarGet(VAR_HAS_ENTERED_BATTLE_FRONTIER) != 0;
+    }
+    return TRUE;
+}
+
+static enum TipsUnlock GetTipsUnlockForInfoId(u16 infoId)
+{
+    switch (infoId)
+    {
+    case INFO_GIMMICK_HELP:
+    case INFO_TIPS_CONTEST_SELECTION:
+    case INFO_TIPS_CONTEST_Z:
+        return TIPS_UNLOCK_Z_MOVE;
+    case INFO_TIPS_CONTEST_DYNAMAX:
+        return TIPS_UNLOCK_DYNAMAX;
+    case INFO_TIPS_CONTEST_MEGA:
+        return TIPS_UNLOCK_MEGA;
+    case INFO_TIPS_CONTEST_TERA:
+        return TIPS_UNLOCK_TERA;
+    case INFO_TIPS_CONTEST:
+    case INFO_TIPS_CONTEST_BASICS:
+    case INFO_TIPS_CONTEST_PREPARATION:
+    case INFO_TIPS_CONTEST_REWARDS:
+        return TIPS_UNLOCK_CONTEST_HALL;
+    case INFO_FRONTIER_RULES:
+    case INFO_BANNED_MONS:
+    case INFO_TIPS_FACILITIES:
+    case INFO_TIPS_TOWER:
+    case INFO_TIPS_DOME:
+    case INFO_TIPS_PALACE:
+    case INFO_TIPS_ARENA:
+    case INFO_TIPS_FACTORY:
+    case INFO_TIPS_PIKE:
+    case INFO_TIPS_PYRAMID:
+    case INFO_TIPS_SHADOW:
+    case INFO_TIPS_BATTLE_CONNECTOR:
+        return TIPS_UNLOCK_FRONTIER;
+    default:
+        return TIPS_UNLOCK_ALWAYS;
+    }
+}
+
+static bool32 IsInfoViewerChoiceLocked(u16 nextInfoId)
+{
+    if (nextInfoId == INFO_VIEWER_CLOSE || nextInfoId == INFO_VIEWER_BACK)
+        return FALSE;
+    return !IsTipsUnlocked(GetTipsUnlockForInfoId(nextInfoId));
+}
+
+// Unlock condition for each page of INFO_GIMMICK_HELP, in page order:
+// controls, limits, Mega, Z-Move x2, Dynamax, Gigantamax, Terastal,
+// Stellar, Ultra Burst, facility limits, troubleshooting.
+static const u8 sGimmickHelpPageUnlocks[] =
+{
+    TIPS_UNLOCK_Z_MOVE,
+    TIPS_UNLOCK_Z_MOVE,
+    TIPS_UNLOCK_MEGA,
+    TIPS_UNLOCK_Z_MOVE,
+    TIPS_UNLOCK_Z_MOVE,
+    TIPS_UNLOCK_DYNAMAX,
+    TIPS_UNLOCK_DYNAMAX,
+    TIPS_UNLOCK_TERA,
+    TIPS_UNLOCK_TERA,
+    TIPS_UNLOCK_FRONTIER,
+    TIPS_UNLOCK_FRONTIER,
+    TIPS_UNLOCK_FRONTIER,
+};
+
+STATIC_ASSERT(ARRAY_COUNT(sGimmickHelpPageUnlocks) == ARRAY_COUNT(sInfoViewerPages_GimmickHelp), GimmickHelpPageUnlockCountMismatch);
+
+static u32 GetGimmickHelpUnlockedPageCount(void)
+{
+    u32 i;
+    u32 count = 0;
+
+    for (i = 0; i < ARRAY_COUNT(sGimmickHelpPageUnlocks); i++)
+    {
+        if (IsTipsUnlocked(sGimmickHelpPageUnlocks[i]))
+            count++;
+    }
+    return count;
+}
+
+static const u8 *GetInfoViewerPageText(u16 infoId, u16 page)
+{
+    const struct InfoViewerEntry *entry = GetInfoViewerEntry(infoId);
+
+    if (infoId == INFO_GIMMICK_HELP)
+    {
+        u32 i;
+
+        for (i = 0; i < ARRAY_COUNT(sGimmickHelpPageUnlocks); i++)
+        {
+            if (!IsTipsUnlocked(sGimmickHelpPageUnlocks[i]))
+                continue;
+            if (page == 0)
+                return entry->pages[i];
+            page--;
+        }
+        return COMPOUND_STRING("{JPN}？？？");
+    }
+    return entry->pages[page];
+}
 
 EWRAM_DATA static u8 *sInfoViewerTilemapBuffer = NULL;
 EWRAM_DATA static const struct InfoViewerEntry *sInfoViewerEntry = NULL;
@@ -245,7 +386,6 @@ static void Task_InfoViewerHandleInput(u8 taskId)
         }
         else if (JOY_NEW(A_BUTTON))
         {
-            PlaySE(SE_SELECT);
             SelectInfoViewerChoice(taskId);
         }
         else if (JOY_NEW(B_BUTTON))
@@ -404,7 +544,7 @@ static void DrawInfoViewerPage(void)
     else if (sInfoViewerInfoId == INFO_BANNED_MONS && sInfoViewerPage >= sInfoViewerEntry->pageCount)
         DrawInfoViewerBannedSpecies();
     else
-        AddTextPrinterParameterized4(WIN_INFO_VIEWER, FONT_SMALL, 8, 28, 0, 2, style->textColors, TEXT_SKIP_DRAW, sInfoViewerEntry->pages[sInfoViewerPage]);
+        AddTextPrinterParameterized4(WIN_INFO_VIEWER, FONT_SMALL, 8, 28, 0, 2, style->textColors, TEXT_SKIP_DRAW, GetInfoViewerPageText(sInfoViewerInfoId, sInfoViewerPage));
     AddTextPrinterParameterized4(WIN_INFO_VIEWER, FONT_SMALL, 8, 132, 0, 0, style->textColors, TEXT_SKIP_DRAW,
         sInfoViewerInfoId == INFO_TIPS_MOVE_REFERENCE
             ? COMPOUND_STRING("{JPN}A:詳細 B:戻る {UP_ARROW}{DOWN_ARROW}:10 LR:50")
@@ -439,7 +579,10 @@ static void DrawInfoViewerChoices(void)
 
         if (i == sInfoViewerChoiceCursor)
             AddTextPrinterParameterized4(WIN_INFO_VIEWER, FONT_NORMAL, 8, y, 0, 0, style->textColors, TEXT_SKIP_DRAW, gText_SelectorArrow3);
-        AddTextPrinterParameterized4(WIN_INFO_VIEWER, FONT_SMALL, 24, y + 1, 0, 0, style->textColors, TEXT_SKIP_DRAW, sInfoViewerEntry->choices[i].text);
+        AddTextPrinterParameterized4(WIN_INFO_VIEWER, FONT_SMALL, 24, y + 1, 0, 0, style->textColors, TEXT_SKIP_DRAW,
+            IsInfoViewerChoiceLocked(sInfoViewerEntry->choices[i].nextInfoId)
+                ? COMPOUND_STRING("{JPN}？？？")
+                : sInfoViewerEntry->choices[i].text);
     }
 
     AddTextPrinterParameterized4(WIN_INFO_VIEWER, FONT_SMALL, 8, 132, 0, 0, style->textColors, TEXT_SKIP_DRAW,
@@ -508,6 +651,8 @@ u32 GetInfoViewerPageCount(u16 infoId)
     u32 count = 0;
     if (infoId == INFO_TIPS_MOVE_REFERENCE)
         return max(1, sInfoViewerMoveCount);
+    if (infoId == INFO_GIMMICK_HELP)
+        return max(1, GetGimmickHelpUnlockedPageCount());
     if (infoId != INFO_BANNED_MONS)
         return GetInfoViewerEntry(infoId)->pageCount;
     for (enum Species species = 1; species < NUM_SPECIES; species++)
@@ -773,6 +918,12 @@ static void SelectInfoViewerChoice(u8 taskId)
         return;
 
     nextInfoId = sInfoViewerEntry->choices[sInfoViewerChoiceCursor].nextInfoId;
+    if (IsInfoViewerChoiceLocked(nextInfoId))
+    {
+        PlaySE(SE_BOO);
+        return;
+    }
+    PlaySE(SE_SELECT);
     if (nextInfoId == INFO_VIEWER_CLOSE)
     {
         gTasks[taskId].func = Task_InfoViewerBeginFadeOut;

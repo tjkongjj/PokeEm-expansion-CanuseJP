@@ -414,8 +414,6 @@ static const struct InfoViewerChoice sInfoViewerChoices_Tips[] = {
     {sInfoText_TitleBattleConnector, INFO_TIPS_BATTLE_CONNECTOR},
     {COMPOUND_STRING("{JPN}AIの 難しさと 傾向"), INFO_TIPS_HUB_DIFFICULTY},
     {sInfoText_TitleBannedMons, INFO_BANNED_MONS},
-    {sInfoText_TitleHub, INFO_TIPS_HUB},
-    {sInfoText_TitleResort, INFO_TIPS_RESORT},
     {sInfoText_TitleContest, INFO_TIPS_CONTEST},
     {sInfoText_ChoiceClose, INFO_VIEWER_CLOSE},
 };

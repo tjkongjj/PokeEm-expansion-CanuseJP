@@ -452,7 +452,7 @@ static void BuildNormalStartMenu(void)
 
     AddStartMenuAction(MENU_ACTION_PLAYER);
     AddStartMenuAction(MENU_ACTION_SAVE);
-    if (VarGet(VAR_HAS_ENTERED_BATTLE_FRONTIER) != 0)
+    if (FlagGet(FLAG_TIPS_UNLOCKED) == TRUE || VarGet(VAR_HAS_ENTERED_BATTLE_FRONTIER) != 0)
         AddStartMenuAction(MENU_ACTION_TIPS);
     AddStartMenuAction(MENU_ACTION_OPTION);
     AddStartMenuAction(MENU_ACTION_EXIT);
