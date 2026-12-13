@@ -31,7 +31,8 @@ enum {
     TAG_LOGO_SHINE,
 };
 
-// The subtitle ("Frontier Journey") is a 256x64 image made of four 64x64 sprites.
+// The subtitle ("Frontier Journey") is 192x48 artwork centered in a 192x64
+// image (8px transparent padding top/bottom) made of three 64x64 sprites.
 // Each 64x64 8bpp sprite occupies 128 tile units (32 bytes each) in the sheet.
 #define VERSION_BANNER_TILEOFFSET 128
 #define VERSION_BANNER_Y 2
@@ -128,7 +129,7 @@ static const struct OamData sVersionBannerOamData =
     .affineParam = 0,
 };
 
-#define NUM_VERSION_BANNER_SPRITES 4
+#define NUM_VERSION_BANNER_SPRITES 3
 
 static const union AnimCmd sVersionBannerAnimSequence0[] =
 {
@@ -148,12 +149,6 @@ static const union AnimCmd sVersionBannerAnimSequence2[] =
     ANIMCMD_END,
 };
 
-static const union AnimCmd sVersionBannerAnimSequence3[] =
-{
-    ANIMCMD_FRAME(VERSION_BANNER_TILEOFFSET * 3, 30),
-    ANIMCMD_END,
-};
-
 static const union AnimCmd *const sVersionBannerAnimTable0[] =
 {
     sVersionBannerAnimSequence0,
@@ -167,11 +162,6 @@ static const union AnimCmd *const sVersionBannerAnimTable1[] =
 static const union AnimCmd *const sVersionBannerAnimTable2[] =
 {
     sVersionBannerAnimSequence2,
-};
-
-static const union AnimCmd *const sVersionBannerAnimTable3[] =
-{
-    sVersionBannerAnimSequence3,
 };
 
 // The leftmost sprite drives the alpha blend; the others just follow it down.
@@ -198,23 +188,16 @@ static const struct SpriteTemplate sVersionBannerSpriteTemplates[NUM_VERSION_BAN
         .anims = sVersionBannerAnimTable2,
         .callback = SpriteCB_VersionBannerRight,
     },
-    {
-        .tileTag = TAG_VERSION,
-        .paletteTag = TAG_VERSION,
-        .oam = &sVersionBannerOamData,
-        .anims = sVersionBannerAnimTable3,
-        .callback = SpriteCB_VersionBannerRight,
-    },
 };
 
-// Sprite center X positions; the 256-wide subtitle is centered on screen.
-static const s16 sVersionBannerX[NUM_VERSION_BANNER_SPRITES] = {24, 88, 152, 216};
+// Sprite center X positions; the 192-wide subtitle is centered on screen.
+static const s16 sVersionBannerX[NUM_VERSION_BANNER_SPRITES] = {56, 120, 184};
 
 static const struct CompressedSpriteSheet sSpriteSheet_EmeraldVersion[] =
 {
     {
         .data = gTitleScreenEmeraldVersionGfx,
-        .size = 0x4000,
+        .size = 0x3000,
         .tag = TAG_VERSION
     },
     {},
