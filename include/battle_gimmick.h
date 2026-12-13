@@ -56,6 +56,7 @@ void UpdateIndicatorLevelData(u32 healthboxId, u32 level);
 void CreateIndicatorSprite(enum BattlerId battler);
 u8 CreateGimmickIndicatorSpriteAt(enum Gimmick gimmick, enum Type teraType, s16 x, s16 y, u8 subpriority);
 bool32 HasPlayerUnlockedGimmick(enum Gimmick gimmick);
+bool32 IsGymLeaderGimmickShowcase(enum Gimmick gimmick);
 
 extern const struct GimmickInfo gGimmicksInfo[];
 

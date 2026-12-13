@@ -810,6 +810,10 @@
 #define FLAG_EXPANSION_POKE_RIDER                     FLAG_UNUSED_0x27B
 #define FLAG_EXPANSION_SOARING                        FLAG_UNUSED_0x27C
 #define FLAG_EXPANSION_NO_ENCOUNTER                   FLAG_UNUSED_0x27E
+#define FLAG_RECEIVED_Z_POWER_RING                    FLAG_UNUSED_0x27D
+#define FLAG_RECEIVED_DYNAMAX_BAND                    FLAG_UNUSED_0x27F
+#define FLAG_RECEIVED_TERA_ORB                        FLAG_UNUSED_0x280
+#define FLAG_RECEIVED_FIGHTINIUM_Z                    FLAG_UNUSED_0x281
 
 // Compatibility aliases for the verification ROM/debug menu wording.
 #define FLAG_EXPANSION_DEXNAV_DISPLAY                 FLAG_EXPANSION_DEXNAV_GET

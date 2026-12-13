@@ -61,6 +61,20 @@ static const u8* const sTrainerSlides[DIFFICULTY_COUNT][TRAINER_PARTNER(PARTNER_
 {
     [DIFFICULTY_NORMAL] =
     {
+        // Gym leaders who unlock a gimmick announce their ace (last Pokemon)
+        // in the first battle only; rematches use different trainer IDs.
+        [TRAINER_BRAWLY_1] =
+        {
+            [TRAINER_SLIDE_SELF_LAST_SWITCHIN] = COMPOUND_STRING("{JPN}ボクの このポケモンを\nキミは 突破 出来るかな?{PAUSE_UNTIL_PRESS}"),
+        },
+        [TRAINER_FLANNERY_1] =
+        {
+            [TRAINER_SLIDE_SELF_LAST_SWITCHIN] = COMPOUND_STRING("{JPN}あたしの このポケモンを\nあなたは 突破 出来るかな?{PAUSE_UNTIL_PRESS}"),
+        },
+        [TRAINER_JUAN_1] =
+        {
+            [TRAINER_SLIDE_SELF_LAST_SWITCHIN] = COMPOUND_STRING("{JPN}わたくしの このポケモンを\nユーは 突破 出来るでしょうか?{PAUSE_UNTIL_PRESS}"),
+        },
     },
 };
 

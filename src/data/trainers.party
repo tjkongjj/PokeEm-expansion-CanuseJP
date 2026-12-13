@@ -1269,12 +1269,21 @@ Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
-Swellow
-Level: 26
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Quick Attack
-- Agility
-- Wing Attack
+SPECIES_TAUROS @ ITEM_MUSCLE_BAND
+Level: 48
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_STOUTLAND @ ITEM_ROCKY_HELMET
+Level: 49
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_BOUFFALANT @ ITEM_NORMALIUM_Z
+Level: 49
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_HEAD_CHARGE
+- MOVE_EARTHQUAKE
+- MOVE_MEGAHORN
+- MOVE_SWORDS_DANCE
 
 === TRAINER_PARKER ===
 Name: ヒデキ
@@ -1286,12 +1295,21 @@ Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
-Spinda
-Level: 26
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Teeter Dance
-- Dizzy Punch
-- Focus Punch
+SPECIES_SMEARGLE @ ITEM_MENTAL_HERB
+Level: 47
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_SPORE
+- MOVE_STEALTH_ROCK
+- MOVE_STICKY_WEB
+- MOVE_ENDEAVOR
+
+SPECIES_KECLEON @ ITEM_SITRUS_BERRY
+Level: 48
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_EXPLOUD @ ITEM_WISE_GLASSES
+Level: 49
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_GEORGE ===
 Name: カズマ
@@ -1303,12 +1321,21 @@ Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
-Slakoth @ Sitrus Berry
-Level: 26
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Slack Off
-- Counter
-- Shadow Ball
+SPECIES_CHATOT @ ITEM_SHARP_BEAK
+Level: 47
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_FEAROW @ ITEM_RAZOR_CLAW
+Level: 48
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_NOCTOWL @ ITEM_FLYINIUM_Z
+Level: 49
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_HURRICANE
+- MOVE_PSYCHIC
+- MOVE_ROOST
+- MOVE_HYPNOSIS
 
 === TRAINER_BERKE ===
 Name: ナオキ
@@ -1320,11 +1347,17 @@ Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
-Vigoroth
-Level: 26
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Focus Energy
-- Slash
+SPECIES_GLAMEOW @ ITEM_SITRUS_BERRY
+Level: 47
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_PERSIAN @ ITEM_SCOPE_LENS
+Level: 48
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_PURUGLY @ ITEM_LEFTOVERS
+Level: 49
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_BRAXTON ===
 Name: ヨシオ
@@ -1660,11 +1693,17 @@ Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
-Delcatty
-Level: 26
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Feint Attack
-- Shock Wave
+SPECIES_SPINDA @ ITEM_BRIGHT_POWDER
+Level: 47
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_DELCATTY @ ITEM_SILK_SCARF
+Level: 48
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_CINCCINO @ ITEM_KINGS_ROCK
+Level: 49
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_ALEXIA ===
 Name: ミハル
@@ -1676,12 +1715,17 @@ Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
-Wigglytuff
-Level: 26
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Defense Curl
-- Double Edge
-- Shadow Ball
+SPECIES_RATICATE @ ITEM_SILK_SCARF
+Level: 47
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_FURRET @ ITEM_QUICK_CLAW
+Level: 48
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_AMBIPOM @ ITEM_MUSCLE_BAND
+Level: 49
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_JODY ===
 Name: サオリ
@@ -1693,11 +1737,18 @@ Items: Hyper Potion
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Force Setup First Turn
 
-Zangoose
-Level: 26
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Swords Dance
-- Slash
+SPECIES_AUDINO @ ITEM_LEFTOVERS
+Level: 48
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_BLISSEY @ ITEM_SITRUS_BERRY
+Level: 49
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_MILTANK @ ITEM_LUM_BERRY
+Level: 49
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Dynamax Level: 10
 
 === TRAINER_WENDY ===
 Name: セツナ
@@ -2138,21 +2189,17 @@ Items: Full Restore
 Double Battle: No
 AI: Check Bad Move
 
-Luvdisc @ Nugget
-Level: 39
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Attract
-- Sweet Kiss
-- Flail
-- Water Pulse
+SPECIES_CLAWITZER @ ITEM_WISE_GLASSES
+Level: 78
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Luvdisc @ Nugget
-Level: 39
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Attract
-- Safeguard
-- Take Down
-- Water Pulse
+SPECIES_GRENINJA @ ITEM_EXPERT_BELT
+Level: 79
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_DRAGALGE @ ITEM_DRAGALGITE
+Level: 79
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_GRUNT_SPACE_CENTER_2 ===
 Name: したっぱ
@@ -2199,9 +2246,18 @@ Items: Full Restore
 Double Battle: No
 AI: Check Bad Move
 
-Seaking @ Nugget
-Level: 40
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_SEAKING @ ITEM_MYSTIC_WATER
+Level: 77
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_KINGLER @ ITEM_MUSCLE_BAND
+Level: 78
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_STARMIE @ ITEM_LUM_BERRY
+Level: 79
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Dynamax Level: 10
 
 === TRAINER_NAOMI ===
 Name: カナコ
@@ -2350,9 +2406,17 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Goldeen
-Level: 40
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_OCTILLERY @ ITEM_SCOPE_LENS
+Level: 78
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_WAILORD @ ITEM_LEFTOVERS
+Level: 79
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_OVERQWIL @ ITEM_POISON_BARB
+Level: 79
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_BRIDGET ===
 Name: セイコ
@@ -2363,9 +2427,17 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Azumarill
-Level: 40
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_CRAWDAUNT @ ITEM_BLACK_GLASSES
+Level: 78
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_GYARADOS @ ITEM_SHARP_BEAK
+Level: 79
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_SHARPEDO @ ITEM_SHARPEDONITE
+Level: 79
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_OLIVIA ===
 Name: ナオコ
@@ -2376,28 +2448,21 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Clamperl
-Level: 35
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Iron Defense
-- Whirlpool
-- Rain Dance
-- Water Pulse
+SPECIES_ARAQUANID @ ITEM_DAMP_ROCK
+Level: 78
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Corphish
-Level: 37
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Taunt
-- Crabhammer
-- Water Pulse
+SPECIES_PRIMARINA @ ITEM_LEFTOVERS
+Level: 79
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Lombre
-Level: 39
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Uproar
-- Fury Swipes
-- Fake Out
-- Water Pulse
+SPECIES_TOXAPEX @ ITEM_POISONIUM_Z
+Level: 79
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_GUNK_SHOT
+- MOVE_SCALD
+- MOVE_RECOVER
+- MOVE_TOXIC_SPIKES
 
 === TRAINER_TIFFANY ===
 Name: ハルコ
@@ -2408,13 +2473,17 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Carvanha
-Level: 39
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_MILOTIC @ ITEM_LEFTOVERS
+Level: 78
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Sharpedo
-Level: 39
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_WALREIN @ ITEM_SITRUS_BERRY
+Level: 79
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_LUVDISC @ ITEM_MYSTIC_WATER
+Level: 79
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_JESSICA_2 ===
 Name: ヨリコ
@@ -3163,9 +3232,17 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Machop
-Level: 13
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+SPECIES_MANKEY @ ITEM_ORAN_BERRY
+Level: 17
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_CROAGUNK @ ITEM_PECHA_BERRY
+Level: 18
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_FALINKS @ ITEM_BLACK_BELT
+Level: 19
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_HITOSHI ===
 Name: イワオ
@@ -3355,20 +3432,17 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Electrike
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Quick Attack
-- Thunder Wave
-- Spark
-- Leer
+SPECIES_VOLTORB @ ITEM_QUICK_CLAW
+Level: 27
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Voltorb
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Charge
-- Shock Wave
-- Screech
+SPECIES_ELECTABUZZ @ ITEM_MAGNET
+Level: 28
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_ELECTRODE @ ITEM_BRIGHT_POWDER
+Level: 29
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_7 ===
 Name: したっぱ
@@ -3409,13 +3483,17 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Voltorb
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_BLITZLE @ ITEM_SITRUS_BERRY
+Level: 27
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Magnemite
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_HELIOLISK @ ITEM_MAGNET
+Level: 28
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_ZEBSTRIKA @ ITEM_MUSCLE_BAND
+Level: 29
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_FERNANDO_1 ===
 Name: ジョー
@@ -3544,9 +3622,17 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Numel
-Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_SLUGMA @ ITEM_HARD_STONE
+Level: 37
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_MAGCARGO @ ITEM_LEFTOVERS
+Level: 38
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_RAPIDASH @ ITEM_CHARCOAL
+Level: 39
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_JEFF ===
 Name: コウタ
@@ -3557,13 +3643,17 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Slugma
-Level: 22
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_SCORBUNNY @ ITEM_SITRUS_BERRY
+Level: 37
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Slugma
-Level: 22
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_RABOOT @ ITEM_MUSCLE_BAND
+Level: 38
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_CINDERACE @ ITEM_SCOPE_LENS
+Level: 39
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_AXLE ===
 Name: タモツ
@@ -3574,9 +3664,17 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Numel
-Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_GROWLITHE @ ITEM_CHARCOAL
+Level: 37
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_PONYTA @ ITEM_QUICK_CLAW
+Level: 38
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_ARCANINE @ ITEM_SITRUS_BERRY
+Level: 39
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_JACE ===
 Name: ジュンジ
@@ -3587,9 +3685,17 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Slugma
-Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_LITLEO @ ITEM_BRIGHT_POWDER
+Level: 37
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_SIMISEAR @ ITEM_MIRACLE_SEED
+Level: 38
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_PYROAR @ ITEM_CHARCOAL
+Level: 39
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_KEEGAN ===
 Name: タカハル
@@ -3600,9 +3706,21 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Slugma
-Level: 23
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+SPECIES_CHARCADET @ ITEM_CHARCOAL
+Level: 37
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_ARMAROUGE @ ITEM_TWISTED_SPOON
+Level: 39
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_CERULEDGE @ ITEM_GHOSTIUM_Z
+Level: 39
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_BITTER_BLADE
+- MOVE_SHADOW_SNEAK
+- MOVE_CLOSE_COMBAT
+- MOVE_SWORDS_DANCE
 
 === TRAINER_BERNIE_1 ===
 Name: ノブヒコ
@@ -4113,9 +4231,18 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Kirlia
-Level: 36
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_HYPNO @ ITEM_SITRUS_BERRY
+Level: 68
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_VELUZA @ ITEM_BLACK_GLASSES
+Level: 69
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_STARMIE @ ITEM_MYSTIC_WATER
+Level: 69
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Dynamax Level: 10
 
 === TRAINER_VIRGIL ===
 Name: ユウヤ
@@ -4126,9 +4253,17 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Ralts
-Level: 36
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_SOLROCK @ ITEM_BRIGHT_POWDER
+Level: 68
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_LUNATONE @ ITEM_SITRUS_BERRY
+Level: 68
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_CLAYDOL @ ITEM_SOFT_SAND
+Level: 69
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_BLAKE ===
 Name: サトキ
@@ -4139,9 +4274,17 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Girafarig
-Level: 36
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_JYNX @ ITEM_NEVER_MELT_ICE
+Level: 67
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_MR_MIME @ ITEM_LIGHT_CLAY
+Level: 68
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_ALAKAZAM @ ITEM_ALAKAZITE
+Level: 69
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_WILLIAM ===
 Name: テツヤ
@@ -4285,9 +4428,21 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Kirlia
-Level: 36
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_MUSHARNA @ ITEM_LEFTOVERS
+Level: 67
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_MEOWSTIC_F @ ITEM_LIGHT_CLAY
+Level: 68
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_ESPEON @ ITEM_PSYCHIUM_Z
+Level: 69
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_PSYCHIC
+- MOVE_SHADOW_BALL
+- MOVE_CALM_MIND
+- MOVE_MORNING_SUN
 
 === TRAINER_SAMANTHA ===
 Name: ミライ
@@ -4298,9 +4453,17 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Xatu
-Level: 36
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_EXEGGUTOR @ ITEM_MIRACLE_SEED
+Level: 68
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_RAICHU_ALOLA @ ITEM_MAGNET
+Level: 69
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_ALAKAZAM @ ITEM_TWISTED_SPOON
+Level: 69
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_MAURA ===
 Name: ヒカリ
@@ -4311,9 +4474,17 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Kadabra
-Level: 36
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_CHIMECHO @ ITEM_SITRUS_BERRY
+Level: 67
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_GRUMPIG @ ITEM_TWISTED_SPOON
+Level: 68
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_WOBBUFFET @ ITEM_ROCKY_HELMET
+Level: 69
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_KAYLA ===
 Name: オリエ
@@ -4788,31 +4959,37 @@ Gender: Female
 Music: Female
 Items: Potion / Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Geodude
-Level: 12
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Tackle
-- Defense Curl
-- Rock Throw
-- Rock Tomb
-
-Geodude
-Level: 12
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Tackle
-- Defense Curl
-- Rock Throw
-- Rock Tomb
-
-Nosepass @ Oran Berry
-Level: 15
+SPECIES_ROGGENROLA
+Level: 9
+Ability: ABILITY_STURDY
+Nature: NATURE_ADAMANT
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Block
-- Harden
-- Tackle
-- Rock Tomb
+- MOVE_ROCK_THROW
+- MOVE_TACKLE
+- MOVE_HARDEN
+- MOVE_SMACK_DOWN
+
+SPECIES_ROCKRUFF
+Level: 10
+Ability: ABILITY_OWN_TEMPO
+Nature: NATURE_JOLLY
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_ROCK_THROW
+- MOVE_BITE
+- MOVE_SAND_ATTACK
+- MOVE_TACKLE
+
+SPECIES_LARVITAR @ ITEM_ORAN_BERRY
+Level: 14
+Ability: ABILITY_GUTS
+Nature: NATURE_ADAMANT
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_ROCK_THROW
+- MOVE_BITE
+- MOVE_SANDSTORM
+- MOVE_TACKLE
 
 === TRAINER_BRAWLY_1 ===
 Name: トウキ
@@ -4822,31 +4999,47 @@ Gender: Male
 Music: Male
 Items: Super Potion / Super Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Machop
-Level: 16
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Karate Chop
-- Low Kick
-- Seismic Toss
-- Bulk Up
-
-Meditite
-Level: 16
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Focus Punch
-- Light Screen
-- Reflect
-- Bulk Up
-
-Makuhita @ Sitrus Berry
-Level: 19
+SPECIES_MACHOP
+Level: 18
+Ability: ABILITY_GUTS
+Nature: NATURE_ADAMANT
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Arm Thrust
-- Vital Throw
-- Reversal
-- Bulk Up
+- MOVE_KARATE_CHOP
+- MOVE_LOW_KICK
+- MOVE_BULK_UP
+- MOVE_ROCK_TOMB
+
+SPECIES_MIENFOO
+Level: 19
+Ability: ABILITY_REGENERATOR
+Nature: NATURE_JOLLY
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_FAKE_OUT
+- MOVE_FORCE_PALM
+- MOVE_U_TURN
+- MOVE_DETECT
+
+SPECIES_MAKUHITA @ ITEM_ORAN_BERRY
+Level: 20
+Ability: ABILITY_THICK_FAT
+Nature: NATURE_ADAMANT
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_ARM_THRUST
+- MOVE_FAKE_OUT
+- MOVE_VITAL_THROW
+- MOVE_SAND_ATTACK
+
+SPECIES_PIGNITE @ ITEM_FIGHTINIUM_Z
+Level: 24
+Ability: ABILITY_BLAZE
+Nature: NATURE_ADAMANT
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_FLAME_CHARGE
+- MOVE_ARM_THRUST
+- MOVE_TAKE_DOWN
+- MOVE_DEFENSE_CURL
 
 === TRAINER_WATTSON_1 ===
 Name: テッセン
@@ -4856,39 +5049,57 @@ Gender: Male
 Music: Male
 Items: Super Potion / Super Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Voltorb
-Level: 20
+SPECIES_ROTOM @ ITEM_SITRUS_BERRY
+Level: 28
+Ability: ABILITY_LEVITATE
+Nature: NATURE_TIMID
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Rollout
-- Spark
-- Self Destruct
-- Shock Wave
+- MOVE_VOLT_SWITCH
+- MOVE_THUNDER_WAVE
+- MOVE_HEX
+- MOVE_CONFUSE_RAY
 
-Electrike
-Level: 20
+SPECIES_LUXIO
+Level: 28
+Ability: ABILITY_INTIMIDATE
+Nature: NATURE_ADAMANT
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Shock Wave
-- Leer
-- Quick Attack
-- Howl
+- MOVE_SPARK
+- MOVE_BITE
+- MOVE_LEER
+- MOVE_CHARGE
 
-Magneton
-Level: 22
-IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
-- Supersonic
-- Shock Wave
-- Thunder Wave
-- Sonic Boom
+SPECIES_MAGNETON @ ITEM_MAGNET
+Level: 29
+Ability: ABILITY_STURDY
+Nature: NATURE_MODEST
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_DISCHARGE
+- MOVE_FLASH_CANNON
+- MOVE_THUNDER_WAVE
+- MOVE_MAGNET_RISE
 
-Manectric @ Sitrus Berry
-Level: 24
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Quick Attack
-- Thunder Wave
-- Shock Wave
-- Howl
+SPECIES_JOLTIK
+Level: 27
+Ability: ABILITY_COMPOUND_EYES
+Nature: NATURE_TIMID
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_ELECTROWEB
+- MOVE_BUG_BITE
+- MOVE_THUNDER_WAVE
+- MOVE_SCREECH
+
+SPECIES_FLAAFFY @ ITEM_ORAN_BERRY
+Level: 34
+Ability: ABILITY_STATIC
+Nature: NATURE_MODEST
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_DISCHARGE
+- MOVE_POWER_GEM
+- MOVE_COTTON_GUARD
+- MOVE_THUNDER_WAVE
 
 === TRAINER_FLANNERY_1 ===
 Name: アスナ
@@ -4898,39 +5109,68 @@ Gender: Female
 Music: Female
 Items: Hyper Potion / Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Numel
-Level: 24
+SPECIES_NINETALES @ ITEM_HEAT_ROCK
+Level: 38
+Ability: ABILITY_DROUGHT
+Nature: NATURE_TIMID
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Overheat
-- Take Down
-- Magnitude
-- Sunny Day
+- MOVE_FLAMETHROWER
+- MOVE_SOLAR_BEAM
+- MOVE_NASTY_PLOT
+- MOVE_WILL_O_WISP
 
-Slugma
-Level: 24
+SPECIES_INCINEROAR @ ITEM_ROCKY_HELMET
+Level: 39
+Ability: ABILITY_INTIMIDATE
+Nature: NATURE_ADAMANT
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Overheat
-- Smog
-- Light Screen
-- Sunny Day
+- MOVE_FAKE_OUT
+- MOVE_FLARE_BLITZ
+- MOVE_DARKEST_LARIAT
+- MOVE_PARTING_SHOT
 
-Camerupt
-Level: 26
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Overheat
-- Tackle
-- Sunny Day
-- Attract
+SPECIES_TALONFLAME @ ITEM_SHARP_BEAK
+Level: 39
+Ability: ABILITY_GALE_WINGS
+Nature: NATURE_JOLLY
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_BRAVE_BIRD
+- MOVE_FLARE_BLITZ
+- MOVE_ROOST
+- MOVE_U_TURN
 
-Torkoal @ White Herb
-Level: 29
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Overheat
-- Sunny Day
-- Body Slam
-- Attract
+SPECIES_DELPHOX @ ITEM_TWISTED_SPOON
+Level: 40
+Ability: ABILITY_BLAZE
+Nature: NATURE_TIMID
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_PSYCHIC
+- MOVE_FLAMETHROWER
+- MOVE_CALM_MIND
+- MOVE_GRASS_KNOT
+
+SPECIES_TORKOAL @ ITEM_LEFTOVERS
+Level: 38
+Ability: ABILITY_DROUGHT
+Nature: NATURE_BOLD
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_LAVA_PLUME
+- MOVE_STEALTH_ROCK
+- MOVE_YAWN
+- MOVE_RAPID_SPIN
+
+SPECIES_CENTISKORCH @ ITEM_SITRUS_BERRY
+Level: 44
+Ability: ABILITY_FLASH_FIRE
+Nature: NATURE_ADAMANT
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Gigantamax: Yes
+- MOVE_FIRE_LASH
+- MOVE_LEECH_LIFE
+- MOVE_COIL
+- MOVE_POWER_WHIP
 
 === TRAINER_NORMAN_1 ===
 Name: センリ
@@ -4939,40 +5179,68 @@ Pic: Leader Norman
 Gender: Male
 Music: Male
 Items: Hyper Potion / Hyper Potion
-Double Battle: No
-AI: Basic Trainer
+Double Battle: Yes
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Spinda
-Level: 27
+SPECIES_MAUSHOLD_FOUR @ ITEM_FOCUS_SASH
+Level: 48
+Ability: ABILITY_TECHNICIAN
+Nature: NATURE_JOLLY
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Teeter Dance
-- Psybeam
-- Facade
-- Encore
+- MOVE_POPULATION_BOMB
+- MOVE_FOLLOW_ME
+- MOVE_ENCORE
+- MOVE_U_TURN
 
-Vigoroth
-Level: 27
+SPECIES_SLAKING
+Level: 50
+Ability: ABILITY_TRUANT
+Nature: NATURE_ADAMANT
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Slash
-- Facade
-- Encore
-- Feint Attack
+- MOVE_FACADE
+- MOVE_SUCKER_PUNCH
+- MOVE_EARTHQUAKE
+- MOVE_SLACK_OFF
 
-Linoone
-Level: 29
+SPECIES_SNORLAX @ ITEM_CHESTO_BERRY
+Level: 49
+Ability: ABILITY_THICK_FAT
+Nature: NATURE_CAREFUL
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Slash
-- Belly Drum
-- Facade
-- Headbutt
+- MOVE_BODY_SLAM
+- MOVE_REST
+- MOVE_SLEEP_TALK
+- MOVE_CRUNCH
 
-Slaking @ Sitrus Berry
-Level: 31
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Counter
-- Yawn
-- Facade
-- Feint Attack
+SPECIES_PORYGON_Z @ ITEM_SILK_SCARF
+Level: 49
+Ability: ABILITY_ADAPTABILITY
+Nature: NATURE_MODEST
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_TRI_ATTACK
+- MOVE_SKILL_SWAP
+- MOVE_ICE_BEAM
+- MOVE_NASTY_PLOT
+
+SPECIES_OBSTAGOON @ ITEM_LUM_BERRY
+Level: 49
+Ability: ABILITY_GUTS
+Nature: NATURE_ADAMANT
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_OBSTRUCT
+- MOVE_FACADE
+- MOVE_KNOCK_OFF
+- MOVE_PARTING_SHOT
+
+SPECIES_KANGASKHAN @ ITEM_SITRUS_BERRY
+Level: 54
+Ability: ABILITY_SCRAPPY
+Nature: NATURE_JOLLY
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_DOUBLE_EDGE
+- MOVE_SUCKER_PUNCH
+- MOVE_EARTHQUAKE
+- MOVE_FAKE_OUT
 
 === TRAINER_WINONA_1 ===
 Name: ナギ
@@ -4982,47 +5250,67 @@ Gender: Female
 Music: Female
 Items: Hyper Potion / Hyper Potion
 Double Battle: No
-AI: Basic Trainer / Risky
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Swablu
-Level: 29
-IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Perish Song
-- Mirror Move
-- Safeguard
-- Aerial Ace
+SPECIES_SKARMORY @ ITEM_ROCKY_HELMET
+Level: 58
+Ability: ABILITY_STURDY
+Nature: NATURE_IMPISH
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_STEALTH_ROCK
+- MOVE_BRAVE_BIRD
+- MOVE_ROOST
+- MOVE_WHIRLWIND
 
-Tropius
-Level: 29
-IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Sunny Day
-- Aerial Ace
-- Solar Beam
-- Synthesis
+SPECIES_GLISCOR @ ITEM_TOXIC_ORB
+Level: 59
+Ability: ABILITY_POISON_HEAL
+Nature: NATURE_IMPISH
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_EARTHQUAKE
+- MOVE_TOXIC
+- MOVE_PROTECT
+- MOVE_ROOST
 
-Pelipper
-Level: 30
-IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
-- Water Gun
-- Supersonic
-- Protect
-- Aerial Ace
+SPECIES_CORVIKNIGHT @ ITEM_LEFTOVERS
+Level: 59
+Ability: ABILITY_MIRROR_ARMOR
+Nature: NATURE_IMPISH
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_IRON_DEFENSE
+- MOVE_BODY_PRESS
+- MOVE_ROOST
+- MOVE_BRAVE_BIRD
 
-Skarmory
-Level: 31
-IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
-- Sand Attack
-- Fury Attack
-- Steel Wing
-- Aerial Ace
+SPECIES_TOGEKISS @ ITEM_CHOICE_SCARF
+Level: 60
+Ability: ABILITY_SERENE_GRACE
+Nature: NATURE_TIMID
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_AIR_SLASH
+- MOVE_DAZZLING_GLEAM
+- MOVE_AURA_SPHERE
+- MOVE_TRICK
 
-Altaria @ Oran Berry
-Level: 33
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earthquake
-- Dragon Breath
-- Dragon Dance
-- Aerial Ace
+SPECIES_SWELLOW @ ITEM_FLAME_ORB
+Level: 59
+Ability: ABILITY_GUTS
+Nature: NATURE_JOLLY
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_FACADE
+- MOVE_BRAVE_BIRD
+- MOVE_U_TURN
+- MOVE_QUICK_ATTACK
+
+SPECIES_STARAPTOR @ ITEM_SHARP_BEAK
+Level: 64
+Ability: ABILITY_INTIMIDATE
+Nature: NATURE_JOLLY
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_BRAVE_BIRD
+- MOVE_CLOSE_COMBAT
+- MOVE_U_TURN
+- MOVE_ROOST
 
 === TRAINER_TATE_AND_LIZA_1 ===
 Name: フウとラン
@@ -5032,39 +5320,67 @@ Gender: Male
 Music: Female
 Items: Hyper Potion / Hyper Potion / Hyper Potion / Hyper Potion
 Double Battle: Yes
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Claydol
-Level: 41
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Earthquake
-- Ancient Power
-- Psychic
-- Light Screen
+SPECIES_INDEEDEE_F @ ITEM_PSYCHIC_SEED
+Level: 68
+Ability: ABILITY_PSYCHIC_SURGE
+Nature: NATURE_BOLD
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_FOLLOW_ME
+- MOVE_PSYCHIC
+- MOVE_HELPING_HAND
+- MOVE_HEAL_PULSE
 
-Xatu
-Level: 41
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Psychic
-- Sunny Day
-- Confuse Ray
-- Calm Mind
+SPECIES_BRONZONG @ ITEM_WEAKNESS_POLICY
+Level: 69
+Ability: ABILITY_LEVITATE
+Nature: NATURE_SASSY
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_TRICK_ROOM
+- MOVE_GYRO_BALL
+- MOVE_PSYCHIC
+- MOVE_HYPNOSIS
 
-Lunatone @ Sitrus Berry
-Level: 42
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Light Screen
-- Psychic
-- Hypnosis
-- Calm Mind
+SPECIES_ORANGURU @ ITEM_MENTAL_HERB
+Level: 69
+Ability: ABILITY_TELEPATHY
+Nature: NATURE_QUIET
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_INSTRUCT
+- MOVE_PSYCHIC
+- MOVE_TRICK_ROOM
+- MOVE_TAUNT
 
-Solrock @ Sitrus Berry
-Level: 42
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Sunny Day
-- Solar Beam
-- Psychic
-- Flamethrower
+SPECIES_HATTERENE @ ITEM_LEFTOVERS
+Level: 70
+Ability: ABILITY_MAGIC_BOUNCE
+Nature: NATURE_QUIET
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_DAZZLING_GLEAM
+- MOVE_PSYCHIC
+- MOVE_TRICK_ROOM
+- MOVE_PROTECT
+
+SPECIES_SLOWBRO @ ITEM_ROCKY_HELMET
+Level: 70
+Ability: ABILITY_REGENERATOR
+Nature: NATURE_BOLD
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_SCALD
+- MOVE_PSYCHIC
+- MOVE_SLACK_OFF
+- MOVE_YAWN
+
+SPECIES_MEDICHAM @ ITEM_SITRUS_BERRY
+Level: 74
+Ability: ABILITY_PURE_POWER
+Nature: NATURE_JOLLY
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_CLOSE_COMBAT
+- MOVE_ZEN_HEADBUTT
+- MOVE_BULLET_PUNCH
+- MOVE_FAKE_OUT
 
 === TRAINER_JUAN_1 ===
 Name: アダン
@@ -5074,47 +5390,68 @@ Gender: Male
 Music: Male
 Items: Hyper Potion / Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Luvdisc
-Level: 41
+SPECIES_PELIPPER @ ITEM_DAMP_ROCK
+Level: 78
+Ability: ABILITY_DRIZZLE
+Nature: NATURE_BOLD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Water Pulse
-- Attract
-- Sweet Kiss
-- Flail
+- MOVE_HURRICANE
+- MOVE_HYDRO_PUMP
+- MOVE_U_TURN
+- MOVE_ROOST
 
-Whiscash
-Level: 41
+SPECIES_POLITOED @ ITEM_LEFTOVERS
+Level: 79
+Ability: ABILITY_DRIZZLE
+Nature: NATURE_BOLD
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Rain Dance
-- Water Pulse
-- Amnesia
-- Earthquake
+- MOVE_HYDRO_PUMP
+- MOVE_ICE_BEAM
+- MOVE_ENCORE
+- MOVE_HYPNOSIS
 
-Sealeo
-Level: 43
+SPECIES_KINGDRA @ ITEM_CHOICE_SPECS
+Level: 80
+Ability: ABILITY_SWIFT_SWIM
+Nature: NATURE_MODEST
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Encore
-- Body Slam
-- Aurora Beam
-- Water Pulse
+- MOVE_HYDRO_PUMP
+- MOVE_DRACO_METEOR
+- MOVE_ICE_BEAM
+- MOVE_FLIP_TURN
 
-Crawdaunt
-Level: 43
+SPECIES_LUDICOLO @ ITEM_ASSAULT_VEST
+Level: 79
+Ability: ABILITY_SWIFT_SWIM
+Nature: NATURE_MODEST
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Water Pulse
-- Crabhammer
-- Taunt
-- Leer
+- MOVE_HYDRO_PUMP
+- MOVE_GIGA_DRAIN
+- MOVE_ICE_BEAM
+- MOVE_FAKE_OUT
 
-Kingdra @ Chesto Berry
-Level: 46
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Water Pulse
-- Double Team
-- Ice Beam
-- Rest
+SPECIES_SEISMITOAD @ ITEM_CHOICE_BAND
+Level: 79
+Ability: ABILITY_SWIFT_SWIM
+Nature: NATURE_ADAMANT
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_LIQUIDATION
+- MOVE_EARTHQUAKE
+- MOVE_POWER_WHIP
+- MOVE_ICE_PUNCH
+
+SPECIES_BASCULEGION_M @ ITEM_LIFE_ORB
+Level: 84
+Ability: ABILITY_SWIFT_SWIM
+Nature: NATURE_ADAMANT
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Tera Type: Water
+- MOVE_WAVE_CRASH
+- MOVE_AQUA_JET
+- MOVE_CRUNCH
+- MOVE_FLIP_TURN
 
 === TRAINER_JERRY_1 ===
 Name: ヒデオ
@@ -5652,17 +5989,18 @@ Music: Twins
 Double Battle: No
 AI: Check Bad Move
 
-Azurill @ Oran Berry
-Level: 35
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_TENTACRUEL @ ITEM_POISON_BARB
+Level: 78
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Marill @ Oran Berry
-Level: 37
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_DEWGONG @ ITEM_NEVER_MELT_ICE
+Level: 79
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Azumarill @ Oran Berry
-Level: 39
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_CLOYSTER @ ITEM_SITRUS_BERRY
+Level: 79
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Dynamax Level: 10
 
 === TRAINER_ISABEL_1 ===
 Name: マサコ
@@ -5971,10 +6309,13 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Geodude
-Level: 10
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Tackle
+SPECIES_GEODUDE @ ITEM_ORAN_BERRY
+Level: 8
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_ARON @ ITEM_HARD_STONE
+Level: 9
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_TOMMY ===
 Name: カツオ
@@ -5985,13 +6326,13 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Geodude
+SPECIES_NOSEPASS @ ITEM_BRIGHT_POWDER
 Level: 8
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Geodude
-Level: 8
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+SPECIES_CRANIDOS @ ITEM_ORAN_BERRY
+Level: 9
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_JOEY ===
 Name: タケオ
@@ -6015,21 +6356,21 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Zigzagoon
-Level: 17
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Headbutt
-- Sand Attack
-- Growl
-- Thunderbolt
+SPECIES_PACHIRISU @ ITEM_SITRUS_BERRY
+Level: 27
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Gulpin
-Level: 17
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Amnesia
-- Sludge
-- Yawn
-- Pound
+SPECIES_PIKACHU @ ITEM_MAGNET
+Level: 28
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_MANECTRIC @ ITEM_ELECTRIUM_Z
+Level: 29
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_THUNDERBOLT
+- MOVE_FLAMETHROWER
+- MOVE_VOLT_SWITCH
+- MOVE_SNARL
 
 === TRAINER_QUINCY ===
 Name: タダトシ
@@ -7341,17 +7682,21 @@ Music: Cool
 Double Battle: No
 AI: Check Bad Move
 
-Doduo
-Level: 27
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_DODRIO @ ITEM_MUSCLE_BAND
+Level: 58
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Skarmory
-Level: 27
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_BRAVIARY @ ITEM_SHARP_BEAK
+Level: 59
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Tropius
-Level: 27
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_MANDIBUZZ @ ITEM_DARKINIUM_Z
+Level: 59
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_FOUL_PLAY
+- MOVE_BRAVE_BIRD
+- MOVE_ROOST
+- MOVE_TOXIC
 
 === TRAINER_HUMBERTO ===
 Name: ミツアキ
@@ -7362,9 +7707,17 @@ Music: Cool
 Double Battle: No
 AI: Check Bad Move
 
-Skarmory
-Level: 30
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+SPECIES_YANMEGA @ ITEM_SILVER_POWDER
+Level: 58
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_CROBAT @ ITEM_POISON_BARB
+Level: 59
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_HONCHKROW @ ITEM_BLACK_GLASSES
+Level: 59
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_PRESLEY ===
 Name: ナオヒロ
@@ -7392,13 +7745,18 @@ Music: Cool
 Double Battle: No
 AI: Check Bad Move
 
-Doduo
-Level: 29
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_TROPIUS @ ITEM_SITRUS_BERRY
+Level: 58
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Pelipper
-Level: 29
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_ALTARIA @ ITEM_DRAGON_FANG
+Level: 59
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_DRIFBLIM @ ITEM_LUM_BERRY
+Level: 59
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Dynamax Level: 10
 
 === TRAINER_COLIN ===
 Name: モリカズ
@@ -7832,9 +8190,17 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Meditite
-Level: 13
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+SPECIES_PANCHAM @ ITEM_BLACK_GLASSES
+Level: 17
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_STUFFUL @ ITEM_SITRUS_BERRY
+Level: 18
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_CRABRAWLER @ ITEM_BLACK_BELT
+Level: 19
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_LAURA ===
 Name: ミサト
@@ -7845,9 +8211,17 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Meditite
-Level: 13
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_RIOLU @ ITEM_QUICK_CLAW
+Level: 17
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_CLOBBOPUS @ ITEM_BLACK_BELT
+Level: 18
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_HERACROSS @ ITEM_SILVER_POWDER
+Level: 19
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_CYNDY_1 ===
 Name: ユリカ
@@ -9131,9 +9505,17 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Numel
-Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_NUMEL @ ITEM_SOFT_SAND
+Level: 37
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_CARKOL @ ITEM_CHARCOAL
+Level: 38
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_COALOSSAL @ ITEM_LEFTOVERS
+Level: 39
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_ANNIKA ===
 Name: ミネコ
@@ -9144,21 +9526,17 @@ Music: Twins
 Double Battle: No
 AI: Check Bad Move
 
-Feebas @ Oran Berry
-Level: 39
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Flail
-- Water Pulse
-- Return
-- Attract
+SPECIES_GOLDUCK @ ITEM_WISE_GLASSES
+Level: 78
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Feebas @ Oran Berry
-Level: 39
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Flail
-- Water Pulse
-- Return
-- Attract
+SPECIES_QUAGSIRE @ ITEM_LEFTOVERS
+Level: 79
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_GASTRODON_WEST @ ITEM_SOFT_SAND
+Level: 79
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_JAZMYN ===
 Name: ミワ
@@ -10537,13 +10915,13 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Geodude
+SPECIES_ONIX @ ITEM_ORAN_BERRY
 Level: 8
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Geodude
+SPECIES_RHYHORN @ ITEM_SOFT_SAND
 Level: 8
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_BRENDEN ===
 Name: カズマサ
@@ -10554,9 +10932,17 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Machop
-Level: 13
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_MANKEY @ ITEM_BLACK_BELT
+Level: 17
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_CROAGUNK @ ITEM_POISON_BARB
+Level: 18
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_HAWLUCHA @ ITEM_SHARP_BEAK
+Level: 19
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_LILITH ===
 Name: アズミ
@@ -10567,9 +10953,17 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Meditite
-Level: 13
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_SHROOMISH @ ITEM_MIRACLE_SEED
+Level: 17
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_MONFERNO @ ITEM_CHARCOAL
+Level: 18
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_PASSIMIAN @ ITEM_BLACK_BELT
+Level: 19
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_CRISTIAN ===
 Name: トシヒデ
@@ -10580,9 +10974,17 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Makuhita
-Level: 13
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+SPECIES_TYROGUE @ ITEM_ORAN_BERRY
+Level: 17
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_THROH @ ITEM_MUSCLE_BAND
+Level: 18
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_SAWK @ ITEM_BLACK_BELT
+Level: 19
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_SYLVIA ===
 Name: アサヨ
@@ -10593,9 +10995,17 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Meditite
-Level: 36
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_MUSHARNA @ ITEM_LUM_BERRY
+Level: 67
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_GOTHITELLE @ ITEM_LEFTOVERS
+Level: 69
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_MALAMAR @ ITEM_BLACK_GLASSES
+Level: 69
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_LEONARDO ===
 Name: カズシゲ
@@ -10695,9 +11105,17 @@ Music: Rich
 Double Battle: No
 AI: Check Bad Move
 
-Spoink
-Level: 36
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_XATU @ ITEM_SHARP_BEAK
+Level: 68
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_FARIGIRAF @ ITEM_SILK_SCARF
+Level: 69
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_MR_RIME @ ITEM_LEFTOVERS
+Level: 69
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_KATHLEEN ===
 Name: ユキヨ
@@ -10708,9 +11126,17 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Kadabra
-Level: 36
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_BEHEEYEM @ ITEM_WISE_GLASSES
+Level: 67
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_REUNICLUS @ ITEM_LEFTOVERS
+Level: 68
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_GOTHITELLE @ ITEM_LUM_BERRY
+Level: 69
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_CLIFFORD ===
 Name: スティーブ
@@ -10721,9 +11147,18 @@ Music: Rich
 Double Battle: No
 AI: Check Bad Move
 
-Girafarig
-Level: 36
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+SPECIES_SOLROCK @ ITEM_HARD_STONE
+Level: 68
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_LUNATONE @ ITEM_LEFTOVERS
+Level: 68
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_CLAYDOL @ ITEM_SITRUS_BERRY
+Level: 69
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Dynamax Level: 10
 
 === TRAINER_NICHOLAS ===
 Name: リョウイチ
@@ -10734,9 +11169,17 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Wobbuffet
-Level: 36
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+SPECIES_RABSCA @ ITEM_MIRACLE_SEED
+Level: 68
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_ESPATHRA @ ITEM_TWISTED_SPOON
+Level: 69
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_ARMAROUGE @ ITEM_CHARCOAL
+Level: 69
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_GRUNT_SPACE_CENTER_3 ===
 Name: したっぱ
@@ -10816,9 +11259,21 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Natu
-Level: 36
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+SPECIES_SWOOBAT @ ITEM_SHARP_BEAK
+Level: 67
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_BRUXISH @ ITEM_MYSTIC_WATER
+Level: 68
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_MALAMAR @ ITEM_DARKINIUM_Z
+Level: 69
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_NIGHT_SLASH
+- MOVE_SUPERPOWER
+- MOVE_PSYCHO_CUT
+- MOVE_TOPSY_TURVY
 
 === TRAINER_BRENDAN_RUSTBORO_TREECKO ===
 Name: ユウキ
@@ -11205,9 +11660,21 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Luvdisc
-Level: 40
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_AZUMARILL @ ITEM_MUSCLE_BAND
+Level: 78
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_VAPOREON @ ITEM_LEFTOVERS
+Level: 79
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_LAPRAS @ ITEM_WATERIUM_Z
+Level: 79
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_HYDRO_PUMP
+- MOVE_ICE_BEAM
+- MOVE_THUNDERBOLT
+- MOVE_FREEZE_DRY
 
 === TRAINER_CRISSY ===
 Name: メイ
@@ -11218,13 +11685,17 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Goldeen
-Level: 39
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_LUMINEON @ ITEM_FOCUS_SASH
+Level: 77
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Wailmer
-Level: 39
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_FLOATZEL @ ITEM_MYSTIC_WATER
+Level: 78
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_EMPOLEON @ ITEM_METAL_COAT
+Level: 79
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_RICK ===
 Name: シンイチ
@@ -11839,13 +12310,17 @@ Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
-Kecleon
-Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Flamethrower
-- Fury Swipes
-- Feint Attack
-- Bind
+SPECIES_MAGMAR @ ITEM_WISE_GLASSES
+Level: 38
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_HEATMOR @ ITEM_SITRUS_BERRY
+Level: 38
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_INFERNAPE @ ITEM_BLACK_BELT
+Level: 39
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_VIVIAN ===
 Name: マコト
@@ -11856,21 +12331,17 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Meditite
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Bide
-- Detect
-- Confusion
-- Thunder Punch
+SPECIES_CHINCHOU @ ITEM_MYSTIC_WATER
+Level: 27
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Meditite
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Thunder Punch
-- Detect
-- Confusion
-- Meditate
+SPECIES_DEDENNE @ ITEM_SITRUS_BERRY
+Level: 28
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_LANTURN @ ITEM_LEFTOVERS
+Level: 29
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_DANIELLE ===
 Name: トモミ
@@ -11881,13 +12352,21 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Meditite
-Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Bide
-- Detect
-- Confusion
-- Fire Punch
+SPECIES_HOUNDOUR @ ITEM_BLACK_GLASSES
+Level: 37
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_SALANDIT @ ITEM_POISON_BARB
+Level: 38
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_HOUNDOOM @ ITEM_FIRIUM_Z
+Level: 39
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_FLAMETHROWER
+- MOVE_DARK_PULSE
+- MOVE_NASTY_PLOT
+- MOVE_SLUDGE_BOMB
 
 === TRAINER_HIDEO ===
 Name: カツハル
@@ -11973,13 +12452,17 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Swellow
-Level: 29
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_ORICORIO_POM_POM @ ITEM_SHARP_BEAK
+Level: 57
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Xatu
-Level: 29
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_XATU @ ITEM_TWISTED_SPOON
+Level: 58
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_SIGILYPH @ ITEM_EXPERT_BELT
+Level: 59
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_ASHLEY ===
 Name: ミミコ
@@ -11990,17 +12473,17 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Swablu
-Level: 27
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_VIVILLON @ ITEM_SILVER_POWDER
+Level: 57
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Swablu
-Level: 27
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_MASQUERAIN @ ITEM_WISE_GLASSES
+Level: 58
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Swablu
-Level: 27
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_NINJASK @ ITEM_MUSCLE_BAND
+Level: 59
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_WALLY_MAUVILLE ===
 Name: ミツル
@@ -14133,40 +14616,75 @@ Pic: Leader Roxanne
 Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Golem
-Level: 32
+SPECIES_GIGALITH @ ITEM_SMOOTH_ROCK
+Level: 80
+Ability: ABILITY_SAND_STREAM
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 Def
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Protect
-- Rollout
-- Magnitude
-- Explosion
+- MOVE_STEALTH_ROCK
+- MOVE_STONE_EDGE
+- MOVE_EARTHQUAKE
+- MOVE_EXPLOSION
 
-Kabuto @ Sitrus Berry
-Level: 35
+SPECIES_CRADILY @ ITEM_LEFTOVERS
+Level: 80
+Ability: ABILITY_STORM_DRAIN
+Nature: NATURE_CALM
+EVs: 252 HP / 4 Def / 252 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Swords Dance
-- Ice Beam
-- Surf
-- Rock Slide
+- MOVE_GIGA_DRAIN
+- MOVE_RECOVER
+- MOVE_TOXIC
+- MOVE_EARTH_POWER
 
-Onix
-Level: 35
+SPECIES_ARMALDO @ ITEM_ASSAULT_VEST
+Level: 80
+Ability: ABILITY_BATTLE_ARMOR
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Iron Tail
-- Explosion
-- Roar
-- Rock Slide
+- MOVE_X_SCISSOR
+- MOVE_STONE_EDGE
+- MOVE_AQUA_JET
+- MOVE_KNOCK_OFF
 
-Nosepass @ Sitrus Berry
-Level: 37
+SPECIES_TYRANTRUM @ ITEM_LIFE_ORB
+Level: 80
+Ability: ABILITY_STRONG_JAW
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Double Team
-- Explosion
-- Protect
-- Rock Slide
+Dynamax Level: 10
+- MOVE_HEAD_SMASH
+- MOVE_DRAGON_CLAW
+- MOVE_EARTHQUAKE
+- MOVE_ROCK_POLISH
+
+SPECIES_LYCANROC_MIDDAY @ ITEM_LYCANIUM_Z
+Level: 80
+Ability: ABILITY_TOUGH_CLAWS
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_ACCELEROCK
+- MOVE_STONE_EDGE
+- MOVE_DRILL_RUN
+- MOVE_SWORDS_DANCE
+
+SPECIES_TYRANITAR @ ITEM_TYRANITARITE
+Level: 83
+Ability: ABILITY_SAND_STREAM
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_DRAGON_DANCE
+- MOVE_STONE_EDGE
+- MOVE_CRUNCH
+- MOVE_EARTHQUAKE
 
 === TRAINER_ROXANNE_3 ===
 Name: ツツジ
@@ -14175,48 +14693,75 @@ Pic: Leader Roxanne
 Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Omanyte
-Level: 37
+SPECIES_GIGALITH @ ITEM_SMOOTH_ROCK
+Level: 80
+Ability: ABILITY_SAND_STREAM
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 Def
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Protect
-- Ice Beam
-- Rock Slide
-- Surf
+- MOVE_STEALTH_ROCK
+- MOVE_STONE_EDGE
+- MOVE_EARTHQUAKE
+- MOVE_EXPLOSION
 
-Golem
-Level: 37
+SPECIES_CRADILY @ ITEM_LEFTOVERS
+Level: 80
+Ability: ABILITY_STORM_DRAIN
+Nature: NATURE_CALM
+EVs: 252 HP / 4 Def / 252 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Protect
-- Rollout
-- Magnitude
-- Explosion
+- MOVE_GIGA_DRAIN
+- MOVE_RECOVER
+- MOVE_TOXIC
+- MOVE_EARTH_POWER
 
-Kabutops @ Sitrus Berry
-Level: 40
+SPECIES_ARMALDO @ ITEM_ASSAULT_VEST
+Level: 80
+Ability: ABILITY_BATTLE_ARMOR
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Swords Dance
-- Ice Beam
-- Surf
-- Rock Slide
+- MOVE_X_SCISSOR
+- MOVE_STONE_EDGE
+- MOVE_AQUA_JET
+- MOVE_KNOCK_OFF
 
-Onix
-Level: 40
+SPECIES_TYRANTRUM @ ITEM_LIFE_ORB
+Level: 80
+Ability: ABILITY_STRONG_JAW
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Iron Tail
-- Explosion
-- Roar
-- Rock Slide
+Dynamax Level: 10
+- MOVE_HEAD_SMASH
+- MOVE_DRAGON_CLAW
+- MOVE_EARTHQUAKE
+- MOVE_ROCK_POLISH
 
-Nosepass @ Sitrus Berry
-Level: 42
+SPECIES_LYCANROC_MIDDAY @ ITEM_LYCANIUM_Z
+Level: 80
+Ability: ABILITY_TOUGH_CLAWS
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Double Team
-- Explosion
-- Protect
-- Rock Slide
+- MOVE_ACCELEROCK
+- MOVE_STONE_EDGE
+- MOVE_DRILL_RUN
+- MOVE_SWORDS_DANCE
+
+SPECIES_TYRANITAR @ ITEM_TYRANITARITE
+Level: 83
+Ability: ABILITY_SAND_STREAM
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_DRAGON_DANCE
+- MOVE_STONE_EDGE
+- MOVE_CRUNCH
+- MOVE_EARTHQUAKE
 
 === TRAINER_ROXANNE_4 ===
 Name: ツツジ
@@ -14225,48 +14770,75 @@ Pic: Leader Roxanne
 Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Omastar
-Level: 42
+SPECIES_GIGALITH @ ITEM_SMOOTH_ROCK
+Level: 80
+Ability: ABILITY_SAND_STREAM
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 Def
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Protect
-- Ice Beam
-- Rock Slide
-- Surf
+- MOVE_STEALTH_ROCK
+- MOVE_STONE_EDGE
+- MOVE_EARTHQUAKE
+- MOVE_EXPLOSION
 
-Golem
-Level: 42
+SPECIES_CRADILY @ ITEM_LEFTOVERS
+Level: 80
+Ability: ABILITY_STORM_DRAIN
+Nature: NATURE_CALM
+EVs: 252 HP / 4 Def / 252 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Protect
-- Rollout
-- Earthquake
-- Explosion
+- MOVE_GIGA_DRAIN
+- MOVE_RECOVER
+- MOVE_TOXIC
+- MOVE_EARTH_POWER
 
-Kabutops @ Sitrus Berry
-Level: 45
+SPECIES_ARMALDO @ ITEM_ASSAULT_VEST
+Level: 80
+Ability: ABILITY_BATTLE_ARMOR
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Swords Dance
-- Ice Beam
-- Surf
-- Rock Slide
+- MOVE_X_SCISSOR
+- MOVE_STONE_EDGE
+- MOVE_AQUA_JET
+- MOVE_KNOCK_OFF
 
-Onix
-Level: 45
+SPECIES_TYRANTRUM @ ITEM_LIFE_ORB
+Level: 80
+Ability: ABILITY_STRONG_JAW
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Iron Tail
-- Explosion
-- Roar
-- Rock Slide
+Dynamax Level: 10
+- MOVE_HEAD_SMASH
+- MOVE_DRAGON_CLAW
+- MOVE_EARTHQUAKE
+- MOVE_ROCK_POLISH
 
-Nosepass @ Sitrus Berry
-Level: 47
+SPECIES_LYCANROC_MIDDAY @ ITEM_LYCANIUM_Z
+Level: 80
+Ability: ABILITY_TOUGH_CLAWS
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Double Team
-- Explosion
-- Protect
-- Rock Slide
+- MOVE_ACCELEROCK
+- MOVE_STONE_EDGE
+- MOVE_DRILL_RUN
+- MOVE_SWORDS_DANCE
+
+SPECIES_TYRANITAR @ ITEM_TYRANITARITE
+Level: 83
+Ability: ABILITY_SAND_STREAM
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_DRAGON_DANCE
+- MOVE_STONE_EDGE
+- MOVE_CRUNCH
+- MOVE_EARTHQUAKE
 
 === TRAINER_ROXANNE_5 ===
 Name: ツツジ
@@ -14275,56 +14847,75 @@ Pic: Leader Roxanne
 Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Aerodactyl
-Level: 47
+SPECIES_GIGALITH @ ITEM_SMOOTH_ROCK
+Level: 80
+Ability: ABILITY_SAND_STREAM
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 Def
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rock Slide
-- Hyper Beam
-- Supersonic
-- Protect
+- MOVE_STEALTH_ROCK
+- MOVE_STONE_EDGE
+- MOVE_EARTHQUAKE
+- MOVE_EXPLOSION
 
-Golem
-Level: 47
+SPECIES_CRADILY @ ITEM_LEFTOVERS
+Level: 80
+Ability: ABILITY_STORM_DRAIN
+Nature: NATURE_CALM
+EVs: 252 HP / 4 Def / 252 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Focus Punch
-- Rollout
-- Earthquake
-- Explosion
+- MOVE_GIGA_DRAIN
+- MOVE_RECOVER
+- MOVE_TOXIC
+- MOVE_EARTH_POWER
 
-Omastar
-Level: 47
+SPECIES_ARMALDO @ ITEM_ASSAULT_VEST
+Level: 80
+Ability: ABILITY_BATTLE_ARMOR
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Protect
-- Ice Beam
-- Rock Slide
-- Surf
+- MOVE_X_SCISSOR
+- MOVE_STONE_EDGE
+- MOVE_AQUA_JET
+- MOVE_KNOCK_OFF
 
-Kabutops @ Sitrus Berry
-Level: 50
+SPECIES_TYRANTRUM @ ITEM_LIFE_ORB
+Level: 80
+Ability: ABILITY_STRONG_JAW
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Swords Dance
-- Ice Beam
-- Surf
-- Rock Slide
+Dynamax Level: 10
+- MOVE_HEAD_SMASH
+- MOVE_DRAGON_CLAW
+- MOVE_EARTHQUAKE
+- MOVE_ROCK_POLISH
 
-Steelix
-Level: 50
+SPECIES_LYCANROC_MIDDAY @ ITEM_LYCANIUM_Z
+Level: 80
+Ability: ABILITY_TOUGH_CLAWS
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Iron Tail
-- Explosion
-- Roar
-- Rock Slide
+- MOVE_ACCELEROCK
+- MOVE_STONE_EDGE
+- MOVE_DRILL_RUN
+- MOVE_SWORDS_DANCE
 
-Nosepass @ Sitrus Berry
-Level: 52
+SPECIES_TYRANITAR @ ITEM_TYRANITARITE
+Level: 83
+Ability: ABILITY_SAND_STREAM
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Double Team
-- Explosion
-- Protect
-- Rock Slide
+- MOVE_DRAGON_DANCE
+- MOVE_STONE_EDGE
+- MOVE_CRUNCH
+- MOVE_EARTHQUAKE
 
 === TRAINER_BRAWLY_2 ===
 Name: トウキ
@@ -14333,40 +14924,75 @@ Pic: Leader Brawly
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Machamp @ Sitrus Berry
-Level: 33
+SPECIES_MIENSHAO @ ITEM_CHOICE_SCARF
+Level: 80
+Ability: ABILITY_REGENERATOR
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Karate Chop
-- Rock Slide
-- Focus Punch
-- Bulk Up
+- MOVE_CLOSE_COMBAT
+- MOVE_U_TURN
+- MOVE_KNOCK_OFF
+- MOVE_STONE_EDGE
 
-Meditite
-Level: 33
+SPECIES_CONKELDURR @ ITEM_LEFTOVERS
+Level: 80
+Ability: ABILITY_IRON_FIST
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Psychic
-- Light Screen
-- Reflect
-- Focus Punch
+- MOVE_DRAIN_PUNCH
+- MOVE_MACH_PUNCH
+- MOVE_BULK_UP
+- MOVE_KNOCK_OFF
 
-Hitmontop
-Level: 35
+SPECIES_SCRAFTY @ ITEM_LUM_BERRY
+Level: 80
+Ability: ABILITY_MOXIE
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Pursuit
-- Counter
-- Protect
-- Triple Kick
+- MOVE_DRAGON_DANCE
+- MOVE_CRUNCH
+- MOVE_DRAIN_PUNCH
+- MOVE_ICE_PUNCH
 
-Hariyama @ Sitrus Berry
-Level: 37
+SPECIES_HARIYAMA @ ITEM_FIGHTINIUM_Z
+Level: 80
+Ability: ABILITY_GUTS
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 Def
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Fake Out
-- Focus Punch
-- Belly Drum
-- Earthquake
+- MOVE_FAKE_OUT
+- MOVE_CLOSE_COMBAT
+- MOVE_BULLET_PUNCH
+- MOVE_KNOCK_OFF
+
+SPECIES_MACHAMP @ ITEM_LIFE_ORB
+Level: 80
+Ability: ABILITY_NO_GUARD
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 SpD
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Gigantamax: Yes
+- MOVE_DYNAMIC_PUNCH
+- MOVE_STONE_EDGE
+- MOVE_KNOCK_OFF
+- MOVE_BULLET_PUNCH
+
+SPECIES_EMBOAR @ ITEM_EMBOARITE
+Level: 83
+Ability: ABILITY_BLAZE
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_FLARE_BLITZ
+- MOVE_CLOSE_COMBAT
+- MOVE_WILD_CHARGE
+- MOVE_SUCKER_PUNCH
 
 === TRAINER_BRAWLY_3 ===
 Name: トウキ
@@ -14375,40 +15001,75 @@ Pic: Leader Brawly
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Machamp @ Sitrus Berry
-Level: 38
+SPECIES_MIENSHAO @ ITEM_CHOICE_SCARF
+Level: 80
+Ability: ABILITY_REGENERATOR
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Karate Chop
-- Rock Slide
-- Focus Punch
-- Bulk Up
+- MOVE_CLOSE_COMBAT
+- MOVE_U_TURN
+- MOVE_KNOCK_OFF
+- MOVE_STONE_EDGE
 
-Medicham
-Level: 38
+SPECIES_CONKELDURR @ ITEM_LEFTOVERS
+Level: 80
+Ability: ABILITY_IRON_FIST
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Psychic
-- Light Screen
-- Reflect
-- Focus Punch
+- MOVE_DRAIN_PUNCH
+- MOVE_MACH_PUNCH
+- MOVE_BULK_UP
+- MOVE_KNOCK_OFF
 
-Hitmontop
-Level: 40
+SPECIES_SCRAFTY @ ITEM_LUM_BERRY
+Level: 80
+Ability: ABILITY_MOXIE
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Pursuit
-- Counter
-- Protect
-- Triple Kick
+- MOVE_DRAGON_DANCE
+- MOVE_CRUNCH
+- MOVE_DRAIN_PUNCH
+- MOVE_ICE_PUNCH
 
-Hariyama @ Sitrus Berry
-Level: 42
+SPECIES_HARIYAMA @ ITEM_FIGHTINIUM_Z
+Level: 80
+Ability: ABILITY_GUTS
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 Def
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Fake Out
-- Focus Punch
-- Belly Drum
-- Earthquake
+- MOVE_FAKE_OUT
+- MOVE_CLOSE_COMBAT
+- MOVE_BULLET_PUNCH
+- MOVE_KNOCK_OFF
+
+SPECIES_MACHAMP @ ITEM_LIFE_ORB
+Level: 80
+Ability: ABILITY_NO_GUARD
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 SpD
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Gigantamax: Yes
+- MOVE_DYNAMIC_PUNCH
+- MOVE_STONE_EDGE
+- MOVE_KNOCK_OFF
+- MOVE_BULLET_PUNCH
+
+SPECIES_EMBOAR @ ITEM_EMBOARITE
+Level: 83
+Ability: ABILITY_BLAZE
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_FLARE_BLITZ
+- MOVE_CLOSE_COMBAT
+- MOVE_WILD_CHARGE
+- MOVE_SUCKER_PUNCH
 
 === TRAINER_BRAWLY_4 ===
 Name: トウキ
@@ -14417,48 +15078,75 @@ Pic: Leader Brawly
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Hitmonchan
-Level: 40
+SPECIES_MIENSHAO @ ITEM_CHOICE_SCARF
+Level: 80
+Ability: ABILITY_REGENERATOR
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sky Uppercut
-- Protect
-- Fire Punch
-- Ice Punch
+- MOVE_CLOSE_COMBAT
+- MOVE_U_TURN
+- MOVE_KNOCK_OFF
+- MOVE_STONE_EDGE
 
-Machamp @ Sitrus Berry
-Level: 43
+SPECIES_CONKELDURR @ ITEM_LEFTOVERS
+Level: 80
+Ability: ABILITY_IRON_FIST
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Karate Chop
-- Rock Slide
-- Focus Punch
-- Bulk Up
+- MOVE_DRAIN_PUNCH
+- MOVE_MACH_PUNCH
+- MOVE_BULK_UP
+- MOVE_KNOCK_OFF
 
-Medicham
-Level: 43
+SPECIES_SCRAFTY @ ITEM_LUM_BERRY
+Level: 80
+Ability: ABILITY_MOXIE
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Focus Punch
-- Light Screen
-- Reflect
-- Psychic
+- MOVE_DRAGON_DANCE
+- MOVE_CRUNCH
+- MOVE_DRAIN_PUNCH
+- MOVE_ICE_PUNCH
 
-Hitmontop
-Level: 45
+SPECIES_HARIYAMA @ ITEM_FIGHTINIUM_Z
+Level: 80
+Ability: ABILITY_GUTS
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 Def
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Pursuit
-- Counter
-- Protect
-- Triple Kick
+- MOVE_FAKE_OUT
+- MOVE_CLOSE_COMBAT
+- MOVE_BULLET_PUNCH
+- MOVE_KNOCK_OFF
 
-Hariyama @ Sitrus Berry
-Level: 47
+SPECIES_MACHAMP @ ITEM_LIFE_ORB
+Level: 80
+Ability: ABILITY_NO_GUARD
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Fake Out
-- Focus Punch
-- Belly Drum
-- Earthquake
+Gigantamax: Yes
+- MOVE_DYNAMIC_PUNCH
+- MOVE_STONE_EDGE
+- MOVE_KNOCK_OFF
+- MOVE_BULLET_PUNCH
+
+SPECIES_EMBOAR @ ITEM_EMBOARITE
+Level: 83
+Ability: ABILITY_BLAZE
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_FLARE_BLITZ
+- MOVE_CLOSE_COMBAT
+- MOVE_WILD_CHARGE
+- MOVE_SUCKER_PUNCH
 
 === TRAINER_BRAWLY_5 ===
 Name: トウキ
@@ -14467,56 +15155,75 @@ Pic: Leader Brawly
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Hitmonlee
-Level: 46
+SPECIES_MIENSHAO @ ITEM_CHOICE_SCARF
+Level: 80
+Ability: ABILITY_REGENERATOR
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Mega Kick
-- Focus Punch
-- Earthquake
-- Bulk Up
+- MOVE_CLOSE_COMBAT
+- MOVE_U_TURN
+- MOVE_KNOCK_OFF
+- MOVE_STONE_EDGE
 
-Hitmonchan
-Level: 46
+SPECIES_CONKELDURR @ ITEM_LEFTOVERS
+Level: 80
+Ability: ABILITY_IRON_FIST
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sky Uppercut
-- Protect
-- Fire Punch
-- Ice Punch
+- MOVE_DRAIN_PUNCH
+- MOVE_MACH_PUNCH
+- MOVE_BULK_UP
+- MOVE_KNOCK_OFF
 
-Machamp @ Sitrus Berry
-Level: 48
+SPECIES_SCRAFTY @ ITEM_LUM_BERRY
+Level: 80
+Ability: ABILITY_MOXIE
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Cross Chop
-- Rock Slide
-- Focus Punch
-- Bulk Up
+- MOVE_DRAGON_DANCE
+- MOVE_CRUNCH
+- MOVE_DRAIN_PUNCH
+- MOVE_ICE_PUNCH
 
-Medicham
-Level: 48
+SPECIES_HARIYAMA @ ITEM_FIGHTINIUM_Z
+Level: 80
+Ability: ABILITY_GUTS
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 Def
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Focus Punch
-- Light Screen
-- Reflect
-- Psychic
+- MOVE_FAKE_OUT
+- MOVE_CLOSE_COMBAT
+- MOVE_BULLET_PUNCH
+- MOVE_KNOCK_OFF
 
-Hitmontop
-Level: 50
+SPECIES_MACHAMP @ ITEM_LIFE_ORB
+Level: 80
+Ability: ABILITY_NO_GUARD
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Pursuit
-- Counter
-- Protect
-- Triple Kick
+Gigantamax: Yes
+- MOVE_DYNAMIC_PUNCH
+- MOVE_STONE_EDGE
+- MOVE_KNOCK_OFF
+- MOVE_BULLET_PUNCH
 
-Hariyama @ Sitrus Berry
-Level: 52
+SPECIES_EMBOAR @ ITEM_EMBOARITE
+Level: 83
+Ability: ABILITY_BLAZE
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Fake Out
-- Focus Punch
-- Belly Drum
-- Earthquake
+- MOVE_FLARE_BLITZ
+- MOVE_CLOSE_COMBAT
+- MOVE_WILD_CHARGE
+- MOVE_SUCKER_PUNCH
 
 === TRAINER_WATTSON_2 ===
 Name: テッセン
@@ -14525,40 +15232,75 @@ Pic: Leader Wattson
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Mareep
-Level: 36
+SPECIES_GALVANTULA @ ITEM_FOCUS_SASH
+Level: 80
+Ability: ABILITY_COMPOUND_EYES
+Nature: NATURE_TIMID
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder
-- Protect
-- Thunder Wave
-- Light Screen
+- MOVE_STICKY_WEB
+- MOVE_THUNDER
+- MOVE_BUG_BUZZ
+- MOVE_VOLT_SWITCH
 
-Electrode
-Level: 36
+SPECIES_LUXRAY @ ITEM_ELECTRIUM_Z
+Level: 80
+Ability: ABILITY_INTIMIDATE
+Nature: NATURE_ADAMANT
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rollout
-- Thunder
-- Explosion
-- Rain Dance
+- MOVE_WILD_CHARGE
+- MOVE_CRUNCH
+- MOVE_ICE_FANG
+- MOVE_VOLT_SWITCH
 
-Magneton @ Sitrus Berry
-Level: 38
+SPECIES_MAGNEZONE @ ITEM_ASSAULT_VEST
+Level: 80
+Ability: ABILITY_STURDY
+Nature: NATURE_MODEST
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Supersonic
-- Protect
-- Thunder
-- Rain Dance
+- MOVE_THUNDERBOLT
+- MOVE_FLASH_CANNON
+- MOVE_VOLT_SWITCH
+- MOVE_BODY_PRESS
 
-Manectric @ Sitrus Berry
-Level: 40
+SPECIES_ROTOM @ ITEM_CHOICE_SCARF
+Level: 80
+Ability: ABILITY_LEVITATE
+Nature: NATURE_TIMID
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Thunder Wave
-- Thunder
-- Protect
+- MOVE_VOLT_SWITCH
+- MOVE_SHADOW_BALL
+- MOVE_THUNDERBOLT
+- MOVE_TRICK
+
+SPECIES_TOXTRICITY_AMPED @ ITEM_THROAT_SPRAY
+Level: 80
+Ability: ABILITY_PUNK_ROCK
+Nature: NATURE_MODEST
+EVs: 4 HP / 252 SpA / 252 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Gigantamax: Yes
+- MOVE_OVERDRIVE
+- MOVE_BOOMBURST
+- MOVE_SLUDGE_BOMB
+- MOVE_SHIFT_GEAR
+
+SPECIES_AMPHAROS @ ITEM_AMPHAROSITE
+Level: 83
+Ability: ABILITY_STATIC
+Nature: NATURE_MODEST
+EVs: 252 HP / 252 SpA / 4 SpD
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_THUNDERBOLT
+- MOVE_DRAGON_PULSE
+- MOVE_VOLT_SWITCH
+- MOVE_FOCUS_BLAST
 
 === TRAINER_WATTSON_3 ===
 Name: テッセン
@@ -14567,48 +15309,75 @@ Pic: Leader Wattson
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Pikachu
-Level: 39
+SPECIES_GALVANTULA @ ITEM_FOCUS_SASH
+Level: 80
+Ability: ABILITY_COMPOUND_EYES
+Nature: NATURE_TIMID
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder
-- Slam
-- Rain Dance
-- Shock Wave
+- MOVE_STICKY_WEB
+- MOVE_THUNDER
+- MOVE_BUG_BUZZ
+- MOVE_VOLT_SWITCH
 
-Flaaffy
-Level: 41
+SPECIES_LUXRAY @ ITEM_ELECTRIUM_Z
+Level: 80
+Ability: ABILITY_INTIMIDATE
+Nature: NATURE_ADAMANT
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder
-- Protect
-- Thunder Wave
-- Light Screen
+- MOVE_WILD_CHARGE
+- MOVE_CRUNCH
+- MOVE_ICE_FANG
+- MOVE_VOLT_SWITCH
 
-Electrode
-Level: 41
+SPECIES_MAGNEZONE @ ITEM_ASSAULT_VEST
+Level: 80
+Ability: ABILITY_STURDY
+Nature: NATURE_MODEST
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rollout
-- Thunder
-- Explosion
-- Rain Dance
+- MOVE_THUNDERBOLT
+- MOVE_FLASH_CANNON
+- MOVE_VOLT_SWITCH
+- MOVE_BODY_PRESS
 
-Magneton @ Sitrus Berry
-Level: 43
+SPECIES_ROTOM @ ITEM_CHOICE_SCARF
+Level: 80
+Ability: ABILITY_LEVITATE
+Nature: NATURE_TIMID
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Supersonic
-- Protect
-- Thunder
-- Rain Dance
+- MOVE_VOLT_SWITCH
+- MOVE_SHADOW_BALL
+- MOVE_THUNDERBOLT
+- MOVE_TRICK
 
-Manectric @ Sitrus Berry
-Level: 45
+SPECIES_TOXTRICITY_AMPED @ ITEM_THROAT_SPRAY
+Level: 80
+Ability: ABILITY_PUNK_ROCK
+Nature: NATURE_MODEST
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Thunder Wave
-- Thunder
-- Protect
+Gigantamax: Yes
+- MOVE_OVERDRIVE
+- MOVE_BOOMBURST
+- MOVE_SLUDGE_BOMB
+- MOVE_SHIFT_GEAR
+
+SPECIES_AMPHAROS @ ITEM_AMPHAROSITE
+Level: 83
+Ability: ABILITY_STATIC
+Nature: NATURE_MODEST
+EVs: 252 HP / 252 SpA / 4 SpD
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_THUNDERBOLT
+- MOVE_DRAGON_PULSE
+- MOVE_VOLT_SWITCH
+- MOVE_FOCUS_BLAST
 
 === TRAINER_WATTSON_4 ===
 Name: テッセン
@@ -14617,48 +15386,75 @@ Pic: Leader Wattson
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Raichu
-Level: 44
+SPECIES_GALVANTULA @ ITEM_FOCUS_SASH
+Level: 80
+Ability: ABILITY_COMPOUND_EYES
+Nature: NATURE_TIMID
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder
-- Slam
-- Rain Dance
-- Protect
+- MOVE_STICKY_WEB
+- MOVE_THUNDER
+- MOVE_BUG_BUZZ
+- MOVE_VOLT_SWITCH
 
-Ampharos
-Level: 46
+SPECIES_LUXRAY @ ITEM_ELECTRIUM_Z
+Level: 80
+Ability: ABILITY_INTIMIDATE
+Nature: NATURE_ADAMANT
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder
-- Protect
-- Thunder Wave
-- Light Screen
+- MOVE_WILD_CHARGE
+- MOVE_CRUNCH
+- MOVE_ICE_FANG
+- MOVE_VOLT_SWITCH
 
-Electrode
-Level: 46
+SPECIES_MAGNEZONE @ ITEM_ASSAULT_VEST
+Level: 80
+Ability: ABILITY_STURDY
+Nature: NATURE_MODEST
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rollout
-- Thunder
-- Explosion
-- Rain Dance
+- MOVE_THUNDERBOLT
+- MOVE_FLASH_CANNON
+- MOVE_VOLT_SWITCH
+- MOVE_BODY_PRESS
 
-Magneton @ Sitrus Berry
-Level: 48
+SPECIES_ROTOM @ ITEM_CHOICE_SCARF
+Level: 80
+Ability: ABILITY_LEVITATE
+Nature: NATURE_TIMID
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Supersonic
-- Protect
-- Thunder
-- Rain Dance
+- MOVE_VOLT_SWITCH
+- MOVE_SHADOW_BALL
+- MOVE_THUNDERBOLT
+- MOVE_TRICK
 
-Manectric @ Sitrus Berry
-Level: 50
+SPECIES_TOXTRICITY_AMPED @ ITEM_THROAT_SPRAY
+Level: 80
+Ability: ABILITY_PUNK_ROCK
+Nature: NATURE_MODEST
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Thunder Wave
-- Thunder
-- Protect
+Gigantamax: Yes
+- MOVE_OVERDRIVE
+- MOVE_BOOMBURST
+- MOVE_SLUDGE_BOMB
+- MOVE_SHIFT_GEAR
+
+SPECIES_AMPHAROS @ ITEM_AMPHAROSITE
+Level: 83
+Ability: ABILITY_STATIC
+Nature: NATURE_MODEST
+EVs: 252 HP / 252 SpA / 4 SpD
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_THUNDERBOLT
+- MOVE_DRAGON_PULSE
+- MOVE_VOLT_SWITCH
+- MOVE_FOCUS_BLAST
 
 === TRAINER_WATTSON_5 ===
 Name: テッセン
@@ -14667,56 +15463,75 @@ Pic: Leader Wattson
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Electabuzz
-Level: 50
+SPECIES_GALVANTULA @ ITEM_FOCUS_SASH
+Level: 80
+Ability: ABILITY_COMPOUND_EYES
+Nature: NATURE_TIMID
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Swift
-- Focus Punch
-- Thunder Punch
-- Light Screen
+- MOVE_STICKY_WEB
+- MOVE_THUNDER
+- MOVE_BUG_BUZZ
+- MOVE_VOLT_SWITCH
 
-Raichu
-Level: 51
+SPECIES_LUXRAY @ ITEM_ELECTRIUM_Z
+Level: 80
+Ability: ABILITY_INTIMIDATE
+Nature: NATURE_ADAMANT
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder
-- Slam
-- Rain Dance
-- Protect
+- MOVE_WILD_CHARGE
+- MOVE_CRUNCH
+- MOVE_ICE_FANG
+- MOVE_VOLT_SWITCH
 
-Ampharos
-Level: 51
+SPECIES_MAGNEZONE @ ITEM_ASSAULT_VEST
+Level: 80
+Ability: ABILITY_STURDY
+Nature: NATURE_MODEST
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder
-- Protect
-- Thunder Wave
-- Light Screen
+- MOVE_THUNDERBOLT
+- MOVE_FLASH_CANNON
+- MOVE_VOLT_SWITCH
+- MOVE_BODY_PRESS
 
-Electrode
-Level: 53
+SPECIES_ROTOM @ ITEM_CHOICE_SCARF
+Level: 80
+Ability: ABILITY_LEVITATE
+Nature: NATURE_TIMID
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rollout
-- Thunder
-- Explosion
-- Rain Dance
+- MOVE_VOLT_SWITCH
+- MOVE_SHADOW_BALL
+- MOVE_THUNDERBOLT
+- MOVE_TRICK
 
-Magneton @ Sitrus Berry
-Level: 53
+SPECIES_TOXTRICITY_AMPED @ ITEM_THROAT_SPRAY
+Level: 80
+Ability: ABILITY_PUNK_ROCK
+Nature: NATURE_MODEST
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Supersonic
-- Protect
-- Thunder
-- Rain Dance
+Gigantamax: Yes
+- MOVE_OVERDRIVE
+- MOVE_BOOMBURST
+- MOVE_SLUDGE_BOMB
+- MOVE_SHIFT_GEAR
 
-Manectric @ Sitrus Berry
-Level: 55
+SPECIES_AMPHAROS @ ITEM_AMPHAROSITE
+Level: 83
+Ability: ABILITY_STATIC
+Nature: NATURE_MODEST
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Thunder Wave
-- Thunder
-- Protect
+- MOVE_THUNDERBOLT
+- MOVE_DRAGON_PULSE
+- MOVE_VOLT_SWITCH
+- MOVE_FOCUS_BLAST
 
 === TRAINER_FLANNERY_2 ===
 Name: アスナ
@@ -14725,40 +15540,75 @@ Pic: Leader Flannery
 Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Magcargo @ White Herb
-Level: 38
+SPECIES_NINETALES @ ITEM_HEAT_ROCK
+Level: 80
+Ability: ABILITY_DROUGHT
+Nature: NATURE_TIMID
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Attract
-- Light Screen
-- Rock Slide
+- MOVE_FLAMETHROWER
+- MOVE_SOLAR_BEAM
+- MOVE_NASTY_PLOT
+- MOVE_WILL_O_WISP
 
-Ponyta
-Level: 36
+SPECIES_TORKOAL @ ITEM_LIGHT_CLAY
+Level: 80
+Ability: ABILITY_DROUGHT
+Nature: NATURE_BOLD
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Flamethrower
-- Attract
-- Solar Beam
-- Bounce
+- MOVE_LAVA_PLUME
+- MOVE_STEALTH_ROCK
+- MOVE_BODY_PRESS
+- MOVE_YAWN
 
-Camerupt @ White Herb
-Level: 38
+SPECIES_INCINEROAR @ ITEM_ROCKY_HELMET
+Level: 80
+Ability: ABILITY_INTIMIDATE
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Sunny Day
-- Earthquake
-- Attract
+- MOVE_FAKE_OUT
+- MOVE_FLARE_BLITZ
+- MOVE_DARKEST_LARIAT
+- MOVE_PARTING_SHOT
 
-Torkoal @ White Herb
-Level: 40
+SPECIES_TALONFLAME @ ITEM_FLYINIUM_Z
+Level: 80
+Ability: ABILITY_GALE_WINGS
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Sunny Day
-- Explosion
-- Attract
+- MOVE_BRAVE_BIRD
+- MOVE_FLARE_BLITZ
+- MOVE_ROOST
+- MOVE_U_TURN
+
+SPECIES_DELPHOX @ ITEM_DELPHOXITE
+Level: 80
+Ability: ABILITY_BLAZE
+Nature: NATURE_TIMID
+EVs: 4 HP / 252 SpA / 252 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_PSYCHIC
+- MOVE_FLAMETHROWER
+- MOVE_CALM_MIND
+- MOVE_GRASS_KNOT
+
+SPECIES_CENTISKORCH @ ITEM_LEFTOVERS
+Level: 83
+Ability: ABILITY_FLASH_FIRE
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 SpD
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Gigantamax: Yes
+- MOVE_FIRE_LASH
+- MOVE_LEECH_LIFE
+- MOVE_COIL
+- MOVE_POWER_WHIP
 
 === TRAINER_FLANNERY_3 ===
 Name: アスナ
@@ -14767,48 +15617,75 @@ Pic: Leader Flannery
 Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Growlithe
-Level: 41
+SPECIES_NINETALES @ ITEM_HEAT_ROCK
+Level: 80
+Ability: ABILITY_DROUGHT
+Nature: NATURE_TIMID
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Helping Hand
-- Flamethrower
-- Roar
-- Sunny Day
+- MOVE_FLAMETHROWER
+- MOVE_SOLAR_BEAM
+- MOVE_NASTY_PLOT
+- MOVE_WILL_O_WISP
 
-Magcargo @ White Herb
-Level: 43
+SPECIES_TORKOAL @ ITEM_LIGHT_CLAY
+Level: 80
+Ability: ABILITY_DROUGHT
+Nature: NATURE_BOLD
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Attract
-- Light Screen
-- Rock Slide
+- MOVE_LAVA_PLUME
+- MOVE_STEALTH_ROCK
+- MOVE_BODY_PRESS
+- MOVE_YAWN
 
-Ponyta
-Level: 41
+SPECIES_INCINEROAR @ ITEM_ROCKY_HELMET
+Level: 80
+Ability: ABILITY_INTIMIDATE
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Flamethrower
-- Attract
-- Solar Beam
-- Bounce
+- MOVE_FAKE_OUT
+- MOVE_FLARE_BLITZ
+- MOVE_DARKEST_LARIAT
+- MOVE_PARTING_SHOT
 
-Camerupt @ White Herb
-Level: 43
+SPECIES_TALONFLAME @ ITEM_FLYINIUM_Z
+Level: 80
+Ability: ABILITY_GALE_WINGS
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Sunny Day
-- Earthquake
-- Attract
+- MOVE_BRAVE_BIRD
+- MOVE_FLARE_BLITZ
+- MOVE_ROOST
+- MOVE_U_TURN
 
-Torkoal @ White Herb
-Level: 45
+SPECIES_DELPHOX @ ITEM_DELPHOXITE
+Level: 80
+Ability: ABILITY_BLAZE
+Nature: NATURE_TIMID
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Sunny Day
-- Explosion
-- Attract
+- MOVE_PSYCHIC
+- MOVE_FLAMETHROWER
+- MOVE_CALM_MIND
+- MOVE_GRASS_KNOT
+
+SPECIES_CENTISKORCH @ ITEM_LEFTOVERS
+Level: 83
+Ability: ABILITY_FLASH_FIRE
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 SpD
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Gigantamax: Yes
+- MOVE_FIRE_LASH
+- MOVE_LEECH_LIFE
+- MOVE_COIL
+- MOVE_POWER_WHIP
 
 === TRAINER_FLANNERY_4 ===
 Name: アスナ
@@ -14817,56 +15694,75 @@ Pic: Leader Flannery
 Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Houndour
-Level: 46
+SPECIES_NINETALES @ ITEM_HEAT_ROCK
+Level: 80
+Ability: ABILITY_DROUGHT
+Nature: NATURE_TIMID
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Roar
-- Solar Beam
-- Taunt
-- Sunny Day
+- MOVE_FLAMETHROWER
+- MOVE_SOLAR_BEAM
+- MOVE_NASTY_PLOT
+- MOVE_WILL_O_WISP
 
-Growlithe
-Level: 46
+SPECIES_TORKOAL @ ITEM_LIGHT_CLAY
+Level: 80
+Ability: ABILITY_DROUGHT
+Nature: NATURE_BOLD
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Helping Hand
-- Flamethrower
-- Sunny Day
-- Roar
+- MOVE_LAVA_PLUME
+- MOVE_STEALTH_ROCK
+- MOVE_BODY_PRESS
+- MOVE_YAWN
 
-Magcargo @ White Herb
-Level: 48
+SPECIES_INCINEROAR @ ITEM_ROCKY_HELMET
+Level: 80
+Ability: ABILITY_INTIMIDATE
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Attract
-- Light Screen
-- Rock Slide
+- MOVE_FAKE_OUT
+- MOVE_FLARE_BLITZ
+- MOVE_DARKEST_LARIAT
+- MOVE_PARTING_SHOT
 
-Rapidash
-Level: 46
+SPECIES_TALONFLAME @ ITEM_FLYINIUM_Z
+Level: 80
+Ability: ABILITY_GALE_WINGS
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Flamethrower
-- Attract
-- Solar Beam
-- Bounce
+- MOVE_BRAVE_BIRD
+- MOVE_FLARE_BLITZ
+- MOVE_ROOST
+- MOVE_U_TURN
 
-Camerupt @ White Herb
-Level: 48
+SPECIES_DELPHOX @ ITEM_DELPHOXITE
+Level: 80
+Ability: ABILITY_BLAZE
+Nature: NATURE_TIMID
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Sunny Day
-- Earthquake
-- Attract
+- MOVE_PSYCHIC
+- MOVE_FLAMETHROWER
+- MOVE_CALM_MIND
+- MOVE_GRASS_KNOT
 
-Torkoal @ White Herb
-Level: 50
+SPECIES_CENTISKORCH @ ITEM_LEFTOVERS
+Level: 83
+Ability: ABILITY_FLASH_FIRE
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Sunny Day
-- Explosion
-- Attract
+Gigantamax: Yes
+- MOVE_FIRE_LASH
+- MOVE_LEECH_LIFE
+- MOVE_COIL
+- MOVE_POWER_WHIP
 
 === TRAINER_FLANNERY_5 ===
 Name: アスナ
@@ -14875,56 +15771,75 @@ Pic: Leader Flannery
 Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Arcanine
-Level: 51
+SPECIES_NINETALES @ ITEM_HEAT_ROCK
+Level: 80
+Ability: ABILITY_DROUGHT
+Nature: NATURE_TIMID
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Helping Hand
-- Flamethrower
-- Sunny Day
-- Roar
+- MOVE_FLAMETHROWER
+- MOVE_SOLAR_BEAM
+- MOVE_NASTY_PLOT
+- MOVE_WILL_O_WISP
 
-Magcargo @ White Herb
-Level: 53
+SPECIES_TORKOAL @ ITEM_LIGHT_CLAY
+Level: 80
+Ability: ABILITY_DROUGHT
+Nature: NATURE_BOLD
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Attract
-- Light Screen
-- Rock Slide
+- MOVE_LAVA_PLUME
+- MOVE_STEALTH_ROCK
+- MOVE_BODY_PRESS
+- MOVE_YAWN
 
-Houndoom
-Level: 51
+SPECIES_INCINEROAR @ ITEM_ROCKY_HELMET
+Level: 80
+Ability: ABILITY_INTIMIDATE
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Roar
-- Solar Beam
-- Taunt
-- Sunny Day
+- MOVE_FAKE_OUT
+- MOVE_FLARE_BLITZ
+- MOVE_DARKEST_LARIAT
+- MOVE_PARTING_SHOT
 
-Rapidash
-Level: 51
+SPECIES_TALONFLAME @ ITEM_FLYINIUM_Z
+Level: 80
+Ability: ABILITY_GALE_WINGS
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Flamethrower
-- Attract
-- Solar Beam
-- Bounce
+- MOVE_BRAVE_BIRD
+- MOVE_FLARE_BLITZ
+- MOVE_ROOST
+- MOVE_U_TURN
 
-Camerupt @ White Herb
-Level: 53
+SPECIES_DELPHOX @ ITEM_DELPHOXITE
+Level: 80
+Ability: ABILITY_BLAZE
+Nature: NATURE_TIMID
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Sunny Day
-- Earthquake
-- Attract
+- MOVE_PSYCHIC
+- MOVE_FLAMETHROWER
+- MOVE_CALM_MIND
+- MOVE_GRASS_KNOT
 
-Torkoal @ White Herb
-Level: 55
+SPECIES_CENTISKORCH @ ITEM_LEFTOVERS
+Level: 83
+Ability: ABILITY_FLASH_FIRE
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Overheat
-- Sunny Day
-- Explosion
-- Attract
+Gigantamax: Yes
+- MOVE_FIRE_LASH
+- MOVE_LEECH_LIFE
+- MOVE_COIL
+- MOVE_POWER_WHIP
 
 === TRAINER_NORMAN_2 ===
 Name: センリ
@@ -14934,39 +15849,74 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Chansey
-Level: 42
+SPECIES_MAUSHOLD_FOUR @ ITEM_CHOICE_SCARF
+Level: 80
+Ability: ABILITY_TECHNICIAN
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Light Screen
-- Sing
-- Skill Swap
-- Focus Punch
+- MOVE_POPULATION_BOMB
+- MOVE_U_TURN
+- MOVE_ENCORE
+- MOVE_TIDY_UP
 
-Slaking @ Sitrus Berry
-Level: 42
+SPECIES_SLAKING @ ITEM_NORMALIUM_Z
+Level: 80
+Ability: ABILITY_TRUANT
+Nature: NATURE_ADAMANT
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Blizzard
-- Shadow Ball
-- Double Edge
-- Fire Blast
+- MOVE_GIGA_IMPACT
+- MOVE_EARTHQUAKE
+- MOVE_SUCKER_PUNCH
+- MOVE_PLAY_ROUGH
 
-Spinda
-Level: 43
+SPECIES_SNORLAX @ ITEM_LEFTOVERS
+Level: 80
+Ability: ABILITY_THICK_FAT
+Nature: NATURE_CAREFUL
+EVs: 252 HP / 4 Atk / 252 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Teeter Dance
-- Skill Swap
-- Facade
-- Hypnosis
+Gigantamax: Yes
+- MOVE_BODY_SLAM
+- MOVE_REST
+- MOVE_SLEEP_TALK
+- MOVE_HIGH_HORSEPOWER
 
-Slaking @ Sitrus Berry
-Level: 45
+SPECIES_PORYGON_Z @ ITEM_CHOICE_SPECS
+Level: 80
+Ability: ABILITY_ADAPTABILITY
+Nature: NATURE_MODEST
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hyper Beam
-- Flamethrower
-- Thunderbolt
-- Shadow Ball
+- MOVE_HYPER_VOICE
+- MOVE_ICE_BEAM
+- MOVE_THUNDERBOLT
+- MOVE_DARK_PULSE
+
+SPECIES_OBSTAGOON @ ITEM_ASSAULT_VEST
+Level: 80
+Ability: ABILITY_GUTS
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 SpD
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_KNOCK_OFF
+- MOVE_FACADE
+- MOVE_OBSTRUCT
+- MOVE_CLOSE_COMBAT
+
+SPECIES_KANGASKHAN @ ITEM_KANGASKHANITE
+Level: 83
+Ability: ABILITY_SCRAPPY
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_DOUBLE_EDGE
+- MOVE_EARTHQUAKE
+- MOVE_SUCKER_PUNCH
+- MOVE_POWER_UP_PUNCH
 
 === TRAINER_NORMAN_3 ===
 Name: センリ
@@ -14976,47 +15926,74 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Slaking @ Sitrus Berry
-Level: 47
+SPECIES_MAUSHOLD_FOUR @ ITEM_CHOICE_SCARF
+Level: 80
+Ability: ABILITY_TECHNICIAN
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Blizzard
-- Shadow Ball
-- Double Edge
-- Fire Blast
+- MOVE_POPULATION_BOMB
+- MOVE_U_TURN
+- MOVE_ENCORE
+- MOVE_TIDY_UP
 
-Chansey
-Level: 47
+SPECIES_SLAKING @ ITEM_NORMALIUM_Z
+Level: 80
+Ability: ABILITY_TRUANT
+Nature: NATURE_ADAMANT
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Light Screen
-- Sing
-- Skill Swap
-- Focus Punch
+- MOVE_GIGA_IMPACT
+- MOVE_EARTHQUAKE
+- MOVE_SUCKER_PUNCH
+- MOVE_PLAY_ROUGH
 
-Kangaskhan
-Level: 45
+SPECIES_SNORLAX @ ITEM_LEFTOVERS
+Level: 80
+Ability: ABILITY_THICK_FAT
+Nature: NATURE_CAREFUL
+EVs: 252 HP / 4 Atk / 252 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Fake Out
-- Dizzy Punch
-- Endure
-- Reversal
+Gigantamax: Yes
+- MOVE_BODY_SLAM
+- MOVE_REST
+- MOVE_SLEEP_TALK
+- MOVE_HIGH_HORSEPOWER
 
-Spinda
-Level: 48
+SPECIES_PORYGON_Z @ ITEM_CHOICE_SPECS
+Level: 80
+Ability: ABILITY_ADAPTABILITY
+Nature: NATURE_MODEST
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Teeter Dance
-- Skill Swap
-- Facade
-- Hypnosis
+- MOVE_HYPER_VOICE
+- MOVE_ICE_BEAM
+- MOVE_THUNDERBOLT
+- MOVE_DARK_PULSE
 
-Slaking @ Sitrus Berry
-Level: 50
+SPECIES_OBSTAGOON @ ITEM_ASSAULT_VEST
+Level: 80
+Ability: ABILITY_GUTS
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hyper Beam
-- Flamethrower
-- Thunderbolt
-- Shadow Ball
+- MOVE_KNOCK_OFF
+- MOVE_FACADE
+- MOVE_OBSTRUCT
+- MOVE_CLOSE_COMBAT
+
+SPECIES_KANGASKHAN @ ITEM_KANGASKHANITE
+Level: 83
+Ability: ABILITY_SCRAPPY
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_DOUBLE_EDGE
+- MOVE_EARTHQUAKE
+- MOVE_SUCKER_PUNCH
+- MOVE_POWER_UP_PUNCH
 
 === TRAINER_NORMAN_4 ===
 Name: センリ
@@ -15026,47 +16003,74 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Slaking @ Sitrus Berry
-Level: 52
+SPECIES_MAUSHOLD_FOUR @ ITEM_CHOICE_SCARF
+Level: 80
+Ability: ABILITY_TECHNICIAN
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Blizzard
-- Shadow Ball
-- Double Edge
-- Fire Blast
+- MOVE_POPULATION_BOMB
+- MOVE_U_TURN
+- MOVE_ENCORE
+- MOVE_TIDY_UP
 
-Blissey
-Level: 52
+SPECIES_SLAKING @ ITEM_NORMALIUM_Z
+Level: 80
+Ability: ABILITY_TRUANT
+Nature: NATURE_ADAMANT
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Light Screen
-- Sing
-- Skill Swap
-- Focus Punch
+- MOVE_GIGA_IMPACT
+- MOVE_EARTHQUAKE
+- MOVE_SUCKER_PUNCH
+- MOVE_PLAY_ROUGH
 
-Kangaskhan
-Level: 50
+SPECIES_SNORLAX @ ITEM_LEFTOVERS
+Level: 80
+Ability: ABILITY_THICK_FAT
+Nature: NATURE_CAREFUL
+EVs: 252 HP / 4 Atk / 252 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Fake Out
-- Dizzy Punch
-- Endure
-- Reversal
+Gigantamax: Yes
+- MOVE_BODY_SLAM
+- MOVE_REST
+- MOVE_SLEEP_TALK
+- MOVE_HIGH_HORSEPOWER
 
-Spinda
-Level: 53
+SPECIES_PORYGON_Z @ ITEM_CHOICE_SPECS
+Level: 80
+Ability: ABILITY_ADAPTABILITY
+Nature: NATURE_MODEST
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Teeter Dance
-- Skill Swap
-- Facade
-- Hypnosis
+- MOVE_HYPER_VOICE
+- MOVE_ICE_BEAM
+- MOVE_THUNDERBOLT
+- MOVE_DARK_PULSE
 
-Slaking @ Sitrus Berry
-Level: 55
+SPECIES_OBSTAGOON @ ITEM_ASSAULT_VEST
+Level: 80
+Ability: ABILITY_GUTS
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hyper Beam
-- Flamethrower
-- Thunderbolt
-- Shadow Ball
+- MOVE_KNOCK_OFF
+- MOVE_FACADE
+- MOVE_OBSTRUCT
+- MOVE_CLOSE_COMBAT
+
+SPECIES_KANGASKHAN @ ITEM_KANGASKHANITE
+Level: 83
+Ability: ABILITY_SCRAPPY
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_DOUBLE_EDGE
+- MOVE_EARTHQUAKE
+- MOVE_SUCKER_PUNCH
+- MOVE_POWER_UP_PUNCH
 
 === TRAINER_NORMAN_5 ===
 Name: センリ
@@ -15076,55 +16080,74 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Slaking @ Sitrus Berry
-Level: 57
+SPECIES_MAUSHOLD_FOUR @ ITEM_CHOICE_SCARF
+Level: 80
+Ability: ABILITY_TECHNICIAN
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Blizzard
-- Shadow Ball
-- Double Edge
-- Fire Blast
+- MOVE_POPULATION_BOMB
+- MOVE_U_TURN
+- MOVE_ENCORE
+- MOVE_TIDY_UP
 
-Blissey
-Level: 57
+SPECIES_SLAKING @ ITEM_NORMALIUM_Z
+Level: 80
+Ability: ABILITY_TRUANT
+Nature: NATURE_ADAMANT
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Protect
-- Sing
-- Skill Swap
-- Focus Punch
+- MOVE_GIGA_IMPACT
+- MOVE_EARTHQUAKE
+- MOVE_SUCKER_PUNCH
+- MOVE_PLAY_ROUGH
 
-Kangaskhan
-Level: 55
+SPECIES_SNORLAX @ ITEM_LEFTOVERS
+Level: 80
+Ability: ABILITY_THICK_FAT
+Nature: NATURE_CAREFUL
+EVs: 252 HP / 4 Atk / 252 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Fake Out
-- Dizzy Punch
-- Endure
-- Reversal
+Gigantamax: Yes
+- MOVE_BODY_SLAM
+- MOVE_REST
+- MOVE_SLEEP_TALK
+- MOVE_HIGH_HORSEPOWER
 
-Tauros
-Level: 57
+SPECIES_PORYGON_Z @ ITEM_CHOICE_SPECS
+Level: 80
+Ability: ABILITY_ADAPTABILITY
+Nature: NATURE_MODEST
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Take Down
-- Protect
-- Fire Blast
-- Earthquake
+- MOVE_HYPER_VOICE
+- MOVE_ICE_BEAM
+- MOVE_THUNDERBOLT
+- MOVE_DARK_PULSE
 
-Spinda
-Level: 58
+SPECIES_OBSTAGOON @ ITEM_ASSAULT_VEST
+Level: 80
+Ability: ABILITY_GUTS
+Nature: NATURE_ADAMANT
+EVs: 252 HP / 252 Atk / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Teeter Dance
-- Skill Swap
-- Facade
-- Hypnosis
+- MOVE_KNOCK_OFF
+- MOVE_FACADE
+- MOVE_OBSTRUCT
+- MOVE_CLOSE_COMBAT
 
-Slaking @ Sitrus Berry
-Level: 60
+SPECIES_KANGASKHAN @ ITEM_KANGASKHANITE
+Level: 83
+Ability: ABILITY_SCRAPPY
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hyper Beam
-- Flamethrower
-- Thunderbolt
-- Shadow Ball
+- MOVE_DOUBLE_EDGE
+- MOVE_EARTHQUAKE
+- MOVE_SUCKER_PUNCH
+- MOVE_POWER_UP_PUNCH
 
 === TRAINER_WINONA_2 ===
 Name: ナギ
@@ -15133,48 +16156,75 @@ Pic: Leader Winona
 Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer / Risky
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Dratini @ Sitrus Berry
-Level: 40
+SPECIES_SKARMORY @ ITEM_ROCKY_HELMET
+Level: 80
+Ability: ABILITY_STURDY
+Nature: NATURE_IMPISH
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder Wave
-- Thunderbolt
-- Protect
-- Ice Beam
+- MOVE_STEALTH_ROCK
+- MOVE_BRAVE_BIRD
+- MOVE_ROOST
+- MOVE_WHIRLWIND
 
-Tropius
-Level: 38
+SPECIES_GLISCOR @ ITEM_TOXIC_ORB
+Level: 80
+Ability: ABILITY_POISON_HEAL
+Nature: NATURE_IMPISH
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sunny Day
-- Aerial Ace
-- Solar Beam
-- Earthquake
+- MOVE_EARTHQUAKE
+- MOVE_TOXIC
+- MOVE_PROTECT
+- MOVE_ROOST
 
-Pelipper
-Level: 41
+SPECIES_SWELLOW @ ITEM_FLAME_ORB
+Level: 80
+Ability: ABILITY_GUTS
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Surf
-- Supersonic
-- Protect
-- Aerial Ace
+- MOVE_FACADE
+- MOVE_BRAVE_BIRD
+- MOVE_U_TURN
+- MOVE_QUICK_ATTACK
 
-Skarmory
-Level: 43
+SPECIES_TOGEKISS @ ITEM_FLYINIUM_Z
+Level: 80
+Ability: ABILITY_SERENE_GRACE
+Nature: NATURE_TIMID
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Whirlwind
-- Spikes
-- Steel Wing
-- Aerial Ace
+- MOVE_AIR_SLASH
+- MOVE_DAZZLING_GLEAM
+- MOVE_AURA_SPHERE
+- MOVE_THUNDER_WAVE
 
-Altaria @ Chesto Berry
-Level: 45
+SPECIES_CORVIKNIGHT @ ITEM_LEFTOVERS
+Level: 80
+Ability: ABILITY_MIRROR_ARMOR
+Nature: NATURE_IMPISH
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Aerial Ace
-- Rest
-- Dragon Dance
-- Earthquake
+Gigantamax: Yes
+- MOVE_IRON_DEFENSE
+- MOVE_BODY_PRESS
+- MOVE_ROOST
+- MOVE_BRAVE_BIRD
+
+SPECIES_STARAPTOR @ ITEM_STARAPTITE
+Level: 83
+Ability: ABILITY_INTIMIDATE
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_BRAVE_BIRD
+- MOVE_CLOSE_COMBAT
+- MOVE_U_TURN
+- MOVE_ROOST
 
 === TRAINER_WINONA_3 ===
 Name: ナギ
@@ -15183,56 +16233,75 @@ Pic: Leader Winona
 Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer / Risky
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Hoothoot
-Level: 43
+SPECIES_SKARMORY @ ITEM_ROCKY_HELMET
+Level: 80
+Ability: ABILITY_STURDY
+Nature: NATURE_IMPISH
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
-- Psychic
-- Reflect
-- Dream Eater
+- MOVE_STEALTH_ROCK
+- MOVE_BRAVE_BIRD
+- MOVE_ROOST
+- MOVE_WHIRLWIND
 
-Tropius
-Level: 43
+SPECIES_GLISCOR @ ITEM_TOXIC_ORB
+Level: 80
+Ability: ABILITY_POISON_HEAL
+Nature: NATURE_IMPISH
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sunny Day
-- Aerial Ace
-- Solar Beam
-- Earthquake
+- MOVE_EARTHQUAKE
+- MOVE_TOXIC
+- MOVE_PROTECT
+- MOVE_ROOST
 
-Dragonair @ Sitrus Berry
-Level: 45
+SPECIES_SWELLOW @ ITEM_FLAME_ORB
+Level: 80
+Ability: ABILITY_GUTS
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder Wave
-- Thunderbolt
-- Protect
-- Ice Beam
+- MOVE_FACADE
+- MOVE_BRAVE_BIRD
+- MOVE_U_TURN
+- MOVE_QUICK_ATTACK
 
-Pelipper
-Level: 46
+SPECIES_TOGEKISS @ ITEM_FLYINIUM_Z
+Level: 80
+Ability: ABILITY_SERENE_GRACE
+Nature: NATURE_TIMID
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Surf
-- Supersonic
-- Protect
-- Aerial Ace
+- MOVE_AIR_SLASH
+- MOVE_DAZZLING_GLEAM
+- MOVE_AURA_SPHERE
+- MOVE_THUNDER_WAVE
 
-Skarmory
-Level: 48
+SPECIES_CORVIKNIGHT @ ITEM_LEFTOVERS
+Level: 80
+Ability: ABILITY_MIRROR_ARMOR
+Nature: NATURE_IMPISH
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Whirlwind
-- Spikes
-- Steel Wing
-- Aerial Ace
+Gigantamax: Yes
+- MOVE_IRON_DEFENSE
+- MOVE_BODY_PRESS
+- MOVE_ROOST
+- MOVE_BRAVE_BIRD
 
-Altaria @ Chesto Berry
-Level: 50
+SPECIES_STARAPTOR @ ITEM_STARAPTITE
+Level: 83
+Ability: ABILITY_INTIMIDATE
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Aerial Ace
-- Rest
-- Dragon Dance
-- Earthquake
+- MOVE_BRAVE_BIRD
+- MOVE_CLOSE_COMBAT
+- MOVE_U_TURN
+- MOVE_ROOST
 
 === TRAINER_WINONA_4 ===
 Name: ナギ
@@ -15241,56 +16310,75 @@ Pic: Leader Winona
 Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer / Risky
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Noctowl
-Level: 48
+SPECIES_SKARMORY @ ITEM_ROCKY_HELMET
+Level: 80
+Ability: ABILITY_STURDY
+Nature: NATURE_IMPISH
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
-- Psychic
-- Reflect
-- Dream Eater
+- MOVE_STEALTH_ROCK
+- MOVE_BRAVE_BIRD
+- MOVE_ROOST
+- MOVE_WHIRLWIND
 
-Tropius
-Level: 49
+SPECIES_GLISCOR @ ITEM_TOXIC_ORB
+Level: 80
+Ability: ABILITY_POISON_HEAL
+Nature: NATURE_IMPISH
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sunny Day
-- Aerial Ace
-- Solar Beam
-- Earthquake
+- MOVE_EARTHQUAKE
+- MOVE_TOXIC
+- MOVE_PROTECT
+- MOVE_ROOST
 
-Dragonair @ Sitrus Berry
-Level: 50
+SPECIES_SWELLOW @ ITEM_FLAME_ORB
+Level: 80
+Ability: ABILITY_GUTS
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder Wave
-- Thunderbolt
-- Protect
-- Ice Beam
+- MOVE_FACADE
+- MOVE_BRAVE_BIRD
+- MOVE_U_TURN
+- MOVE_QUICK_ATTACK
 
-Pelipper
-Level: 51
+SPECIES_TOGEKISS @ ITEM_FLYINIUM_Z
+Level: 80
+Ability: ABILITY_SERENE_GRACE
+Nature: NATURE_TIMID
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Surf
-- Supersonic
-- Protect
-- Aerial Ace
+- MOVE_AIR_SLASH
+- MOVE_DAZZLING_GLEAM
+- MOVE_AURA_SPHERE
+- MOVE_THUNDER_WAVE
 
-Skarmory
-Level: 53
+SPECIES_CORVIKNIGHT @ ITEM_LEFTOVERS
+Level: 80
+Ability: ABILITY_MIRROR_ARMOR
+Nature: NATURE_IMPISH
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Whirlwind
-- Spikes
-- Steel Wing
-- Aerial Ace
+Gigantamax: Yes
+- MOVE_IRON_DEFENSE
+- MOVE_BODY_PRESS
+- MOVE_ROOST
+- MOVE_BRAVE_BIRD
 
-Altaria @ Chesto Berry
-Level: 55
+SPECIES_STARAPTOR @ ITEM_STARAPTITE
+Level: 83
+Ability: ABILITY_INTIMIDATE
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Aerial Ace
-- Rest
-- Dragon Dance
-- Earthquake
+- MOVE_BRAVE_BIRD
+- MOVE_CLOSE_COMBAT
+- MOVE_U_TURN
+- MOVE_ROOST
 
 === TRAINER_WINONA_5 ===
 Name: ナギ
@@ -15299,56 +16387,75 @@ Pic: Leader Winona
 Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer / Risky
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Noctowl
-Level: 53
+SPECIES_SKARMORY @ ITEM_ROCKY_HELMET
+Level: 80
+Ability: ABILITY_STURDY
+Nature: NATURE_IMPISH
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
-- Psychic
-- Reflect
-- Dream Eater
+- MOVE_STEALTH_ROCK
+- MOVE_BRAVE_BIRD
+- MOVE_ROOST
+- MOVE_WHIRLWIND
 
-Tropius
-Level: 54
+SPECIES_GLISCOR @ ITEM_TOXIC_ORB
+Level: 80
+Ability: ABILITY_POISON_HEAL
+Nature: NATURE_IMPISH
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sunny Day
-- Aerial Ace
-- Solar Beam
-- Earthquake
+- MOVE_EARTHQUAKE
+- MOVE_TOXIC
+- MOVE_PROTECT
+- MOVE_ROOST
 
-Pelipper
-Level: 55
+SPECIES_SWELLOW @ ITEM_FLAME_ORB
+Level: 80
+Ability: ABILITY_GUTS
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Surf
-- Supersonic
-- Protect
-- Aerial Ace
+- MOVE_FACADE
+- MOVE_BRAVE_BIRD
+- MOVE_U_TURN
+- MOVE_QUICK_ATTACK
 
-Dragonite @ Sitrus Berry
-Level: 55
+SPECIES_TOGEKISS @ ITEM_FLYINIUM_Z
+Level: 80
+Ability: ABILITY_SERENE_GRACE
+Nature: NATURE_TIMID
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hyper Beam
-- Thunderbolt
-- Earthquake
-- Ice Beam
+- MOVE_AIR_SLASH
+- MOVE_DAZZLING_GLEAM
+- MOVE_AURA_SPHERE
+- MOVE_THUNDER_WAVE
 
-Skarmory
-Level: 58
+SPECIES_CORVIKNIGHT @ ITEM_LEFTOVERS
+Level: 80
+Ability: ABILITY_MIRROR_ARMOR
+Nature: NATURE_IMPISH
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Whirlwind
-- Spikes
-- Steel Wing
-- Aerial Ace
+Gigantamax: Yes
+- MOVE_IRON_DEFENSE
+- MOVE_BODY_PRESS
+- MOVE_ROOST
+- MOVE_BRAVE_BIRD
 
-Altaria @ Chesto Berry
-Level: 60
+SPECIES_STARAPTOR @ ITEM_STARAPTITE
+Level: 83
+Ability: ABILITY_INTIMIDATE
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sky Attack
-- Rest
-- Dragon Dance
-- Earthquake
+- MOVE_BRAVE_BIRD
+- MOVE_CLOSE_COMBAT
+- MOVE_U_TURN
+- MOVE_ROOST
 
 === TRAINER_TATE_AND_LIZA_2 ===
 Name: フウとラン
@@ -15358,47 +16465,74 @@ Gender: Male
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Slowpoke
-Level: 48
+SPECIES_INDEEDEE_F @ ITEM_PSYCHIC_SEED
+Level: 80
+Ability: ABILITY_PSYCHIC_SURGE
+Nature: NATURE_BOLD
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Yawn
-- Psychic
-- Calm Mind
-- Protect
+- MOVE_FOLLOW_ME
+- MOVE_PSYCHIC
+- MOVE_HELPING_HAND
+- MOVE_HEAL_PULSE
 
-Claydol
-Level: 49
+SPECIES_BRONZONG @ ITEM_WEAKNESS_POLICY
+Level: 80
+Ability: ABILITY_LEVITATE
+Nature: NATURE_SASSY
+EVs: 252 HP / 4 Atk / 252 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earthquake
-- Ancient Power
-- Psychic
-- Light Screen
+- MOVE_TRICK_ROOM
+- MOVE_GYRO_BALL
+- MOVE_PSYCHIC
+- MOVE_HYPNOSIS
 
-Xatu @ Chesto Berry
-Level: 49
+SPECIES_ORANGURU @ ITEM_MENTAL_HERB
+Level: 80
+Ability: ABILITY_TELEPATHY
+Nature: NATURE_QUIET
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Psychic
-- Rest
-- Confuse Ray
-- Calm Mind
+- MOVE_INSTRUCT
+- MOVE_PSYCHIC
+- MOVE_TRICK_ROOM
+- MOVE_TAUNT
 
-Lunatone @ Chesto Berry
-Level: 50
+SPECIES_SLOWBRO @ ITEM_PSYCHIUM_Z
+Level: 80
+Ability: ABILITY_REGENERATOR
+Nature: NATURE_BOLD
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earthquake
-- Psychic
-- Rest
-- Calm Mind
+- MOVE_SCALD
+- MOVE_PSYCHIC
+- MOVE_SLACK_OFF
+- MOVE_YAWN
 
-Solrock @ Sitrus Berry
-Level: 50
+SPECIES_HATTERENE @ ITEM_LEFTOVERS
+Level: 80
+Ability: ABILITY_MAGIC_BOUNCE
+Nature: NATURE_QUIET
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sunny Day
-- Solar Beam
-- Psychic
-- Flamethrower
+Gigantamax: Yes
+- MOVE_DAZZLING_GLEAM
+- MOVE_PSYCHIC
+- MOVE_TRICK_ROOM
+- MOVE_PROTECT
+
+SPECIES_MEDICHAM @ ITEM_MEDICHAMITE
+Level: 83
+Ability: ABILITY_PURE_POWER
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_CLOSE_COMBAT
+- MOVE_ZEN_HEADBUTT
+- MOVE_BULLET_PUNCH
+- MOVE_FAKE_OUT
 
 === TRAINER_TATE_AND_LIZA_3 ===
 Name: フウとラン
@@ -15408,55 +16542,74 @@ Gender: Male
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Drowzee
-Level: 53
+SPECIES_INDEEDEE_F @ ITEM_PSYCHIC_SEED
+Level: 80
+Ability: ABILITY_PSYCHIC_SURGE
+Nature: NATURE_BOLD
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
-- Dream Eater
-- Headbutt
-- Protect
+- MOVE_FOLLOW_ME
+- MOVE_PSYCHIC
+- MOVE_HELPING_HAND
+- MOVE_HEAL_PULSE
 
-Slowpoke
-Level: 53
+SPECIES_BRONZONG @ ITEM_WEAKNESS_POLICY
+Level: 80
+Ability: ABILITY_LEVITATE
+Nature: NATURE_SASSY
+EVs: 252 HP / 4 Atk / 252 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Yawn
-- Psychic
-- Calm Mind
-- Protect
+- MOVE_TRICK_ROOM
+- MOVE_GYRO_BALL
+- MOVE_PSYCHIC
+- MOVE_HYPNOSIS
 
-Claydol
-Level: 54
+SPECIES_ORANGURU @ ITEM_MENTAL_HERB
+Level: 80
+Ability: ABILITY_TELEPATHY
+Nature: NATURE_QUIET
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earthquake
-- Explosion
-- Psychic
-- Light Screen
+- MOVE_INSTRUCT
+- MOVE_PSYCHIC
+- MOVE_TRICK_ROOM
+- MOVE_TAUNT
 
-Xatu @ Chesto Berry
-Level: 54
+SPECIES_SLOWBRO @ ITEM_PSYCHIUM_Z
+Level: 80
+Ability: ABILITY_REGENERATOR
+Nature: NATURE_BOLD
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Psychic
-- Rest
-- Confuse Ray
-- Calm Mind
+- MOVE_SCALD
+- MOVE_PSYCHIC
+- MOVE_SLACK_OFF
+- MOVE_YAWN
 
-Lunatone @ Chesto Berry
-Level: 55
+SPECIES_HATTERENE @ ITEM_LEFTOVERS
+Level: 80
+Ability: ABILITY_MAGIC_BOUNCE
+Nature: NATURE_QUIET
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earthquake
-- Psychic
-- Rest
-- Calm Mind
+Gigantamax: Yes
+- MOVE_DAZZLING_GLEAM
+- MOVE_PSYCHIC
+- MOVE_TRICK_ROOM
+- MOVE_PROTECT
 
-Solrock @ Sitrus Berry
-Level: 55
+SPECIES_MEDICHAM @ ITEM_MEDICHAMITE
+Level: 83
+Ability: ABILITY_PURE_POWER
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sunny Day
-- Solar Beam
-- Psychic
-- Flamethrower
+- MOVE_CLOSE_COMBAT
+- MOVE_ZEN_HEADBUTT
+- MOVE_BULLET_PUNCH
+- MOVE_FAKE_OUT
 
 === TRAINER_TATE_AND_LIZA_4 ===
 Name: フウとラン
@@ -15466,55 +16619,74 @@ Gender: Male
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Hypno
-Level: 58
+SPECIES_INDEEDEE_F @ ITEM_PSYCHIC_SEED
+Level: 80
+Ability: ABILITY_PSYCHIC_SURGE
+Nature: NATURE_BOLD
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
-- Dream Eater
-- Headbutt
-- Protect
+- MOVE_FOLLOW_ME
+- MOVE_PSYCHIC
+- MOVE_HELPING_HAND
+- MOVE_HEAL_PULSE
 
-Claydol
-Level: 59
+SPECIES_BRONZONG @ ITEM_WEAKNESS_POLICY
+Level: 80
+Ability: ABILITY_LEVITATE
+Nature: NATURE_SASSY
+EVs: 252 HP / 4 Atk / 252 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earthquake
-- Explosion
-- Psychic
-- Light Screen
+- MOVE_TRICK_ROOM
+- MOVE_GYRO_BALL
+- MOVE_PSYCHIC
+- MOVE_HYPNOSIS
 
-Slowpoke
-Level: 58
+SPECIES_ORANGURU @ ITEM_MENTAL_HERB
+Level: 80
+Ability: ABILITY_TELEPATHY
+Nature: NATURE_QUIET
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Yawn
-- Psychic
-- Calm Mind
-- Protect
+- MOVE_INSTRUCT
+- MOVE_PSYCHIC
+- MOVE_TRICK_ROOM
+- MOVE_TAUNT
 
-Xatu @ Chesto Berry
-Level: 59
+SPECIES_SLOWBRO @ ITEM_PSYCHIUM_Z
+Level: 80
+Ability: ABILITY_REGENERATOR
+Nature: NATURE_BOLD
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Psychic
-- Rest
-- Confuse Ray
-- Calm Mind
+- MOVE_SCALD
+- MOVE_PSYCHIC
+- MOVE_SLACK_OFF
+- MOVE_YAWN
 
-Lunatone @ Chesto Berry
-Level: 60
+SPECIES_HATTERENE @ ITEM_LEFTOVERS
+Level: 80
+Ability: ABILITY_MAGIC_BOUNCE
+Nature: NATURE_QUIET
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earthquake
-- Psychic
-- Rest
-- Calm Mind
+Gigantamax: Yes
+- MOVE_DAZZLING_GLEAM
+- MOVE_PSYCHIC
+- MOVE_TRICK_ROOM
+- MOVE_PROTECT
 
-Solrock @ Sitrus Berry
-Level: 60
+SPECIES_MEDICHAM @ ITEM_MEDICHAMITE
+Level: 83
+Ability: ABILITY_PURE_POWER
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sunny Day
-- Solar Beam
-- Psychic
-- Flamethrower
+- MOVE_CLOSE_COMBAT
+- MOVE_ZEN_HEADBUTT
+- MOVE_BULLET_PUNCH
+- MOVE_FAKE_OUT
 
 === TRAINER_TATE_AND_LIZA_5 ===
 Name: フウとラン
@@ -15524,55 +16696,74 @@ Gender: Male
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Hypno
-Level: 63
+SPECIES_INDEEDEE_F @ ITEM_PSYCHIC_SEED
+Level: 80
+Ability: ABILITY_PSYCHIC_SURGE
+Nature: NATURE_BOLD
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
-- Dream Eater
-- Headbutt
-- Protect
+- MOVE_FOLLOW_ME
+- MOVE_PSYCHIC
+- MOVE_HELPING_HAND
+- MOVE_HEAL_PULSE
 
-Claydol
-Level: 64
+SPECIES_BRONZONG @ ITEM_WEAKNESS_POLICY
+Level: 80
+Ability: ABILITY_LEVITATE
+Nature: NATURE_SASSY
+EVs: 252 HP / 4 Atk / 252 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earthquake
-- Explosion
-- Psychic
-- Light Screen
+- MOVE_TRICK_ROOM
+- MOVE_GYRO_BALL
+- MOVE_PSYCHIC
+- MOVE_HYPNOSIS
 
-Slowking
-Level: 63
+SPECIES_ORANGURU @ ITEM_MENTAL_HERB
+Level: 80
+Ability: ABILITY_TELEPATHY
+Nature: NATURE_QUIET
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Yawn
-- Psychic
-- Calm Mind
-- Protect
+- MOVE_INSTRUCT
+- MOVE_PSYCHIC
+- MOVE_TRICK_ROOM
+- MOVE_TAUNT
 
-Xatu @ Chesto Berry
-Level: 64
+SPECIES_SLOWBRO @ ITEM_PSYCHIUM_Z
+Level: 80
+Ability: ABILITY_REGENERATOR
+Nature: NATURE_BOLD
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Psychic
-- Rest
-- Confuse Ray
-- Calm Mind
+- MOVE_SCALD
+- MOVE_PSYCHIC
+- MOVE_SLACK_OFF
+- MOVE_YAWN
 
-Lunatone @ Chesto Berry
-Level: 65
+SPECIES_HATTERENE @ ITEM_LEFTOVERS
+Level: 80
+Ability: ABILITY_MAGIC_BOUNCE
+Nature: NATURE_QUIET
+EVs: 252 HP / 252 SpA / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earthquake
-- Psychic
-- Rest
-- Calm Mind
+Gigantamax: Yes
+- MOVE_DAZZLING_GLEAM
+- MOVE_PSYCHIC
+- MOVE_TRICK_ROOM
+- MOVE_PROTECT
 
-Solrock @ Sitrus Berry
-Level: 65
+SPECIES_MEDICHAM @ ITEM_MEDICHAMITE
+Level: 83
+Ability: ABILITY_PURE_POWER
+Nature: NATURE_JOLLY
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sunny Day
-- Solar Beam
-- Psychic
-- Flamethrower
+- MOVE_CLOSE_COMBAT
+- MOVE_ZEN_HEADBUTT
+- MOVE_BULLET_PUNCH
+- MOVE_FAKE_OUT
 
 === TRAINER_JUAN_2 ===
 Name: アダン
@@ -15581,48 +16772,76 @@ Pic: Leader Juan
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Poliwag
-Level: 46
+SPECIES_PELIPPER @ ITEM_DAMP_ROCK
+Level: 80
+Ability: ABILITY_DRIZZLE
+Nature: NATURE_BOLD
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
-- Rain Dance
-- Protect
-- Hydro Pump
+- MOVE_HURRICANE
+- MOVE_HYDRO_PUMP
+- MOVE_U_TURN
+- MOVE_ROOST
 
-Whiscash
-Level: 46
+SPECIES_POLITOED @ ITEM_LEFTOVERS
+Level: 80
+Ability: ABILITY_DRIZZLE
+Nature: NATURE_BOLD
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rain Dance
-- Water Pulse
-- Double Team
-- Fissure
+- MOVE_HYDRO_PUMP
+- MOVE_ICE_BEAM
+- MOVE_ENCORE
+- MOVE_HYPNOSIS
 
-Walrein
-Level: 48
+SPECIES_LUDICOLO @ ITEM_ASSAULT_VEST
+Level: 80
+Ability: ABILITY_SWIFT_SWIM
+Nature: NATURE_MODEST
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Body Slam
-- Protect
-- Ice Beam
+- MOVE_HYDRO_PUMP
+- MOVE_GIGA_DRAIN
+- MOVE_ICE_BEAM
+- MOVE_FAKE_OUT
 
-Crawdaunt @ Chesto Berry
-Level: 48
+SPECIES_KINGDRA @ ITEM_WATERIUM_Z
+Level: 80
+Ability: ABILITY_SWIFT_SWIM
+Nature: NATURE_MODEST
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rest
-- Crabhammer
-- Taunt
-- Double Team
+- MOVE_HYDRO_PUMP
+- MOVE_DRACO_METEOR
+- MOVE_ICE_BEAM
+- MOVE_FLIP_TURN
 
-Kingdra @ Chesto Berry
-Level: 51
+SPECIES_SEISMITOAD @ ITEM_WEAKNESS_POLICY
+Level: 80
+Ability: ABILITY_SWIFT_SWIM
+Nature: NATURE_ADAMANT
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Double Team
-- Ice Beam
-- Rest
+Dynamax Level: 10
+- MOVE_LIQUIDATION
+- MOVE_EARTHQUAKE
+- MOVE_POWER_WHIP
+- MOVE_ICE_PUNCH
+
+SPECIES_BASCULEGION_M @ ITEM_LIFE_ORB
+Level: 84
+Ability: ABILITY_SWIFT_SWIM
+Nature: NATURE_ADAMANT
+EVs: 4 HP / 252 Atk / 252 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Tera Type: Water
+- MOVE_WAVE_CRASH
+- MOVE_AQUA_JET
+- MOVE_CRUNCH
+- MOVE_FLIP_TURN
 
 === TRAINER_JUAN_3 ===
 Name: アダン
@@ -15631,48 +16850,76 @@ Pic: Leader Juan
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Poliwhirl
-Level: 50
+SPECIES_PELIPPER @ ITEM_DAMP_ROCK
+Level: 80
+Ability: ABILITY_DRIZZLE
+Nature: NATURE_BOLD
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
-- Rain Dance
-- Protect
-- Hydro Pump
+- MOVE_HURRICANE
+- MOVE_HYDRO_PUMP
+- MOVE_U_TURN
+- MOVE_ROOST
 
-Whiscash
-Level: 51
+SPECIES_POLITOED @ ITEM_LEFTOVERS
+Level: 80
+Ability: ABILITY_DRIZZLE
+Nature: NATURE_BOLD
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rain Dance
-- Water Pulse
-- Double Team
-- Fissure
+- MOVE_HYDRO_PUMP
+- MOVE_ICE_BEAM
+- MOVE_ENCORE
+- MOVE_HYPNOSIS
 
-Walrein
-Level: 53
+SPECIES_LUDICOLO @ ITEM_ASSAULT_VEST
+Level: 80
+Ability: ABILITY_SWIFT_SWIM
+Nature: NATURE_MODEST
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Body Slam
-- Protect
-- Ice Beam
+- MOVE_HYDRO_PUMP
+- MOVE_GIGA_DRAIN
+- MOVE_ICE_BEAM
+- MOVE_FAKE_OUT
 
-Crawdaunt @ Chesto Berry
-Level: 53
+SPECIES_KINGDRA @ ITEM_WATERIUM_Z
+Level: 80
+Ability: ABILITY_SWIFT_SWIM
+Nature: NATURE_MODEST
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rest
-- Guillotine
-- Taunt
-- Double Team
+- MOVE_HYDRO_PUMP
+- MOVE_DRACO_METEOR
+- MOVE_ICE_BEAM
+- MOVE_FLIP_TURN
 
-Kingdra @ Chesto Berry
-Level: 56
+SPECIES_SEISMITOAD @ ITEM_WEAKNESS_POLICY
+Level: 80
+Ability: ABILITY_SWIFT_SWIM
+Nature: NATURE_ADAMANT
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Double Team
-- Ice Beam
-- Rest
+Dynamax Level: 10
+- MOVE_LIQUIDATION
+- MOVE_EARTHQUAKE
+- MOVE_POWER_WHIP
+- MOVE_ICE_PUNCH
+
+SPECIES_BASCULEGION_M @ ITEM_LIFE_ORB
+Level: 84
+Ability: ABILITY_SWIFT_SWIM
+Nature: NATURE_ADAMANT
+EVs: 4 HP / 252 Atk / 252 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Tera Type: Water
+- MOVE_WAVE_CRASH
+- MOVE_AQUA_JET
+- MOVE_CRUNCH
+- MOVE_FLIP_TURN
 
 === TRAINER_JUAN_4 ===
 Name: アダン
@@ -15681,56 +16928,76 @@ Pic: Leader Juan
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Lapras
-Level: 56
+SPECIES_PELIPPER @ ITEM_DAMP_ROCK
+Level: 80
+Ability: ABILITY_DRIZZLE
+Nature: NATURE_BOLD
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hydro Pump
-- Perish Song
-- Ice Beam
-- Confuse Ray
+- MOVE_HURRICANE
+- MOVE_HYDRO_PUMP
+- MOVE_U_TURN
+- MOVE_ROOST
 
-Whiscash
-Level: 58
+SPECIES_POLITOED @ ITEM_LEFTOVERS
+Level: 80
+Ability: ABILITY_DRIZZLE
+Nature: NATURE_BOLD
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rain Dance
-- Water Pulse
-- Double Team
-- Fissure
+- MOVE_HYDRO_PUMP
+- MOVE_ICE_BEAM
+- MOVE_ENCORE
+- MOVE_HYPNOSIS
 
-Poliwhirl
-Level: 56
+SPECIES_LUDICOLO @ ITEM_ASSAULT_VEST
+Level: 80
+Ability: ABILITY_SWIFT_SWIM
+Nature: NATURE_MODEST
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
-- Rain Dance
-- Protect
-- Hydro Pump
+- MOVE_HYDRO_PUMP
+- MOVE_GIGA_DRAIN
+- MOVE_ICE_BEAM
+- MOVE_FAKE_OUT
 
-Walrein
-Level: 58
+SPECIES_KINGDRA @ ITEM_WATERIUM_Z
+Level: 80
+Ability: ABILITY_SWIFT_SWIM
+Nature: NATURE_MODEST
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Body Slam
-- Protect
-- Ice Beam
+- MOVE_HYDRO_PUMP
+- MOVE_DRACO_METEOR
+- MOVE_ICE_BEAM
+- MOVE_FLIP_TURN
 
-Crawdaunt @ Chesto Berry
-Level: 58
+SPECIES_SEISMITOAD @ ITEM_WEAKNESS_POLICY
+Level: 80
+Ability: ABILITY_SWIFT_SWIM
+Nature: NATURE_ADAMANT
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rest
-- Guillotine
-- Taunt
-- Double Team
+Dynamax Level: 10
+- MOVE_LIQUIDATION
+- MOVE_EARTHQUAKE
+- MOVE_POWER_WHIP
+- MOVE_ICE_PUNCH
 
-Kingdra @ Chesto Berry
-Level: 61
+SPECIES_BASCULEGION_M @ ITEM_LIFE_ORB
+Level: 84
+Ability: ABILITY_SWIFT_SWIM
+Nature: NATURE_ADAMANT
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Double Team
-- Ice Beam
-- Rest
+Tera Type: Water
+- MOVE_WAVE_CRASH
+- MOVE_AQUA_JET
+- MOVE_CRUNCH
+- MOVE_FLIP_TURN
 
 === TRAINER_JUAN_5 ===
 Name: アダン
@@ -15739,56 +17006,76 @@ Pic: Leader Juan
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / Ace Pokemon
 
-Lapras
-Level: 61
+SPECIES_PELIPPER @ ITEM_DAMP_ROCK
+Level: 80
+Ability: ABILITY_DRIZZLE
+Nature: NATURE_BOLD
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hydro Pump
-- Perish Song
-- Ice Beam
-- Confuse Ray
+- MOVE_HURRICANE
+- MOVE_HYDRO_PUMP
+- MOVE_U_TURN
+- MOVE_ROOST
 
-Whiscash
-Level: 63
+SPECIES_POLITOED @ ITEM_LEFTOVERS
+Level: 80
+Ability: ABILITY_DRIZZLE
+Nature: NATURE_BOLD
+EVs: 252 HP / 252 Def / 4 SpD
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rain Dance
-- Water Pulse
-- Double Team
-- Fissure
+- MOVE_HYDRO_PUMP
+- MOVE_ICE_BEAM
+- MOVE_ENCORE
+- MOVE_HYPNOSIS
 
-Politoed
-Level: 61
+SPECIES_LUDICOLO @ ITEM_ASSAULT_VEST
+Level: 80
+Ability: ABILITY_SWIFT_SWIM
+Nature: NATURE_MODEST
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
-- Rain Dance
-- Hydro Pump
-- Perish Song
+- MOVE_HYDRO_PUMP
+- MOVE_GIGA_DRAIN
+- MOVE_ICE_BEAM
+- MOVE_FAKE_OUT
 
-Walrein
-Level: 63
+SPECIES_KINGDRA @ ITEM_WATERIUM_Z
+Level: 80
+Ability: ABILITY_SWIFT_SWIM
+Nature: NATURE_MODEST
+EVs: 4 HP / 252 SpA / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Body Slam
-- Protect
-- Sheer Cold
+- MOVE_HYDRO_PUMP
+- MOVE_DRACO_METEOR
+- MOVE_ICE_BEAM
+- MOVE_FLIP_TURN
 
-Crawdaunt @ Chesto Berry
-Level: 63
+SPECIES_SEISMITOAD @ ITEM_WEAKNESS_POLICY
+Level: 80
+Ability: ABILITY_SWIFT_SWIM
+Nature: NATURE_ADAMANT
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rest
-- Guillotine
-- Taunt
-- Double Team
+Dynamax Level: 10
+- MOVE_LIQUIDATION
+- MOVE_EARTHQUAKE
+- MOVE_POWER_WHIP
+- MOVE_ICE_PUNCH
 
-Kingdra @ Chesto Berry
-Level: 66
+SPECIES_BASCULEGION_M @ ITEM_LIFE_ORB
+Level: 84
+Ability: ABILITY_SWIFT_SWIM
+Nature: NATURE_ADAMANT
+EVs: 4 HP / 252 Atk / 252 Spe
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Double Team
-- Ice Beam
-- Rest
+Tera Type: Water
+- MOVE_WAVE_CRASH
+- MOVE_AQUA_JET
+- MOVE_CRUNCH
+- MOVE_FLIP_TURN
 
 === TRAINER_ANGELO ===
 Name: モトヒロ
@@ -15799,19 +17086,17 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer
 
-Illumise
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Shock Wave
-- Quick Attack
-- Charm
+SPECIES_PLUSLE @ ITEM_MAGNET
+Level: 27
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Volbeat
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Shock Wave
-- Quick Attack
-- Confuse Ray
+SPECIES_MINUN @ ITEM_SITRUS_BERRY
+Level: 27
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_EMOLGA @ ITEM_SHARP_BEAK
+Level: 29
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_DARIUS ===
 Name: セイイチ
@@ -15822,9 +17107,17 @@ Music: Cool
 Double Battle: No
 AI: Basic Trainer
 
-Tropius
-Level: 30
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+SPECIES_NOCTOWL @ ITEM_LEFTOVERS
+Level: 57
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_FEAROW @ ITEM_SHARP_BEAK
+Level: 58
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_PIDGEOT @ ITEM_PIDGEOTITE
+Level: 59
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_STEVEN ===
 Name: ダイゴ

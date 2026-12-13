@@ -1546,6 +1546,9 @@ BattleScript_FaintedMonSendOutNew:
 	flushtextbox
 	tryfrontiernicknamesendoutmsg BS_FAINTED
 	waitmessage B_WAIT_TIME_LONG
+@ Trainer slide for the last Pokemon plays before it is sent out;
+@ the later call after switchinanim is a no-op once it has played.
+	trytrainerslidemsglaston BS_FAINTED
 	printstring STRINGID_SWITCHINMON
 	hidepartystatussummary BS_FAINTED
 	switchinanim BS_FAINTED, FALSE, FALSE

@@ -370,7 +370,7 @@ PetalburgCity_Gym_EventScript_GiveEnigmaBerry::
 
 PetalburgCity_Gym_EventScript_NormanBattle::
 	msgbox PetalburgCity_Gym_Text_NormanIntro, MSGBOX_DEFAULT
-	trainerbattle_no_intro TRAINER_NORMAN_1, PetalburgCity_Gym_Text_NormanDefeat
+	trainerbattle LOCALID_NONE, TRAINER_NORMAN_1, NULL, PetalburgCity_Gym_Text_NormanDefeat, NULL, LOCALID_NONE, TRAINER_NONE, NULL, NULL, NULL, NULL, PetalburgCity_Gym_Text_NormanNeedTwoMons, TRUE, TRUE, FALSE, FALSE, TRUE, FALSE, FALSE, TRUE
 	message PetalburgCity_Gym_Text_ReceivedBalanceBadge
 	waitmessage
 	call Common_EventScript_PlayGymBadgeFanfare
@@ -1268,6 +1268,9 @@ PetalburgCity_Gym_Text_NormanIntro:
 	.string ""
 	.string ""
 	.string "$"
+
+PetalburgCity_Gym_Text_NormanNeedTwoMons:
+	.string "パパ『{PLAYER}……\n戦える ポケモンを\l1匹しか 持っていないのか\pこの 勝負は ダブルバトルだ\n2匹 以上の ポケモンを\l持って また 来ておくれ$"
 
 PetalburgCity_Gym_Text_NormanDefeat:
 	.string "……!\pまさか……\pまさか {PLAYER}に……\p{PLAYER}に 負ける とは……\p……分かった! 決まりは 決まりだ!\nこれを 渡そう"

@@ -137,6 +137,8 @@ DewfordTown_Gym_EventScript_Brawly::
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, DewfordTown_Gym_EventScript_BrawlyRematch
 	goto_if_unset FLAG_RECEIVED_TM_BULK_UP, DewfordTown_Gym_EventScript_GiveBulkUp2
+	goto_if_unset FLAG_RECEIVED_Z_POWER_RING, DewfordTown_Gym_EventScript_GiveZPowerRing2
+	goto_if_unset FLAG_RECEIVED_FIGHTINIUM_Z, DewfordTown_Gym_EventScript_GiveFightiniumZ2
 	msgbox DewfordTown_Gym_Text_BrawlyPostBattle, MSGBOX_DEFAULT
 	release
 	end
@@ -154,6 +156,7 @@ DewfordTown_Gym_EventScript_BrawlyDefeated::
 	setvar VAR_0x8008, 2
 	call Common_EventScript_SetGymTrainers
 	call DewfordTown_Gym_EventScript_GiveBulkUp
+	call DewfordTown_Gym_EventScript_GiveZPowerRing
 	closemessage
 	delay 30
 	playfanfare MUS_REGISTER_MATCH_CALL
@@ -182,8 +185,40 @@ DewfordTown_Gym_EventScript_GiveBulkUp2:
 	release
 	end
 
+DewfordTown_Gym_EventScript_GiveZPowerRing::
+	goto_if_set FLAG_RECEIVED_Z_POWER_RING, DewfordTown_Gym_EventScript_GiveFightiniumZ
+	msgbox DewfordTown_Gym_Text_ExplainZPowerRing, MSGBOX_DEFAULT
+	giveitem ITEM_Z_POWER_RING
+	goto_if_eq VAR_RESULT, 0, Common_EventScript_BagIsFull
+	setflag FLAG_RECEIVED_Z_POWER_RING
+DewfordTown_Gym_EventScript_GiveFightiniumZ::
+	goto_if_set FLAG_RECEIVED_FIGHTINIUM_Z, DewfordTown_Gym_EventScript_GiveZPowerRingReturn
+	giveitem ITEM_FIGHTINIUM_Z
+	goto_if_eq VAR_RESULT, 0, Common_EventScript_BagIsFull
+	setflag FLAG_RECEIVED_FIGHTINIUM_Z
+DewfordTown_Gym_EventScript_GiveZPowerRingReturn::
+	return
+
+DewfordTown_Gym_EventScript_GiveZPowerRing2::
+	msgbox DewfordTown_Gym_Text_ExplainZPowerRing, MSGBOX_DEFAULT
+	giveitem ITEM_Z_POWER_RING
+	goto_if_eq VAR_RESULT, 0, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_Z_POWER_RING
+	giveitem ITEM_FIGHTINIUM_Z
+	goto_if_eq VAR_RESULT, 0, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_FIGHTINIUM_Z
+	release
+	end
+
+DewfordTown_Gym_EventScript_GiveFightiniumZ2::
+	giveitem ITEM_FIGHTINIUM_Z
+	goto_if_eq VAR_RESULT, 0, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_FIGHTINIUM_Z
+	release
+	end
+
 DewfordTown_Gym_EventScript_BrawlyRematch::
-	trainerbattle_rematch_double TRAINER_BRAWLY_1, DewfordTown_Gym_Text_BrawlyPreRematch, DewfordTown_Gym_Text_BrawlyRematchDefeat, DewfordTown_Gym_Text_BrawlyRematchNeedTwoMons
+	trainerbattle_rematch TRAINER_BRAWLY_1, DewfordTown_Gym_Text_BrawlyPreRematch, DewfordTown_Gym_Text_BrawlyRematchDefeat
 	msgbox DewfordTown_Gym_Text_BrawlyPostRematch, MSGBOX_AUTOCLOSE
 	end
 
@@ -413,6 +448,11 @@ DewfordTown_Gym_Text_ExplainBulkUp:
 	.string "{JPN}攻撃力と 防御力を\n"
 	.string "{JPN}上げる 技 なのさ!\p"
 	.string "{JPN}…… …… ……$"
+
+DewfordTown_Gym_Text_ExplainZPowerRing:
+	.string "ボクが 使っていた Z技は\n"
+	.string "{JPN}この Zパワーリングが あれば\l"
+	.string "{JPN}キミにも 使えるのさ!$"
 
 DewfordTown_Gym_Text_RegisteredBrawly:
 	.string "ジムリーダー トウキを\n"

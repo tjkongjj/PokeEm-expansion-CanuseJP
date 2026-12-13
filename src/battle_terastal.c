@@ -107,7 +107,8 @@ bool32 CanTerastallize(enum BattlerId battler)
         // Trainers only Terastallize once the player has unlocked it
         // through the story.
         if (!HasAnyBattleFlags(BATTLE_TYPE_FRONTIER | BATTLE_TYPE_LINK | BATTLE_TYPE_RECORDED | BATTLE_TYPE_RECORDED_LINK)
-         && !HasPlayerUnlockedGimmick(GIMMICK_TERA))
+         && !HasPlayerUnlockedGimmick(GIMMICK_TERA)
+         && !IsGymLeaderGimmickShowcase(GIMMICK_TERA))
             return FALSE;
     }
     else if (!HasPlayerUnlockedGimmick(GIMMICK_TERA))

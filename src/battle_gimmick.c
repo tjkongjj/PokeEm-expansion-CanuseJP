@@ -7,6 +7,7 @@
 #include "battle_gimmick_extra.h"
 #include "battle_z_move.h"
 #include "battle_setup.h"
+#include "constants/opponents.h"
 #include "battle_util.h"
 #include "item.h"
 #include "palette.h"
@@ -632,6 +633,27 @@ void CreateIndicatorSprite(enum BattlerId battler)
     gSprites[spriteId].tBattler = battler;
     gSprites[spriteId].tPosX = x;
     gSprites[spriteId].invisible = FALSE;
+}
+
+// The gym leader who unlocks a gimmick uses it in the first battle, before
+// the player has the key item: Brawly (Z-Move), Flannery (Dynamax) and
+// Juan (Terastal). Only their ace carries the gimmick setting, so the
+// showcase stays on the ace.
+bool32 IsGymLeaderGimmickShowcase(enum Gimmick gimmick)
+{
+    if (!(gBattleTypeFlags & BATTLE_TYPE_TRAINER))
+        return FALSE;
+    switch (gimmick)
+    {
+    case GIMMICK_Z_MOVE:
+        return TRAINER_BATTLE_PARAM.opponentA == TRAINER_BRAWLY_1;
+    case GIMMICK_DYNAMAX:
+        return TRAINER_BATTLE_PARAM.opponentA == TRAINER_FLANNERY_1;
+    case GIMMICK_TERA:
+        return TRAINER_BATTLE_PARAM.opponentA == TRAINER_JUAN_1;
+    default:
+        return FALSE;
+    }
 }
 
 bool32 HasPlayerUnlockedGimmick(enum Gimmick gimmick)

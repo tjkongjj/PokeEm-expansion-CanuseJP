@@ -48,6 +48,7 @@ LavaridgeTown_Gym_1F_EventScript_Flannery::
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, LavaridgeTown_Gym_1F_EventScript_FlanneryRematch
 	goto_if_unset FLAG_RECEIVED_TM_OVERHEAT, LavaridgeTown_Gym_1F_EventScript_GiveOverheat2
+	goto_if_unset FLAG_RECEIVED_DYNAMAX_BAND, LavaridgeTown_Gym_1F_EventScript_GiveDynamaxBand2
 	msgbox LavaridgeTown_Gym_1F_Text_FlanneryPostBattle, MSGBOX_DEFAULT
 	release
 	end
@@ -67,6 +68,7 @@ LavaridgeTown_Gym_1F_EventScript_FlanneryDefeated::
 	setflag FLAG_HIDE_VERDANTURF_TOWN_WANDAS_HOUSE_WALLY
 	setvar VAR_LAVARIDGE_TOWN_STATE, 1
 	call LavaridgeTown_Gym_1F_EventScript_GiveOverheat
+	call LavaridgeTown_Gym_1F_EventScript_GiveDynamaxBand
 	closemessage
 	delay 30
 	playfanfare MUS_REGISTER_MATCH_CALL
@@ -93,8 +95,25 @@ LavaridgeTown_Gym_1F_EventScript_GiveOverheat::
 	setflag FLAG_RECEIVED_TM_OVERHEAT
 	return
 
+LavaridgeTown_Gym_1F_EventScript_GiveDynamaxBand::
+	goto_if_set FLAG_RECEIVED_DYNAMAX_BAND, LavaridgeTown_Gym_1F_EventScript_GiveDynamaxBandReturn
+	msgbox LavaridgeTown_Gym_1F_Text_ExplainDynamaxBand, MSGBOX_DEFAULT
+	giveitem ITEM_DYNAMAX_BAND
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
+	setflag FLAG_RECEIVED_DYNAMAX_BAND
+LavaridgeTown_Gym_1F_EventScript_GiveDynamaxBandReturn::
+	return
+
+LavaridgeTown_Gym_1F_EventScript_GiveDynamaxBand2::
+	msgbox LavaridgeTown_Gym_1F_Text_ExplainDynamaxBand, MSGBOX_DEFAULT
+	giveitem ITEM_DYNAMAX_BAND
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_DYNAMAX_BAND
+	release
+	end
+
 LavaridgeTown_Gym_1F_EventScript_FlanneryRematch::
-	trainerbattle_rematch_double TRAINER_FLANNERY_1, LavaridgeTown_Gym_1F_Text_FlanneryPreRematch, LavaridgeTown_Gym_1F_Text_FlanneryRematchDefeat, LavaridgeTown_Gym_1F_Text_FlanneryRematchNeedTwoMons
+	trainerbattle_rematch TRAINER_FLANNERY_1, LavaridgeTown_Gym_1F_Text_FlanneryPreRematch, LavaridgeTown_Gym_1F_Text_FlanneryRematchDefeat
 	msgbox LavaridgeTown_Gym_1F_Text_FlanneryPostRematch, MSGBOX_AUTOCLOSE
 	end
 
@@ -271,6 +290,11 @@ LavaridgeTown_Gym_1F_Text_ExplainHeatBadgeTakeThis:
 
 LavaridgeTown_Gym_1F_Text_ExplainOverheat:
 	.string "わざマシン50 には\nオーバーヒートが 入ってるよ!\pその 技は 相手に\n大きな ダメージを 与えるんだ!\pだけど 特攻が\nがくっと 下がっちゃう から\l長い 勝負には 向かないかも\p…… …… ……$"
+
+LavaridgeTown_Gym_1F_Text_ExplainDynamaxBand:
+	.string "あたしが 使っていた ダイマックスは\n"
+	.string "この ダイマックスバンドが あれば\l"
+	.string "あなたにも 使えるよ!$"
 
 LavaridgeTown_Gym_1F_Text_RegisteredFlannery:
 	.string "ジムリーダー アスナを\nポケナビに 登録 した!$"

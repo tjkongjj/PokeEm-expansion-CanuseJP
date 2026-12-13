@@ -84,6 +84,7 @@ SootopolisCity_Gym_1F_EventScript_Juan::
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, SootopolisCity_Gym_1F_EventScript_JuanRematch
 	goto_if_unset FLAG_RECEIVED_TM_WATER_PULSE, SootopolisCity_Gym_1F_EventScript_GiveWaterPulse2
+	goto_if_unset FLAG_RECEIVED_TERA_ORB, SootopolisCity_Gym_1F_EventScript_GiveTeraOrb2
 	goto_if_unset FLAG_BADGE06_GET, SootopolisCity_Gym_1F_EventScript_GoGetFortreeBadge
 	msgbox SootopolisCity_Gym_1F_Text_JuanPostBattle, MSGBOX_DEFAULT
 	release
@@ -104,6 +105,7 @@ SootopolisCity_Gym_1F_EventScript_JuanDefeated::
 	setvar VAR_0x8008, 8
 	call Common_EventScript_SetGymTrainers
 	call SootopolisCity_Gym_1F_EventScript_GiveWaterPulse
+	call SootopolisCity_Gym_1F_EventScript_GiveTeraOrb
 	closemessage
 	delay 30
 	playfanfare MUS_REGISTER_MATCH_CALL
@@ -130,13 +132,32 @@ SootopolisCity_Gym_1F_EventScript_GiveWaterPulse2::
 	release
 	end
 
+SootopolisCity_Gym_1F_EventScript_GiveTeraOrb::
+	goto_if_set FLAG_RECEIVED_TERA_ORB, SootopolisCity_Gym_1F_EventScript_GiveTeraOrbReturn
+	msgbox SootopolisCity_Gym_1F_Text_ExplainTeraOrb, MSGBOX_DEFAULT
+	giveitem ITEM_TERA_ORB
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
+	setflag FLAG_RECEIVED_TERA_ORB
+	setflag FLAG_EXPANSION_TERA_ORB_CHARGED
+SootopolisCity_Gym_1F_EventScript_GiveTeraOrbReturn::
+	return
+
+SootopolisCity_Gym_1F_EventScript_GiveTeraOrb2::
+	msgbox SootopolisCity_Gym_1F_Text_ExplainTeraOrb, MSGBOX_DEFAULT
+	giveitem ITEM_TERA_ORB
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_TERA_ORB
+	setflag FLAG_EXPANSION_TERA_ORB_CHARGED
+	release
+	end
+
 SootopolisCity_Gym_1F_EventScript_GoGetFortreeBadge::
 	msgbox SootopolisCity_Gym_1F_Text_GoGetFortreeBadge, MSGBOX_DEFAULT
 	release
 	end
 
 SootopolisCity_Gym_1F_EventScript_JuanRematch::
-	trainerbattle_rematch_double TRAINER_JUAN_1, SootopolisCity_Gym_1F_Text_JuanPreRematch, SootopolisCity_Gym_1F_Text_JuanRematchDefeat, SootopolisCity_Gym_1F_Text_JuanRematchNeedTwoMons
+	trainerbattle_rematch TRAINER_JUAN_1, SootopolisCity_Gym_1F_Text_JuanPreRematch, SootopolisCity_Gym_1F_Text_JuanRematchDefeat
 	msgbox SootopolisCity_Gym_1F_Text_JuanPostRematch, MSGBOX_AUTOCLOSE
 	end
 
@@ -199,6 +220,11 @@ SootopolisCity_Gym_1F_Text_ExplainRainBadgeTakeThis:
 
 SootopolisCity_Gym_1F_Text_ExplainWaterPulse:
 	.string "ユーに 渡した その わざマシン\n中身は みずのはどう\p使うと 時折 超音波で\n相手を 混乱 させるのです!\p…… …… ……$"
+
+SootopolisCity_Gym_1F_Text_ExplainTeraOrb:
+	.string "わたくしが 使っていた テラスタルは\n"
+	.string "この テラスタルオーブが あれば\l"
+	.string "ユーにも 使えるのです!$"
 
 SootopolisCity_Gym_1F_Text_RegisteredJuan:
 	.string "ジムリーダー アダンを\nポケナビに 登録 した!$"

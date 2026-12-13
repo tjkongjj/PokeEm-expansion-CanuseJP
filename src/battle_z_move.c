@@ -124,7 +124,8 @@ bool32 CanUseZMove(enum BattlerId battler)
     // player has unlocked them through the story.
     if (!TESTING
         && !HasAnyBattleFlags(BATTLE_TYPE_PYRAMID | BATTLE_TYPE_FRONTIER | BATTLE_TYPE_LINK | BATTLE_TYPE_RECORDED | BATTLE_TYPE_RECORDED_LINK)
-        && !HasPlayerUnlockedGimmick(GIMMICK_Z_MOVE))
+        && !HasPlayerUnlockedGimmick(GIMMICK_Z_MOVE)
+        && !IsGymLeaderGimmickShowcase(GIMMICK_Z_MOVE))
         return FALSE;
 
     // Add '| BATTLE_TYPE_FRONTIER' to below if issues occur
