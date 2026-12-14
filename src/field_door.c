@@ -46,8 +46,11 @@ struct DoorSizeInfo
 
 static bool8 ShouldUseMultiCorridorDoor(void);
 
+static const u8 sDoorAnimTiles_Littleroot[] = INCGFX_U8("graphics/door_anims/littleroot.png", ".4bpp");
 static const u16 sDoorNullPalette1[16] = {};
+static const u8 sDoorAnimTiles_BirchsLab[] = INCGFX_U8("graphics/door_anims/birchs_lab.png", ".4bpp");
 static const u16 sDoorNullPalette2[16] = {};
+static const u8 sDoorAnimTiles_FallarborLightRoof[] = INCGFX_U8("graphics/door_anims/fallarbor_light_roof.png", ".4bpp");
 static const u16 sDoorNullPalette3[16] = {};
 static const u8 sDoorAnimTiles_Lilycove[] = INCGFX_U8("graphics/door_anims/lilycove.png", ".4bpp");
 static const u16 sDoorNullPalette4[16] = {};
@@ -58,39 +61,57 @@ static const u16 sDoorNullPalette6[16] = {};
 static const u8 sDoorAnimTiles_PokeCenter[] = INCGFX_U8("graphics/door_anims/poke_center.png", ".4bpp");
 static const u8 sDoorAnimTiles_Gym[] = INCGFX_U8("graphics/door_anims/gym.png", ".4bpp");
 static const u8 sDoorAnimTiles_PokeMart[] = INCGFX_U8("graphics/door_anims/poke_mart.png", ".4bpp");
+static const u8 sDoorAnimTiles_RustboroTan[] = INCGFX_U8("graphics/door_anims/rustboro_tan.png", ".4bpp");
 static const u16 sDoorNullPalette7[16] = {};
+static const u8 sDoorAnimTiles_RustboroGray[] = INCGFX_U8("graphics/door_anims/rustboro_gray.png", ".4bpp");
 static const u16 sDoorNullPalette8[16] = {};
+static const u8 sDoorAnimTiles_Oldale[] = INCGFX_U8("graphics/door_anims/oldale.png", ".4bpp");
 static const u8 sFiller1[0x5900] = {};
 static const u8 sDoorAnimTiles_UnusedTops[] = INCGFX_U8("graphics/door_anims/unused_top.png", ".4bpp");
 static const u8 sFiller2[0x140] = {};
 static const u8 sDoorAnimTiles_UnusedBottoms[] = INCGFX_U8("graphics/door_anims/unused_bottom.png", ".4bpp");
 static const u16 sDoorNullPalette11[16] = {};
+static const u8 sDoorAnimTiles_Mauville[] = INCGFX_U8("graphics/door_anims/mauville.png", ".4bpp");
 static const u16 sDoorNullPalette12[16] = {};
+static const u8 sDoorAnimTiles_Verdanturf[] = INCGFX_U8("graphics/door_anims/verdanturf.png", ".4bpp");
 static const u16 sDoorNullPalette13[16] = {};
+static const u8 sDoorAnimTiles_Slateport[] = INCGFX_U8("graphics/door_anims/slateport.png", ".4bpp");
 static const u16 sDoorNullPalette14[16] = {};
+static const u8 sDoorAnimTiles_Dewford[] = INCGFX_U8("graphics/door_anims/dewford.png", ".4bpp");
 static const u16 sDoorNullPalette15[16] = {};
 static const u8 sDoorAnimTiles_Contest[] = INCGFX_U8("graphics/door_anims/contest.png", ".4bpp");
 static const u16 sDoorNullPalette16[16] = {};
+static const u8 sDoorAnimTiles_Mossdeep[] = INCGFX_U8("graphics/door_anims/mossdeep.png", ".4bpp");
 static const u16 sDoorNullPalette17[16] = {};
+static const u8 sDoorAnimTiles_SootopolisPeakedRoof[] = INCGFX_U8("graphics/door_anims/sootopolis_peaked_roof.png", ".4bpp");
 static const u16 sDoorNullPalette18[16] = {};
+static const u8 sDoorAnimTiles_Sootopolis[] = INCGFX_U8("graphics/door_anims/sootopolis.png", ".4bpp");
 static const u16 sDoorNullPalette19[16] = {};
+static const u8 sDoorAnimTiles_PokemonLeague[] = INCGFX_U8("graphics/door_anims/pokemon_league.png", ".4bpp");
 static const u16 sDoorNullPalette20[16] = {};
+static const u8 sDoorAnimTiles_Pacifidlog[] = INCGFX_U8("graphics/door_anims/pacifidlog.png", ".4bpp");
 static const u16 sDoorNullPalette21[16] = {};
+static const u8 sDoorAnimTiles_PetalburgGym[] = INCGFX_U8("graphics/door_anims/petalburg_gym.png", ".4bpp");
 static const u16 sDoorNullPalette22[16] = {};
+static const u8 sDoorAnimTiles_CyclingRoad[] = INCGFX_U8("graphics/door_anims/cycling_road.png", ".4bpp");
 static const u16 sDoorNullPalette23[16] = {};
 static const u8 sDoorAnimTiles_LilycoveDeptStore[] = INCGFX_U8("graphics/door_anims/lilycove_dept_store.png", ".4bpp");
 static const u16 sDoorNullPalette24[16] = {};
 static const u8 sDoorAnimTiles_SafariZone[] = INCGFX_U8("graphics/door_anims/safari_zone.png", ".4bpp");
 static const u16 sDoorNullPalette25[16] = {};
+static const u8 sDoorAnimTiles_MossdeepSpaceCenter[] = INCGFX_U8("graphics/door_anims/mossdeep_space_center.png", ".4bpp");
 static const u16 sDoorNullPalette26[16] = {};
 static const u8 sDoorAnimTiles_CableClub[] = INCGFX_U8("graphics/door_anims/cable_club.png", ".4bpp");
 static const u16 sDoorNullPalette27[16] = {};
 static const u8 sDoorAnimTiles_AbandonedShip[] = INCGFX_U8("graphics/door_anims/abandoned_ship.png", ".4bpp");
 static const u16 sDoorNullPalette28[16] = {};
+static const u8 sDoorAnimTiles_FallarborDarkRoof[] = INCGFX_U8("graphics/door_anims/fallarbor_dark_roof.png", ".4bpp");
 static const u16 sDoorNullPalette29[16] = {};
+static const u8 sDoorAnimTiles_AbandonedShipRoom[] = INCGFX_U8("graphics/door_anims/abandoned_ship_room.png", ".4bpp");
 static const u16 sDoorNullPalette30[16] = {};
 static const u8 sDoorAnimTiles_LilycoveDeptStoreElevator[] = INCGFX_U8("graphics/door_anims/lilycove_dept_store_elevator.png", ".4bpp");
 static const u16 sDoorNullPalette31[16] = {};
+static const u8 sDoorAnimTiles_BattleTowerOld[] = INCGFX_U8("graphics/door_anims/battle_tower_old.png", ".4bpp");
 static const u16 sDoorNullPalette32[16] = {};
 static const u8 sDoorAnimTiles_BattleTowerElevator[] = INCGFX_U8("graphics/door_anims/battle_tower_elevator.png", ".4bpp");
 static const u16 sDoorNullPalette33[16] = {};
@@ -109,6 +130,7 @@ static const u16 sDoorNullPalette39[16] = {};
 static const u8 sDoorAnimTiles_BattleDomeLobby[] = INCGFX_U8("graphics/door_anims/battle_dome_lobby.png", ".4bpp");
 static const u16 sDoorNullPalette40[16] = {};
 static const u8 sDoorAnimTiles_BattlePalaceLobby[] = INCGFX_U8("graphics/door_anims/battle_palace_lobby.png", ".4bpp");
+static const u8 sDoorAnimTiles_BattleTent[] = INCGFX_U8("graphics/door_anims/battle_tent.png", ".4bpp");
 static const u16 sDoorNullPalette41[16] = {};
 static const u8 sDoorAnimTiles_BattleDomeCorridor[] = INCGFX_U8("graphics/door_anims/battle_dome_corridor.png", ".4bpp");
 static const u16 sDoorNullPalette42[16] = {};
@@ -120,8 +142,11 @@ static const u8 sDoorAnimTiles_BattleFrontierSliding[] = INCGFX_U8("graphics/doo
 static const u16 sDoorNullPalette45[16] = {};
 static const u8 sDoorAnimTiles_BattleDomePreBattleRoom[] = INCGFX_U8("graphics/door_anims/battle_dome_pre_battle_room.png", ".4bpp");
 static const u16 sDoorNullPalette46[16] = {};
+static const u8 sDoorAnimTiles_BattleTentInterior[] = INCGFX_U8("graphics/door_anims/battle_tent_interior.png", ".4bpp");
 static const u16 sDoorNullPalette47[16] = {};
+static const u8 sDoorAnimTiles_TrainerHillLobbyElevator[] = INCGFX_U8("graphics/door_anims/trainer_hill_lobby_elevator.png", ".4bpp");
 static const u16 sDoorNullPalette48[16] = {};
+static const u8 sDoorAnimTiles_TrainerHillRoofElevator[] = INCGFX_U8("graphics/door_anims/trainer_hill_roof_elevator.png", ".4bpp");
 static const u16 sDoorNullPalette49[16] = {};
 
 #if IS_FRLG
@@ -208,13 +233,35 @@ static const u8 sDoorAnimPalettes_General[] = {1, 1, 1, 1, 1, 1, 1, 1};
 static const u8 sDoorAnimPalettes_PokeCenter[] = {1, 1, 1, 1, 1, 1, 1, 1};
 static const u8 sDoorAnimPalettes_Gym[] = {5, 5, 5, 5, 5, 5, 5, 5};
 static const u8 sDoorAnimPalettes_PokeMart[] = {0, 0, 1, 1, 1, 1, 1, 1};
+static const u8 sDoorAnimPalettes_Littleroot[] = {10, 10, 6, 6, 6, 6, 6, 6};
+static const u8 sDoorAnimPalettes_BirchsLab[] = {8, 8, 8, 8, 8, 8, 8, 8};
+static const u8 sDoorAnimPalettes_RustboroTan[] = {11, 11, 11, 11, 11, 11, 11, 11};
+static const u8 sDoorAnimPalettes_RustboroGray[] = {10, 10, 10, 10, 10, 10, 10, 10};
+static const u8 sDoorAnimPalettes_FallarborLightRoof[] = {7, 7, 7, 7, 7, 7, 7, 7};
 static const u8 sDoorAnimPalettes_Lilycove[] = {8, 8, 8, 8, 8, 8, 8, 8};
+static const u8 sDoorAnimPalettes_Oldale[] = {10, 10, 9, 9, 9, 9, 9, 9};
+static const u8 sDoorAnimPalettes_Mossdeep[] = {9, 9, 1, 1, 1, 1, 1, 1};
+static const u8 sDoorAnimPalettes_PokemonLeague[] = {8, 8, 8, 8, 8, 8, 8, 8};
+static const u8 sDoorAnimPalettes_Pacifidlog[] = {9, 9, 9, 9, 9, 9, 9, 9};
+static const u8 sDoorAnimPalettes_SootopolisPeakedRoof[] = {6, 6, 6, 6, 6, 6, 6, 6};
+static const u8 sDoorAnimPalettes_Sootopolis[] = {6, 6, 6, 6, 6, 6, 6, 6};
+static const u8 sDoorAnimPalettes_Dewford[] = {0, 0, 5, 5, 5, 5, 5, 5};
+static const u8 sDoorAnimPalettes_Slateport[] = {6, 6, 1, 1, 1, 1, 1, 1};
+static const u8 sDoorAnimPalettes_Mauville[] = {7, 7, 7, 7, 7, 7, 7, 7};
+static const u8 sDoorAnimPalettes_Verdanturf[] = {6, 6, 5, 5, 5, 5, 5, 5};
 static const u8 sDoorAnimPalettes_LilycoveWooden[] = {5, 5, 5, 5, 5, 5, 5, 5};
 static const u8 sDoorAnimPalettes_Contest[] = {1, 1, 1, 1, 1, 1, 1, 1};
+static const u8 sDoorAnimPalettes_PetalburgGym[] = {6, 6, 6, 6, 6, 6, 6, 6};
+static const u8 sDoorAnimPalettes_CyclingRoad[] = {7, 7, 7, 7, 7, 7, 7, 7};
 static const u8 sDoorAnimPalettes_LilycoveDeptStore[] = {5, 5, 5, 5, 5, 5, 5, 5};
 static const u8 sDoorAnimPalettes_SafariZone[] = {9, 9, 9, 9, 9, 9, 9, 9};
+static const u8 sDoorAnimPalettes_MossdeepSpaceCenter[] = {8, 8, 8, 8, 8, 8, 8, 8};
 static const u8 sDoorAnimPalettes_CableClub[] = {6, 6, 6, 6, 6, 6, 6, 6};
+static const u8 sDoorAnimPalettes_AbandonedShip[] = {7, 7, 7, 7, 7, 7, 7, 7};
+static const u8 sDoorAnimPalettes_FallarborDarkRoof[] = {11, 11, 7, 7, 7, 7, 7, 7};
+static const u8 sDoorAnimPalettes_AbandonedShipRoom[] = {7, 7, 7, 7, 7, 7, 7, 7};
 static const u8 sDoorAnimPalettes_LilycoveDeptStoreElevator[] = {6, 6, 7, 7, 7, 7, 7, 7};
+static const u8 sDoorAnimPalettes_BattleTowerOld[] = {9, 9, 9, 9, 9, 9, 9, 9};
 static const u8 sDoorAnimPalettes_BattleTowerElevator[] = {7, 7, 7, 7, 7, 7, 7, 7};
 static const u8 sDoorAnimPalettes_UnusedBattleFrontier[] = {9, 9, 9, 9, 9, 9, 9, 9};
 static const u8 sDoorAnimPalettes_BattleDome[] = {1, 1, 1, 1, 1, 1, 1, 1};
@@ -224,11 +271,15 @@ static const u8 sDoorAnimPalettes_BattleArena[] = {5, 5, 5, 5, 5, 5, 5, 5};
 static const u8 sDoorAnimPalettes_BattleArenaLobby[] = {7, 7, 7, 7, 7, 7, 7, 7};
 static const u8 sDoorAnimPalettes_BattleDomeLobby[] = {7, 7, 7, 7, 7, 7, 7, 7};
 static const u8 sDoorAnimPalettes_BattlePalaceLobby[] = {7, 7, 7, 7, 7, 7, 7, 7};
+static const u8 sDoorAnimPalettes_BattleTent[] = {1, 1, 1, 1, 1, 1, 1, 1};
 static const u8 sDoorAnimPalettes_BattleDomeCorridor[] = {7, 7, 7, 7, 7, 7, 7, 7};
 static const u8 sDoorAnimPalettes_BattleTowerMultiCorridor[] = {7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7};
 static const u8 sDoorAnimPalettes_Unused[] = {1, 1, 1, 1, 1, 1, 1, 1};
 static const u8 sDoorAnimPalettes_BattleFrontier[] = {1, 1, 1, 1, 1, 1, 1, 1};
 static const u8 sDoorAnimPalettes_BattleDomePreBattleRoom[] = {9, 9, 7, 7, 7, 7, 7, 7};
+static const u8 sDoorAnimPalettes_BattleTentInterior[] = {9, 9, 9, 9, 9, 9, 9, 9};
+static const u8 sDoorAnimPalettes_TrainerHillLobbyElevator[] = {7, 7, 7, 7, 7, 7, 7, 7};
+static const u8 sDoorAnimPalettes_TrainerHillRoofElevator[] = {9, 9, 7, 7, 7, 7, 7, 7};
 
 #if IS_FRLG
 
@@ -238,8 +289,6 @@ static const u8 sDoorAnimPalettes_PokemonFanClub[] = {9, 9, 9, 9, 9, 9, 9, 9};
 
 static const struct DoorGraphics sDoorAnimGraphicsTable[] =
 {
-    // Doors of tilesets no kept map uses (and every FRLG door) were removed with
-    // the Hoenn mainland.
 #if !IS_FRLG
     {
         .metatileNum = METATILE_General_Door,
@@ -274,6 +323,86 @@ static const struct DoorGraphics sDoorAnimGraphicsTable[] =
         .palettes = sDoorAnimPalettes_PokeMart
     },
     {
+        .metatileNum = METATILE_Petalburg_Door_Littleroot,
+        .tileset = &gTileset_Petalburg,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_Littleroot,
+        .palettes = sDoorAnimPalettes_Littleroot
+    },
+    {
+        .metatileNum = METATILE_Petalburg_Door_BirchsLab,
+        .tileset = &gTileset_Petalburg,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_BirchsLab,
+        .palettes = sDoorAnimPalettes_BirchsLab
+    },
+    {
+        .metatileNum = METATILE_Rustboro_Door_Tan,
+        .tileset = &gTileset_Rustboro,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_RustboroTan,
+        .palettes = sDoorAnimPalettes_RustboroTan
+    },
+    {
+        .metatileNum = METATILE_Rustboro_Door_Gray,
+        .tileset = &gTileset_Rustboro,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_RustboroGray,
+        .palettes = sDoorAnimPalettes_RustboroGray
+    },
+    {
+        .metatileNum = METATILE_Fallarbor_Door_LightRoof,
+        .tileset = &gTileset_Fallarbor,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_FallarborLightRoof,
+        .palettes = sDoorAnimPalettes_FallarborLightRoof
+    },
+    {
+        .metatileNum = METATILE_Petalburg_Door_Oldale,
+        .tileset = &gTileset_Petalburg,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_Oldale,
+        .palettes = sDoorAnimPalettes_Oldale
+    },
+    {
+        .metatileNum = METATILE_Mauville_Door,
+        .tileset = &gTileset_Mauville,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_Mauville,
+        .palettes = sDoorAnimPalettes_Mauville
+    },
+    {
+        .metatileNum = METATILE_Mauville_Door_Verdanturf,
+        .tileset = &gTileset_Mauville,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_Verdanturf,
+        .palettes = sDoorAnimPalettes_Verdanturf
+    },
+    {
+        .metatileNum = METATILE_Slateport_Door,
+        .tileset = &gTileset_Slateport,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_Slateport,
+        .palettes = sDoorAnimPalettes_Slateport
+    },
+    {
+        .metatileNum = METATILE_Dewford_Door,
+        .tileset = &gTileset_Dewford,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_Dewford,
+        .palettes = sDoorAnimPalettes_Dewford
+    },
+    {
         .metatileNum = METATILE_General_Door_Contest,
         .tileset = &gTileset_General,
         .sound = DOOR_SOUND_SLIDING,
@@ -298,6 +427,62 @@ static const struct DoorGraphics sDoorAnimGraphicsTable[] =
         .palettes = sDoorAnimPalettes_LilycoveWooden
     },
     {
+        .metatileNum = METATILE_Mossdeep_Door,
+        .tileset = &gTileset_Mossdeep,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_Mossdeep,
+        .palettes = sDoorAnimPalettes_Mossdeep
+    },
+    {
+        .metatileNum = METATILE_Sootopolis_Door_PeakedRoof,
+        .tileset = &gTileset_Sootopolis,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_SootopolisPeakedRoof,
+        .palettes = sDoorAnimPalettes_SootopolisPeakedRoof
+    },
+    {
+        .metatileNum = METATILE_Sootopolis_Door,
+        .tileset = &gTileset_Sootopolis,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_Sootopolis,
+        .palettes = sDoorAnimPalettes_Sootopolis
+    },
+    {
+        .metatileNum = METATILE_EverGrande_Door_PokemonLeague,
+        .tileset = &gTileset_EverGrande,
+        .sound = DOOR_SOUND_SLIDING,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_PokemonLeague,
+        .palettes = sDoorAnimPalettes_PokemonLeague
+    },
+    {
+        .metatileNum = METATILE_Pacifidlog_Door,
+        .tileset = &gTileset_Pacifidlog,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_Pacifidlog,
+        .palettes = sDoorAnimPalettes_Pacifidlog
+    },
+    {
+        .metatileNum = METATILE_PetalburgGym_Door,
+        .tileset = &gTileset_PetalburgGym,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_PetalburgGym,
+        .palettes = sDoorAnimPalettes_PetalburgGym
+    },
+    {
+        .metatileNum = METATILE_Mauville_Door_CyclingRoad,
+        .tileset = &gTileset_Mauville,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_CyclingRoad,
+        .palettes = sDoorAnimPalettes_CyclingRoad
+    },
+    {
         .metatileNum = METATILE_Lilycove_Door_DeptStore,
         .tileset = &gTileset_Lilycove,
         .sound = DOOR_SOUND_SLIDING,
@@ -314,6 +499,14 @@ static const struct DoorGraphics sDoorAnimGraphicsTable[] =
         .palettes = sDoorAnimPalettes_SafariZone
     },
     {
+        .metatileNum = METATILE_Mossdeep_Door_SpaceCenter,
+        .tileset = &gTileset_Mossdeep,
+        .sound = DOOR_SOUND_SLIDING,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_MossdeepSpaceCenter,
+        .palettes = sDoorAnimPalettes_MossdeepSpaceCenter
+    },
+    {
         .metatileNum = METATILE_PokemonCenter_Door_CableClub,
         .tileset = &gTileset_PokemonCenter,
         .sound = DOOR_SOUND_SLIDING,
@@ -322,12 +515,43 @@ static const struct DoorGraphics sDoorAnimGraphicsTable[] =
         .palettes = sDoorAnimPalettes_CableClub
     },
     {
+        .metatileNum = METATILE_InsideShip_IntactDoor_Bottom_Unlocked,
+        .tileset = &gTileset_InsideShip,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2, sDoorAnimTiles_AbandonedShip,
+        .palettes = sDoorAnimPalettes_AbandonedShip
+    },
+    {
+        .metatileNum = METATILE_Fallarbor_Door_DarkRoof,
+        .tileset = &gTileset_Fallarbor,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_FallarborDarkRoof,
+        .palettes = sDoorAnimPalettes_FallarborDarkRoof
+    },
+    {
+        .metatileNum = METATILE_InsideShip_IntactDoor_Bottom_Interior,
+        .tileset = &gTileset_InsideShip,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_AbandonedShipRoom,
+        .palettes = sDoorAnimPalettes_AbandonedShipRoom
+    },
+    {
         .metatileNum = METATILE_Shop_Door_Elevator,
         .tileset = &gTileset_Shop,
         .sound = DOOR_SOUND_SLIDING,
         .size = DOOR_SIZE_1x2,
         .tiles = sDoorAnimTiles_LilycoveDeptStoreElevator,
         .palettes = sDoorAnimPalettes_LilycoveDeptStoreElevator
+    },
+    {
+        .metatileNum = METATILE_Dewford_Door_BattleTower,
+        .tileset = &gTileset_Dewford,
+        .sound = DOOR_SOUND_SLIDING,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_BattleTowerOld,
+        .palettes = sDoorAnimPalettes_BattleTowerOld
     },
     {
         .metatileNum = METATILE_BattleFrontier_Door_Elevator,
@@ -394,6 +618,47 @@ static const struct DoorGraphics sDoorAnimGraphicsTable[] =
         .palettes = sDoorAnimPalettes_BattlePalaceLobby
     },
     {
+        .metatileNum = METATILE_Slateport_Door_BattleTent,
+        .tileset = &gTileset_Slateport,
+        .sound = DOOR_SOUND_SLIDING,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_BattleTent,
+        .palettes = sDoorAnimPalettes_BattleTent
+    },
+    {
+        .metatileNum = METATILE_Mauville_Door_BattleTent,
+        .tileset = &gTileset_Mauville,
+        .sound = DOOR_SOUND_SLIDING,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_BattleTent,
+        .palettes = sDoorAnimPalettes_BattleTent
+    },
+    // Verdanturf uses a cloned Mauville tileset, so its doors need their own entries.
+    {
+        .metatileNum = METATILE_Mauville_Door_Verdanturf,
+        .tileset = &gTileset_Verdanturf,
+        .sound = DOOR_SOUND_NORMAL,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_Verdanturf,
+        .palettes = sDoorAnimPalettes_Verdanturf
+    },
+    {
+        .metatileNum = METATILE_Mauville_Door_BattleTent,
+        .tileset = &gTileset_Verdanturf,
+        .sound = DOOR_SOUND_SLIDING,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_BattleTent,
+        .palettes = sDoorAnimPalettes_BattleTent
+    },
+    {
+        .metatileNum = METATILE_Fallarbor_Door_BattleTent,
+        .tileset = &gTileset_Fallarbor,
+        .sound = DOOR_SOUND_SLIDING,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_BattleTent,
+        .palettes = sDoorAnimPalettes_BattleTent
+    },
+    {
         .metatileNum = METATILE_BattleDome_Door_Corridor,
         .tileset = &gTileset_BattleDome,
         .sound = DOOR_SOUND_SLIDING,
@@ -457,6 +722,31 @@ static const struct DoorGraphics sDoorAnimGraphicsTable[] =
         .tiles = sDoorAnimTiles_BattleDomePreBattleRoom,
         .palettes = sDoorAnimPalettes_BattleDomePreBattleRoom
     },
+    {
+        .metatileNum = METATILE_BattleTent_Door,
+        .tileset = &gTileset_BattleTent,
+        .sound = DOOR_SOUND_SLIDING,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_BattleTentInterior,
+        .palettes = sDoorAnimPalettes_BattleTentInterior
+    },
+    {
+        .metatileNum = METATILE_TrainerHill_Door_Elevator_Lobby,
+        .tileset = &gTileset_TrainerHill,
+        .sound = DOOR_SOUND_SLIDING,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_TrainerHillLobbyElevator,
+        .palettes = sDoorAnimPalettes_TrainerHillLobbyElevator
+    },
+    {
+        .metatileNum = METATILE_TrainerHill_Door_Elevator_Roof,
+        .tileset = &gTileset_TrainerHill,
+        .sound = DOOR_SOUND_SLIDING,
+        .size = DOOR_SIZE_1x2,
+        .tiles = sDoorAnimTiles_TrainerHillRoofElevator,
+        .palettes = sDoorAnimPalettes_TrainerHillRoofElevator
+    },
+#else
 #endif // !IS_FRLG
     {},
 };
