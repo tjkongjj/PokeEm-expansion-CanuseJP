@@ -29,6 +29,7 @@ LilycoveCity_ContestLobby_EventScript_GivePokeblockCase::
 
 LilycoveCity_ContestLobby_EventScript_PickUpPrize::
 	clearflag FLAG_CONTEST_BEGINNER_ACTIVE
+	clearflag FLAG_CONTEST_SMALL_STAGE_ACTIVE
 	msgbox LilycoveCity_ContestLobby_Text_PokemonWonWeHavePrize, MSGBOX_DEFAULT
 	switch VAR_CONTEST_PRIZE_PICKUP
 	case 4, LilycoveCity_ContestLobby_EventScript_GiveLuxuryBallAtCounter
@@ -83,6 +84,7 @@ LilycoveCity_ContestLobby_EventScript_ExplainContestTypes::
 
 LilycoveCity_ContestLobby_EventScript_ExplainContestRanks::
 	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, LilycoveCity_ContestLobby_EventScript_ExplainBeginnerRank
+	goto_if_set FLAG_CONTEST_SMALL_STAGE_ACTIVE, LilycoveCity_ContestLobby_EventScript_ExplainNormalRank
 	msgbox LilycoveCity_ContestLobby_Text_ExplainContestRanks, MSGBOX_DEFAULT
 	goto LilycoveCity_ContestLobby_EventScript_ContestInfo
 	end
@@ -92,8 +94,14 @@ LilycoveCity_ContestLobby_EventScript_ExplainBeginnerRank::
 	goto LilycoveCity_ContestLobby_EventScript_ContestInfo
 	end
 
+LilycoveCity_ContestLobby_EventScript_ExplainNormalRank::
+	msgbox LilycoveCity_ContestLobby_Text_ExplainNormalRank, MSGBOX_DEFAULT
+	goto LilycoveCity_ContestLobby_EventScript_ContestInfo
+	end
+
 LilycoveCity_ContestLobby_EventScript_CancelEnterContest::
 	clearflag FLAG_CONTEST_BEGINNER_ACTIVE
+	clearflag FLAG_CONTEST_SMALL_STAGE_ACTIVE
 	msgbox LilycoveCity_ContestLobby_Text_ParticipateAnotherTime, MSGBOX_DEFAULT
 	release
 	end
@@ -111,7 +119,7 @@ LilycoveCity_ContestLobby_EventScript_ChooseContestMon::
 	end
 
 LilycoveCity_ContestLobby_EventScript_EnterContestRank::
-	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, LilycoveCity_ContestLobby_EventScript_EnterNormalRank
+	goto_if_set FLAG_CONTEST_SMALL_STAGE_ACTIVE, LilycoveCity_ContestLobby_EventScript_EnterNormalRank
 	goto LilycoveCity_ContestLobby_EventScript_ChooseContestRank
 	end
 
@@ -350,7 +358,7 @@ ContestHall_EventScript_ContestantWalkToCenter::
 ContestHall_EventScript_Player1WalkToCenter::
 	call ContestHall_EventScript_TryWaitForLink
 	lockall
-	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_Player1WalkToCenterBeginner
+	goto_if_set FLAG_CONTEST_SMALL_STAGE_ACTIVE, ContestHall_EventScript_Player1WalkToCenterBeginner
 	applymovement LOCALID_CONTESTANT_1, ContestHall_Movement_Player1WalkToCenter
 	waitmovement 0
 	releaseall
@@ -360,7 +368,7 @@ ContestHall_EventScript_Player1WalkToCenter::
 ContestHall_EventScript_Player2WalkToCenter::
 	call ContestHall_EventScript_TryWaitForLink
 	lockall
-	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_Player2WalkToCenterBeginner
+	goto_if_set FLAG_CONTEST_SMALL_STAGE_ACTIVE, ContestHall_EventScript_Player2WalkToCenterBeginner
 	applymovement LOCALID_CONTESTANT_2, ContestHall_Movement_Player2WalkToCenter
 	waitmovement 0
 	releaseall
@@ -377,7 +385,7 @@ ContestHall_EventScript_Player2WalkToCenterBeginner::
 ContestHall_EventScript_Player3WalkToCenter::
 	call ContestHall_EventScript_TryWaitForLink
 	lockall
-	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_Player3WalkToCenterBeginner
+	goto_if_set FLAG_CONTEST_SMALL_STAGE_ACTIVE, ContestHall_EventScript_Player3WalkToCenterBeginner
 	applymovement LOCALID_CONTESTANT_3, ContestHall_Movement_Player3WalkToCenter
 	waitmovement 0
 	releaseall
@@ -394,7 +402,7 @@ ContestHall_EventScript_Player3WalkToCenterBeginner::
 ContestHall_EventScript_Player4WalkToCenter::
 	call ContestHall_EventScript_TryWaitForLink
 	lockall
-	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_Player4WalkToCenterBeginner
+	goto_if_set FLAG_CONTEST_SMALL_STAGE_ACTIVE, ContestHall_EventScript_Player4WalkToCenterBeginner
 	applymovement LOCALID_CONTESTANT_4, ContestHall_Movement_Player4WalkToCenter
 	waitmovement 0
 	releaseall
@@ -774,7 +782,7 @@ ContestHall_EventScript_ContestantReturn::
 ContestHall_EventScript_Player1WalkBack::
 	call ContestHall_EventScript_TryWaitForLink
 	lockall
-	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_Player1WalkBackBeginner
+	goto_if_set FLAG_CONTEST_SMALL_STAGE_ACTIVE, ContestHall_EventScript_Player1WalkBackBeginner
 	applymovement VAR_0x800B, ContestHall_Movement_Player1WalkBack
 	waitmovement 0
 	releaseall
@@ -783,7 +791,7 @@ ContestHall_EventScript_Player1WalkBack::
 ContestHall_EventScript_Player2WalkBack::
 	call ContestHall_EventScript_TryWaitForLink
 	lockall
-	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_Player2WalkBackBeginner
+	goto_if_set FLAG_CONTEST_SMALL_STAGE_ACTIVE, ContestHall_EventScript_Player2WalkBackBeginner
 	applymovement VAR_0x800B, ContestHall_Movement_Player2WalkBack
 	waitmovement 0
 	releaseall
@@ -792,7 +800,7 @@ ContestHall_EventScript_Player2WalkBack::
 ContestHall_EventScript_Player3WalkBack::
 	call ContestHall_EventScript_TryWaitForLink
 	lockall
-	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_Player3WalkBackBeginner
+	goto_if_set FLAG_CONTEST_SMALL_STAGE_ACTIVE, ContestHall_EventScript_Player3WalkBackBeginner
 	applymovement VAR_0x800B, ContestHall_Movement_Player3WalkBack
 	waitmovement 0
 	releaseall
@@ -801,7 +809,7 @@ ContestHall_EventScript_Player3WalkBack::
 ContestHall_EventScript_Player4WalkBack::
 	call ContestHall_EventScript_TryWaitForLink
 	lockall
-	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_Player4WalkBackBeginner
+	goto_if_set FLAG_CONTEST_SMALL_STAGE_ACTIVE, ContestHall_EventScript_Player4WalkBackBeginner
 	applymovement VAR_0x800B, ContestHall_Movement_Player4WalkBack
 	waitmovement 0
 	releaseall
@@ -853,7 +861,7 @@ ContestHall_EventScript_DoContestAppeals::
 
 @ On the small Beginner stage the MC and judge only step one tile apart.
 ContestHall_EventScript_MCJudgeMoveApart::
-	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_MCJudgeMoveApartBeginner
+	goto_if_set FLAG_CONTEST_SMALL_STAGE_ACTIVE, ContestHall_EventScript_MCJudgeMoveApartBeginner
 	applymovement LOCALID_CONTEST_MC, ContestHall_Movement_WalkStageLeft
 	applymovement LOCALID_CONTEST_JUDGE, ContestHall_Movement_WalkStageRight
 	waitmovement 0
@@ -866,7 +874,7 @@ ContestHall_EventScript_MCJudgeMoveApartBeginner::
 	return
 
 ContestHall_EventScript_MCJudgeMoveBack::
-	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_MCJudgeMoveBackBeginner
+	goto_if_set FLAG_CONTEST_SMALL_STAGE_ACTIVE, ContestHall_EventScript_MCJudgeMoveBackBeginner
 	applymovement LOCALID_CONTEST_MC, ContestHall_Movement_WalkStageRight
 	applymovement LOCALID_CONTEST_JUDGE, ContestHall_Movement_WalkStageLeft
 	waitmovement 0
@@ -1240,7 +1248,7 @@ ContestHall_EventScript_WinnerApproachForPrize::
 
 ContestHall_EventScript_Player1ApproachForPrize::
 	lockall
-	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_Player1ApproachForPrizeBeginner
+	goto_if_set FLAG_CONTEST_SMALL_STAGE_ACTIVE, ContestHall_EventScript_Player1ApproachForPrizeBeginner
 	applymovement VAR_TEMP_3, ContestHall_Movement_Player1ApproachForPrize
 	waitmovement 0
 	releaseall
@@ -1248,7 +1256,7 @@ ContestHall_EventScript_Player1ApproachForPrize::
 
 ContestHall_EventScript_Player2ApproachForPrize::
 	lockall
-	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_Player2ApproachForPrizeBeginner
+	goto_if_set FLAG_CONTEST_SMALL_STAGE_ACTIVE, ContestHall_EventScript_Player2ApproachForPrizeBeginner
 	applymovement VAR_TEMP_3, ContestHall_Movement_Player2ApproachForPrize
 	waitmovement 0
 	releaseall
@@ -1256,7 +1264,7 @@ ContestHall_EventScript_Player2ApproachForPrize::
 
 ContestHall_EventScript_Player3ApproachForPrize::
 	lockall
-	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_Player3ApproachForPrizeBeginner
+	goto_if_set FLAG_CONTEST_SMALL_STAGE_ACTIVE, ContestHall_EventScript_Player3ApproachForPrizeBeginner
 	applymovement VAR_TEMP_3, ContestHall_Movement_Player3ApproachForPrize
 	waitmovement 0
 	releaseall
@@ -1264,7 +1272,7 @@ ContestHall_EventScript_Player3ApproachForPrize::
 
 ContestHall_EventScript_Player4ApproachForPrize::
 	lockall
-	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_Player4ApproachForPrizeBeginner
+	goto_if_set FLAG_CONTEST_SMALL_STAGE_ACTIVE, ContestHall_EventScript_Player4ApproachForPrizeBeginner
 	applymovement VAR_TEMP_3, ContestHall_Movement_Player4ApproachForPrize
 	waitmovement 0
 	releaseall
@@ -1742,6 +1750,9 @@ LilycoveCity_ContestLobby_Text_ExplainContestRanks:
 
 LilycoveCity_ContestLobby_Text_ExplainBeginnerRank:
 	.string "{JPN}こちらは ビギナーランクの\n会場です!\pビギナーランクには すべての\nポケモンが 出ることが 出来ます\p優勝すると きのみが\nもらえますよ!$"
+
+LilycoveCity_ContestLobby_Text_ExplainNormalRank:
+	.string "{JPN}こちらは ノーマルランクの\n会場です!\pノーマルランクには すべての\nポケモンが 出ることが 出来ます\p優勝すると リボンが\nもらえますよ!$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichRank:
 	.string "{JPN}どの ランクに 参加 しますか?$"

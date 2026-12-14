@@ -11,6 +11,7 @@ VerdanturfTown_ContestLobby_OnTransition:
 VerdanturfTown_ContestLobby_EventScript_Receptionist::
 	special ClearLinkContestFlags
 	setflag FLAG_CONTEST_BEGINNER_ACTIVE
+	setflag FLAG_CONTEST_SMALL_STAGE_ACTIVE
 	call LilycoveCity_ContestLobby_EventScript_SpeakToContestReceptionist
 	call VerdanturfTown_ContestLobby_EventScript_LeadToStage
 	special SetContestTrainerGfxIds

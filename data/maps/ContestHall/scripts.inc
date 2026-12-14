@@ -295,7 +295,7 @@ ContestHall_EventScript_RandomAudienceScientist1::
 	return
 
 ContestHall_EventScript_CreateAudience::
-	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_CreateBeginnerContestAudience
+	goto_if_set FLAG_CONTEST_SMALL_STAGE_ACTIVE, ContestHall_EventScript_CreateBeginnerContestAudience
 	specialvar VAR_RESULT, IsWirelessContest
 	goto_if_eq VAR_RESULT, TRUE, ContestHall_EventScript_CreateWirelessContestAudience
 	switch VAR_CONTEST_TYPE

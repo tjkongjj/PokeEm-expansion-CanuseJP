@@ -1357,3 +1357,7 @@ Common_EventScript_FerryDepartIsland::
 	.include "data/maps/VerdanturfTown_ContestLobby/scripts.inc"
 
 	.include "data/maps/VerdanturfTown_ContestStage/scripts.inc"
+
+	.include "data/maps/FallarborTown_ContestLobby/scripts.inc"
+
+	.include "data/maps/FallarborTown_ContestStage/scripts.inc"

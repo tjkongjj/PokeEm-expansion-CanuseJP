@@ -5133,6 +5133,26 @@
       "secondary_tileset": "gTileset_Contest",
       "border_filepath": "data/layouts/VerdanturfTown_ContestStage/border.bin",
       "blockdata_filepath": "data/layouts/VerdanturfTown_ContestStage/map.bin"
+    },
+    {
+      "id": "LAYOUT_FALLARBOR_TOWN_CONTEST_LOBBY",
+      "name": "FallarborTown_ContestLobby_Layout",
+      "width": 13,
+      "height": 7,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Contest",
+      "border_filepath": "data/layouts/FallarborTown_ContestLobby/border.bin",
+      "blockdata_filepath": "data/layouts/FallarborTown_ContestLobby/map.bin"
+    },
+    {
+      "id": "LAYOUT_FALLARBOR_TOWN_CONTEST_STAGE",
+      "name": "FallarborTown_ContestStage_Layout",
+      "width": 13,
+      "height": 12,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Contest",
+      "border_filepath": "data/layouts/FallarborTown_ContestStage/border.bin",
+      "blockdata_filepath": "data/layouts/FallarborTown_ContestStage/map.bin"
     }
   ]
 }

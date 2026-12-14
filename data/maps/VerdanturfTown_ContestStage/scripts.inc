@@ -24,6 +24,7 @@ VerdanturfTown_ContestStage_EventScript_Contest::
 	call ContestHall_EventScript_DoContest
 	special ClearLinkContestFlags
 	clearflag FLAG_CONTEST_BEGINNER_ACTIVE
+	clearflag FLAG_CONTEST_SMALL_STAGE_ACTIVE
 	warp MAP_VERDANTURF_TOWN_CONTEST_LOBBY, 5, 4
 	waitstate
 	end

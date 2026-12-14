@@ -1,0 +1,36 @@
+FallarborTown_ContestStage_MapScripts::
+	map_script MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE, FallarborTown_ContestStage_OnWarp
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, FallarborTown_ContestStage_OnFrame
+	map_script MAP_SCRIPT_ON_TRANSITION, FallarborTown_ContestStage_OnTransition
+	map_script MAP_SCRIPT_ON_RESUME, ContestHall_OnResume
+	map_script MAP_SCRIPT_ON_RETURN_TO_FIELD, ContestHall_OnReturn
+	.byte 0
+
+FallarborTown_ContestStage_OnTransition:
+	call ContestHall_EventScript_ReadyContestMusic
+	setvar VAR_TEMP_0, 1
+	call ContestHall_EventScript_AddRandomAudienceMembers
+	end
+
+FallarborTown_ContestStage_OnFrame:
+	map_script_2 VAR_CONTEST_HALL_STATE, 1, FallarborTown_ContestStage_EventScript_Contest
+	.2byte 0
+
+FallarborTown_ContestStage_OnWarp:
+	map_script_2 VAR_CONTEST_HALL_STATE, 1, FallarborTown_ContestStage_EventScript_SetContestObjects
+	.2byte 0
+
+FallarborTown_ContestStage_EventScript_Contest::
+	call ContestHall_EventScript_DoContest
+	special ClearLinkContestFlags
+	clearflag FLAG_CONTEST_BEGINNER_ACTIVE
+	clearflag FLAG_CONTEST_SMALL_STAGE_ACTIVE
+	warp MAP_FALLARBOR_TOWN_CONTEST_LOBBY, 5, 4
+	waitstate
+	end
+
+FallarborTown_ContestStage_EventScript_SetContestObjects::
+	special LoadLinkContestPlayerPalettes
+	hideobjectat LOCALID_PLAYER, MAP_FALLARBOR_TOWN_CONTEST_STAGE
+	call ContestHall_EventScript_CreateAudience
+	end
