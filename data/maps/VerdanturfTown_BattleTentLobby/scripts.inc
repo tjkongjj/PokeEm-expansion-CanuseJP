@@ -4,11 +4,7 @@ VerdanturfTown_BattleTentLobby_MapScripts::
 	map_script MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE, VerdanturfTown_BattleTentLobby_OnWarp
 	.byte 0
 
-@ Entering the Verdanturf venue unlocks the contest TIPS. The contest
-@ venue rank separation is not implemented yet, so this is set in the
-@ Battle Tent lobby that currently occupies the venue building.
 VerdanturfTown_BattleTentLobby_OnTransition:
-	setflag FLAG_ENTERED_VERDANTURF_CONTEST_HALL
 	end
 
 VerdanturfTown_BattleTentLobby_OnWarp:

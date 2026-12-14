@@ -3,8 +3,15 @@ LilycoveCity_ContestLobby_EventScript_SpeakToContestReceptionist::
 	lock
 	faceplayer
 	goto_if_ne VAR_CONTEST_PRIZE_PICKUP, 0, LilycoveCity_ContestLobby_EventScript_PickUpPrize
+	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, LilycoveCity_ContestLobby_EventScript_BeginnerWelcome
 	call_if_set FLAG_RECEIVED_POKEBLOCK_CASE, LilycoveCity_ContestLobby_EventScript_ReceptionWelcome
 	call_if_unset FLAG_RECEIVED_POKEBLOCK_CASE, LilycoveCity_ContestLobby_EventScript_GivePokeblockCase
+	goto LilycoveCity_ContestLobby_EventScript_AskEnterContest
+	end
+
+@ Beginner venue (Verdanturf): no Pokeblock Case is given here.
+LilycoveCity_ContestLobby_EventScript_BeginnerWelcome::
+	msgbox VerdanturfTown_ContestLobby_Text_BeginnerWelcome, MSGBOX_DEFAULT
 	goto LilycoveCity_ContestLobby_EventScript_AskEnterContest
 	end
 
@@ -21,6 +28,7 @@ LilycoveCity_ContestLobby_EventScript_GivePokeblockCase::
 	return
 
 LilycoveCity_ContestLobby_EventScript_PickUpPrize::
+	clearflag FLAG_CONTEST_BEGINNER_ACTIVE
 	msgbox LilycoveCity_ContestLobby_Text_PokemonWonWeHavePrize, MSGBOX_DEFAULT
 	switch VAR_CONTEST_PRIZE_PICKUP
 	case 4, LilycoveCity_ContestLobby_EventScript_GiveLuxuryBallAtCounter
@@ -45,7 +53,7 @@ LilycoveCity_ContestLobby_EventScript_AskEnterContest::
 	waitmessage
 	multichoice 0, 0, MULTI_ENTERINFO, FALSE
 	switch VAR_RESULT
-	case 0, LilycoveCity_ContestLobby_EventScript_ChooseContestRank
+	case 0, LilycoveCity_ContestLobby_EventScript_EnterContestRank
 	case 1, LilycoveCity_ContestLobby_EventScript_ContestInfo
 	case 2, LilycoveCity_ContestLobby_EventScript_CancelEnterContest
 	case MULTI_B_PRESSED, LilycoveCity_ContestLobby_EventScript_CancelEnterContest
@@ -79,6 +87,7 @@ LilycoveCity_ContestLobby_EventScript_ExplainContestRanks::
 	end
 
 LilycoveCity_ContestLobby_EventScript_CancelEnterContest::
+	clearflag FLAG_CONTEST_BEGINNER_ACTIVE
 	msgbox LilycoveCity_ContestLobby_Text_ParticipateAnotherTime, MSGBOX_DEFAULT
 	release
 	end
@@ -93,6 +102,11 @@ LilycoveCity_ContestLobby_EventScript_ChooseContestMon::
 	goto_if_eq VAR_RESULT, CAN_ENTER_CONTEST_HIGH_RANK, LilycoveCity_ContestLobby_EventScript_ConfirmEntryAlreadyWon
 	goto_if_eq VAR_RESULT, CANT_ENTER_CONTEST_EGG, LilycoveCity_ContestLobby_EventScript_CantEnterEgg
 	goto_if_eq VAR_RESULT, CANT_ENTER_CONTEST_FAINTED, LilycoveCity_ContestLobby_EventScript_CantEnterFainted
+	end
+
+LilycoveCity_ContestLobby_EventScript_EnterContestRank::
+	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, LilycoveCity_ContestLobby_EventScript_EnterNormalRank
+	goto LilycoveCity_ContestLobby_EventScript_ChooseContestRank
 	end
 
 LilycoveCity_ContestLobby_EventScript_ChooseContestRank::
@@ -1003,6 +1017,7 @@ ContestHall_EventScript_GiveWinnerPrize::
 	goto_if_eq VAR_CONTEST_TYPE, CONTEST_TYPE_LINK, ContestHall_EventScript_EndLinkContest
 	call ContestHall_EventScript_GiveWinnerBattlePoints
 	call ContestHall_EventScript_CheckShouldSkipPrize
+	call_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_ClearSkipPrize
 	goto_if_set FLAG_TEMP_2, ContestHall_EventScript_SkipPrize
 	lockall
 	msgbox ContestHall_Text_AcceptYourPrize, MSGBOX_DEFAULT
@@ -1028,6 +1043,7 @@ ContestHall_EventScript_GiveWinnerBattlePoints::
 @ Kept separate from ribbon eligibility so repeat wins still award BP.
 ContestHall_EventScript_AddWinnerBattlePoints::
 	setvar VAR_RESULT, 0
+	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_NoBattlePoints
 	goto_if_eq VAR_CONTEST_TYPE, CONTEST_TYPE_LINK, ContestHall_EventScript_NoBattlePoints
 	special GetContestWinnerId
 	goto_if_ne VAR_0x8005, 3, ContestHall_EventScript_NoBattlePoints
@@ -1061,6 +1077,10 @@ ContestHall_EventScript_AddBattlePoints::
 	return
 
 ContestHall_EventScript_NoBattlePoints::
+	return
+
+ContestHall_EventScript_ClearSkipPrize::
+	clearflag FLAG_TEMP_2
 	return
 
 ContestHall_EventScript_SkipPrize::
@@ -1162,6 +1182,7 @@ ContestHall_EventScript_GivePrizeIfWinner::
 	return
 
 ContestHall_EventScript_GiveContestPrizes::
+	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_GiveBeginnerBerry
 	call_if_eq VAR_CONTEST_TYPE, CONTEST_TYPE_NPC_SUPER, ContestHall_EventScript_SetSketchFlag
 	specialvar VAR_RESULT, HasMonWonThisContestBefore
 	goto_if_eq VAR_RESULT, FALSE, ContestHall_EventScript_ReceiveContestRibbon
@@ -1170,6 +1191,85 @@ ContestHall_EventScript_GiveContestPrizes::
 	msgbox ContestHall_Text_CongratsPleaseCompeteAgain, MSGBOX_DEFAULT
 	releaseall
 	return
+
+@ Beginner prize: 1-3 early berries at random, every win. Full bag forfeits it.
+ContestHall_EventScript_GiveBeginnerBerry::
+	random 8
+	switch VAR_RESULT
+	case 0, ContestHall_EventScript_BeginnerBerryOran
+	case 1, ContestHall_EventScript_BeginnerBerrySitrus
+	case 2, ContestHall_EventScript_BeginnerBerryLum
+	case 3, ContestHall_EventScript_BeginnerBerryCheri
+	case 4, ContestHall_EventScript_BeginnerBerryChesto
+	case 5, ContestHall_EventScript_BeginnerBerryPecha
+	case 6, ContestHall_EventScript_BeginnerBerryRawst
+	case 7, ContestHall_EventScript_BeginnerBerryAspear
+	end
+
+ContestHall_EventScript_BeginnerBerryOran::
+	setvar VAR_0x8000, ITEM_ORAN_BERRY
+	goto ContestHall_EventScript_GiveBeginnerBerryCount
+	end
+
+ContestHall_EventScript_BeginnerBerrySitrus::
+	setvar VAR_0x8000, ITEM_SITRUS_BERRY
+	goto ContestHall_EventScript_GiveBeginnerBerryCount
+	end
+
+ContestHall_EventScript_BeginnerBerryLum::
+	setvar VAR_0x8000, ITEM_LUM_BERRY
+	goto ContestHall_EventScript_GiveBeginnerBerryCount
+	end
+
+ContestHall_EventScript_BeginnerBerryCheri::
+	setvar VAR_0x8000, ITEM_CHERI_BERRY
+	goto ContestHall_EventScript_GiveBeginnerBerryCount
+	end
+
+ContestHall_EventScript_BeginnerBerryChesto::
+	setvar VAR_0x8000, ITEM_CHESTO_BERRY
+	goto ContestHall_EventScript_GiveBeginnerBerryCount
+	end
+
+ContestHall_EventScript_BeginnerBerryPecha::
+	setvar VAR_0x8000, ITEM_PECHA_BERRY
+	goto ContestHall_EventScript_GiveBeginnerBerryCount
+	end
+
+ContestHall_EventScript_BeginnerBerryRawst::
+	setvar VAR_0x8000, ITEM_RAWST_BERRY
+	goto ContestHall_EventScript_GiveBeginnerBerryCount
+	end
+
+ContestHall_EventScript_BeginnerBerryAspear::
+	setvar VAR_0x8000, ITEM_ASPEAR_BERRY
+	goto ContestHall_EventScript_GiveBeginnerBerryCount
+	end
+
+ContestHall_EventScript_GiveBeginnerBerryCount::
+	random 3
+	addvar VAR_RESULT, 1
+	copyvar VAR_0x8001, VAR_RESULT
+	bufferitemname STR_VAR_1, VAR_0x8000
+	buffernumberstring STR_VAR_2, VAR_0x8001
+	additem VAR_0x8000, VAR_0x8001
+	goto_if_eq VAR_RESULT, FALSE, ContestHall_EventScript_BeginnerBerryBagFull
+	lockall
+	msgbox ContestHall_Text_ReceivedBeginnerBerry, MSGBOX_DEFAULT
+	releaseall
+	return
+
+ContestHall_EventScript_BeginnerBerryBagFull::
+	lockall
+	msgbox ContestHall_Text_BeginnerBerryBagFull, MSGBOX_DEFAULT
+	releaseall
+	return
+
+ContestHall_Text_ReceivedBeginnerBerry:
+	.string "{JPN}賞品として {STR_VAR_1}を\n{STR_VAR_2}こ もらった!$"
+
+ContestHall_Text_BeginnerBerryBagFull:
+	.string "{JPN}バッグが いっぱいで\n賞品を 受け取れなかった…$"
 
 ContestHall_EventScript_NoRoomForLuxuryBall::
 	lockall

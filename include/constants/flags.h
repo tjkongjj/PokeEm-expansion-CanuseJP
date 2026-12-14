@@ -816,6 +816,7 @@
 #define FLAG_RECEIVED_FIGHTINIUM_Z                    FLAG_UNUSED_0x281
 #define FLAG_TIPS_UNLOCKED                            FLAG_UNUSED_0x282
 #define FLAG_ENTERED_VERDANTURF_CONTEST_HALL          FLAG_UNUSED_0x283
+#define FLAG_CONTEST_BEGINNER_ACTIVE                  FLAG_UNUSED_0x284 // Verdanturf beginner contest in progress
 
 // Compatibility aliases for the verification ROM/debug menu wording.
 #define FLAG_EXPANSION_DEXNAV_DISPLAY                 FLAG_EXPANSION_DEXNAV_GET

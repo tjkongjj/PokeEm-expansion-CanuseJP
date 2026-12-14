@@ -1733,6 +1733,7 @@ static void TrySelectNpcContestGimmick(u8 contestant, enum Move move)
 
     gimmick->selected = CONTEST_GIMMICK_NONE;
     if (!IsContestGimmickEnabled()
+        || FlagGet(FLAG_CONTEST_BEGINNER_ACTIVE)
         || (gLinkContestFlags & LINK_CONTEST_FLAG_IS_LINK)
         || contestant == gContestPlayerMonIndex
         || preset == NULL
@@ -5054,12 +5055,16 @@ static void LoadContestNpcPreset(u8 contestant, u16 opponent, enum ContestCatego
     mon->aiPool_Cute = !!(preset->categories & (1 << CONTEST_CATEGORY_CUTE));
     mon->aiPool_Smart = !!(preset->categories & (1 << CONTEST_CATEGORY_SMART));
     mon->aiPool_Tough = !!(preset->categories & (1 << CONTEST_CATEGORY_TOUGH));
-    mon->cool = mon->aiPool_Cool ? preset->condition : preset->condition / 2;
-    mon->beauty = mon->aiPool_Beauty ? preset->condition : preset->condition / 2;
-    mon->cute = mon->aiPool_Cute ? preset->condition : preset->condition / 2;
-    mon->smart = mon->aiPool_Smart ? preset->condition : preset->condition / 2;
-    mon->tough = mon->aiPool_Tough ? preset->condition : preset->condition / 2;
-    mon->sheen = min(255, preset->condition + 40);
+    // Beginner venue: opponent condition is fixed at the lowest level.
+    {
+        u8 condition = FlagGet(FLAG_CONTEST_BEGINNER_ACTIVE) ? 30 : preset->condition;
+        mon->cool = mon->aiPool_Cool ? condition : condition / 2;
+        mon->beauty = mon->aiPool_Beauty ? condition : condition / 2;
+        mon->cute = mon->aiPool_Cute ? condition : condition / 2;
+        mon->smart = mon->aiPool_Smart ? condition : condition / 2;
+        mon->tough = mon->aiPool_Tough ? condition : condition / 2;
+        mon->sheen = min(255, condition + 40);
+    }
     sContestNpcPresetIds[contestant] = opponent;
 }
 

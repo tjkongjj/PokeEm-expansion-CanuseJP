@@ -295,6 +295,7 @@ ContestHall_EventScript_RandomAudienceScientist1::
 	return
 
 ContestHall_EventScript_CreateAudience::
+	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_CreateBeginnerContestAudience
 	specialvar VAR_RESULT, IsWirelessContest
 	goto_if_eq VAR_RESULT, TRUE, ContestHall_EventScript_CreateWirelessContestAudience
 	switch VAR_CONTEST_TYPE
@@ -303,6 +304,12 @@ ContestHall_EventScript_CreateAudience::
 	case CONTEST_TYPE_NPC_HYPER, ContestHall_EventScript_CreateHyperContestAudience
 	case CONTEST_TYPE_NPC_MASTER, ContestHall_EventScript_CreateMasterContestAudience
 	case CONTEST_TYPE_LINK, ContestHall_EventScript_CreateMasterContestAudience
+	return
+
+@ Verdanturf stage (13x12) audience positions.
+ContestHall_EventScript_CreateBeginnerContestAudience::
+	createvobject OBJ_EVENT_GFX_NINJA_BOY, 20, 2, 2, 3, DIR_SOUTH
+	createvobject OBJ_EVENT_GFX_SCIENTIST_1, 24, 10, 2, 3, DIR_SOUTH
 	return
 
 ContestHall_EventScript_CreateNormalContestAudience::
