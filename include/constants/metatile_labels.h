@@ -1,39 +1,6 @@
 #ifndef GUARD_METATILE_LABELS_H
 #define GUARD_METATILE_LABELS_H
 
-// gTileset_PokevirusDepths / gTileset_PokevirusCore
-#define METATILE_PokevirusDepths_Floor                 0x200
-#define METATILE_PokevirusDepths_RockMass              0x203
-#define METATILE_PokevirusDepths_LadderDown            0x20E
-#define METATILE_PokevirusDepths_LadderUp              0x20F
-#define METATILE_PokevirusDepths_Chain_TopLeft         0x21D
-#define METATILE_PokevirusDepths_Chain_BaseLeft        0x223
-#define METATILE_PokevirusDepths_Chain_BaseRight       0x224
-#define METATILE_PokevirusDepths_Mosaic_First          0x225
-#define METATILE_PokevirusDepths_Mosaic_Last           0x23C
-#define METATILE_PokevirusDepths_BioWall_TopLeft       0x23D
-#define METATILE_PokevirusDepths_BioWall_TopRight      0x23E
-#define METATILE_PokevirusDepths_BioWall_BottomLeft    0x23F
-#define METATILE_PokevirusDepths_BioWall_BottomRight   0x240
-#define METATILE_PokevirusDepths_BioWall_Last          0x24C
-#define METATILE_PokevirusDepths_BioCliff_TopLeft      0x24D
-#define METATILE_PokevirusDepths_BioCliff_North1       0x24E
-#define METATILE_PokevirusDepths_BioCliff_North2       0x24F
-#define METATILE_PokevirusDepths_BioCliff_TopRight     0x250
-#define METATILE_PokevirusDepths_BioCliff_West1        0x251
-#define METATILE_PokevirusDepths_BioCliff_Floor1       0x252
-#define METATILE_PokevirusDepths_BioCliff_Floor2       0x253
-#define METATILE_PokevirusDepths_BioCliff_East1        0x254
-#define METATILE_PokevirusDepths_BioCliff_West2        0x255
-#define METATILE_PokevirusDepths_BioCliff_Floor3       0x256
-#define METATILE_PokevirusDepths_BioCliff_Floor4       0x257
-#define METATILE_PokevirusDepths_BioCliff_East2        0x258
-#define METATILE_PokevirusDepths_BioCliff_BottomLeft   0x259
-#define METATILE_PokevirusDepths_BioCliff_South1       0x25A
-#define METATILE_PokevirusDepths_BioCliff_South2       0x25B
-#define METATILE_PokevirusDepths_BioCliff_BottomRight  0x25C
-#define METATILE_PokevirusDepths_BioCliff_Last         0x25C
-
 // gTileset_BattleArena
 #define METATILE_BattleArena_Door  0x21B
 
@@ -43,20 +10,20 @@
 #define METATILE_BattleDome_Door_PreBattleRoom  0x20A
 
 // gTileset_BattleFrontier
-#define METATILE_BattleFrontier_CorridorOpenDoor_Bottom  0x20F
-#define METATILE_BattleFrontier_CorridorOpenDoor_Top     0x207
-#define METATILE_BattleFrontier_Door_Elevator            0x20E
-#define METATILE_BattleFrontier_Door_MultiCorridor_Left  0x2AD
-#define METATILE_BattleFrontier_Door_MultiCorridor_Right 0x2AE
-#define METATILE_BattleFrontier_Elevator_Bottom0         0x339
-#define METATILE_BattleFrontier_Elevator_Bottom1         0x33A
-#define METATILE_BattleFrontier_Elevator_Bottom2         0x33B
-#define METATILE_BattleFrontier_Elevator_Mid0            0x331
-#define METATILE_BattleFrontier_Elevator_Mid1            0x332
-#define METATILE_BattleFrontier_Elevator_Mid2            0x333
-#define METATILE_BattleFrontier_Elevator_Top0            0x329
-#define METATILE_BattleFrontier_Elevator_Top1            0x32A
-#define METATILE_BattleFrontier_Elevator_Top2            0x32B
+#define METATILE_BattleFrontier_CorridorOpenDoor_Bottom   0x20F
+#define METATILE_BattleFrontier_CorridorOpenDoor_Top      0x207
+#define METATILE_BattleFrontier_Door_Elevator             0x20E
+#define METATILE_BattleFrontier_Door_MultiCorridor_Left   0x2AD
+#define METATILE_BattleFrontier_Door_MultiCorridor_Right  0x2AE
+#define METATILE_BattleFrontier_Elevator_Bottom0          0x339
+#define METATILE_BattleFrontier_Elevator_Bottom1          0x33A
+#define METATILE_BattleFrontier_Elevator_Bottom2          0x33B
+#define METATILE_BattleFrontier_Elevator_Mid0             0x331
+#define METATILE_BattleFrontier_Elevator_Mid1             0x332
+#define METATILE_BattleFrontier_Elevator_Mid2             0x333
+#define METATILE_BattleFrontier_Elevator_Top0             0x329
+#define METATILE_BattleFrontier_Elevator_Top1             0x32A
+#define METATILE_BattleFrontier_Elevator_Top2             0x32B
 
 // gTileset_BattleFrontierOutsideEast
 #define METATILE_BattleFrontierOutsideEast_Door              0x3FC
@@ -363,39 +330,6 @@
 #define METATILE_Lavaridge_NormalGrass          0x206
 #define METATILE_Lavaridge_RockWall             0x274
 
-// gTileset_PartyBath
-#define METATILE_PartyBath_WoodenDeck           0x3CC
-#define METATILE_PartyBath_IndoorBorder         0x3CD
-#define METATILE_PartyBath_GalleryWallTop       0x3CE
-#define METATILE_PartyBath_GalleryWall          0x3CF
-#define METATILE_PartyBath_GalleryWallFoot      0x3D0
-#define METATILE_PartyBath_ExitTopLeft          0x3D1
-#define METATILE_PartyBath_ExitTop              0x3D2
-#define METATILE_PartyBath_ExitTopRight         0x3D3
-#define METATILE_PartyBath_ExitBottomLeft       0x3D4
-#define METATILE_PartyBath_ExitBottom           0x3D5
-#define METATILE_PartyBath_ExitBottomRight      0x3D6
-#define METATILE_PartyBath_PoolTopLeft          0x3D7
-#define METATILE_PartyBath_PoolTop              0x3D8
-#define METATILE_PartyBath_PoolTopRight         0x3D9
-#define METATILE_PartyBath_PoolLeft             0x3DA
-#define METATILE_PartyBath_PoolRight            0x3DB
-#define METATILE_PartyBath_PoolBottomLeft       0x3DC
-#define METATILE_PartyBath_PoolBottom           0x3DD
-#define METATILE_PartyBath_PoolBottomRight      0x3DE
-#define METATILE_PartyBath_EmptyFrame_Left       0x3C0
-#define METATILE_PartyBath_EmptyFrame_Right      0x3C1
-#define METATILE_PartyBath_CoolPainting_Left     0x3C2
-#define METATILE_PartyBath_CoolPainting_Right    0x3C3
-#define METATILE_PartyBath_BeautyPainting_Left   0x3C4
-#define METATILE_PartyBath_BeautyPainting_Right  0x3C5
-#define METATILE_PartyBath_CutePainting_Left     0x3C6
-#define METATILE_PartyBath_CutePainting_Right    0x3C7
-#define METATILE_PartyBath_SmartPainting_Left    0x3C8
-#define METATILE_PartyBath_SmartPainting_Right   0x3C9
-#define METATILE_PartyBath_ToughPainting_Left    0x3CA
-#define METATILE_PartyBath_ToughPainting_Right   0x3CB
-
 // gTileset_LavenderTown
 #define METATILE_LavenderTown_Door  0x2A2
 
@@ -526,6 +460,39 @@
 #define METATILE_PalletTown_Door         0x2A3
 #define METATILE_PalletTown_OaksLabDoor  0x2AC
 
+// gTileset_PartyBath
+#define METATILE_PartyBath_BeautyPainting_Left   0x3C4
+#define METATILE_PartyBath_BeautyPainting_Right  0x3C5
+#define METATILE_PartyBath_CoolPainting_Left     0x3C2
+#define METATILE_PartyBath_CoolPainting_Right    0x3C3
+#define METATILE_PartyBath_CutePainting_Left     0x3C6
+#define METATILE_PartyBath_CutePainting_Right    0x3C7
+#define METATILE_PartyBath_EmptyFrame_Left       0x3C0
+#define METATILE_PartyBath_EmptyFrame_Right      0x3C1
+#define METATILE_PartyBath_ExitBottom            0x3D5
+#define METATILE_PartyBath_ExitBottomLeft        0x3D4
+#define METATILE_PartyBath_ExitBottomRight       0x3D6
+#define METATILE_PartyBath_ExitTop               0x3D2
+#define METATILE_PartyBath_ExitTopLeft           0x3D1
+#define METATILE_PartyBath_ExitTopRight          0x3D3
+#define METATILE_PartyBath_GalleryWall           0x3CF
+#define METATILE_PartyBath_GalleryWallFoot       0x3D0
+#define METATILE_PartyBath_GalleryWallTop        0x3CE
+#define METATILE_PartyBath_IndoorBorder          0x3CD
+#define METATILE_PartyBath_PoolBottom            0x3DD
+#define METATILE_PartyBath_PoolBottomLeft        0x3DC
+#define METATILE_PartyBath_PoolBottomRight       0x3DE
+#define METATILE_PartyBath_PoolLeft              0x3DA
+#define METATILE_PartyBath_PoolRight             0x3DB
+#define METATILE_PartyBath_PoolTop               0x3D8
+#define METATILE_PartyBath_PoolTopLeft           0x3D7
+#define METATILE_PartyBath_PoolTopRight          0x3D9
+#define METATILE_PartyBath_SmartPainting_Left    0x3C8
+#define METATILE_PartyBath_SmartPainting_Right   0x3C9
+#define METATILE_PartyBath_ToughPainting_Left    0x3CA
+#define METATILE_PartyBath_ToughPainting_Right   0x3CB
+#define METATILE_PartyBath_WoodenDeck            0x3CC
+
 // gTileset_Petalburg
 #define METATILE_Petalburg_Door_BirchsLab   0x249
 #define METATILE_Petalburg_Door_Littleroot  0x248
@@ -645,6 +612,39 @@
 #define METATILE_PokemonMansion_Wall_EndCap_Basement                     0x2B0
 #define METATILE_PokemonMansion_Wall_EndPost_Bottom                      0x2AD
 #define METATILE_PokemonMansion_Wall_EndPost_Mid                         0x2A5
+
+// gTileset_PokevirusDepths
+#define METATILE_PokevirusDepths_BioCliff_BottomLeft   0x259
+#define METATILE_PokevirusDepths_BioCliff_BottomRight  0x25C
+#define METATILE_PokevirusDepths_BioCliff_East1        0x254
+#define METATILE_PokevirusDepths_BioCliff_East2        0x258
+#define METATILE_PokevirusDepths_BioCliff_Floor1       0x252
+#define METATILE_PokevirusDepths_BioCliff_Floor2       0x253
+#define METATILE_PokevirusDepths_BioCliff_Floor3       0x256
+#define METATILE_PokevirusDepths_BioCliff_Floor4       0x257
+#define METATILE_PokevirusDepths_BioCliff_Last         0x25C
+#define METATILE_PokevirusDepths_BioCliff_North1       0x24E
+#define METATILE_PokevirusDepths_BioCliff_North2       0x24F
+#define METATILE_PokevirusDepths_BioCliff_South1       0x25A
+#define METATILE_PokevirusDepths_BioCliff_South2       0x25B
+#define METATILE_PokevirusDepths_BioCliff_TopLeft      0x24D
+#define METATILE_PokevirusDepths_BioCliff_TopRight     0x250
+#define METATILE_PokevirusDepths_BioCliff_West1        0x251
+#define METATILE_PokevirusDepths_BioCliff_West2        0x255
+#define METATILE_PokevirusDepths_BioWall_BottomLeft    0x23F
+#define METATILE_PokevirusDepths_BioWall_BottomRight   0x240
+#define METATILE_PokevirusDepths_BioWall_Last          0x24C
+#define METATILE_PokevirusDepths_BioWall_TopLeft       0x23D
+#define METATILE_PokevirusDepths_BioWall_TopRight      0x23E
+#define METATILE_PokevirusDepths_Chain_BaseLeft        0x223
+#define METATILE_PokevirusDepths_Chain_BaseRight       0x224
+#define METATILE_PokevirusDepths_Chain_TopLeft         0x21D
+#define METATILE_PokevirusDepths_Floor                 0x200
+#define METATILE_PokevirusDepths_LadderDown            0x20E
+#define METATILE_PokevirusDepths_LadderUp              0x20F
+#define METATILE_PokevirusDepths_Mosaic_First          0x225
+#define METATILE_PokevirusDepths_Mosaic_Last           0x23C
+#define METATILE_PokevirusDepths_RockMass              0x203
 
 // gTileset_Rustboro
 #define METATILE_Rustboro_Door_Gray  0x21F
