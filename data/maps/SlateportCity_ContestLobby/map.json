@@ -142,21 +142,21 @@
       "y": 1,
       "elevation": 0,
       "dest_map": "MAP_SLATEPORT_CITY_CONTEST_STAGE",
-      "dest_warp_id": "1"
+      "dest_warp_id": "0"
     },
     {
       "x": 0,
       "y": 1,
       "elevation": 0,
       "dest_map": "MAP_SLATEPORT_CITY_CONTEST_STAGE",
-      "dest_warp_id": "1"
+      "dest_warp_id": "0"
     },
     {
       "x": 2,
       "y": 1,
       "elevation": 0,
       "dest_map": "MAP_SLATEPORT_CITY_CONTEST_STAGE",
-      "dest_warp_id": "1"
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],

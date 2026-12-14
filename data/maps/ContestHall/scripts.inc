@@ -295,6 +295,7 @@ ContestHall_EventScript_RandomAudienceScientist1::
 	return
 
 ContestHall_EventScript_CreateAudience::
+	goto_if_set FLAG_CONTEST_SUPER_RANK_ACTIVE, ContestHall_EventScript_CreateSlateportContestAudience
 	goto_if_set FLAG_CONTEST_SMALL_STAGE_ACTIVE, ContestHall_EventScript_CreateBeginnerContestAudience
 	specialvar VAR_RESULT, IsWirelessContest
 	goto_if_eq VAR_RESULT, TRUE, ContestHall_EventScript_CreateWirelessContestAudience
@@ -310,6 +311,21 @@ ContestHall_EventScript_CreateAudience::
 ContestHall_EventScript_CreateBeginnerContestAudience::
 	createvobject OBJ_EVENT_GFX_NINJA_BOY, 20, 2, 2, 3, DIR_SOUTH
 	createvobject OBJ_EVENT_GFX_SCIENTIST_1, 24, 10, 2, 3, DIR_SOUTH
+	return
+
+@ Slateport stage is the vanilla RS hall (21x18): audience stands in
+@ the side corridors and along the top, clear of the stage (x6-14).
+ContestHall_EventScript_CreateSlateportContestAudience::
+	createvobject OBJ_EVENT_GFX_BEAUTY, 0, 1, 7, 3, DIR_EAST
+	createvobject OBJ_EVENT_GFX_MAN_5, 1, 1, 8, 3, DIR_EAST
+	createvobject OBJ_EVENT_GFX_HIKER, 2, 1, 11, 3, DIR_EAST
+	createvobject OBJ_EVENT_GFX_SCIENTIST_1, 3, 1, 12, 3, DIR_EAST
+	createvobject OBJ_EVENT_GFX_NINJA_BOY, 10, 19, 7, 3, DIR_WEST
+	createvobject OBJ_EVENT_GFX_WOMAN_2, 11, 19, 8, 3, DIR_WEST
+	createvobject OBJ_EVENT_GFX_WOMAN_3, 12, 19, 11, 3, DIR_WEST
+	createvobject OBJ_EVENT_GFX_LITTLE_GIRL, 13, 19, 12, 3, DIR_WEST
+	createvobject OBJ_EVENT_GFX_LASS, 20, 5, 4, 3, DIR_SOUTH
+	createvobject OBJ_EVENT_GFX_SCIENTIST_1, 24, 15, 4, 3, DIR_SOUTH
 	return
 
 ContestHall_EventScript_CreateNormalContestAudience::

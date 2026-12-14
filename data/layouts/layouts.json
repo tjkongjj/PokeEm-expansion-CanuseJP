@@ -5167,9 +5167,9 @@
     {
       "id": "LAYOUT_SLATEPORT_CITY_CONTEST_STAGE",
       "name": "SlateportCity_ContestStage_Layout",
-      "width": 15,
-      "height": 11,
-      "primary_tileset": "gTileset_General",
+      "width": 21,
+      "height": 18,
+      "primary_tileset": "gTileset_Building",
       "secondary_tileset": "gTileset_Contest",
       "border_filepath": "data/layouts/SlateportCity_ContestStage/border.bin",
       "blockdata_filepath": "data/layouts/SlateportCity_ContestStage/map.bin"

@@ -21,7 +21,7 @@ SlateportCity_ContestLobby_EventScript_Receptionist::
 	call LilycoveCity_ContestLobby_EventScript_SetPlayerGfx
 	setvar VAR_CONTEST_TYPE, CONTEST_TYPE_NPC_SUPER
 	setflag FLAG_ENTERED_CONTEST
-	setwarp MAP_SLATEPORT_CITY_CONTEST_STAGE, 7, 5
+	setwarp MAP_SLATEPORT_CITY_CONTEST_STAGE, 10, 10
 	special DoContestHallWarp
 	end
 
