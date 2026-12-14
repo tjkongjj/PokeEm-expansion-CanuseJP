@@ -43,6 +43,10 @@ FallarborTown_EventScript_BattleTentSign::
 	msgbox FallarborTown_Text_BattleTentSign, MSGBOX_SIGN
 	end
 
+FallarborTown_EventScript_ContestHallSign::
+	msgbox FallarborTown_Text_ContestHallSign, MSGBOX_SIGN
+	end
+
 FallarborTown_EventScript_TownSign::
 	msgbox FallarborTown_Text_TownSign, MSGBOX_SIGN
 	end
@@ -68,6 +72,9 @@ FallarborTown_Text_HaveYouChallengedFlannery:
 
 FallarborTown_Text_BattleTentSign:
 	.string "バトルテント ハジツゲタウン 会場\n集え! 最強 チーム$"
+
+FallarborTown_Text_ContestHallSign:
+	.string "ポケモンコンテスト ハジツゲタウン 会場\nノーマルランク 開催中!$"
 
 FallarborTown_Text_TownSign:
 	.string "ここは ハジツゲ タウン\n小さな 畑が ある 農村$"
