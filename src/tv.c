@@ -1332,7 +1332,13 @@ static void InterviewAfter_BravoTrainerPokemonProfile(void)
 
 void BravoTrainerPokemonProfile_BeforeInterview1(enum Move move)
 {
-    TVShow *show = &gSaveBlock1Ptr->tvShows[LAST_TVSHOW_IDX];
+    TVShow *show;
+
+    // Beginner contests are not covered on TV.
+    if (FlagGet(FLAG_CONTEST_BEGINNER_ACTIVE))
+        return;
+
+    show = &gSaveBlock1Ptr->tvShows[LAST_TVSHOW_IDX];
     InterviewBefore_BravoTrainerPkmnProfile();
     sCurTVShowSlot = FindFirstEmptyNormalTVShowSlot(gSaveBlock1Ptr->tvShows);
     if (sCurTVShowSlot != -1)
@@ -1345,7 +1351,13 @@ void BravoTrainerPokemonProfile_BeforeInterview1(enum Move move)
 
 void BravoTrainerPokemonProfile_BeforeInterview2(u8 contestStandingPlace)
 {
-    TVShow *show = &gSaveBlock1Ptr->tvShows[LAST_TVSHOW_IDX];
+    TVShow *show;
+
+    // Beginner contests are not covered on TV.
+    if (FlagGet(FLAG_CONTEST_BEGINNER_ACTIVE))
+        return;
+
+    show = &gSaveBlock1Ptr->tvShows[LAST_TVSHOW_IDX];
     sCurTVShowSlot = FindFirstEmptyNormalTVShowSlot(gSaveBlock1Ptr->tvShows);
     if (sCurTVShowSlot != -1)
     {

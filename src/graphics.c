@@ -1869,6 +1869,7 @@ const u8 gBagMenuHMIcon_Gfx[] = INCGFX_U8("graphics/bag/hm.png", ".4bpp");
 // contest results screen
 
 const u16 gContestResultsTitle_Normal_Tilemap[] = INCBIN_U16("build/extracted_contest/contest/results_screen/title_normal.bin");
+const u8 gContestResultsTitle_Beginner_Gfx[] = INCGFX_U8("graphics/contest/results_screen/title_beginner.png", ".4bpp");
 const u16 gContestResultsTitle_Super_Tilemap[] = INCBIN_U16("build/extracted_contest/contest/results_screen/title_super.bin");
 const u16 gContestResultsTitle_Hyper_Tilemap[] = INCBIN_U16("build/extracted_contest/contest/results_screen/title_hyper.bin");
 const u16 gContestResultsTitle_Master_Tilemap[] = INCBIN_U16("build/extracted_contest/contest/results_screen/title_master.bin");

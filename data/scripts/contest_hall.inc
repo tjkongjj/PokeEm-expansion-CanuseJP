@@ -82,7 +82,13 @@ LilycoveCity_ContestLobby_EventScript_ExplainContestTypes::
 	end
 
 LilycoveCity_ContestLobby_EventScript_ExplainContestRanks::
+	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, LilycoveCity_ContestLobby_EventScript_ExplainBeginnerRank
 	msgbox LilycoveCity_ContestLobby_Text_ExplainContestRanks, MSGBOX_DEFAULT
+	goto LilycoveCity_ContestLobby_EventScript_ContestInfo
+	end
+
+LilycoveCity_ContestLobby_EventScript_ExplainBeginnerRank::
+	msgbox LilycoveCity_ContestLobby_Text_ExplainBeginnerRank, MSGBOX_DEFAULT
 	goto LilycoveCity_ContestLobby_EventScript_ContestInfo
 	end
 
@@ -228,7 +234,12 @@ ContestHall_EventScript_GetContestRankStringId::
 	return
 
 ContestHall_EventScript_GetNormalStringId::
+	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_GetBeginnerStringId
 	setvar VAR_0x8009, STDSTRING_NORMAL
+	return
+
+ContestHall_EventScript_GetBeginnerStringId::
+	setvar VAR_0x8009, STDSTRING_BEGINNER
 	return
 
 ContestHall_EventScript_GetSuperStringId::
@@ -1529,6 +1540,9 @@ LilycoveCity_ContestLobby_Text_ExplainContestTypes:
 
 LilycoveCity_ContestLobby_Text_ExplainContestRanks:
 	.string "{JPN}ポケモンコンテスト には\nノーマルランク スーパーランク\lハイパーランク そしてマスターランク\lという 4つの ランクが あります\pノーマルランク には すべての\nポケモンが でることが できます\pノーマルランクで 優勝 できた\nポケモンは 同じ 種類の\lスーパーランクの コンテストに でられます\p同じように スーパーで 優勝 すれば\nハイパーに ハイパーで 優勝 すれば\lマスターランクに でられるのです\pマスターランクで 優勝 した\nポケモンは なんどでも マスターランクの\lコンテストに でる ことが できます$"
+
+LilycoveCity_ContestLobby_Text_ExplainBeginnerRank:
+	.string "{JPN}こちらは ビギナーランクの\n会場です!\pビギナーランクには すべての\nポケモンが 出ることが 出来ます\p優勝すると きのみが\nもらえますよ!$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichRank:
 	.string "{JPN}どの ランクに 参加 しますか?$"

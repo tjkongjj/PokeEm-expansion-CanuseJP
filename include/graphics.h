@@ -3305,6 +3305,7 @@ extern const u32 gContestResults_Bg_Tilemap[];
 extern const u16 gContestResults_Pal[];
 extern const u16 gContestResultsTitle_Link_Tilemap[];
 extern const u16 gContestResultsTitle_Normal_Tilemap[];
+extern const u8 gContestResultsTitle_Beginner_Gfx[];
 extern const u16 gContestResultsTitle_Super_Tilemap[];
 extern const u16 gContestResultsTitle_Hyper_Tilemap[];
 extern const u16 gContestResultsTitle_Master_Tilemap[];

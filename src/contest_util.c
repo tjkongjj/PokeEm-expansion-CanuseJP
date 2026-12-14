@@ -655,10 +655,18 @@ static void Task_ShowContestResults(u8 taskId)
             if (gContestFinalStandings[gContestPlayerMonIndex] == 0)
                 IncrementGameStat(GAME_STAT_WON_CONTEST);
 
-            SaveContestWinner(gSpecialVar_ContestRank); // Save for lobby painting
-            SaveContestWinner(CONTEST_SAVE_FOR_ARTIST);
-            gCurContestWinnerIsForArtist = TRUE;
-            gCurContestWinnerSaveIdx = GetContestWinnerSaveIdx(CONTEST_SAVE_FOR_ARTIST, FALSE);
+            if (!FlagGet(FLAG_CONTEST_BEGINNER_ACTIVE))
+            {
+                SaveContestWinner(gSpecialVar_ContestRank); // Save for lobby painting
+                SaveContestWinner(CONTEST_SAVE_FOR_ARTIST);
+                gCurContestWinnerIsForArtist = TRUE;
+                gCurContestWinnerSaveIdx = GetContestWinnerSaveIdx(CONTEST_SAVE_FOR_ARTIST, FALSE);
+            }
+            else
+            {
+                // Beginner contests get no lobby painting or artist sketch.
+                gCurContestWinnerIsForArtist = FALSE;
+            }
             TryGainNewFanFromCounter(FANCOUNTER_FINISHED_CONTEST);
             gTasks[taskId].func = Task_AnnouncePreliminaryResults;
         }
@@ -1392,6 +1400,18 @@ static void LoadContestResultsTitleBarTilemaps(void)
     {
         CopyToBgTilemapBufferRect(2, gContestResultsTitle_Link_Tilemap, 5, 1, 8, 2);
         x = 14;
+    }
+    else if (FlagGet(FLAG_CONTEST_BEGINNER_ACTIVE))
+    {
+        // Beginner label tiles are loaded into a free tile range
+        // (results tiles use 0-255, mon icons 512-575, windows 770+).
+        static const u16 sBeginnerTilemap[16] =
+        {
+            700, 701, 702, 703, 704, 705, 706, 707,
+            708, 709, 710, 711, 712, 713, 714, 715,
+        };
+        LoadBgTiles(2, gContestResultsTitle_Beginner_Gfx, 16 * TILE_SIZE_4BPP, 700);
+        CopyToBgTilemapBufferRect(2, sBeginnerTilemap, 5, 1, 8, 2);
     }
     else if (gSpecialVar_ContestRank == CONTEST_RANK_NORMAL)
     {
