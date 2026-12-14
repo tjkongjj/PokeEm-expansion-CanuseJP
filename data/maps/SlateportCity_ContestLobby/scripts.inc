@@ -148,19 +148,19 @@ SlateportCity_ContestLobby_EventScript_Woman::
 	end
 
 SlateportCity_ContestLobby_Text_UseBerryBlenderSolo:
-	.string "{JPN}きのみブレンダーを\\n使いますか?$"
+	.string "{JPN}きのみブレンダーを\n使いますか?$"
 
 SlateportCity_ContestLobby_Text_Man:
-	.string "{JPN}ここは スーパーランクの\\n会場だ\\pノーマルで 優勝した\\nポケモンが 集まるんだよ!$"
+	.string "{JPN}ここは スーパーランクの\n会場だ\pノーマルで 優勝した\nポケモンが 集まるんだよ!$"
 
 SlateportCity_ContestLobby_Text_Girl:
-	.string "{JPN}ポロックを あげると\\nコンディションが 上がるよ!$"
+	.string "{JPN}ポロックを あげると\nコンディションが 上がるよ!$"
 
 SlateportCity_ContestLobby_Text_Boy:
 	.string "{JPN}早く 混ぜようぜ!!$"
 
 SlateportCity_ContestLobby_Text_LittleGirl:
-	.string "{JPN}ポロックケースは\\n受付で もらえるよ!$"
+	.string "{JPN}ポロックケースは\n受付で もらえるよ!$"
 
 SlateportCity_ContestLobby_Text_Woman:
-	.string "{JPN}壁には 優勝した ポケモンの\\n絵が かざってあるのよ$"
+	.string "{JPN}壁には 優勝した ポケモンの\n絵が かざってあるのよ$"
