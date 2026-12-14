@@ -258,6 +258,10 @@ SlateportCity_EventScript_BattleTentSign::
 	msgbox SlateportCity_Text_BattleTentSign, MSGBOX_SIGN
 	end
 
+SlateportCity_EventScript_ContestHallSign::
+	msgbox SlateportCity_Text_ContestHallSign, MSGBOX_SIGN
+	end
+
 SlateportCity_EventScript_SternsShipyardSign::
 	lockall
 	goto_if_set FLAG_SYS_GAME_CLEAR, SlateportCity_EventScript_SternsShipyardFerryComplete
@@ -1196,6 +1200,9 @@ SlateportCity_Text_PleaseComeWithMe:
 SlateportCity_Text_BattleTentSign:
 	.string "バトルテント カイナシティ 会場\n探せ! 最強 ポケモン"
 	.string "$"
+
+SlateportCity_Text_ContestHallSign:
+	.string "ポケモンコンテスト カイナシティ 会場\nスーパーランク 開催中!$"
 
 SlateportCity_Text_SternsShipyardWantedSign:
 	.string "「クスノキ 造船所」\p波を 自在に 操る 船乗り\n大募集 してます!"
