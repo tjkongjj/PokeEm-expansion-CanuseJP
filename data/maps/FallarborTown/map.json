@@ -3,7 +3,6 @@
   "name": "FallarborTown",
   "layout": "LAYOUT_FALLARBOR_TOWN",
   "music": "MUS_FALLARBOR",
-  "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_FALLARBOR_TOWN",
   "requires_flash": false,
   "weather": "WEATHER_SUNNY",
@@ -16,12 +15,12 @@
   "connections": [
     {
       "map": "MAP_ROUTE114",
-      "offset": 0,
+      "offset": 3,
       "direction": "left"
     },
     {
       "map": "MAP_ROUTE113",
-      "offset": 0,
+      "offset": 3,
       "direction": "right"
     }
   ],
@@ -29,7 +28,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_GIRL_1",
       "x": 8,
-      "y": 11,
+      "y": 14,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -42,7 +41,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_EXPERT_M",
       "x": 11,
-      "y": 9,
+      "y": 12,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_WANDER_LEFT_AND_RIGHT",
       "movement_range_x": 1,
@@ -55,7 +54,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_GENTLEMAN",
       "x": 11,
-      "y": 15,
+      "y": 17,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_WANDER_UP_AND_DOWN",
       "movement_range_x": 1,
@@ -68,7 +67,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_AZURILL",
       "x": 8,
-      "y": 12,
+      "y": 15,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -82,35 +81,35 @@
   "warp_events": [
     {
       "x": 15,
-      "y": 15,
+      "y": 18,
       "elevation": 0,
       "dest_map": "MAP_FALLARBOR_TOWN_MART",
       "dest_warp_id": "0"
     },
     {
-      "x": 8,
-      "y": 7,
+      "x": 5,
+      "y": 5,
       "elevation": 0,
       "dest_map": "MAP_FALLARBOR_TOWN_BATTLE_TENT_LOBBY",
       "dest_warp_id": "0"
     },
     {
       "x": 14,
-      "y": 7,
+      "y": 10,
       "elevation": 0,
       "dest_map": "MAP_FALLARBOR_TOWN_POKEMON_CENTER_1F",
       "dest_warp_id": "0"
     },
     {
       "x": 6,
-      "y": 17,
+      "y": 20,
       "elevation": 0,
       "dest_map": "MAP_FALLARBOR_TOWN_COZMOS_HOUSE",
       "dest_warp_id": "0"
     },
     {
       "x": 1,
-      "y": 6,
+      "y": 9,
       "elevation": 0,
       "dest_map": "MAP_FALLARBOR_TOWN_MOVE_RELEARNERS_HOUSE",
       "dest_warp_id": "0"
@@ -121,7 +120,7 @@
     {
       "type": "sign",
       "x": 16,
-      "y": 15,
+      "y": 18,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "Common_EventScript_ShowPokemartSign"
@@ -129,7 +128,7 @@
     {
       "type": "sign",
       "x": 15,
-      "y": 7,
+      "y": 10,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "Common_EventScript_ShowPokemonCenterSign"
@@ -137,7 +136,7 @@
     {
       "type": "sign",
       "x": 6,
-      "y": 8,
+      "y": 6,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "FallarborTown_EventScript_BattleTentSign"
@@ -145,7 +144,7 @@
     {
       "type": "sign",
       "x": 16,
-      "y": 7,
+      "y": 10,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "Common_EventScript_ShowPokemonCenterSign"
@@ -153,7 +152,7 @@
     {
       "type": "sign",
       "x": 10,
-      "y": 11,
+      "y": 14,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "FallarborTown_EventScript_TownSign"
@@ -161,7 +160,7 @@
     {
       "type": "sign",
       "x": 17,
-      "y": 15,
+      "y": 18,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "Common_EventScript_ShowPokemartSign"
@@ -169,7 +168,7 @@
     {
       "type": "sign",
       "x": 3,
-      "y": 7,
+      "y": 10,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "FallarborTown_EventScript_MoveTutorSign"
@@ -177,10 +176,11 @@
     {
       "type": "hidden_item",
       "x": 2,
-      "y": 15,
+      "y": 18,
       "elevation": 3,
       "item": "ITEM_NUGGET",
       "flag": "FLAG_HIDDEN_ITEM_FALLARBOR_TOWN_NUGGET"
     }
-  ]
+  ],
+  "region": "REGION_HOENN"
 }
