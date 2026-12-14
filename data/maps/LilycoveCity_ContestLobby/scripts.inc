@@ -419,6 +419,7 @@ LilycoveCity_ContestLobby_EventScript_ContestReceptionist::
 	clearflag FLAG_CONTEST_BEGINNER_ACTIVE
 	clearflag FLAG_CONTEST_SMALL_STAGE_ACTIVE
 	clearflag FLAG_CONTEST_SUPER_RANK_ACTIVE
+	clearflag FLAG_CONTEST_HYPER_RANK_ACTIVE
 	specialvar VAR_RESULT, IsContestDebugActive  @ Always FALSE
 	goto_if_eq VAR_RESULT, TRUE, LilycoveCity_ContestLobby_EventScript_SetDebug
 	call LilycoveCity_ContestLobby_EventScript_SpeakToContestReceptionist
@@ -718,6 +719,13 @@ LilycoveCity_ContestLobby_EventScript_FaceOriginalDirection::
 	release
 	end
 
+@ Frontier link reception: the hyper-rank flag belongs to the
+@ Lilycove venue, so clear it before the shared script.
+LilycoveCity_ContestLobby_EventScript_LinkContestReceptionistFrontier::
+	clearflag FLAG_CONTEST_HYPER_RANK_ACTIVE
+	goto LilycoveCity_ContestLobby_EventScript_LinkContestReceptionist
+	end
+
 LilycoveCity_ContestLobby_EventScript_LinkContestReceptionist::
 	special ClearLinkContestFlags
 	lock
@@ -803,6 +811,7 @@ LilycoveCity_ContestLobby_EventScript_ExplainGMode::
 	end
 
 LilycoveCity_ContestLobby_EventScript_CancelLinkContest::
+	clearflag FLAG_CONTEST_HYPER_RANK_ACTIVE
 	special CloseLink
 	msgbox LilycoveCity_ContestLobby_Text_ParticipateAnotherTime, MSGBOX_DEFAULT
 	release

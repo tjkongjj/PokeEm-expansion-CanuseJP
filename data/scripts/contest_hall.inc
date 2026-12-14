@@ -31,6 +31,7 @@ LilycoveCity_ContestLobby_EventScript_PickUpPrize::
 	clearflag FLAG_CONTEST_BEGINNER_ACTIVE
 	clearflag FLAG_CONTEST_SMALL_STAGE_ACTIVE
 	clearflag FLAG_CONTEST_SUPER_RANK_ACTIVE
+	clearflag FLAG_CONTEST_HYPER_RANK_ACTIVE
 	msgbox LilycoveCity_ContestLobby_Text_PokemonWonWeHavePrize, MSGBOX_DEFAULT
 	switch VAR_CONTEST_PRIZE_PICKUP
 	case 4, LilycoveCity_ContestLobby_EventScript_GiveLuxuryBallAtCounter
@@ -86,6 +87,7 @@ LilycoveCity_ContestLobby_EventScript_ExplainContestTypes::
 LilycoveCity_ContestLobby_EventScript_ExplainContestRanks::
 	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, LilycoveCity_ContestLobby_EventScript_ExplainBeginnerRank
 	goto_if_set FLAG_CONTEST_SUPER_RANK_ACTIVE, LilycoveCity_ContestLobby_EventScript_ExplainSuperRank
+	goto_if_set FLAG_CONTEST_HYPER_RANK_ACTIVE, LilycoveCity_ContestLobby_EventScript_ExplainHyperRank
 	goto_if_set FLAG_CONTEST_SMALL_STAGE_ACTIVE, LilycoveCity_ContestLobby_EventScript_ExplainNormalRank
 	msgbox LilycoveCity_ContestLobby_Text_ExplainContestRanks, MSGBOX_DEFAULT
 	goto LilycoveCity_ContestLobby_EventScript_ContestInfo
@@ -106,10 +108,16 @@ LilycoveCity_ContestLobby_EventScript_ExplainSuperRank::
 	goto LilycoveCity_ContestLobby_EventScript_ContestInfo
 	end
 
+LilycoveCity_ContestLobby_EventScript_ExplainHyperRank::
+	msgbox LilycoveCity_ContestLobby_Text_ExplainHyperRank, MSGBOX_DEFAULT
+	goto LilycoveCity_ContestLobby_EventScript_ContestInfo
+	end
+
 LilycoveCity_ContestLobby_EventScript_CancelEnterContest::
 	clearflag FLAG_CONTEST_BEGINNER_ACTIVE
 	clearflag FLAG_CONTEST_SMALL_STAGE_ACTIVE
 	clearflag FLAG_CONTEST_SUPER_RANK_ACTIVE
+	clearflag FLAG_CONTEST_HYPER_RANK_ACTIVE
 	msgbox LilycoveCity_ContestLobby_Text_ParticipateAnotherTime, MSGBOX_DEFAULT
 	release
 	end
@@ -128,6 +136,7 @@ LilycoveCity_ContestLobby_EventScript_ChooseContestMon::
 
 LilycoveCity_ContestLobby_EventScript_EnterContestRank::
 	goto_if_set FLAG_CONTEST_SUPER_RANK_ACTIVE, LilycoveCity_ContestLobby_EventScript_EnterSuperRank
+	goto_if_set FLAG_CONTEST_HYPER_RANK_ACTIVE, LilycoveCity_ContestLobby_EventScript_EnterHyperRank
 	goto_if_set FLAG_CONTEST_SMALL_STAGE_ACTIVE, LilycoveCity_ContestLobby_EventScript_EnterNormalRank
 	goto LilycoveCity_ContestLobby_EventScript_ChooseContestRank
 	end
@@ -1227,6 +1236,7 @@ ContestHall_EventScript_SetSketchFlag::
 	return
 
 ContestHall_EventScript_SetReadyForContestArtist::
+	goto_if_set FLAG_CONTEST_HYPER_RANK_ACTIVE, ContestHall_EventScript_Ret
 	setvar VAR_LILYCOVE_CONTEST_LOBBY_STATE, 1
 	return
 
@@ -1240,6 +1250,7 @@ ContestHall_EventScript_EndLinkContest::
 	return
 
 ContestHall_EventScript_SetReadyForLinkContestArtist::
+	goto_if_set FLAG_CONTEST_HYPER_RANK_ACTIVE, ContestHall_EventScript_Ret
 	setvar VAR_LILYCOVE_CONTEST_LOBBY_STATE, 2
 	return
 
@@ -1765,6 +1776,9 @@ LilycoveCity_ContestLobby_Text_ExplainNormalRank:
 
 LilycoveCity_ContestLobby_Text_ExplainSuperRank:
 	.string "{JPN}こちらは スーパーランクの\n会場です!\pノーマルランクで 優勝した\nポケモンが 出ることが 出来ます\p優勝すると リボンが\nもらえますよ!$"
+
+LilycoveCity_ContestLobby_Text_ExplainHyperRank:
+	.string "{JPN}こちらは ハイパーランクの\n会場です!\pスーパーランクで 優勝した\nポケモンが 出ることが 出来ます\p優勝すると リボンが\nもらえますよ!$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichRank:
 	.string "{JPN}どの ランクに 参加 しますか?$"

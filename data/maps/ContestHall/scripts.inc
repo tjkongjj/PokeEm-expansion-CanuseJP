@@ -424,6 +424,7 @@ ContestHall_EventScript_CreateWirelessContestAudience::
 
 ContestHall_EventScript_SetExitWarp::
 	special ClearLinkContestFlags
+	goto_if_set FLAG_CONTEST_HYPER_RANK_ACTIVE, ContestHall_EventScript_SetExitWarpHyperVenue
 	switch VAR_CONTEST_TYPE
 	case CONTEST_TYPE_NPC_NORMAL, ContestHall_EventScript_SetExitWarpNormalContest
 	case CONTEST_TYPE_NPC_SUPER, ContestHall_EventScript_SetExitWarpSuperContest
@@ -454,6 +455,19 @@ ContestHall_EventScript_SetExitWarpMasterContest::
 
 ContestHall_EventScript_SetExitWarpLinkContest::
 	warp MAP_LILYCOVE_CITY_CONTEST_LOBBY, 15, 4
+	waitstate
+	end
+
+@ Contests entered from the Lilycove hyper-rank venue return there.
+ContestHall_EventScript_SetExitWarpHyperVenue::
+	clearflag FLAG_CONTEST_HYPER_RANK_ACTIVE
+	goto_if_eq VAR_CONTEST_TYPE, CONTEST_TYPE_LINK, ContestHall_EventScript_SetExitWarpHyperVenueLink
+	warp MAP_LILYCOVE_CITY_CONTEST_LOBBY_HYPER, 14, 4
+	waitstate
+	end
+
+ContestHall_EventScript_SetExitWarpHyperVenueLink::
+	warp MAP_LILYCOVE_CITY_CONTEST_LOBBY_HYPER, 15, 4
 	waitstate
 	end
 

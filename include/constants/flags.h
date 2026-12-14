@@ -819,6 +819,7 @@
 #define FLAG_CONTEST_BEGINNER_ACTIVE                  FLAG_UNUSED_0x284 // Verdanturf beginner contest in progress
 #define FLAG_CONTEST_SMALL_STAGE_ACTIVE               FLAG_UNUSED_0x285 // Small (13x12) contest stage in use: Verdanturf/Fallarbor
 #define FLAG_CONTEST_SUPER_RANK_ACTIVE                FLAG_UNUSED_0x286 // Slateport super-rank contest in progress
+#define FLAG_CONTEST_HYPER_RANK_ACTIVE                FLAG_UNUSED_0x287 // Lilycove hyper-rank contest in progress
 
 // Compatibility aliases for the verification ROM/debug menu wording.
 #define FLAG_EXPANSION_DEXNAV_DISPLAY                 FLAG_EXPANSION_DEXNAV_GET

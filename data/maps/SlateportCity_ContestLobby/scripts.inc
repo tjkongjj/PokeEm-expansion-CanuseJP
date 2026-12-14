@@ -14,6 +14,7 @@ SlateportCity_ContestLobby_EventScript_Receptionist::
 	special ClearLinkContestFlags
 	clearflag FLAG_CONTEST_BEGINNER_ACTIVE
 	clearflag FLAG_CONTEST_SMALL_STAGE_ACTIVE
+	clearflag FLAG_CONTEST_HYPER_RANK_ACTIVE
 	setflag FLAG_CONTEST_SUPER_RANK_ACTIVE
 	call LilycoveCity_ContestLobby_EventScript_SpeakToContestReceptionist
 	call SlateportCity_ContestLobby_EventScript_LeadToStage

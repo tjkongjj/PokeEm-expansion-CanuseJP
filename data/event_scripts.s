@@ -1365,3 +1365,7 @@ Common_EventScript_FerryDepartIsland::
 	.include "data/maps/SlateportCity_ContestLobby/scripts.inc"
 
 	.include "data/maps/SlateportCity_ContestStage/scripts.inc"
+
+	.include "data/maps/LilycoveCity_ContestLobbyHyper/scripts.inc"
+
+	.include "data/maps/LilycoveCity_ContestHallHyper/scripts.inc"

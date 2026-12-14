@@ -5173,6 +5173,28 @@
       "secondary_tileset": "gTileset_Contest",
       "border_filepath": "data/layouts/SlateportCity_ContestStage/border.bin",
       "blockdata_filepath": "data/layouts/SlateportCity_ContestStage/map.bin"
+    },
+    {
+      "id": "LAYOUT_LILYCOVE_CITY_CONTEST_LOBBY_HYPER",
+      "name": "LilycoveCity_ContestLobbyHyper_Layout",
+      "width": 31,
+      "height": 12,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Contest",
+      "border_filepath": "data/layouts/LilycoveCity_ContestLobbyHyper/border.bin",
+      "blockdata_filepath": "data/layouts/LilycoveCity_ContestLobbyHyper/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_LILYCOVE_CITY_CONTEST_HALL_HYPER",
+      "name": "LilycoveCity_ContestHallHyper_Layout",
+      "width": 51,
+      "height": 33,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Contest",
+      "border_filepath": "data/layouts/LilycoveCity_ContestHallHyper/border.bin",
+      "blockdata_filepath": "data/layouts/LilycoveCity_ContestHallHyper/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

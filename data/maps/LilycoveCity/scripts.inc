@@ -667,7 +667,7 @@ LilycoveCity_Text_CitySign:
 	.string "$"
 
 LilycoveCity_Text_ContestHallSign:
-	.string "ポケモンコンテスト 会場\n集まれ! ポケモン トレーナー"
+	.string "ポケモンコンテスト ミナモシティ 会場\nハイパーランク 開催中!"
 	.string "$"
 
 LilycoveCity_Text_MotelSign:
