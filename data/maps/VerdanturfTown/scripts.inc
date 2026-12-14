@@ -57,6 +57,10 @@ VerdanturfTown_EventScript_BattleTentSign::
 	msgbox VerdanturfTown_Text_BattleTentSign, MSGBOX_SIGN
 	end
 
+VerdanturfTown_EventScript_ContestHallSign::
+	msgbox VerdanturfTown_Text_ContestHallSign, MSGBOX_SIGN
+	end
+
 VerdanturfTown_EventScript_RusturfTunnelSign::
 	msgbox VerdanturfTown_Text_RusturfTunnelSign, MSGBOX_SIGN
 	end
@@ -87,6 +91,9 @@ VerdanturfTown_Text_WandasHouse:
 
 VerdanturfTown_Text_BattleTentSign:
 	.string "バトルテント シダケタウン 会場\n見守れ! ポケモンバトル$"
+
+VerdanturfTown_Text_ContestHallSign:
+	.string "ポケモンコンテスト シダケタウン 会場\nビギナーランク 開催中!$"
 
 VerdanturfTown_Text_RusturfTunnelSign:
 	.string "カナズミと シダケを 結ぶ\n「カナシダ トンネル」\p開通 工事は 中止に なりました$"

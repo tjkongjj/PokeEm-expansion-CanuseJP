@@ -19,7 +19,6 @@ VerdanturfTown_ContestLobby_EventScript_Receptionist::
 	setflag FLAG_ENTERED_CONTEST
 	setwarp MAP_VERDANTURF_TOWN_CONTEST_STAGE, 6, 6
 	special DoContestHallWarp
-	waitstate
 	end
 
 VerdanturfTown_ContestLobby_EventScript_LeadToStage::
