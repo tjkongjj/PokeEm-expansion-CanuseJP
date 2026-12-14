@@ -10,6 +10,7 @@ VerdanturfTown_ContestLobby_OnTransition:
 @ Beginner contest receptionist. Rank is fixed, no Pokeblock Case here.
 VerdanturfTown_ContestLobby_EventScript_Receptionist::
 	special ClearLinkContestFlags
+	clearflag FLAG_CONTEST_SUPER_RANK_ACTIVE
 	setflag FLAG_CONTEST_BEGINNER_ACTIVE
 	setflag FLAG_CONTEST_SMALL_STAGE_ACTIVE
 	call LilycoveCity_ContestLobby_EventScript_SpeakToContestReceptionist

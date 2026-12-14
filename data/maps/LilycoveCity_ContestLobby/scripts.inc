@@ -416,6 +416,9 @@ LilycoveCity_ContestLobby_Movement_LinkArtistReturnToPlayer:
 @ EventScript_SpeakToContestReceptionist either ends or returns after a contest entry is submitted
 LilycoveCity_ContestLobby_EventScript_ContestReceptionist::
 	special ClearLinkContestFlags
+	clearflag FLAG_CONTEST_BEGINNER_ACTIVE
+	clearflag FLAG_CONTEST_SMALL_STAGE_ACTIVE
+	clearflag FLAG_CONTEST_SUPER_RANK_ACTIVE
 	specialvar VAR_RESULT, IsContestDebugActive  @ Always FALSE
 	goto_if_eq VAR_RESULT, TRUE, LilycoveCity_ContestLobby_EventScript_SetDebug
 	call LilycoveCity_ContestLobby_EventScript_SpeakToContestReceptionist

@@ -30,6 +30,7 @@ LilycoveCity_ContestLobby_EventScript_GivePokeblockCase::
 LilycoveCity_ContestLobby_EventScript_PickUpPrize::
 	clearflag FLAG_CONTEST_BEGINNER_ACTIVE
 	clearflag FLAG_CONTEST_SMALL_STAGE_ACTIVE
+	clearflag FLAG_CONTEST_SUPER_RANK_ACTIVE
 	msgbox LilycoveCity_ContestLobby_Text_PokemonWonWeHavePrize, MSGBOX_DEFAULT
 	switch VAR_CONTEST_PRIZE_PICKUP
 	case 4, LilycoveCity_ContestLobby_EventScript_GiveLuxuryBallAtCounter
@@ -84,6 +85,7 @@ LilycoveCity_ContestLobby_EventScript_ExplainContestTypes::
 
 LilycoveCity_ContestLobby_EventScript_ExplainContestRanks::
 	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, LilycoveCity_ContestLobby_EventScript_ExplainBeginnerRank
+	goto_if_set FLAG_CONTEST_SUPER_RANK_ACTIVE, LilycoveCity_ContestLobby_EventScript_ExplainSuperRank
 	goto_if_set FLAG_CONTEST_SMALL_STAGE_ACTIVE, LilycoveCity_ContestLobby_EventScript_ExplainNormalRank
 	msgbox LilycoveCity_ContestLobby_Text_ExplainContestRanks, MSGBOX_DEFAULT
 	goto LilycoveCity_ContestLobby_EventScript_ContestInfo
@@ -99,9 +101,15 @@ LilycoveCity_ContestLobby_EventScript_ExplainNormalRank::
 	goto LilycoveCity_ContestLobby_EventScript_ContestInfo
 	end
 
+LilycoveCity_ContestLobby_EventScript_ExplainSuperRank::
+	msgbox LilycoveCity_ContestLobby_Text_ExplainSuperRank, MSGBOX_DEFAULT
+	goto LilycoveCity_ContestLobby_EventScript_ContestInfo
+	end
+
 LilycoveCity_ContestLobby_EventScript_CancelEnterContest::
 	clearflag FLAG_CONTEST_BEGINNER_ACTIVE
 	clearflag FLAG_CONTEST_SMALL_STAGE_ACTIVE
+	clearflag FLAG_CONTEST_SUPER_RANK_ACTIVE
 	msgbox LilycoveCity_ContestLobby_Text_ParticipateAnotherTime, MSGBOX_DEFAULT
 	release
 	end
@@ -119,6 +127,7 @@ LilycoveCity_ContestLobby_EventScript_ChooseContestMon::
 	end
 
 LilycoveCity_ContestLobby_EventScript_EnterContestRank::
+	goto_if_set FLAG_CONTEST_SUPER_RANK_ACTIVE, LilycoveCity_ContestLobby_EventScript_EnterSuperRank
 	goto_if_set FLAG_CONTEST_SMALL_STAGE_ACTIVE, LilycoveCity_ContestLobby_EventScript_EnterNormalRank
 	goto LilycoveCity_ContestLobby_EventScript_ChooseContestRank
 	end
@@ -1753,6 +1762,9 @@ LilycoveCity_ContestLobby_Text_ExplainBeginnerRank:
 
 LilycoveCity_ContestLobby_Text_ExplainNormalRank:
 	.string "{JPN}こちらは ノーマルランクの\n会場です!\pノーマルランクには すべての\nポケモンが 出ることが 出来ます\p優勝すると リボンが\nもらえますよ!$"
+
+LilycoveCity_ContestLobby_Text_ExplainSuperRank:
+	.string "{JPN}こちらは スーパーランクの\n会場です!\pノーマルランクで 優勝した\nポケモンが 出ることが 出来ます\p優勝すると リボンが\nもらえますよ!$"
 
 LilycoveCity_ContestLobby_Text_EnterWhichRank:
 	.string "{JPN}どの ランクに 参加 しますか?$"

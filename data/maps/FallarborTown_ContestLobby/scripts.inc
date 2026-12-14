@@ -7,6 +7,7 @@ FallarborTown_ContestLobby_MapScripts::
 FallarborTown_ContestLobby_EventScript_Receptionist::
 	special ClearLinkContestFlags
 	clearflag FLAG_CONTEST_BEGINNER_ACTIVE
+	clearflag FLAG_CONTEST_SUPER_RANK_ACTIVE
 	setflag FLAG_CONTEST_SMALL_STAGE_ACTIVE
 	call LilycoveCity_ContestLobby_EventScript_SpeakToContestReceptionist
 	call FallarborTown_ContestLobby_EventScript_LeadToStage
@@ -88,16 +89,22 @@ FallarborTown_ContestLobby_Movement_ReceptionistFacePlayer:
 	step_end
 
 @ Two-person Berry Blender, same flow as the Lilycove lobby blender 2.
+@ The leader stands right of the machine here, so he faces left toward it
+@ (the shared BerryBlender movement faces right, for the Lilycove layout).
 FallarborTown_ContestLobby_EventScript_BerryBlender::
 	lockall
 	setvar NUM_OPPONENTS, 2
 	applymovement LOCALID_FALLARBOR_CONTEST_BLENDER_PARTICIPANT, Common_Movement_FaceOriginalDirection
-	applymovement LOCALID_FALLARBOR_CONTEST_BLENDER_LEADER, BerryBlender_Movement_BlendLeaderWalkInPlace
+	applymovement LOCALID_FALLARBOR_CONTEST_BLENDER_LEADER, FallarborTown_ContestLobby_Movement_BlendLeaderWalkInPlace
 	waitmovement 0
 	msgbox BerryBlender_Text_WantToBlendPokeblocksWithUs, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, BerryBlender_EventScript_TryUseBerryBlender2
 	goto BerryBlender_EventScript_DeclineBlender2
 	end
+
+FallarborTown_ContestLobby_Movement_BlendLeaderWalkInPlace:
+	walk_in_place_faster_left
+	step_end
 
 FallarborTown_ContestLobby_EventScript_Girl::
 	msgbox FallarborTown_ContestLobby_Text_Girl, MSGBOX_NPC

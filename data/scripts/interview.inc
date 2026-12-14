@@ -228,6 +228,7 @@ LilycoveCity_ContestLobby_EventScript_TryShowContestReporter::
 
 LilycoveCity_ContestLobby_EventScript_ShowContestReporter::
 	clearflag FLAG_HIDE_LILYCOVE_CONTEST_HALL_REPORTER
+	clearflag FLAG_HIDE_SLATEPORT_CITY_CONTEST_REPORTER
 	return
 
 LilycoveCity_ContestLobby_EventScript_DontShowContestReporter::

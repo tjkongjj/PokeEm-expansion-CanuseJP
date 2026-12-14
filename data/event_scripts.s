@@ -1361,3 +1361,7 @@ Common_EventScript_FerryDepartIsland::
 	.include "data/maps/FallarborTown_ContestLobby/scripts.inc"
 
 	.include "data/maps/FallarborTown_ContestStage/scripts.inc"
+
+	.include "data/maps/SlateportCity_ContestLobby/scripts.inc"
+
+	.include "data/maps/SlateportCity_ContestStage/scripts.inc"
