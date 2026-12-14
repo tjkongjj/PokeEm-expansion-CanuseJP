@@ -274,7 +274,7 @@ static const struct FrontierTrainerTexts sFrontierTrainerTexts[FRONTIER_TRAINERS
         COMPOUND_STRING("{JPN}忍法が きかなかった……。\n師匠に しかられる！"),
     },
     [FRONTIER_TRAINER_DERRICK] = { // むしマニア タダスケ
-        COMPOUND_STRING("{JPN}虫ポケモンの 美しさ\nきみに わかるかな？"),
+        COMPOUND_STRING("{JPN}虫ポケモンの うつくしさ\nきみに わかるかな？"),
         COMPOUND_STRING("{JPN}見たまえ この 羽の 輝き！\n虫こそ 至高！"),
         COMPOUND_STRING("{JPN}きみの ポケモンも\nなかなか 美しい……。"),
     },
@@ -349,7 +349,7 @@ static const struct FrontierTrainerTexts sFrontierTrainerTexts[FRONTIER_TRAINERS
         COMPOUND_STRING("{JPN}優雅さを 失って\nしまったわ……。"),
     },
     [FRONTIER_TRAINER_DANELA] = { // おとなのおねえさん ナグモ
-        COMPOUND_STRING("{JPN}わたしの 美しさに\n見とれて いないで ね？"),
+        COMPOUND_STRING("{JPN}わたしの うつくしさに\n見とれて いないで ね？"),
         COMPOUND_STRING("{JPN}見とれている うちに\n勝負は ついちゃったわ。"),
         COMPOUND_STRING("{JPN}わたしに 見とれないなんて\nやるじゃない。"),
     },
@@ -694,7 +694,7 @@ static const struct FrontierTrainerTexts sFrontierTrainerTexts[FRONTIER_TRAINERS
         COMPOUND_STRING("{JPN}かさの 下まで\n雨が 降り込んだみたい……。"),
     },
     [FRONTIER_TRAINER_JORDYN] = { // おとなのおねえさん パトリック
-        COMPOUND_STRING("{JPN}美しさと 強さ\n両方 そろえて こそ 一流よ。"),
+        COMPOUND_STRING("{JPN}うつくしさと 強さ\n両方 そろえて こそ 一流よ。"),
         COMPOUND_STRING("{JPN}一流の 勝負を\nお見せしたわ。"),
         COMPOUND_STRING("{JPN}あなたも 一流の\nトレーナーなのね。"),
     },

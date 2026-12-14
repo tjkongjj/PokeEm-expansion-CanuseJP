@@ -385,7 +385,7 @@ const u8 gText_MatchCallEliteFour_Drake_Intro2[] = _("ポケモンに 全てを 
 
 const u8 gText_MatchCallChampion_Wallace_Strategy[] = _("謹んで お相手 します");
 const u8 gText_MatchCallChampion_Wallace_Pokemon[] = _("優雅な ポケモンが 好き");
-const u8 gText_MatchCallChampion_Wallace_Intro1[] = _("知性と 美しさを");
+const u8 gText_MatchCallChampion_Wallace_Intro1[] = _("知性と うつくしさを");
 const u8 gText_MatchCallChampion_Wallace_Intro2[] = _("兼ね備えた わたし……");
 
 const u8 *const gMatchCallFlavorTexts[REMATCH_TABLE_ENTRIES][CHECK_PAGE_ENTRY_COUNT] =

@@ -835,7 +835,7 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
 
     [CONTEST_CATEGORY_BEAUTY] =
     {
-        .name = COMPOUND_STRING("{JPN}美しさ"),
+        .name = COMPOUND_STRING("{JPN}うつくしさ"),
         .condition = COMPOUND_STRING("{JPN}美しい"),
         .generic = COMPOUND_STRING("{JPN}美しい 技"),
         .negativeTrait = COMPOUND_STRING("{JPN}ドキドキ"),
@@ -873,7 +873,7 @@ const struct ContestCategory gContestCategoryInfo[CONTEST_CATEGORIES_COUNT + 1] 
 
     [CONTEST_CATEGORY_SMART] =
     {
-        .name = COMPOUND_STRING("{JPN}賢さ"),
+        .name = COMPOUND_STRING("{JPN}かしこさ"),
         .condition = COMPOUND_STRING("{JPN}賢い"),
         .generic = COMPOUND_STRING("{JPN}賢い 技"),
         .negativeTrait = COMPOUND_STRING("{JPN}オロオロ"),

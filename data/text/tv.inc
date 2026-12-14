@@ -630,13 +630,13 @@ TVSpotTheCuties_Text_RibbonCool::
 	.string "特に かっこよさ コンテストで もらった\nクールリボンが お似合い ざますね\p{STR_VAR_2}の かっこよさを\nとっても 引き立たせている ざますよー\p{STR_VAR_2}に クールリボン!\n効果は 抜群 ざます!$"
 
 TVSpotTheCuties_Text_RibbonBeauty::
-	.string "特に 美しさ コンテストで もらった\nビューティリボンが お似合い ざますね\p{STR_VAR_2}の 美しさを\nとっても 引き立たせている ざますよー\p{STR_VAR_2}に ビューティリボン!\n効果は 抜群 ざます!$"
+	.string "特に うつくしさ コンテストで もらった\nビューティリボンが お似合い ざますね\p{STR_VAR_2}の うつくしさを\nとっても 引き立たせている ざますよー\p{STR_VAR_2}に ビューティリボン!\n効果は 抜群 ざます!$"
 
 TVSpotTheCuties_Text_RibbonCute::
 	.string "特に かわいさ コンテストで もらった\nキュートリボンが お似合い ざますね\p{STR_VAR_2}の かわいさを\nとっても 引き立たせている ざますよー\p{STR_VAR_2}に キュートリボン!\n効果は 抜群 ざます!$"
 
 TVSpotTheCuties_Text_RibbonSmart::
-	.string "特に 賢さ コンテストで もらった\nジーニアスリボンが お似合い ざますね\p{STR_VAR_2}の 賢さを\nとっても 引き立たせている ざますよー\p{STR_VAR_2}に ジーニアスリボン!\n効果は 抜群 ざます!$"
+	.string "特に かしこさ コンテストで もらった\nジーニアスリボンが お似合い ざますね\p{STR_VAR_2}の かしこさを\nとっても 引き立たせている ざますよー\p{STR_VAR_2}に ジーニアスリボン!\n効果は 抜群 ざます!$"
 
 TVSpotTheCuties_Text_RibbonTough::
 	.string "特に たくましさ コンテストで もらった\nパワフルリボンが お似合い ざますね\p{STR_VAR_2}の たくましさを\nとっても 引き立たせている ざますよー\p{STR_VAR_2}に パワフルリボン!\n効果は 抜群 ざます!$"

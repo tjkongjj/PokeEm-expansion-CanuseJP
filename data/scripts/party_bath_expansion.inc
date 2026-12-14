@@ -97,7 +97,7 @@ PartyBathExpansion_Text_CallWallace::
 	.string "流れ落ちる水は 美しい。\n"
 	.string "眺めても 打たれても いいものだ。\p"
 	.string "今度は きみの目で\n"
-	.string "その美しさを 確かめてほしい。』$"
+	.string "そのうつくしさを 確かめてほしい。』$"
 PartyBathExpansion_Text_CallMaxie::
 	.string "{JPN}マツブサ『私だ。\n"
 	.string "少々 浴場に手を加えた。\p"

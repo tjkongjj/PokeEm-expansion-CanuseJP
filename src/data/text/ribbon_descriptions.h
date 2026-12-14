@@ -1,9 +1,9 @@
 const u8 gRibbonDescriptionPart1_Champion[] = _("チャンピオンを 倒して");
 const u8 gRibbonDescriptionPart2_Champion[] = _("殿堂入り した 記念リボン");
 const u8 gRibbonDescriptionPart1_CoolContest[] = _("かっこよさコンテスト");
-const u8 gRibbonDescriptionPart1_BeautyContest[] = _("美しさコンテスト");
+const u8 gRibbonDescriptionPart1_BeautyContest[] = _("うつくしさコンテスト");
 const u8 gRibbonDescriptionPart1_CuteContest[] = _("かわいさコンテスト");
-const u8 gRibbonDescriptionPart1_SmartContest[] = _("賢さコンテスト");
+const u8 gRibbonDescriptionPart1_SmartContest[] = _("かしこさコンテスト");
 const u8 gRibbonDescriptionPart1_ToughContest[] = _("たくましさコンテスト");
 const u8 gRibbonDescriptionPart2_NormalRank[] = _("ノーマルランク 優勝!");
 const u8 gRibbonDescriptionPart2_SuperRank[] = _("スーパーランク 優勝!");

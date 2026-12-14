@@ -11,7 +11,7 @@ static const u8 sInfoText_TitleContestRewards[] = _("{JPN}報酬と ショップ
 static const u8 sInfoText_ContestBasics1[] = _(
     "{JPN}ハブから コンテスト会場へ。\n"
     "1匹を 選び 4人で きそいます。\n"
-    "かっこよさ・美しさ・かわいさ・\n"
+    "かっこよさ・うつくしさ・かわいさ・\n"
     "かしこさ・たくましさの 5部門。\n"
     "タマゴと ひんしの ポケモンは\n"
     "参加できません。");
@@ -107,12 +107,12 @@ static const u8 sInfoText_ContestTera1[] = _(
 static const u8 sInfoText_ContestTera2[] = _(
     "{JPN}かっこよさ:\n"
     "ほのお・でんき・ドラゴン・あく\n"
-    "美しさ:\n"
+    "うつくしさ:\n"
     "みず・こおり・エスパー\n"
     "かわいさ:\n"
     "ノーマル・くさ・フェアリー");
 static const u8 sInfoText_ContestTera3[] = _(
-    "{JPN}賢さ:\n"
+    "{JPN}かしこさ:\n"
     "どく・ゴースト・はがね・むし\n"
     "たくましさ:\n"
     "かくとう・じめん・いわ・ひこう");

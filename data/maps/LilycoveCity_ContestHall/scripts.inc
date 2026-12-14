@@ -301,7 +301,7 @@ LilycoveCity_ContestHall_Text_AreYouEnjoyingThisContest:
 	.string "{JPN}審査員『コンテスト 楽しんでますか?\pお友だちを 3人 連れてくれば\n4人 一緒に 参加 できますよ!$"
 
 LilycoveCity_ContestHall_Text_EnteredWrongContest:
-	.string "{JPN}あわわわ……\n出る コンテスト 間違えた……\p逞しい ポケモンを\n賢さ コンテストに……\pよ よしっ\n賢そうな いわくだき 頼むぞ!$"
+	.string "{JPN}あわわわ……\n出る コンテスト 間違えた……\p逞しい ポケモンを\nかしこさ コンテストに……\pよ よしっ\n賢そうな いわくだき 頼むぞ!$"
 
 LilycoveCity_ContestHall_Text_RaisedMonToBeSmart:
 	.string "{JPN}わしが 長年\n知識の すべてを かけて\l賢く 育てた ポケモン!\p若い やつらの ポケモン なんぞに\nそう 安々と 負けたりは せんぞ!\pばあさん 見とるかー!?$"
@@ -322,10 +322,10 @@ LilycoveCity_ContestHall_Text_PokemonSmarterThanTrainers:
 	.string "{JPN}トレーナーより ポケモンの ほうが\n頭 よさそうに 見えるなあ$"
 
 LilycoveCity_ContestHall_Text_StillLoveSmartnessContests:
-	.string "{JPN}やっぱり 賢さ コンテストよ!\p知性的な 緑色が\nうーん クールだわー!$"
+	.string "{JPN}やっぱり かしこさ コンテストよ!\p知性的な 緑色が\nうーん クールだわー!$"
 
 LilycoveCity_ContestHall_Text_AreYouEnteringBeautyContest:
-	.string "{JPN}司会『あら? あなたも\n美しさ コンテストに 出るの?\l頑張ってね!$"
+	.string "{JPN}司会『あら? あなたも\nうつくしさ コンテストに 出るの?\l頑張ってね!$"
 
 LilycoveCity_ContestHall_Text_EveryPokemonPristineBeauty:
 	.string "{JPN}審査員『どの ポケモンも\n実に 美しい ですなぁ!\p思わず 採点を 忘れますよ!$"
@@ -347,7 +347,7 @@ LilycoveCity_ContestHall_Text_PokemonLooksLikeYoungerMe:
 	.string "あたし なんか 変なこと 言ったかね?$"
 
 LilycoveCity_ContestHall_Text_WinBeautyContestMakesMeHappy:
-	.string "{JPN}やっぱり 女性と しては\p美しさコンテストで 勝てると\nいつもより ちょっぴり 嬉しいのよねー!$"
+	.string "{JPN}やっぱり 女性と しては\pうつくしさコンテストで 勝てると\nいつもより ちょっぴり 嬉しいのよねー!$"
 
 LilycoveCity_ContestHall_Text_GanderAtAllThosePrettyPokemon:
 	.string "{JPN}うわっはっは!\p"
@@ -391,11 +391,11 @@ LilycoveCity_ContestHall_Text_WantCuteMonOfMyOwn:
 	.string "{JPN}ああん 見てたら\nあの ポケモン ほしく なっちゃった\lつかまえに いこっと!$"
 
 LilycoveCity_ContestHall_Text_BeautyContestStage:
-	.string "{JPN}美しさコンテスト ステージ\nビューティフル ポケモンに クラクラ!$"
+	.string "{JPN}うつくしさコンテスト ステージ\nビューティフル ポケモンに クラクラ!$"
 
 LilycoveCity_ContestHall_Text_CuteContestStage:
 	.string "{JPN}かわいさコンテスト ステージ\nキュートな ポケモンに ウキウキ!$"
 
 LilycoveCity_ContestHall_Text_SmartContestStage:
-	.string "{JPN}賢さコンテスト ステージ\nインテリ ポケモンに トロトロ!$"
+	.string "{JPN}かしこさコンテスト ステージ\nインテリ ポケモンに トロトロ!$"
 

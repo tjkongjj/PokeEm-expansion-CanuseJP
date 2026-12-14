@@ -231,21 +231,21 @@
       "y": 11,
       "elevation": 0,
       "dest_map": "MAP_VERDANTURF_TOWN_CONTEST_LOBBY",
-      "dest_warp_id": "0"
+      "dest_warp_id": "2"
     },
     {
       "x": 6,
       "y": 11,
       "elevation": 0,
       "dest_map": "MAP_VERDANTURF_TOWN_CONTEST_LOBBY",
-      "dest_warp_id": "0"
+      "dest_warp_id": "2"
     },
     {
       "x": 7,
       "y": 11,
       "elevation": 0,
       "dest_map": "MAP_VERDANTURF_TOWN_CONTEST_LOBBY",
-      "dest_warp_id": "0"
+      "dest_warp_id": "2"
     }
   ],
   "coord_events": [],

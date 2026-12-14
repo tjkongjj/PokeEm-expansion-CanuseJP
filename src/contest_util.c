@@ -2202,6 +2202,14 @@ static void Task_LinkContest_WaitDisconnect(u8 taskId)
 
 void SetContestTrainerGfxIds(void)
 {
+    if (FlagGet(FLAG_CONTEST_BEGINNER_ACTIVE))
+    {
+        // Beginner venue contestants are ordinary townspeople, not trainers.
+        gSaveBlock1Ptr->vars[VAR_OBJ_GFX_ID_0 - VARS_START] = OBJ_EVENT_GFX_BOY_1;
+        gSaveBlock1Ptr->vars[VAR_OBJ_GFX_ID_1 - VARS_START] = OBJ_EVENT_GFX_GIRL_1;
+        gSaveBlock1Ptr->vars[VAR_OBJ_GFX_ID_2 - VARS_START] = OBJ_EVENT_GFX_MAN_1;
+        return;
+    }
     gSaveBlock1Ptr->vars[VAR_OBJ_GFX_ID_0 - VARS_START] = gContestMons[0].trainerGfxId;
     gSaveBlock1Ptr->vars[VAR_OBJ_GFX_ID_1 - VARS_START] = gContestMons[1].trainerGfxId;
     gSaveBlock1Ptr->vars[VAR_OBJ_GFX_ID_2 - VARS_START] = gContestMons[2].trainerGfxId;

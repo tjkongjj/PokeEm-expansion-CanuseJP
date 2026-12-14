@@ -39,9 +39,9 @@ static const struct NamedStoryText sNamedStoryTexts[NAMED_STORY_COUNT] =
     },
     {
         .recovered = COMPOUND_STRING("{JPN}……ああ そうだ。 私は ミクリ。\nホウエンの チャンピオンだ。"),
-        .visit = COMPOUND_STRING("{JPN}ミクリ『やあ。きみとの勝負で \n私は 私に戻れた。\p誰もが 同じものを美しいと感じる。\n……それも 悪くはなかったよ。\pでも 誰の目にも 同じである必要はない。\nきみには きみの美しさがある。』"),
+        .visit = COMPOUND_STRING("{JPN}ミクリ『やあ。きみとの勝負で \n私は 私に戻れた。\p誰もが 同じものを美しいと感じる。\n……それも 悪くはなかったよ。\pでも 誰の目にも 同じである必要はない。\nきみには きみのうつくしさがある。』"),
         .cured = COMPOUND_STRING("{JPN}ミクリ『……すみきった 気分だ。\nありがとう。\p今度は 私だけの\n美しい 勝負を 見せよう。』"),
-        .inn = COMPOUND_STRING("{JPN}ミクリ『窓から 見える 海が\n美しい。\p繋がりの 中の 美しさは\n誰の 者でも なかった。\pこれからは 私の 目で\n選んでいくよ。』"),
+        .inn = COMPOUND_STRING("{JPN}ミクリ『窓から 見える 海が\n美しい。\p繋がりの 中の うつくしさは\n誰の 者でも なかった。\pこれからは 私の 目で\n選んでいくよ。』"),
     },
     {
         .recovered = COMPOUND_STRING("{JPN}……そうだ！ おれは アオギリ！\nアクア団の アオギリさまだ！"),
@@ -51,7 +51,7 @@ static const struct NamedStoryText sNamedStoryTexts[NAMED_STORY_COUNT] =
     },
     {
         .recovered = COMPOUND_STRING("{JPN}……ええ。 私は アダン。\nルネジムの ジムリーダーです。"),
-        .visit = COMPOUND_STRING("{JPN}アダン『ふふ……あなたのおかげで\n私自身を 取り戻せました。\p全てが溶け合う夢は \n静かで 心地よいものでした。\pですが 一人で踊るからこそ\n見せられる美しさも あるのです。』"),
+        .visit = COMPOUND_STRING("{JPN}アダン『ふふ……あなたのおかげで\n私自身を 取り戻せました。\p全てが溶け合う夢は \n静かで 心地よいものでした。\pですが 一人で踊るからこそ\n見せられるうつくしさも あるのです。』"),
         .cured = COMPOUND_STRING("{JPN}アダン『……ああ。 目が 覚めました。\n心から 感謝を。\p次は 私 自身の\n勝負を おみせしましょう。』"),
         .inn = COMPOUND_STRING("{JPN}アダン『……おちついた へやですね。\n心が すみわたります。\pルネに 戻る 前に\nもういちど 水の 心を\lみがきます。』"),
     },

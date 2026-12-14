@@ -350,6 +350,7 @@ ContestHall_EventScript_ContestantWalkToCenter::
 ContestHall_EventScript_Player1WalkToCenter::
 	call ContestHall_EventScript_TryWaitForLink
 	lockall
+	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_Player1WalkToCenterBeginner
 	applymovement LOCALID_CONTESTANT_1, ContestHall_Movement_Player1WalkToCenter
 	waitmovement 0
 	releaseall
@@ -359,7 +360,15 @@ ContestHall_EventScript_Player1WalkToCenter::
 ContestHall_EventScript_Player2WalkToCenter::
 	call ContestHall_EventScript_TryWaitForLink
 	lockall
+	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_Player2WalkToCenterBeginner
 	applymovement LOCALID_CONTESTANT_2, ContestHall_Movement_Player2WalkToCenter
+	waitmovement 0
+	releaseall
+	setvar VAR_0x800B, LOCALID_CONTESTANT_2
+	return
+
+ContestHall_EventScript_Player2WalkToCenterBeginner::
+	applymovement LOCALID_CONTESTANT_2, ContestHall_Movement_Player2WalkToCenterBeginner
 	waitmovement 0
 	releaseall
 	setvar VAR_0x800B, LOCALID_CONTESTANT_2
@@ -368,7 +377,15 @@ ContestHall_EventScript_Player2WalkToCenter::
 ContestHall_EventScript_Player3WalkToCenter::
 	call ContestHall_EventScript_TryWaitForLink
 	lockall
+	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_Player3WalkToCenterBeginner
 	applymovement LOCALID_CONTESTANT_3, ContestHall_Movement_Player3WalkToCenter
+	waitmovement 0
+	releaseall
+	setvar VAR_0x800B, LOCALID_CONTESTANT_3
+	return
+
+ContestHall_EventScript_Player3WalkToCenterBeginner::
+	applymovement LOCALID_CONTESTANT_3, ContestHall_Movement_Player3WalkToCenterBeginner
 	waitmovement 0
 	releaseall
 	setvar VAR_0x800B, LOCALID_CONTESTANT_3
@@ -377,7 +394,22 @@ ContestHall_EventScript_Player3WalkToCenter::
 ContestHall_EventScript_Player4WalkToCenter::
 	call ContestHall_EventScript_TryWaitForLink
 	lockall
+	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_Player4WalkToCenterBeginner
 	applymovement LOCALID_CONTESTANT_4, ContestHall_Movement_Player4WalkToCenter
+	waitmovement 0
+	releaseall
+	setvar VAR_0x800B, LOCALID_CONTESTANT_4
+	return
+
+ContestHall_EventScript_Player1WalkToCenterBeginner::
+	applymovement LOCALID_CONTESTANT_1, ContestHall_Movement_Player1WalkToCenterBeginner
+	waitmovement 0
+	releaseall
+	setvar VAR_0x800B, LOCALID_CONTESTANT_1
+	return
+
+ContestHall_EventScript_Player4WalkToCenterBeginner::
+	applymovement LOCALID_CONTESTANT_4, ContestHall_Movement_Player4WalkToCenterBeginner
 	waitmovement 0
 	releaseall
 	setvar VAR_0x800B, LOCALID_CONTESTANT_4
@@ -742,6 +774,7 @@ ContestHall_EventScript_ContestantReturn::
 ContestHall_EventScript_Player1WalkBack::
 	call ContestHall_EventScript_TryWaitForLink
 	lockall
+	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_Player1WalkBackBeginner
 	applymovement VAR_0x800B, ContestHall_Movement_Player1WalkBack
 	waitmovement 0
 	releaseall
@@ -750,6 +783,7 @@ ContestHall_EventScript_Player1WalkBack::
 ContestHall_EventScript_Player2WalkBack::
 	call ContestHall_EventScript_TryWaitForLink
 	lockall
+	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_Player2WalkBackBeginner
 	applymovement VAR_0x800B, ContestHall_Movement_Player2WalkBack
 	waitmovement 0
 	releaseall
@@ -758,6 +792,7 @@ ContestHall_EventScript_Player2WalkBack::
 ContestHall_EventScript_Player3WalkBack::
 	call ContestHall_EventScript_TryWaitForLink
 	lockall
+	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_Player3WalkBackBeginner
 	applymovement VAR_0x800B, ContestHall_Movement_Player3WalkBack
 	waitmovement 0
 	releaseall
@@ -766,7 +801,32 @@ ContestHall_EventScript_Player3WalkBack::
 ContestHall_EventScript_Player4WalkBack::
 	call ContestHall_EventScript_TryWaitForLink
 	lockall
+	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_Player4WalkBackBeginner
 	applymovement VAR_0x800B, ContestHall_Movement_Player4WalkBack
+	waitmovement 0
+	releaseall
+	return
+
+ContestHall_EventScript_Player2WalkBackBeginner::
+	applymovement VAR_0x800B, ContestHall_Movement_Player2WalkBackBeginner
+	waitmovement 0
+	releaseall
+	return
+
+ContestHall_EventScript_Player3WalkBackBeginner::
+	applymovement VAR_0x800B, ContestHall_Movement_Player3WalkBackBeginner
+	waitmovement 0
+	releaseall
+	return
+
+ContestHall_EventScript_Player1WalkBackBeginner::
+	applymovement VAR_0x800B, ContestHall_Movement_Player1WalkBackBeginner
+	waitmovement 0
+	releaseall
+	return
+
+ContestHall_EventScript_Player4WalkBackBeginner::
+	applymovement VAR_0x800B, ContestHall_Movement_Player4WalkBackBeginner
 	waitmovement 0
 	releaseall
 	return
@@ -778,9 +838,7 @@ ContestHall_EventScript_DoContestAppeals::
 	call ContestHall_EventScript_TryWaitForLink
 	call ContestHall_EventScript_LetsAppeal
 	waitmessage
-	applymovement LOCALID_CONTEST_MC, ContestHall_Movement_WalkStageLeft
-	applymovement LOCALID_CONTEST_JUDGE, ContestHall_Movement_WalkStageRight
-	waitmovement 0
+	call ContestHall_EventScript_MCJudgeMoveApart
 	releaseall
 	call ContestHall_EventScript_TryWaitForLink
 	setvar VAR_TEMP_9, 1
@@ -789,10 +847,35 @@ ContestHall_EventScript_DoContestAppeals::
 	special LinkContestTryShowWirelessIndicator
 	setvar VAR_TEMP_9, 0
 	lockall
+	call ContestHall_EventScript_MCJudgeMoveBack
+	releaseall
+	return
+
+@ On the small Beginner stage the MC and judge only step one tile apart.
+ContestHall_EventScript_MCJudgeMoveApart::
+	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_MCJudgeMoveApartBeginner
+	applymovement LOCALID_CONTEST_MC, ContestHall_Movement_WalkStageLeft
+	applymovement LOCALID_CONTEST_JUDGE, ContestHall_Movement_WalkStageRight
+	waitmovement 0
+	return
+
+ContestHall_EventScript_MCJudgeMoveApartBeginner::
+	applymovement LOCALID_CONTEST_MC, ContestHall_Movement_WalkStageLeftBeginner
+	applymovement LOCALID_CONTEST_JUDGE, ContestHall_Movement_WalkStageRight
+	waitmovement 0
+	return
+
+ContestHall_EventScript_MCJudgeMoveBack::
+	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_MCJudgeMoveBackBeginner
 	applymovement LOCALID_CONTEST_MC, ContestHall_Movement_WalkStageRight
 	applymovement LOCALID_CONTEST_JUDGE, ContestHall_Movement_WalkStageLeft
 	waitmovement 0
-	releaseall
+	return
+
+ContestHall_EventScript_MCJudgeMoveBackBeginner::
+	applymovement LOCALID_CONTEST_MC, ContestHall_Movement_WalkStageRightBeginner
+	applymovement LOCALID_CONTEST_JUDGE, ContestHall_Movement_WalkStageLeft
+	waitmovement 0
 	return
 
 ContestHall_EventScript_LetsAppeal::
@@ -1157,6 +1240,7 @@ ContestHall_EventScript_WinnerApproachForPrize::
 
 ContestHall_EventScript_Player1ApproachForPrize::
 	lockall
+	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_Player1ApproachForPrizeBeginner
 	applymovement VAR_TEMP_3, ContestHall_Movement_Player1ApproachForPrize
 	waitmovement 0
 	releaseall
@@ -1164,6 +1248,7 @@ ContestHall_EventScript_Player1ApproachForPrize::
 
 ContestHall_EventScript_Player2ApproachForPrize::
 	lockall
+	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_Player2ApproachForPrizeBeginner
 	applymovement VAR_TEMP_3, ContestHall_Movement_Player2ApproachForPrize
 	waitmovement 0
 	releaseall
@@ -1171,6 +1256,7 @@ ContestHall_EventScript_Player2ApproachForPrize::
 
 ContestHall_EventScript_Player3ApproachForPrize::
 	lockall
+	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_Player3ApproachForPrizeBeginner
 	applymovement VAR_TEMP_3, ContestHall_Movement_Player3ApproachForPrize
 	waitmovement 0
 	releaseall
@@ -1178,7 +1264,32 @@ ContestHall_EventScript_Player3ApproachForPrize::
 
 ContestHall_EventScript_Player4ApproachForPrize::
 	lockall
+	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_Player4ApproachForPrizeBeginner
 	applymovement VAR_TEMP_3, ContestHall_Movement_Player4ApproachForPrize
+	waitmovement 0
+	releaseall
+	return
+
+ContestHall_EventScript_Player2ApproachForPrizeBeginner::
+	applymovement VAR_TEMP_3, ContestHall_Movement_Player2ApproachForPrizeBeginner
+	waitmovement 0
+	releaseall
+	return
+
+ContestHall_EventScript_Player3ApproachForPrizeBeginner::
+	applymovement VAR_TEMP_3, ContestHall_Movement_Player3ApproachForPrizeBeginner
+	waitmovement 0
+	releaseall
+	return
+
+ContestHall_EventScript_Player1ApproachForPrizeBeginner::
+	applymovement VAR_TEMP_3, ContestHall_Movement_Player1ApproachForPrizeBeginner
+	waitmovement 0
+	releaseall
+	return
+
+ContestHall_EventScript_Player4ApproachForPrizeBeginner::
+	applymovement VAR_TEMP_3, ContestHall_Movement_Player4ApproachForPrizeBeginner
 	waitmovement 0
 	releaseall
 	return
@@ -1346,6 +1457,16 @@ ContestHall_Movement_WalkStageRight:
 	walk_in_place_faster_down
 	step_end
 
+ContestHall_Movement_WalkStageLeftBeginner:
+	walk_left
+	walk_in_place_faster_down
+	step_end
+
+ContestHall_Movement_WalkStageRightBeginner:
+	walk_right
+	walk_in_place_faster_down
+	step_end
+
 ContestHall_Movement_WinningPlayerWalkUp:
 	walk_up
 	walk_in_place_faster_down
@@ -1483,6 +1604,84 @@ ContestHall_Movement_Player4WalkBack:
 	walk_fast_right
 	walk_fast_down
 	walk_in_place_faster_up
+	step_end
+
+@ Beginner stage contestants stand at x4, x5, x7, x8 on y7 (center x6
+@ left empty). Center is (6, 7). For the prize, CongratulateWinner has
+@ already stepped the winner up to y6, so the approach below only moves
+@ sideways to (6, 6) and faces up toward the judge.
+ContestHall_Movement_Player1WalkToCenterBeginner:
+	walk_up
+	walk_right
+	walk_right
+	walk_down
+	walk_in_place_faster_up
+	step_end
+
+ContestHall_Movement_Player2WalkToCenterBeginner:
+	walk_right
+	walk_in_place_faster_up
+	step_end
+
+ContestHall_Movement_Player3WalkToCenterBeginner:
+	walk_left
+	walk_in_place_faster_up
+	step_end
+
+ContestHall_Movement_Player4WalkToCenterBeginner:
+	walk_up
+	walk_left
+	walk_left
+	walk_down
+	walk_in_place_faster_up
+	step_end
+
+ContestHall_Movement_Player1WalkBackBeginner:
+	walk_fast_up
+	walk_fast_left
+	walk_fast_left
+	walk_fast_down
+	walk_in_place_faster_up
+	step_end
+
+ContestHall_Movement_Player2WalkBackBeginner:
+	walk_fast_left
+	walk_in_place_faster_up
+	step_end
+
+ContestHall_Movement_Player3WalkBackBeginner:
+	walk_fast_right
+	walk_in_place_faster_up
+	step_end
+
+ContestHall_Movement_Player4WalkBackBeginner:
+	walk_fast_up
+	walk_fast_right
+	walk_fast_right
+	walk_fast_down
+	walk_in_place_faster_up
+	step_end
+
+ContestHall_Movement_Player1ApproachForPrizeBeginner:
+	walk_right
+	walk_right
+	face_up
+	step_end
+
+ContestHall_Movement_Player2ApproachForPrizeBeginner:
+	walk_right
+	face_up
+	step_end
+
+ContestHall_Movement_Player3ApproachForPrizeBeginner:
+	walk_left
+	face_up
+	step_end
+
+ContestHall_Movement_Player4ApproachForPrizeBeginner:
+	walk_left
+	walk_left
+	face_up
 	step_end
 
 ContestHall_Movement_Player1ApproachForPrize:

@@ -212,7 +212,7 @@ NamedTalk_Text_JuanWallace:
 	.string "心地よい ものでしたね。』\p"
 	.string "ミクリ『……それでも 私は\n"
 	.string "教わった その先で\l"
-	.string "私だけの 美しさを 見つけたい。』\p"
+	.string "私だけの うつくしさを 見つけたい。』\p"
 	.string "アダン『ふふ。 ならば 見せてください。\n"
 	.string "私の 知らない あなたの 演技を。』$"
 

@@ -2208,10 +2208,10 @@ Route120_Text_ClarissaPostBattle:
 	.string "あたしの ポケモンたちも\n暑い 日差しは 苦手だと 思うの\lだから こうして パラソルを 持ってるのよ$"
 
 Route120_Text_AngelicaIntro:
-	.string "あたしと ポケモンと パラソル\nどれか 一つ 欠けていても\l美しさが 損なわれるんだわ$"
+	.string "あたしと ポケモンと パラソル\nどれか 一つ 欠けていても\lうつくしさが 損なわれるんだわ$"
 
 Route120_Text_AngelicaDefeat:
-	.string "美しさが\n台無しに なっちゃったわ$"
+	.string "うつくしさが\n台無しに なっちゃったわ$"
 
 Route120_Text_AngelicaPostBattle:
 	.string "あなたに パラソルは 似合わないわ!\pだって こんなの 持っていたら\nすっごく ジャマに なりそう なんだもの$"

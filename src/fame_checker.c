@@ -529,7 +529,7 @@ static const u8 sText_FameCheckerQuote_Norman[] = _("{JPN}{PLAYER}の 父であ�
 static const u8 sText_FameCheckerQuote_Winona[] = _("{JPN}空を 舞う\nヒワマキの ジムリーダー");
 static const u8 sText_FameCheckerQuote_TateLiza[] = _("{JPN}双子で 息を 合わせる\nトクサネの ジムリーダー");
 static const u8 sText_FameCheckerQuote_Juan[] = _("{JPN}みずを 操る\nルネの ジムリーダー");
-static const u8 sText_FameCheckerQuote_Wallace[] = _("{JPN}みずと 美しさを\n大切にする トレーナー");
+static const u8 sText_FameCheckerQuote_Wallace[] = _("{JPN}みずと うつくしさを\n大切にする トレーナー");
 static const u8 sText_FameCheckerQuote_Wally[] = _("{JPN}強くなりたいと 願う\n優しい トレーナー");
 static const u8 sText_FameCheckerQuote_Scott[] = _("{JPN}バトルフロンティアを\n見守る 男");
 
@@ -734,7 +734,7 @@ static const u8 sFameCheckerFlavorTexts[NUM_FAMECHECKER_PERSONS][FC_FLAVOR_TEXT_
     },
     [FAMECHECKER_WALLACE] = {
         _("{JPN}ルネに ゆかりある\nみずの トレーナー"),
-        _("{JPN}美しさを\n大切にする"),
+        _("{JPN}うつくしさを\n大切にする"),
         _("{JPN}コンテストにも\n深く 関わる"),
         _("{JPN}ミロカロスが\n自慢の 相手"),
         _("{JPN}ホウエンを\n導く 存在"),

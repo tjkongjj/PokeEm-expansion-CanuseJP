@@ -91,9 +91,9 @@ static const u8 sInfoText_ResortBath2[] = _(
 static const u8 sInfoText_ResortBath3[] = _(
     "{JPN}スコヴィランのかおり: かっこよさ\n"
     "ゆきみおんせんのもと: たくましさ\n"
-    "カンポーやくゆ: 賢さ\n"
+    "カンポーやくゆ: かしこさ\n"
     "グラシデアエッセンス: かわいさ\n"
-    "ソルティジオヅム: 美しさ\n"
+    "ソルティジオヅム: うつくしさ\n"
     "元の お湯は フエンかけながしです。");
 
 static const u8 sInfoText_ResortVilla1[] = _(

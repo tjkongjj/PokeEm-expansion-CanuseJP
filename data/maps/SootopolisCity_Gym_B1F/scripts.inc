@@ -70,10 +70,10 @@ SootopolisCity_Gym_B1F_Text_CrissyPostBattle:
 	.string "あなたなら アダンさまと 戦っても\n一撃で やられなくて 済むかもね$"
 
 SootopolisCity_Gym_B1F_Text_DaphneIntro:
-	.string "アダンさまの 戦う 姿……\pその 美しさに 心 奪われ\nわたくしも ポケモンを 始めましてよ$"
+	.string "アダンさまの 戦う 姿……\pその うつくしさに 心 奪われ\nわたくしも ポケモンを 始めましてよ$"
 
 SootopolisCity_Gym_B1F_Text_DaphneDefeat:
-	.string "戦う 姿の\n美しさで 負けましたわ……$"
+	.string "戦う 姿の\nうつくしさで 負けましたわ……$"
 
 SootopolisCity_Gym_B1F_Text_DaphnePostBattle:
 	.string "あなたさまの 戦う 姿も\n素晴らしくってよ\pああっ……!\nポケモンに 出会えて 良かったですわ$"

@@ -280,13 +280,13 @@ SlateportCity_PokemonFanClub_Text_ExplainRedScarf:
 	.string "その あかいバンダナを 持たせると\nポケモンの かっこよさを\l皆に 認めさせることが できますぞ!$"
 
 SlateportCity_PokemonFanClub_Text_ExplainBlueScarf:
-	.string "その あおいバンダナを 持たせると\nポケモンの 美しさを\l今より 際立たせることが できますぞ!$"
+	.string "その あおいバンダナを 持たせると\nポケモンの うつくしさを\l今より 際立たせることが できますぞ!$"
 
 SlateportCity_PokemonFanClub_Text_ExplainPinkScarf:
 	.string "その ピンクのバンダナを 持たせると\nポケモンの かわいさを\lもっと 引き出すことが できますぞ!$"
 
 SlateportCity_PokemonFanClub_Text_ExplainGreenScarf:
-	.string "その みどりのバンダナを 持たせると\nポケモンの 賢さを\lさらに 磨くことが できますぞ!$"
+	.string "その みどりのバンダナを 持たせると\nポケモンの かしこさを\lさらに 磨くことが できますぞ!$"
 
 SlateportCity_PokemonFanClub_Text_ExplainYellowScarf:
 	.string "その きいろのバンダナを 持たせると\nポケモンの 逞しさを\lいっそう アピール できますぞ!$"
