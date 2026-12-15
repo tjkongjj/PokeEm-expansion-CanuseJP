@@ -41,7 +41,7 @@ struct MemBlock
     u8 data[0];
 };
 
-#define HEAP_SIZE 0x1B500 // 0x1C500 - 0x1000: 4 KB moved to MAX_MAP_DATA_SIZE (heap peak measured at 99,840 bytes)
+#define HEAP_SIZE 0x1B500 // 0x1C500 - 0x1000: 4 KB originally moved to MAX_MAP_DATA_SIZE (heap peak measured at 99,840 bytes). MAX_MAP_DATA_SIZE has since shrunk to 9000, but the freed EWRAM is kept as headroom rather than returned to the heap.
 extern u8 gHeap[HEAP_SIZE];
 
 #if TESTING || !defined(NDEBUG)

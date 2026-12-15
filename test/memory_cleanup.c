@@ -48,10 +48,10 @@ static void DestroySelector(u32 spriteId)
 
 TEST("Memory cleanup: map capacity includes borders and rejects invalid or overflowing dimensions")
 {
-    EXPECT_EQ(MAX_MAP_DATA_SIZE, 8192);
-    EXPECT(MapLayoutFitsBuffer(72, 72));
-    EXPECT(MapLayoutFitsBuffer(17, 242));
-    EXPECT(!MapLayoutFitsBuffer(18, 242));
+    EXPECT_EQ(MAX_MAP_DATA_SIZE, 9000);
+    EXPECT(MapLayoutFitsBuffer(80, 80));
+    EXPECT(MapLayoutFitsBuffer(20, 242));
+    EXPECT(!MapLayoutFitsBuffer(21, 242));
     EXPECT(!MapLayoutFitsBuffer(0, 10));
     EXPECT(!MapLayoutFitsBuffer(10, 0));
     EXPECT(!MapLayoutFitsBuffer(0xFFFFFFFF, 1));
