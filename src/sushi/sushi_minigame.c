@@ -98,8 +98,14 @@ static EWRAM_DATA struct SushiShop sShop = {0};
 // 最後に読んだ（書いた）保存ブロックの写し。保存ブロックと違えば（レポートを読み込んだ、新しい冒険）店を読み直す
 static EWRAM_DATA u8 sShopSynced[SUSHI_SHOP_SAVE_SIZE] = {0};
 
-// フロンティア版の既存データ608バイトを動かさず、セクター5の余白に収める。
+// 既存データを動かさず、SaveBlock3 の1チャンク内に収める。
+// fakeRTC 有効時は先頭に12バイト（fakeRTC 10 + アライメント2）ずれるため、
+// パディングで次のチャンク先頭（696）に揃えてある。
+#if OW_USE_FAKE_RTC
+STATIC_ASSERT(offsetof(struct SaveBlock3, sushiShopSave) == 696, SushiShopSaveOffset);
+#else
 STATIC_ASSERT(offsetof(struct SaveBlock3, sushiShopSave) == 608, SushiShopSaveOffset);
+#endif
 STATIC_ASSERT(sizeof(((struct SaveBlock3 *)0)->sushiShopSave) == SUSHI_SHOP_SAVE_SIZE, SushiShopSaveSize);
 STATIC_ASSERT(offsetof(struct SaveBlock3, sushiShopSave) % SAVE_BLOCK_3_CHUNK_SIZE + SUSHI_SHOP_SAVE_SIZE <= SAVE_BLOCK_3_CHUNK_SIZE, SushiShopSaveInOneChunk);
 STATIC_ASSERT(sizeof(struct SaveBlock3) <= SAVE_BLOCK_3_CHUNK_SIZE * NUM_SECTORS_PER_SLOT, SushiShopSaveFits);

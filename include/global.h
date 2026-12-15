@@ -1199,6 +1199,11 @@ struct SaveBlock3
 #endif
 #endif
     // Append-only, local shop data. Saved with the regular report, never exchanged.
+#if OW_USE_FAKE_RTC
+    // fakeRTC shifts sushiShopSave to offset 620, which would straddle a
+    // 116-byte SaveBlock3 chunk; pad to the next chunk boundary (696).
+    u8 sushiShopSavePadding[76];
+#endif
     u8 ALIGNED(4) sushiShopSave[80];
 }; /* max size: SAVE_BLOCK_3_CHUNK_SIZE * NUM_SECTORS_PER_SLOT bytes */
 

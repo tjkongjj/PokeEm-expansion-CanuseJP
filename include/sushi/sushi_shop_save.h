@@ -4,7 +4,7 @@
 #include "sushi/sushi_shop.h"
 
 // 店舗経営のデータの永続保存（Phase 6F）。
-// 本編のセーブの SaveBlock3（gSaveBlock3Ptr->sushiShopSave、先頭から 608〜687 バイト目）に、80バイトの保存ブロックを置く。
+// 本編のセーブの SaveBlock3（gSaveBlock3Ptr->sushiShopSave、fakeRTC 有効時は先頭から 696〜775 バイト目）に、80バイトの保存ブロックを置く。
 // RAM の struct SushiShop はそのまま書かず、下の形式（固定幅の整数、リトルエンディアン、1バイトずつ）に詰める。
 // フラッシュには書かない。ブロックは RAM の SaveBlock3 にだけ書き、ゲームの通常のレポートでほかのデータと一緒に残る。
 //
