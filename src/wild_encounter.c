@@ -39,7 +39,8 @@ extern const u8 EventScript_SprayWoreOff[];
 
 #define MAX_ENCOUNTER_RATE 2880
 
-#define NUM_FEEBAS_SPOTS 6
+// Vanilla is 6; increased to 18 so Feebas is reasonably findable in single player.
+#define NUM_FEEBAS_SPOTS 18
 
 // Number of accessible fishing spots in each section of Route 119
 // Each section is an area of the route between the y coordinates in sRoute119WaterTileData
@@ -110,7 +111,8 @@ static u16 GetFeebasFishingSpotId(s16 targetX, s16 targetY, u8 section)
 
 bool8 CheckFeebasAtCoords(s16 x, s16 y)
 {
-    u8 i;
+    u8 i, j;
+    bool8 duplicate;
     u16 feebasSpots[NUM_FEEBAS_SPOTS];
     u8 route119Section = 0;
     u16 spotId;
@@ -143,11 +145,19 @@ bool8 CheckFeebasAtCoords(s16 x, s16 y)
             if (feebasSpots[i] == 0)
                 feebasSpots[i] = NUM_FISHING_SPOTS;
 
+            // Skip duplicates so all NUM_FEEBAS_SPOTS spots are distinct tiles.
+            duplicate = FALSE;
+            for (j = 0; j < i; j++)
+            {
+                if (feebasSpots[j] == feebasSpots[i])
+                    duplicate = TRUE;
+            }
+
             // < 1 below is a pointless check, it will never be TRUE.
             // >= 4 to skip fishing spots 1-3, because these are inaccessible
             // spots at the top of the map, at (9,7), (7,13), and (15,16).
             // The first accessible fishing spot is spot 4 at (18,18).
-            if (feebasSpots[i] < 1 || feebasSpots[i] >= 4)
+            if (!duplicate && (feebasSpots[i] < 1 || feebasSpots[i] >= 4))
                 i++;
         }
 
