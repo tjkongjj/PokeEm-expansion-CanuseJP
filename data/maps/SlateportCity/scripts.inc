@@ -5,6 +5,7 @@ SlateportCity_MapScripts::
 
 SlateportCity_OnTransition:
 	setvar VAR_SLATEPORT_MUSEUM_1F_STATE, 0
+	call SlateportCity_EventScript_UpdateNightStoneSeller
 	call SlateportCity_EventScript_EnterSlateport
 	call_if_eq VAR_SLATEPORT_CITY_STATE, 1, SlateportCity_EventScript_MovePeopleForSternInterview
 	call_if_eq VAR_SLATEPORT_OUTSIDE_MUSEUM_STATE, 1, SlateportCity_EventScript_SetReadyForScottScene
@@ -131,6 +132,40 @@ SlateportCity_Pokemart_EnergyGuru:
 	.2byte ITEM_ZINC
 	.2byte ITEM_CALCIUM
 	.2byte ITEM_HP_UP
+	pokemartlistend
+
+SlateportCity_EventScript_UpdateNightStoneSeller::
+	gettimeofday
+	goto_if_eq VAR_0x8000, TIME_NIGHT, SlateportCity_EventScript_ShowNightStoneSeller
+	setflag FLAG_HIDE_SLATEPORT_NIGHT_STONE_SELLER
+	return
+
+SlateportCity_EventScript_ShowNightStoneSeller::
+	clearflag FLAG_HIDE_SLATEPORT_NIGHT_STONE_SELLER
+	return
+
+SlateportCity_EventScript_NightStoneSeller::
+	lock
+	faceplayer
+	message SlateportCity_Text_NightStoneSeller
+	waitmessage
+	pokemart SlateportCity_Pokemart_NightStoneSeller
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
+	end
+
+	.align 2
+SlateportCity_Pokemart_NightStoneSeller:
+	.2byte ITEM_FIRE_STONE
+	.2byte ITEM_WATER_STONE
+	.2byte ITEM_THUNDER_STONE
+	.2byte ITEM_LEAF_STONE
+	.2byte ITEM_MOON_STONE
+	.2byte ITEM_SUN_STONE
+	.2byte ITEM_SHINY_STONE
+	.2byte ITEM_DUSK_STONE
+	.2byte ITEM_DAWN_STONE
+	.2byte ITEM_ICE_STONE
 	pokemartlistend
 
 SlateportCity_EventScript_EffortRibbonWoman::
@@ -924,6 +959,9 @@ SlateportCity_EventScript_BerryCrushRankingsSign::
 SlateportCity_Text_EnergyGuruSellWhatYouNeed:
 	.string "わし 頑張り屋!\n頑張って 色々 売りますよ!"
 	.string "$"
+
+SlateportCity_Text_NightStoneSeller:
+	.string "ほっほ 夜の 市場じゃよ\n進化の 石を 見て いきなされ$"
 
 SlateportCity_Text_OhYourPokemon:
 	.string "あら?\n君の {STR_VAR_1}……"

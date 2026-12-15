@@ -820,6 +820,7 @@
 #define FLAG_CONTEST_SMALL_STAGE_ACTIVE               FLAG_UNUSED_0x285 // Small (13x12) contest stage in use: Verdanturf/Fallarbor
 #define FLAG_CONTEST_SUPER_RANK_ACTIVE                FLAG_UNUSED_0x286 // Slateport super-rank contest in progress
 #define FLAG_CONTEST_HYPER_RANK_ACTIVE                FLAG_UNUSED_0x287 // Lilycove hyper-rank contest in progress
+#define FLAG_HIDE_SLATEPORT_NIGHT_STONE_SELLER        FLAG_UNUSED_0x288 // Slateport night-market stone seller (shown at night only)
 
 // Compatibility aliases for the verification ROM/debug menu wording.
 #define FLAG_EXPANSION_DEXNAV_DISPLAY                 FLAG_EXPANSION_DEXNAV_GET
