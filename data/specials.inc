@@ -802,3 +802,5 @@ gSpecials::
 	def_special ClearRaidBattleState
 	def_special OpenRaidIntroScreen, waitstate=1
 	def_special OpenRaidResultScreen, waitstate=1
+	def_special GetSushiShopStatus
+	def_special StartSushiMinigame
