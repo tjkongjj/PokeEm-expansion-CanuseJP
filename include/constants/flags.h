@@ -825,6 +825,7 @@
 #define FLAG_RECEIVED_STONE_CASE                      FLAG_UNUSED_0x28A
 #define FLAG_HIDE_MEGA_TUTORIAL_JIRACHI               FLAG_UNUSED_0x28B // Jirachi on Route 118 during the tutorial
 #define FLAG_HIDE_MEGA_TUTORIAL_SOUTHERN              FLAG_UNUSED_0x28C // Tutorial cast on Southern Island Interior
+#define FLAG_RECEIVED_CRYSTAL_CASE                    FLAG_UNUSED_0x28D // Crystal case from Brawly (Dewford gym)
 
 // Compatibility aliases for the verification ROM/debug menu wording.
 #define FLAG_EXPANSION_DEXNAV_DISPLAY                 FLAG_EXPANSION_DEXNAV_GET

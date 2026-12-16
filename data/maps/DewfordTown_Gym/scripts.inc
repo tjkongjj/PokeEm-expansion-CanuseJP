@@ -139,6 +139,7 @@ DewfordTown_Gym_EventScript_Brawly::
 	goto_if_unset FLAG_RECEIVED_TM_BULK_UP, DewfordTown_Gym_EventScript_GiveBulkUp2
 	goto_if_unset FLAG_RECEIVED_Z_POWER_RING, DewfordTown_Gym_EventScript_GiveZPowerRing2
 	goto_if_unset FLAG_RECEIVED_FIGHTINIUM_Z, DewfordTown_Gym_EventScript_GiveFightiniumZ2
+	goto_if_unset FLAG_RECEIVED_CRYSTAL_CASE, DewfordTown_Gym_EventScript_GiveCrystalCase2
 	msgbox DewfordTown_Gym_Text_BrawlyPostBattle, MSGBOX_DEFAULT
 	release
 	end
@@ -192,10 +193,15 @@ DewfordTown_Gym_EventScript_GiveZPowerRing::
 	goto_if_eq VAR_RESULT, 0, Common_EventScript_BagIsFull
 	setflag FLAG_RECEIVED_Z_POWER_RING
 DewfordTown_Gym_EventScript_GiveFightiniumZ::
-	goto_if_set FLAG_RECEIVED_FIGHTINIUM_Z, DewfordTown_Gym_EventScript_GiveZPowerRingReturn
+	goto_if_set FLAG_RECEIVED_FIGHTINIUM_Z, DewfordTown_Gym_EventScript_GiveCrystalCase
 	giveitem ITEM_FIGHTINIUM_Z
 	goto_if_eq VAR_RESULT, 0, Common_EventScript_BagIsFull
 	setflag FLAG_RECEIVED_FIGHTINIUM_Z
+DewfordTown_Gym_EventScript_GiveCrystalCase::
+	goto_if_set FLAG_RECEIVED_CRYSTAL_CASE, DewfordTown_Gym_EventScript_GiveZPowerRingReturn
+	giveitem ITEM_TM_CASE
+	goto_if_eq VAR_RESULT, 0, Common_EventScript_BagIsFull
+	setflag FLAG_RECEIVED_CRYSTAL_CASE
 DewfordTown_Gym_EventScript_GiveZPowerRingReturn::
 	return
 
@@ -207,6 +213,9 @@ DewfordTown_Gym_EventScript_GiveZPowerRing2::
 	giveitem ITEM_FIGHTINIUM_Z
 	goto_if_eq VAR_RESULT, 0, Common_EventScript_ShowBagIsFull
 	setflag FLAG_RECEIVED_FIGHTINIUM_Z
+	giveitem ITEM_TM_CASE
+	goto_if_eq VAR_RESULT, 0, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_CRYSTAL_CASE
 	release
 	end
 
@@ -214,6 +223,16 @@ DewfordTown_Gym_EventScript_GiveFightiniumZ2::
 	giveitem ITEM_FIGHTINIUM_Z
 	goto_if_eq VAR_RESULT, 0, Common_EventScript_ShowBagIsFull
 	setflag FLAG_RECEIVED_FIGHTINIUM_Z
+	giveitem ITEM_TM_CASE
+	goto_if_eq VAR_RESULT, 0, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_CRYSTAL_CASE
+	release
+	end
+
+DewfordTown_Gym_EventScript_GiveCrystalCase2::
+	giveitem ITEM_TM_CASE
+	goto_if_eq VAR_RESULT, 0, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_CRYSTAL_CASE
 	release
 	end
 
@@ -452,7 +471,9 @@ DewfordTown_Gym_Text_ExplainBulkUp:
 DewfordTown_Gym_Text_ExplainZPowerRing:
 	.string "ボクが 使っていた Z技は\n"
 	.string "{JPN}この Zパワーリングが あれば\l"
-	.string "{JPN}キミにも 使えるのさ!$"
+	.string "{JPN}キミにも 使えるのさ!\p"
+	.string "{JPN}クリスタルケースは Zクリスタルを\n"
+	.string "{JPN}保存する 便利な ケースだよ!$"
 
 DewfordTown_Gym_Text_RegisteredBrawly:
 	.string "ジムリーダー トウキを\n"
