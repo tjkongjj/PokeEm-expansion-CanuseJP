@@ -534,13 +534,15 @@ Items: Super Potion
 Double Battle: No
 AI: Basic Trainer
 
-Mightyena
-Level: 34
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-
-Golbat
-Level: 34
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SPECIES_SHARPEDO @ ITEM_SHARPEDONITE
+Adamant Nature
+Level: 55
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 Atk / 6 Def / 252 Spe
+- Crunch
+- Waterfall
+- Ice Fang
+- Protect
 
 === TRAINER_ZANDER ===
 Name: リョウジ
@@ -13924,17 +13926,23 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_16 ===
-Name: したっぱ
-Class: Team Magma
+Name: カガリ
+Class: Magma Admin
 Pic: Magma Grunt F
 Gender: Female
 Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Baltoy
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+SPECIES_CAMERUPT @ ITEM_CAMERUPTITE
+Modest Nature
+Level: 55
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 SpA / 6 SpD
+- Earth Power
+- Heat Wave
+- Rock Slide
+- Protect
 
 === TRAINER_TABITHA_MAGMA_HIDEOUT ===
 Name: ホムラ

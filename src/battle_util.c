@@ -8862,6 +8862,7 @@ bool32 DoesSpeciesUseHoldItemToChangeForm(enum Species species, enum Item heldIt
 }
 
 static bool32 CanMegaEvolveIgnoringShadow(enum BattlerId battler);
+bool32 IsMegaTutorialBattle(void); // battle_gimmick.c
 
 // A Shadow Pokemon can not Mega Evolve. Checked last: it reads the Pokemon's data, which the AI and the move menu
 // would otherwise do for every battler without a Mega Stone.
@@ -8881,7 +8882,8 @@ static bool32 CanMegaEvolveIgnoringShadow(enum BattlerId battler)
     // player has unlocked it through the story.
     if (!TESTING
         && !HasAnyBattleFlags(BATTLE_TYPE_FRONTIER | BATTLE_TYPE_LINK | BATTLE_TYPE_RECORDED | BATTLE_TYPE_RECORDED_LINK)
-        && !HasPlayerUnlockedGimmick(GIMMICK_MEGA))
+        && !HasPlayerUnlockedGimmick(GIMMICK_MEGA)
+        && !IsMegaTutorialBattle())
         return FALSE;
 
     // Check if Trainer has already Mega Evolved.

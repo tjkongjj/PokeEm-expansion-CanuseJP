@@ -861,6 +861,9 @@
 // Story-only use of the unreferenced placeholder slot. Do not move the saved flag boundary.
 #define TRAINER_NOBUO_RELEASE               TRAINER_BRENDAN_PLACEHOLDER
 #define TRAINER_POKEVIRUS_FINAL             TRAINER_MAY_PLACEHOLDER
+// Mega Evolution tutorial (Route 118 / Southern Island): Kagari reuses the
+// Magma Hideout female grunt slot, whose party is defined as Kagari.
+#define TRAINER_KAGARI                      TRAINER_GRUNT_MAGMA_HIDEOUT_16
 #define TRAINER_KAZUKI_RELEASE              855
 #define TRAINER_POKEVIRUS                   856
 #define TRAINER_KAZUKI_RESORT               857

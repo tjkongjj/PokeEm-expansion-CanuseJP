@@ -13,35 +13,15 @@ Gender: Male
 Music: Male
 AI: Basic Trainer
 
-Metang
-Brave Nature
-Level: 42
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 252 Def / 6 SpA
-- Light Screen
-- Psychic
-- Reflect
-- Metal Claw
-
-Skarmory
-Impish Nature
-Level: 43
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 6 SpA / 252 SpD
-- Toxic
-- Aerial Ace
-- Protect
-- Steel Wing
-
-Aggron
+SPECIES_METAGROSS @ ITEM_METAGROSSITE
 Adamant Nature
-Level: 44
+Level: 55
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 Atk / 252 SpA / 6 SpD
-- Thunder
+EVs: 252 HP / 252 Atk / 6 SpD
+- Meteor Mash
+- Zen Headbutt
+- Bullet Punch
 - Protect
-- Solar Beam
-- Dragon Claw
 
 === PARTNER_ROCKET_COOK ===
 Name: {JPN}てんしゅ

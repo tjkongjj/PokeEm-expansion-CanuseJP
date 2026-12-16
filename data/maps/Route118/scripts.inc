@@ -5,6 +5,7 @@ Route118_MapScripts::
 	.byte 0
 
 Route118_OnTransition:
+	call_if_unset FLAG_RECEIVED_MEGA_RING, Route118_EventScript_HideTutorialJirachi
 	call GabbyAndTy_EventScript_UpdateLocation
 	call_if_eq VAR_SHOULD_END_ABNORMAL_WEATHER, 1, AbnormalWeather_EventScript_HideMapNamePopup
 	call_if_eq VAR_ABNORMAL_WEATHER_LOCATION, ABNORMAL_WEATHER_ROUTE_118_EAST, AbnormalWeather_StartGroudonWeather
@@ -62,6 +63,7 @@ Route118_EventScript_RouteSign119::
 
 Route118_EventScript_StevenTrigger0::
 	lockall
+	addobject LOCALID_ROUTE118_STEVEN
 	setvar VAR_0x8008, 0
 	applymovement LOCALID_PLAYER, Common_Movement_FaceUp
 	waitmovement 0
@@ -72,6 +74,7 @@ Route118_EventScript_StevenTrigger0::
 
 Route118_EventScript_StevenTrigger1::
 	lockall
+	addobject LOCALID_ROUTE118_STEVEN
 	setvar VAR_0x8008, 1
 	applymovement LOCALID_PLAYER, Common_Movement_FaceUp
 	waitmovement 0
@@ -80,6 +83,7 @@ Route118_EventScript_StevenTrigger1::
 
 Route118_EventScript_StevenTrigger2::
 	lockall
+	addobject LOCALID_ROUTE118_STEVEN
 	setvar VAR_0x8008, 2
 	applymovement LOCALID_PLAYER, Common_Movement_FaceUp
 	waitmovement 0
@@ -88,17 +92,81 @@ Route118_EventScript_StevenTrigger2::
 	goto Route118_EventScript_StevenTrigger
 	end
 
+Route118_EventScript_HideTutorialJirachi::
+	setflag FLAG_HIDE_MEGA_TUTORIAL_JIRACHI
+	setflag FLAG_HIDE_MEGA_TUTORIAL_SOUTHERN
+	return
+
 Route118_EventScript_StevenTrigger::
+	setvar VAR_MEGA_TUTORIAL_STATE, 0
 	playse SE_LEDGE
 	applymovement LOCALID_ROUTE118_STEVEN, Route118_Movement_StevenJumpLedge
 	waitmovement 0
 	delay 30
 	msgbox Route118_Text_StevenQuestions, MSGBOX_DEFAULT
 	closemessage
+	delay 30
+	playmoncry SPECIES_JIRACHI, CRY_MODE_NORMAL
+	waitmoncry
+	clearflag FLAG_HIDE_MEGA_TUTORIAL_JIRACHI
+	addobject LOCALID_ROUTE118_JIRACHI
+	applymovement LOCALID_ROUTE118_JIRACHI, Route118_Movement_JirachiApproach
+	waitmovement 0
+	call_if_eq VAR_0x8008, 0, Route118_EventScript_JirachiApproach0
+	call_if_eq VAR_0x8008, 1, Route118_EventScript_JirachiApproach1
+	call_if_eq VAR_0x8008, 2, Route118_EventScript_JirachiApproach2
+	applymovement LOCALID_ROUTE118_STEVEN, Common_Movement_FaceRight
+	waitmovement 0
+	msgbox Route118_Text_StevenJirachi, MSGBOX_DEFAULT
+	closemessage
+	checkitemspace ITEM_MEGA_RING
+	goto_if_eq VAR_RESULT, FALSE, Route118_EventScript_StevenPostpone
+	checkitemspace ITEM_BERRY_POUCH
+	goto_if_eq VAR_RESULT, FALSE, Route118_EventScript_StevenPostpone
+	applymovement LOCALID_ROUTE118_STEVEN, Common_Movement_FaceDown
+	waitmovement 0
+	delay 30
+	setfieldeffectargument 0, 1
+	dofieldeffect FLDEFF_NPCFLY_OUT
+	delay 15
+	removeobject LOCALID_ROUTE118_STEVEN
+	waitfieldeffect FLDEFF_NPCFLY_OUT
+	delay 30
+	fadescreen FADE_TO_BLACK
+	setvar VAR_MEGA_TUTORIAL_STATE, 1
+	clearflag FLAG_HIDE_MEGA_TUTORIAL_SOUTHERN
+	warp MAP_SOUTHERN_ISLAND_EXTERIOR, 15, 7
+	waitstate
+	applymovement LOCALID_PLAYER, Common_Movement_FaceLeft
+	waitmovement 0
+	fadescreen FADE_FROM_BLACK
+	msgbox Route118_Text_StevenArrival, MSGBOX_DEFAULT
+	closemessage
+	releaseall
+	end
+
+Route118_EventScript_JirachiApproach0::
+	applymovement LOCALID_ROUTE118_JIRACHI, Route118_Movement_JirachiApproach0
+	waitmovement 0
+	return
+
+Route118_EventScript_JirachiApproach1::
+	applymovement LOCALID_ROUTE118_JIRACHI, Route118_Movement_JirachiApproach1
+	waitmovement 0
+	return
+
+Route118_EventScript_JirachiApproach2::
+	applymovement LOCALID_ROUTE118_JIRACHI, Route118_Movement_JirachiApproach2
+	waitmovement 0
+	return
+
+Route118_EventScript_StevenPostpone::
+	msgbox Route118_Text_StevenBagFull, MSGBOX_DEFAULT
+	closemessage
+	removeobject LOCALID_ROUTE118_JIRACHI
 	call_if_eq VAR_0x8008, 0, Route118_EventScript_StevenExit0
 	call_if_eq VAR_0x8008, 1, Route118_EventScript_StevenExit1
 	call_if_eq VAR_0x8008, 2, Route118_EventScript_StevenExit2
-	setvar VAR_ROUTE118_STATE, 1
 	removeobject LOCALID_ROUTE118_STEVEN
 	releaseall
 	end
@@ -176,6 +244,29 @@ Route118_Movement_StevenExit2:
 	walk_right
 	step_end
 
+Route118_Movement_JirachiApproach:
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	step_end
+
+Route118_Movement_JirachiApproach0:
+	walk_left
+	walk_left
+	walk_left
+	step_end
+
+Route118_Movement_JirachiApproach1:
+	walk_left
+	walk_left
+	step_end
+
+Route118_Movement_JirachiApproach2:
+	walk_left
+	step_end
+
 Route118_EventScript_Rose::
 	trainerbattle_single TRAINER_ROSE_1, Route118_Text_RoseIntro, Route118_Text_RoseDefeat, Route118_EventScript_RegisterRose
 	specialvar VAR_RESULT, ShouldTryRematchBattle
@@ -244,22 +335,19 @@ Route118_EventScript_Deandre::
 	end
 
 Route118_Text_StevenQuestions:
-	.string "ダイゴ『やあ {PLAYER}{KUN}!\pムロタウンの 洞窟で 会った\nダイゴだよ!\pあれから 君は どれだけ\nたくさんの ポケモンに 出会ったかな?\pこの 広い 世界には\nさまざまな ポケモンが いるんだ\p好きな タイプの ポケモン ばかりを\n育てるのも いいだろう\pあるいは いろんな タイプの ポケモンを\n育てるのも 楽しい だろう……\p君は ポケモン トレーナーとして\nどう 考えてる?\pボクが 気にする ことじゃない けどね\pじゃあ\nまた 会えると いいね"
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string "$"
+	.string "ダイゴ『やあ {PLAYER}{KUN}!\pムロタウンの 洞窟で 会った\nダイゴだよ!\pあれから 君は どれだけ\nたくさんの ポケモンに 出会ったかな?\pこの 広い 世界には\nさまざまな ポケモンが いるんだ\p好きな タイプの ポケモン ばかりを\n育てるのも いいだろう\pあるいは いろんな タイプの ポケモンを\n育てるのも 楽しい だろう……\p君は ポケモン トレーナーとして\nどう 考えてる?\pボクが 気にする ことじゃない けどね\pじゃあ\nまた 会えると いいね$"
+
+Route118_Text_StevenJirachi:
+	.string "ダイゴ『……ん?\p袖を 引っ張る キミは 誰だい?\pボク達に どこかに\n案内したい みたいだ\p{PLAYER}{KUN}も 一緒に 来てくれ\pこの子が 助けを\n求めている みたいだ\p…… よし 行こう!$"
+
+Route118_Text_StevenBagFull:
+	.string "ダイゴ『……と 思ったけど\nなんだろうか……\pなにか 胸騒ぎが するな……\pボクの 予感は よく 当たるんだ\n悪いことは いわない\pバッグを 整理してくることを\nおすすめ するよ\p準備が ととのったら\nまた ここへ 来ておくれ$"
+
+Route118_Text_StevenArrival:
+	.string "ダイゴ『着いたね\pここで いいのかい?\p…… …… ……\pなんだろうか\p…… 不安や 恐怖とは\n違うけれど なんだか\p…… 不安定な\p…… 夢や\n幻の 中に いるような\p奇妙な 感覚だ\p…… ……\p聞いたことが ある\pこの 島に住む\n2匹の ポケモンが\p大いなる 進化の\n可能性の ひとつ\pメガシンカの 秘密を\n護っていると\p……\p何者かが\nその秘密を\pねらっていると\nいうのか……?\p……奥に 進んでみよう$"
+
+Route118_Text_StevenFarewell:
+	.string "ダイゴ『お疲れ様 {PLAYER}{KUN}\p今回の キミの 活躍\n期待以上 だったよ\pキミたちの 力が あれば\nこの先に 続く\p119番道路も\pさらに その先にある\nヒワマキシティの ジムだって\p乗り越えられる\nかもしれないな\p次に 会ったときの\nキミは どれだけ\p成長しているんだろう\p…… とっても 楽しみだよ\pじゃ またね {PLAYER}{KUN}$"
 
 Route118_Text_YouAgreeGoodRodIsGood:
 	.string "うむ!\nいいつりざおは 本当に いいよ!\p君も そう 思うでしょ?"

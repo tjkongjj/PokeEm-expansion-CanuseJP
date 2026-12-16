@@ -4,7 +4,18 @@ SouthernIsland_Exterior_MapScripts::
 
 SouthernIsland_Exterior_OnTransition:
 	setflag FLAG_LANDMARK_SOUTHERN_ISLAND
+	call_if_unset FLAG_RECEIVED_MEGA_RING, SouthernIsland_Exterior_EventScript_HideMegaTutorial
 	end
+
+SouthernIsland_Exterior_EventScript_HideMegaTutorial::
+	goto_if_eq VAR_MEGA_TUTORIAL_STATE, 1, Common_EventScript_NopReturn
+	goto_if_eq VAR_MEGA_TUTORIAL_STATE, 2, SouthernIsland_Exterior_EventScript_ResetMegaTutorial
+	setflag FLAG_HIDE_MEGA_TUTORIAL_SOUTHERN
+	return
+
+SouthernIsland_Exterior_EventScript_ResetMegaTutorial::
+	setvar VAR_MEGA_TUTORIAL_STATE, 1
+	return
 
 SouthernIsland_Exterior_EventScript_Sailor::
 	lock
@@ -52,3 +63,38 @@ SouthernIsland_Exterior_EventScript_Sign::
 	msgbox SouthernIsland_Exterior_Text_Sign, MSGBOX_SIGN
 	end
 
+
+SouthernIsland_Exterior_EventScript_MegaStevenTalk::
+	lock
+	faceplayer
+	goto SouthernIsland_Exterior_EventScript_MegaStevenPrompt
+	end
+
+SouthernIsland_Exterior_EventScript_MegaStevenTrigger::
+	lockall
+	goto SouthernIsland_Exterior_EventScript_MegaStevenPrompt
+	end
+
+SouthernIsland_Exterior_EventScript_MegaStevenPrompt::
+	msgbox SouthernIsland_Exterior_Text_MegaStevenReturn, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SouthernIsland_Exterior_EventScript_MegaStevenProceed
+	msgbox SouthernIsland_Exterior_Text_MegaStevenStay, MSGBOX_DEFAULT
+	goto SouthernIsland_Exterior_EventScript_MegaStevenPrompt
+	end
+
+SouthernIsland_Exterior_EventScript_MegaStevenProceed::
+	msgbox SouthernIsland_Exterior_Text_MegaStevenProceed, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_SOUTHERN_EXTERIOR_MEGA_STEVEN, Common_Movement_FaceRight
+	waitmovement 0
+	releaseall
+	end
+
+SouthernIsland_Exterior_Text_MegaStevenReturn:
+	.string "ダイゴ『……どうする?\p一度 118番道路へ\n戻るかい?$"
+
+SouthernIsland_Exterior_Text_MegaStevenStay:
+	.string "ダイゴ『……\pそんなこと 言わないでくれ$"
+
+SouthernIsland_Exterior_Text_MegaStevenProceed:
+	.string "ダイゴ『そうだね\pこの 島の 奥に\nなにがあるのか\pそれを 確かめに いこうか$"

@@ -821,6 +821,10 @@
 #define FLAG_CONTEST_SUPER_RANK_ACTIVE                FLAG_UNUSED_0x286 // Slateport super-rank contest in progress
 #define FLAG_CONTEST_HYPER_RANK_ACTIVE                FLAG_UNUSED_0x287 // Lilycove hyper-rank contest in progress
 #define FLAG_HIDE_SLATEPORT_NIGHT_STONE_SELLER        FLAG_UNUSED_0x288 // Slateport night-market stone seller (shown at night only)
+#define FLAG_RECEIVED_MEGA_RING                       FLAG_UNUSED_0x289 // Mega Evolution tutorial (Route 118 / Southern Island)
+#define FLAG_RECEIVED_STONE_CASE                      FLAG_UNUSED_0x28A
+#define FLAG_HIDE_MEGA_TUTORIAL_JIRACHI               FLAG_UNUSED_0x28B // Jirachi on Route 118 during the tutorial
+#define FLAG_HIDE_MEGA_TUTORIAL_SOUTHERN              FLAG_UNUSED_0x28C // Tutorial cast on Southern Island Interior
 
 // Compatibility aliases for the verification ROM/debug menu wording.
 #define FLAG_EXPANSION_DEXNAV_DISPLAY                 FLAG_EXPANSION_DEXNAV_GET

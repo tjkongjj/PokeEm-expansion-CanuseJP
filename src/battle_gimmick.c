@@ -5,10 +5,14 @@
 #include "battle_interface.h"
 #include "battle_gimmick.h"
 #include "battle_gimmick_extra.h"
+#include "constants/battle_partner.h"
 #include "battle_z_move.h"
 #include "battle_setup.h"
 #include "constants/opponents.h"
 #include "battle_util.h"
+#include "event_data.h"
+#include "load_save.h"
+#include "move.h"
 #include "item.h"
 #include "palette.h"
 #include "party_menu.h"
@@ -21,6 +25,8 @@
 #include "test_runner.h"
 
 #include "data/gimmicks.h"
+
+bool32 IsMegaTutorialBattle(void);
 
 #define ACTIVE_GIMMICK_MASK (0x0F)
 #define Z_MOVE_FOLLOW_UP_FLAG (0x40)
@@ -180,6 +186,9 @@ bool32 ShouldTrainerBattlerUseGimmick(enum BattlerId battler, enum Gimmick gimmi
 // Returns whether a trainer has used a gimmick during a battle.
 bool32 HasTrainerUsedGimmick(enum BattlerId battler, enum Gimmick gimmick)
 {
+    if (gimmick == GIMMICK_MEGA && IsMegaTutorialBattle())
+        return FALSE;
+
     if (IsDoubleBattle()
      && (IsPartnerMonFromSameTrainer(battler) || gimmick == GIMMICK_DYNAMAX || (gBattleTypeFlags & BATTLE_TYPE_PYRAMID)
       || (IsZMoveFollowUpGimmick(gimmick) && UseZMoveFollowUpRules())))
@@ -654,6 +663,61 @@ bool32 IsGymLeaderGimmickShowcase(enum Gimmick gimmick)
     default:
         return FALSE;
     }
+}
+
+// The Mega Evolution tutorial battle on Southern Island (player and Steven
+// against Ushio and Kagari) is fought before the player receives the Mega
+// Ring, and every Pokemon holding a Mega Stone may Mega Evolve: the usual
+// once-per-trainer limit does not apply to Mega Evolution in this battle.
+bool32 IsMegaTutorialBattle(void)
+{
+    return (gBattleTypeFlags & BATTLE_TYPE_MULTI)
+        && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MATT
+        && TRAINER_BATTLE_PARAM.opponentB == TRAINER_KAGARI
+        && gPartnerTrainerId == TRAINER_PARTNER(PARTNER_STEVEN);
+}
+
+// Sets up the player's side of the Mega Evolution tutorial battle: the real
+// party is saved away and replaced by a single rental Latias or Latios
+// (gSpecialVar_0x8004: 0 = Latias, 1 = Latios) holding its Mega Stone. The
+// battle is started with multi_fixed_2_vs_2, whose post-battle LoadPlayerParty
+// restores the real party, so the rental never joins it. The selected-party
+// order is cleared so the post-battle save-back cannot overwrite a real party
+// slot with the rental.
+void SetupMegaTutorialRentalParty(void)
+{
+    static const enum Move sLatiasMoves[] = {MOVE_MIST_BALL, MOVE_DRAGON_PULSE, MOVE_PSYCHIC, MOVE_RECOVER};
+    static const enum Move sLatiosMoves[] = {MOVE_LUSTER_PURGE, MOVE_DRAGON_PULSE, MOVE_PSYCHIC, MOVE_RECOVER};
+    bool32 isLatios = (gSpecialVar_0x8004 != 0);
+    enum Species species = isLatios ? SPECIES_LATIOS : SPECIES_LATIAS;
+    enum Item heldItem = isLatios ? ITEM_LATIOSITE : ITEM_LATIASITE;
+    const enum Move *moves = isLatios ? sLatiosMoves : sLatiasMoves;
+    struct Pokemon *mon;
+    u32 i, data;
+
+    SavePlayerParty();
+    memset(gSaveBlock2Ptr->frontier.selectedPartyMons, 0, sizeof(gSaveBlock2Ptr->frontier.selectedPartyMons));
+    ClearSelectedPartyOrder();
+
+    memset(gParties[B_TRAINER_PLAYER], 0, sizeof(gParties[B_TRAINER_PLAYER]));
+    gPartiesCount[B_TRAINER_PLAYER] = 1;
+    mon = &gParties[B_TRAINER_PLAYER][0];
+    // Fixed personality: Timid nature (10 % 25).
+    CreateMon(mon, species, 55, 10, OTID_STRUCT_PLAYER_ID);
+    SetMonData(mon, MON_DATA_HELD_ITEM, &heldItem);
+    data = 31;
+    for (i = 0; i < NUM_STATS; i++)
+        SetMonData(mon, MON_DATA_HP_IV + i, &data);
+    for (i = 0; i < MAX_MON_MOVES; i++)
+    {
+        data = moves[i];
+        SetMonData(mon, MON_DATA_MOVE1 + i, &data);
+        data = GetMovePP(moves[i]);
+        SetMonData(mon, MON_DATA_PP1 + i, &data);
+    }
+    CalculateMonStats(mon);
+    data = GetMonData(mon, MON_DATA_MAX_HP);
+    SetMonData(mon, MON_DATA_HP, &data);
 }
 
 bool32 HasPlayerUnlockedGimmick(enum Gimmick gimmick)
