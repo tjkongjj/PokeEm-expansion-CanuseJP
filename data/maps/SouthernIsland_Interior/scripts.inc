@@ -316,28 +316,28 @@ SouthernIsland_Interior_Movement_MegaJirachiAfterBattle:
 	step_end
 
 SouthernIsland_Interior_Text_MegaStevenBeautiful:
-	.string "ダイゴ『…… 美しい\p…… ……\pはがねタイプに 勝るとも\n劣らない 素晴らしさ$"
+	.string "ダイゴ『…… 美しい\n…… …… はがねタイプに 勝るとも\p劣らない 素晴らしさ$"
 
 SouthernIsland_Interior_Text_MegaStevenRealize:
-	.string "ダイゴ『……ム?\p…… なるほど\pキミは この2人が\n来ることに 気づいて\pボクたちを\n呼んだわけだ$"
+	.string "ダイゴ『……ム? …… なるほど\nキミは この2人が 来ることに\p気づいて ボクたちを 呼んだわけだ$"
 
 SouthernIsland_Interior_Text_MegaKagariIntro:
-	.string "カガリ『オーッホッホ!\pわれわれ マグマ団の\n邪魔を しようと いうの!?$"
+	.string "カガリ『オーッホッホ!\nわれわれ マグマ団の 邪魔を\pしようと いうの!?$"
 
 SouthernIsland_Interior_Text_MegaUshioIntro:
-	.string "ウシオ『ウヒョ?\p誰だ? お前たちは?$"
+	.string "ウシオ『ウヒョ? 誰だ?\nお前たちは?$"
 
 SouthernIsland_Interior_Text_MegaGruntsIntro:
-	.string "したっぱ『はっ!?\pそっちの ちっこいのは\pオレ達 アタシ達の\n邪魔を しやがると\pウワサの 子どもですよ!\pでもって そっちの\nスカした にいちゃんは\p…… ……\pえーっと どっかで\n見た 気がするんだけど\p……$"
+	.string "したっぱ『はっ!? そっちの\nちっこいのは オレ達 アタシ達の\p邪魔を しやがると ウワサの\n子どもですよ! でもって そっちの\pスカした にいちゃんは …… ……\nえーっと どっかで 見た 気がする\pんだけど ……$"
 
 SouthernIsland_Interior_Text_MegaKagariDemand:
-	.string "カガリ『オーッホッホ!\pその ポケモンが 持ってる\nメガストーンが\pマグマ団の 求めるもの\p邪魔するなら\n覚悟しなさーい!$"
+	.string "カガリ『オーッホッホ! その ポケモンが\n持ってる メガストーンが マグマ団の\p求めるもの 邪魔するなら\n覚悟しなさーい!$"
 
 SouthernIsland_Interior_Text_MegaUshioDemand:
-	.string "ウシオ『ウヒョヒョ!\pその ポケモンが 持っている\nメガストーンが\pアクア団の 野望を\n達成するには 必要なんだ!\p誰だか 知らないが\n邪魔を するなら\p容赦は しないぜ!$"
+	.string "ウシオ『ウヒョヒョ! その ポケモンが\n持っている メガストーンが アクア団の\p野望を 達成するには 必要なんだ!\n誰だか 知らないが 邪魔を するなら\p容赦は しないぜ!$"
 
 SouthernIsland_Interior_Text_MegaStevenCooperate:
-	.string "ダイゴ『ボクも 協力する\p一緒に\nラティオスと ラティアスを\p守ろう!\pポケモンも メガストーンも\n彼らのような\p悪党の手に\n渡すわけには いかない!$"
+	.string "ダイゴ『ボクも 協力する 一緒に\nラティオスと ラティアスを 守ろう!\pポケモンも メガストーンも\n彼らのような 悪党の手に\p渡すわけには いかない!$"
 
 SouthernIsland_Interior_Text_MegaChooseLati:
 	.string "ラティアスか ラティオスと\n一緒に 戦おう!\pどちらと 一緒に\n戦いますか?$"
@@ -355,10 +355,10 @@ SouthernIsland_Interior_Text_MegaKagariDefeat:
 	.string "カガリ『オーッホッホ……\n覚えてなさーい!$"
 
 SouthernIsland_Interior_Text_MegaStevenAfterBattle:
-	.string "ダイゴ『ふう……\pお疲れさま {PLAYER}{KUN}\p素晴らしい 活躍だったよ\pこのコの 持つ\nメガストーンも\p守り抜くことが できたのは\nきみの おかげだ$"
+	.string "ダイゴ『ふう……\nお疲れさま {PLAYER}{KUN}\p素晴らしい 活躍だったよ このコの\n持つ メガストーンも 守り抜くことが\pできたのは きみの おかげだ$"
 
 SouthernIsland_Interior_Text_MegaStevenGrant:
 	.string "ダイゴ『キミに これを……$"
 
 SouthernIsland_Interior_Text_MegaStevenExplain:
-	.string "ダイゴ『今 渡した メガリングと\pポケモンの 持つ\nメガストーンが\p絆に よって 結ばれたとき\p通常の 進化とは\n異なる パワーアップ\pメガシンカが 起こる\pよし それじゃ 帰ろうか$"
+	.string "ダイゴ『今 渡した メガリングと\nポケモンの 持つ メガストーンが\p絆に よって 結ばれたとき\n通常の 進化とは 異なる\pパワーアップ メガシンカが 起こる\nよし それじゃ 帰ろうか$"

@@ -110,13 +110,13 @@ SouthernIsland_Exterior_EventScript_MegaStevenProceed::
 	end
 
 SouthernIsland_Exterior_Text_MegaStevenArrival:
-	.string "ダイゴ『着いたね\pここで いいのかい?\p…… …… ……\pなんだろうか\p…… 不安や 恐怖とは\n違うけれど なんだか\p…… 不安定な\p…… 夢や\n幻の 中に いるような\p奇妙な 感覚だ\p…… ……\p聞いたことが ある\pこの 島に住む\n2匹の ポケモンが\p大いなる 進化の\n可能性の ひとつ\pメガシンカの 秘密を\n護っていると\p……\p何者かが\nその秘密を\pねらっていると\nいうのか……?\p……奥に 進んでみよう$"
+	.string "ダイゴ『着いたね ここで いいのかい?\n…… …… …… なんだろうか\p…… 不安や 恐怖とは 違うけれど\nなんだか …… 不安定な\p…… 夢や 幻の 中に いるような\n奇妙な 感覚だ …… ……\p聞いたことが ある この 島に住む\n2匹の ポケモンが 大いなる 進化の\p可能性の ひとつ メガシンカの\n秘密を 護っていると ……\p何者かが その秘密を ねらっていると\nいうのか……? ……奥に 進んでみよう$"
 
 SouthernIsland_Exterior_Text_MegaStevenReturn:
-	.string "ダイゴ『……どうする?\p一度 118番道路へ\n戻るかい?$"
+	.string "ダイゴ『……どうする? 一度\n118番道路へ 戻るかい?$"
 
 SouthernIsland_Exterior_Text_MegaStevenStay:
-	.string "ダイゴ『……\pそんなこと 言わないでくれ$"
+	.string "ダイゴ『…… そんなこと\n言わないでくれ$"
 
 SouthernIsland_Exterior_Text_MegaStevenProceed:
-	.string "ダイゴ『そうだね\pこの 島の 奥に\nなにがあるのか\pそれを 確かめに いこうか$"
+	.string "ダイゴ『そうだね この 島の 奥に\nなにがあるのか それを 確かめに\pいこうか$"
