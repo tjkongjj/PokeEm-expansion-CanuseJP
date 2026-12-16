@@ -1369,3 +1369,9 @@ Common_EventScript_FerryDepartIsland::
 	.include "data/maps/LilycoveCity_ContestLobbyHyper/scripts.inc"
 
 	.include "data/maps/LilycoveCity_ContestHallHyper/scripts.inc"
+
+	.include "data/maps/OldaleRuins/scripts.inc"
+
+	.include "data/maps/OldaleRuins_B2/scripts.inc"
+
+	.include "data/maps/OldaleRuins_B1/scripts.inc"

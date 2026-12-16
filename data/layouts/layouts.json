@@ -5195,6 +5195,39 @@
       "border_filepath": "data/layouts/LilycoveCity_ContestHallHyper/border.bin",
       "blockdata_filepath": "data/layouts/LilycoveCity_ContestHallHyper/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_OLDALE_RUINS_B1",
+      "name": "OldaleRuins_B1_Layout",
+      "width": 32,
+      "height": 24,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/OldaleRuins_B1/border.bin",
+      "blockdata_filepath": "data/layouts/OldaleRuins_B1/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_OLDALE_RUINS",
+      "name": "OldaleRuins_Layout",
+      "width": 32,
+      "height": 24,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/OldaleRuins/border.bin",
+      "blockdata_filepath": "data/layouts/OldaleRuins/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_OLDALE_RUINS_B2",
+      "name": "OldaleRuins_B2_Layout",
+      "width": 32,
+      "height": 24,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/OldaleRuins_B2/border.bin",
+      "blockdata_filepath": "data/layouts/OldaleRuins_B2/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

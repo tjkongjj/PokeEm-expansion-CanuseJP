@@ -255,7 +255,10 @@
     "TerraCave_Entrance",
     "TerraCave_End",
     "AlteringCave",
-    "MeteorFalls_StevensCave"
+    "MeteorFalls_StevensCave",
+    "OldaleRuins",
+    "OldaleRuins_B1",
+    "OldaleRuins_B2"
   ],
   "gMapGroup_IndoorDynamic": [
     "SecretBase_RedCave1",
