@@ -10,8 +10,6 @@
 #include "constants/event_objects.h"
 #include "constants/flags.h"
 #include "constants/items.h"
-#include "constants/map_event_ids.h"
-#include "constants/maps.h"
 #include "constants/species.h"
 
 // Solo raid dens: daily star roll, boss generation, HP multiplier, rewards.
@@ -46,16 +44,11 @@ struct RaidDenDef
     const u16 *speciesByStar[6];
 };
 
-// TEST DATA: one den on Route 101, Treecko at every star.
-static const u16 sDenSpecies_Treecko[] = { SPECIES_TREECKO, SPECIES_NONE };
-
+// No dens placed yet. The placeholder entry keeps the array non-empty;
+// raise NUM_RAID_DENS as real dens are added.
+#define NUM_RAID_DENS 0
 static const struct RaidDenDef sRaidDens[] = {
-    {
-        MAP_GROUP(MAP_ROUTE101), MAP_NUM(MAP_ROUTE101), LOCALID_ROUTE101_RAID_DEN,
-        FLAG_DAILY_RAID_DEN_00,
-        { sDenSpecies_Treecko, sDenSpecies_Treecko, sDenSpecies_Treecko,
-          sDenSpecies_Treecko, sDenSpecies_Treecko, sDenSpecies_Treecko },
-    },
+    { 0 },
 };
 
 struct RaidRewardDef
@@ -65,13 +58,6 @@ struct RaidRewardDef
     u8 rate; // percent
 };
 
-static const struct RaidRewardDef sRewards_Treecko[] = {
-    { ITEM_ORAN_BERRY,     3, 100 },
-    { ITEM_RARE_CANDY,     1,  50 },
-    { ITEM_PP_UP,          1,  25 },
-    { ITEM_ABILITY_CAPSULE, 1,   5 },
-};
-
 struct RaidRewardTableDef
 {
     u16 species;
@@ -79,8 +65,10 @@ struct RaidRewardTableDef
     u8 count;
 };
 
+// No reward tables yet (see NUM_RAID_DENS).
+#define NUM_RAID_REWARD_TABLES 0
 static const struct RaidRewardTableDef sRewardTables[] = {
-    { SPECIES_TREECKO, sRewards_Treecko, ARRAY_COUNT(sRewards_Treecko) },
+    { 0 },
 };
 
 // Current raid battle state (EWRAM only, not saved).
@@ -147,7 +135,7 @@ u8 GetRaidDenStarToday(u8 denId)
     u8 pool[6];
     u8 n;
 
-    if (denId >= ARRAY_COUNT(sRaidDens))
+    if (denId >= NUM_RAID_DENS)
         return 1;
     n = BuildStarPool(pool);
     {
@@ -164,7 +152,7 @@ bool8 GetRaidDenBossToday(u8 denId, u16 *species, u8 *level)
     u8 count = 0;
     const struct RaidStarDef *def;
 
-    if (denId >= ARRAY_COUNT(sRaidDens))
+    if (denId >= NUM_RAID_DENS)
         return FALSE;
     n = BuildStarPool(pool);
     {
@@ -194,7 +182,7 @@ u8 GetRaidDenIdAtCurrentMap(u8 localId)
 {
     u8 i;
 
-    for (i = 0; i < ARRAY_COUNT(sRaidDens); i++)
+    for (i = 0; i < NUM_RAID_DENS; i++)
     {
         if (sRaidDens[i].mapGroup == gSaveBlock1Ptr->location.mapGroup
          && sRaidDens[i].mapNum == gSaveBlock1Ptr->location.mapNum
@@ -206,7 +194,7 @@ u8 GetRaidDenIdAtCurrentMap(u8 localId)
 
 bool8 IsRaidDenClosedToday(u8 denId)
 {
-    if (denId >= ARRAY_COUNT(sRaidDens))
+    if (denId >= NUM_RAID_DENS)
         return TRUE;
     return FlagGet(sRaidDens[denId].dailyFlag);
 }
@@ -315,7 +303,7 @@ void PrepareRaidResult(void)
 
     if (sRaidActive)
     {
-        for (t = 0; t < ARRAY_COUNT(sRewardTables); t++)
+        for (t = 0; t < NUM_RAID_REWARD_TABLES; t++)
         {
             if (sRewardTables[t].species != sRaidSpecies)
                 continue;

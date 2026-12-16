@@ -34,7 +34,7 @@
       "battle_controller_requests": "e96abd3b5da6767581339bf8f3a569132350091d0a8e19167827c5a68d8a4fe5",
       "battle_controller_returns": "9b30245020fa805c391df70ee6976e53fe60887b903df3cb174dd7e52cd4d304",
       "battle_gimmicks": "5124bb573e3c50b04dd8fc144e701c65bfc1566ab8f5c754049ba804d7d01a20",
-      "battle_sync_config": "43656ec35ad7e7a1e78dece6d2a6dca204b4b9db619d57950a74f8b3c44887c8",
+      "battle_sync_config": "b27fe359a83834152f480bced1032ec95c5da469b8a72d80344188079f358948",
       "battle_type_flags": "5177a9c0156dfce60a01c2444bae3ddd4721f4320f298a37a489594ff70f0bd8",
       "contest_gimmicks": "d037568d4ca0ccb419b59d31866e1cbe98fcf02754c33a64ff6f924ac03d38ab",
       "gimmick_feature_flags": "6a903cc36f1f683fc5c7fb81f98384b74425269708272a156d0cb07fcf01cc51",
@@ -44,11 +44,11 @@
   },
   "data_layout_version": 11,
   "fingerprints": {
-    "combined": "4bad715f4fbebb906e05916e2b1c7bc2f245a182f61c35e921c3fb8634bca3cf",
+    "combined": "477df7c4b92d92c61cb4af43e4f12bb0dbdb38169b7a8035bec9563d10be9113",
     "data_layout": "dde7dce8b04469146d26d033aeeeb157895bda160a7280f804db4b97508e3b77",
-    "protocol": "2c743f7e5743cd9bab184791808cee0175eeddd99a4a6f25e829d475a9b94852"
+    "protocol": "a3fb0759cb3b9c3c19a257a4ebba40f0f24d38d6d342e5a972cb5a4e1f052d01"
   },
-  "link_compat_version": 28,
+  "link_compat_version": 29,
   "schema_version": 1,
   "summary": {
     "buffer_sizes": {
