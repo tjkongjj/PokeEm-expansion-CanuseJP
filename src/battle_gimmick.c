@@ -680,14 +680,16 @@ bool32 IsMegaTutorialBattle(void)
 // Sets up the player's side of the Mega Evolution tutorial battle: the real
 // party is saved away and replaced by a single rental Latias or Latios
 // (gSpecialVar_0x8004: 0 = Latias, 1 = Latios) holding its Mega Stone. The
-// battle is started with multi_fixed_2_vs_2, whose post-battle LoadPlayerParty
-// restores the real party, so the rental never joins it. The selected-party
+// script then starts the multi battle without saving the party again (the
+// multi_fixed_2_vs_2 macro's leading SavePlayerParty would overwrite the
+// saved real party with the rental) and calls LoadPlayerParty afterwards,
+// win or lose, so the rental never joins the real party. The selected-party
 // order is cleared so the post-battle save-back cannot overwrite a real party
 // slot with the rental.
 void SetupMegaTutorialRentalParty(void)
 {
-    static const enum Move sLatiasMoves[] = {MOVE_MIST_BALL, MOVE_DRAGON_PULSE, MOVE_PSYCHIC, MOVE_RECOVER};
-    static const enum Move sLatiosMoves[] = {MOVE_LUSTER_PURGE, MOVE_DRAGON_PULSE, MOVE_PSYCHIC, MOVE_RECOVER};
+    static const enum Move sLatiasMoves[] = {MOVE_MIST_BALL, MOVE_DRAGON_PULSE, MOVE_THUNDERBOLT, MOVE_RECOVER};
+    static const enum Move sLatiosMoves[] = {MOVE_LUSTER_PURGE, MOVE_DRAGON_PULSE, MOVE_THUNDERBOLT, MOVE_RECOVER};
     bool32 isLatios = (gSpecialVar_0x8004 != 0);
     enum Species species = isLatios ? SPECIES_LATIOS : SPECIES_LATIAS;
     enum Item heldItem = isLatios ? ITEM_LATIOSITE : ITEM_LATIASITE;

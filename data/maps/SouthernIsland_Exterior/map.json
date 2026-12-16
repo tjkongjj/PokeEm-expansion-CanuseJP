@@ -95,7 +95,7 @@
       "y": 9,
       "elevation": 3,
       "var": "VAR_MEGA_TUTORIAL_STATE",
-      "var_value": "1",
+      "var_value": "4",
       "script": "SouthernIsland_Exterior_EventScript_MegaStevenTrigger"
     },
     {
@@ -104,7 +104,16 @@
       "y": 10,
       "elevation": 3,
       "var": "VAR_MEGA_TUTORIAL_STATE",
-      "var_value": "1",
+      "var_value": "4",
+      "script": "SouthernIsland_Exterior_EventScript_MegaStevenTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 17,
+      "y": 11,
+      "elevation": 3,
+      "var": "VAR_MEGA_TUTORIAL_STATE",
+      "var_value": "4",
       "script": "SouthernIsland_Exterior_EventScript_MegaStevenTrigger"
     }
   ],

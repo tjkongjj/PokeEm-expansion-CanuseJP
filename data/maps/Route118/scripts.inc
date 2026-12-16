@@ -19,6 +19,7 @@ Route118_OnLoad:
 
 Route118_OnFrame:
 	map_script_2 VAR_SHOULD_END_ABNORMAL_WEATHER, 1, AbnormalWeather_EventScript_EndEventAndCleanup_1
+	map_script_2 VAR_MEGA_TUTORIAL_STATE, 5, Route118_EventScript_StevenFarewell
 	.2byte 0
 
 Route118_EventScript_GoodRodFisherman::
@@ -137,11 +138,26 @@ Route118_EventScript_StevenTrigger::
 	clearflag FLAG_HIDE_MEGA_TUTORIAL_SOUTHERN
 	warp MAP_SOUTHERN_ISLAND_EXTERIOR, 15, 7
 	waitstate
-	applymovement LOCALID_PLAYER, Common_Movement_FaceLeft
+	end
+
+@ Runs from Route118_OnFrame after warping back from Southern Island.
+@ Scripts do not continue past a warp, so the farewell cannot live in
+@ SouthernIsland_Interior_EventScript_MegaTutorialWon.
+Route118_EventScript_StevenFarewell::
+	lockall
+	setvar VAR_MEGA_TUTORIAL_STATE, 3
+	addobject LOCALID_ROUTE118_STEVEN
+	setobjectxy LOCALID_ROUTE118_STEVEN, 44, 10
+	applymovement LOCALID_ROUTE118_STEVEN, Common_Movement_FaceDown
+	applymovement LOCALID_PLAYER, Common_Movement_FaceUp
 	waitmovement 0
-	fadescreen FADE_FROM_BLACK
-	msgbox Route118_Text_StevenArrival, MSGBOX_DEFAULT
+	msgbox Route118_Text_StevenFarewell, MSGBOX_DEFAULT
 	closemessage
+	applymovement LOCALID_PLAYER, Route118_Movement_PlayerWatchStevenExit
+	applymovement LOCALID_ROUTE118_STEVEN, Route118_Movement_StevenExit1
+	waitmovement 0
+	removeobject LOCALID_ROUTE118_STEVEN
+	setflag FLAG_HIDE_ROUTE_118_STEVEN
 	releaseall
 	end
 
@@ -342,9 +358,6 @@ Route118_Text_StevenJirachi:
 
 Route118_Text_StevenBagFull:
 	.string "ダイゴ『……と 思ったけど\nなんだろうか……\pなにか 胸騒ぎが するな……\pボクの 予感は よく 当たるんだ\n悪いことは いわない\pバッグを 整理してくることを\nおすすめ するよ\p準備が ととのったら\nまた ここへ 来ておくれ$"
-
-Route118_Text_StevenArrival:
-	.string "ダイゴ『着いたね\pここで いいのかい?\p…… …… ……\pなんだろうか\p…… 不安や 恐怖とは\n違うけれど なんだか\p…… 不安定な\p…… 夢や\n幻の 中に いるような\p奇妙な 感覚だ\p…… ……\p聞いたことが ある\pこの 島に住む\n2匹の ポケモンが\p大いなる 進化の\n可能性の ひとつ\pメガシンカの 秘密を\n護っていると\p……\p何者かが\nその秘密を\pねらっていると\nいうのか……?\p……奥に 進んでみよう$"
 
 Route118_Text_StevenFarewell:
 	.string "ダイゴ『お疲れ様 {PLAYER}{KUN}\p今回の キミの 活躍\n期待以上 だったよ\pキミたちの 力が あれば\nこの先に 続く\p119番道路も\pさらに その先にある\nヒワマキシティの ジムだって\p乗り越えられる\nかもしれないな\p次に 会ったときの\nキミは どれだけ\p成長しているんだろう\p…… とっても 楽しみだよ\pじゃ またね {PLAYER}{KUN}$"

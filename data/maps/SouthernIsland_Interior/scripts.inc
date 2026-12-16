@@ -5,7 +5,7 @@ SouthernIsland_Interior_MapScripts::
 	.byte 0
 
 SouthernIsland_Interior_OnFrame:
-	map_script_2 VAR_MEGA_TUTORIAL_STATE, 1, SouthernIsland_Interior_EventScript_MegaTutorial
+	map_script_2 VAR_MEGA_TUTORIAL_STATE, 4, SouthernIsland_Interior_EventScript_MegaTutorial
 	.2byte 0
 
 SouthernIsland_Interior_OnResume:
@@ -26,13 +26,13 @@ SouthernIsland_Interior_OnTransition:
 	end
 
 SouthernIsland_Interior_EventScript_HideMegaTutorial::
-	goto_if_eq VAR_MEGA_TUTORIAL_STATE, 1, Common_EventScript_NopReturn
+	goto_if_eq VAR_MEGA_TUTORIAL_STATE, 4, Common_EventScript_NopReturn
 	goto_if_eq VAR_MEGA_TUTORIAL_STATE, 2, SouthernIsland_Interior_EventScript_ResetMegaTutorial
 	setflag FLAG_HIDE_MEGA_TUTORIAL_SOUTHERN
 	return
 
 SouthernIsland_Interior_EventScript_ResetMegaTutorial::
-	setvar VAR_MEGA_TUTORIAL_STATE, 1
+	setvar VAR_MEGA_TUTORIAL_STATE, 4
 	return
 
 SouthernIsland_Interior_EventScript_SetUpLatios::
@@ -181,7 +181,17 @@ SouthernIsland_Interior_EventScript_MegaTutorial::
 	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, SouthernIsland_Interior_Text_MegaLatias, SouthernIsland_Interior_Text_MegaLatios
 	copyvar VAR_0x8004, VAR_RESULT
 	callnative SetupMegaTutorialRentalParty, requests_effects=1
-	multi_fixed_2_vs_2 TRAINER_MATT, SouthernIsland_Interior_Text_MegaUshioDefeat, TRAINER_KAGARI, SouthernIsland_Interior_Text_MegaKagariDefeat, PARTNER_STEVEN
+	@ multi_fixed_2_vs_2 without its leading SavePlayerParty: the rental setup
+	@ already saved the real party, and saving again here would overwrite it
+	@ with the rental, so LoadPlayerParty below would restore the rental.
+	setmultitrainerbattle TRAINER_MATT, SouthernIsland_Interior_Text_MegaUshioDefeat, TRAINER_KAGARI, SouthernIsland_Interior_Text_MegaKagariDefeat, PARTNER_STEVEN
+	setvar VAR_0x8005, MULTI_BATTLE_2_VS_2
+	callnative BattleSetup_StartMultiBattle
+	waitstate
+	setvar VAR_0x8004, FRONTIER_UTIL_FUNC_SAVE_PARTY
+	special CallFrontierUtilFunc
+	special LoadPlayerParty
+	callnative ClearSelectedPartyOrder
 	switch VAR_RESULT
 	case 1, SouthernIsland_Interior_EventScript_MegaTutorialWon
 	fadescreen FADE_TO_BLACK
@@ -215,24 +225,11 @@ SouthernIsland_Interior_EventScript_MegaTutorialWon::
 	closemessage
 	setflag FLAG_HIDE_MEGA_TUTORIAL_SOUTHERN
 	setflag FLAG_HIDE_MEGA_TUTORIAL_JIRACHI
-	setvar VAR_MEGA_TUTORIAL_STATE, 3
+	setvar VAR_MEGA_TUTORIAL_STATE, 5
 	setvar VAR_ROUTE118_STATE, 1
 	fadescreen FADE_TO_BLACK
 	warp MAP_ROUTE118, 44, 11
 	waitstate
-	setobjectxy LOCALID_ROUTE118_STEVEN, 44, 10
-	applymovement LOCALID_ROUTE118_STEVEN, Common_Movement_FaceDown
-	applymovement LOCALID_PLAYER, Common_Movement_FaceUp
-	waitmovement 0
-	fadescreen FADE_FROM_BLACK
-	msgbox Route118_Text_StevenFarewell, MSGBOX_DEFAULT
-	closemessage
-	applymovement LOCALID_PLAYER, Route118_Movement_PlayerWatchStevenExit
-	applymovement LOCALID_ROUTE118_STEVEN, Route118_Movement_StevenExit1
-	waitmovement 0
-	removeobject LOCALID_ROUTE118_STEVEN
-	setflag FLAG_HIDE_ROUTE_118_STEVEN
-	releaseall
 	end
 
 SouthernIsland_Interior_Movement_MegaStevenEnter:

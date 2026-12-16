@@ -1,6 +1,11 @@
 SouthernIsland_Exterior_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, SouthernIsland_Exterior_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, SouthernIsland_Exterior_OnFrame
 	.byte 0
+
+SouthernIsland_Exterior_OnFrame:
+	map_script_2 VAR_MEGA_TUTORIAL_STATE, 1, SouthernIsland_Exterior_EventScript_MegaArrival
+	.2byte 0
 
 SouthernIsland_Exterior_OnTransition:
 	setflag FLAG_LANDMARK_SOUTHERN_ISLAND
@@ -9,13 +14,27 @@ SouthernIsland_Exterior_OnTransition:
 
 SouthernIsland_Exterior_EventScript_HideMegaTutorial::
 	goto_if_eq VAR_MEGA_TUTORIAL_STATE, 1, Common_EventScript_NopReturn
+	goto_if_eq VAR_MEGA_TUTORIAL_STATE, 4, Common_EventScript_NopReturn
 	goto_if_eq VAR_MEGA_TUTORIAL_STATE, 2, SouthernIsland_Exterior_EventScript_ResetMegaTutorial
 	setflag FLAG_HIDE_MEGA_TUTORIAL_SOUTHERN
 	return
 
 SouthernIsland_Exterior_EventScript_ResetMegaTutorial::
-	setvar VAR_MEGA_TUTORIAL_STATE, 1
+	setvar VAR_MEGA_TUTORIAL_STATE, 4
 	return
+
+@ Runs from SouthernIsland_Exterior_OnFrame right after the warp from
+@ Route 118. Scripts do not continue past a warp, so the arrival
+@ dialogue cannot live in Route118_EventScript_StevenTrigger.
+SouthernIsland_Exterior_EventScript_MegaArrival::
+	lockall
+	setvar VAR_MEGA_TUTORIAL_STATE, 4
+	applymovement LOCALID_PLAYER, Common_Movement_FaceLeft
+	waitmovement 0
+	msgbox SouthernIsland_Exterior_Text_MegaStevenArrival, MSGBOX_DEFAULT
+	closemessage
+	releaseall
+	end
 
 SouthernIsland_Exterior_EventScript_Sailor::
 	lock
@@ -89,6 +108,9 @@ SouthernIsland_Exterior_EventScript_MegaStevenProceed::
 	waitmovement 0
 	releaseall
 	end
+
+SouthernIsland_Exterior_Text_MegaStevenArrival:
+	.string "ダイゴ『着いたね\pここで いいのかい?\p…… …… ……\pなんだろうか\p…… 不安や 恐怖とは\n違うけれど なんだか\p…… 不安定な\p…… 夢や\n幻の 中に いるような\p奇妙な 感覚だ\p…… ……\p聞いたことが ある\pこの 島に住む\n2匹の ポケモンが\p大いなる 進化の\n可能性の ひとつ\pメガシンカの 秘密を\n護っていると\p……\p何者かが\nその秘密を\pねらっていると\nいうのか……?\p……奥に 進んでみよう$"
 
 SouthernIsland_Exterior_Text_MegaStevenReturn:
 	.string "ダイゴ『……どうする?\p一度 118番道路へ\n戻るかい?$"
