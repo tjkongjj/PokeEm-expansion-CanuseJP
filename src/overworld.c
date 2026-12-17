@@ -1879,6 +1879,7 @@ static vu8 sTempDbgSeconds;
 static const u16 sTempDbgColors[] =
 {
     RGB(0, 0, 0), RGB(31, 0, 31), RGB(31, 0, 0),
+    RGB(31, 16, 0), RGB(0, 31, 0), RGB(0, 0, 31),
 };
 
 void TempDbgCheckpoint(u8 id)

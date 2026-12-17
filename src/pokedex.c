@@ -1568,13 +1568,25 @@ void CB2_OpenPokedex(void)
 static void CB2_Pokedex(void)
 {
     RunTasks();
-    AnimateSprites();
-    BuildOamBuffer();
+    // Task_ClosePokedex frees sPokedexView and switches callback2 to
+    // the field return. The list interface sprites still alive at
+    // that point read sPokedexView in their callbacks (currentPage,
+    // selectedPokemon, statBarsBgSpriteId, ...), so animating them
+    // here dereferences NULL+offset and can destroy a wild sprite
+    // slot. Skip sprite animation on the closing frame; the field
+    // return reinitializes sprite data.
+    if (sPokedexView != NULL)
+    {
+        AnimateSprites();
+        BuildOamBuffer();
+    }
     UpdatePaletteFade();
-    // TEMPDBG: first frame after Task_ClosePokedex freed the view;
-    // sprite callbacks above ran with sPokedexView == NULL.
+    // TEMPDBG: checkpoints bracketing the closing frame remainder.
     if (sPokedexView == NULL)
+    {
+        TempDbgCheckpoint(5); // TEMPDBG round 4
         DebugDexCheck("close-animate");
+    }
 }
 
 static void Task_OpenPokedexMainPage(u8 taskId)
@@ -1798,10 +1810,12 @@ static void Task_ClosePokedex(u8 taskId)
         FreeWindowAndBgBuffers();
         DebugDexCheck("close-freed"); // TEMPDBG
         DestroyTask(taskId);
+        TempDbgCheckpoint(3); // TEMPDBG round 4
         SetMainCallback2(sPokedexFromScript ? CB2_ReturnToFieldContinueScript : CB2_ReturnToFieldWithOpenMenu);
         sPokedexFromScript = FALSE;
         m4aMPlayVolumeControl(&gMPlayInfo_BGM, TRACKS_ALL, 0x100);
         FREE_AND_SET_NULL(sPokedexView);
+        TempDbgCheckpoint(4); // TEMPDBG round 4
         DebugHeapCheck("close-view-freed"); // TEMPDBG
     }
 }
