@@ -389,8 +389,33 @@ void InitFlashTimer(void)
     SetFlashTimerIntr(2, gIntrTable + 0x7);
 }
 
+// TEMPDBG round 3: borrow TM3 (idle in single-player field, and the
+// only timer in IntrMain's nested-interrupt set) as a watchdog tick
+// that survives a hang inside VBlankIntr itself.
+static void TempDbgTimer3Intr(void)
+{
+    TempDbgTimerWatchdog();
+}
+
+void TempDbgArmTimer3(void)
+{
+    gIntrTable[2] = TempDbgTimer3Intr;
+    REG_TM3CNT_H = 0;
+    REG_TM3CNT_L = -16384; // 1024 prescaler: 16384 Hz, 1 second
+    EnableInterrupts(INTR_FLAG_TIMER3);
+    REG_TM3CNT_H = TIMER_1024CLK | TIMER_INTR_ENABLE | TIMER_ENABLE;
+}
+
+void TempDbgDisarmTimer3(void)
+{
+    REG_TM3CNT_H = 0;
+    DisableInterrupts(INTR_FLAG_TIMER3);
+    RestoreSerialTimer3IntrHandlers();
+}
+
 static void HBlankIntr(void)
 {
+    TempDbgHBlankWatchdog(); // TEMPDBG round 3
     if (gMain.hblankCallback)
         gMain.hblankCallback();
 

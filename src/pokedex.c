@@ -1782,8 +1782,10 @@ static void Task_WaitForExitSearch(u8 taskId)
 
 static void Task_ClosePokedex(u8 taskId)
 {
+    TempDbgArmClose(); // TEMPDBG round 3
     if (!gPaletteFade.active)
     {
+        TempDbgCheckpoint(2); // TEMPDBG round 3
         if (!sPokedexFromScript)
         {
             gSaveBlock2Ptr->pokedex.mode = sPokedexView->dexMode;

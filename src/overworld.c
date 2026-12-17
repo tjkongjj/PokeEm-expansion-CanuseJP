@@ -1855,10 +1855,155 @@ u8 UpdateSpritePaletteWithTime(u8 paletteNum)
     return paletteNum;
 }
 
-// TEMPDBG round 2: last OverworldBasic stage reached, dumped by the
-// VBlank watchdog if the field fade-in hangs. 1=script 2=tasks
-// 3=sprites/camera 4=palette fade 5=frame done.
+// TEMPDBG round 3: unconditional watchdog armed at Pokedex close.
+// Round 2 never fired because its gate (CB2_Overworld && weather
+// FADING_IN) is false both before fade-in starts (ReturnToFieldLocal
+// state 2, start-menu init, pal IDLE) and after pal returns to IDLE.
+// This one counts VBlanks from close regardless of state and only
+// disarms once the field is provably visible: CB2_Overworld, pal
+// IDLE, no palette fade, and sampled PLTT entries match the faded
+// buffer with at least one non-black entry (transfer really happened
+// and buffer is not all black). Checkpoints also paint PLTT[0]
+// directly, so even if every interrupt is dead the last stage shows
+// as a solid backdrop color: 1=close armed magenta, 2=close freeing
+// red, 20+state=ReturnToFieldLocal, 30+step=InitStartMenuStep case,
+// 40=field-callback-done white, 50=OverworldBasic frame done.
+// HBlank watchdog is a backup if VBlank IE is dead but IME lives.
 static vu8 sTempDbgStage;
+static vu8 sTempDbgArmed;
+static vu8 sTempDbgCheckpoint;
+static vu16 sTempDbgFrames;
+static vu32 sTempDbgHBlanks;
+
+static const u16 sTempDbgColors[] =
+{
+    RGB(0, 0, 0), RGB(31, 0, 31), RGB(31, 0, 0),
+};
+
+void TempDbgCheckpoint(u8 id)
+{
+    if (!sTempDbgArmed)
+        return;
+    sTempDbgCheckpoint = id;
+    if (id < ARRAY_COUNT(sTempDbgColors))
+        ((vu16 *)PLTT)[0] = sTempDbgColors[id];
+    else if (id >= 40)
+        ((vu16 *)PLTT)[0] = RGB(31, 31, 31);
+    else if (id >= 30)
+        ((vu16 *)PLTT)[0] = RGB(31, 31, 0);
+    else if (id >= 20)
+        ((vu16 *)PLTT)[0] = RGB(0, 31, 31);
+}
+
+void TempDbgArmClose(void)
+{
+    if (sTempDbgArmed)
+        return;
+    sTempDbgArmed = TRUE;
+    sTempDbgFrames = 0;
+    sTempDbgHBlanks = 0;
+    sTempDbgStage = 0;
+    TempDbgCheckpoint(1);
+    // Backup tick source if VBlank interrupt is dead/disabled.
+    EnableInterrupts(INTR_FLAG_HBLANK);
+    TempDbgArmTimer3(); // TEMPDBG round 3: TM3 is in IntrMain's nested set
+}
+
+static bool32 TempDbgFieldVisible(void)
+{
+    static const u16 sample[] = {0x01, 0x11, 0x21, 0x41, 0x81, 0x101};
+    u32 i;
+    bool32 anyNonBlack = FALSE;
+
+    if (gMain.callback2 != CB2_Overworld
+        || gWeatherPtr->palProcessingState != WEATHER_PAL_STATE_IDLE
+        || gPaletteFade.active)
+        return FALSE;
+    for (i = 0; i < ARRAY_COUNT(sample); i++)
+    {
+        if (((vu16 *)PLTT)[sample[i]] != gPlttBufferFaded[sample[i]])
+            return FALSE;
+        if (gPlttBufferFaded[sample[i]] != RGB_BLACK)
+            anyNonBlack = TRUE;
+    }
+    return anyNonBlack;
+}
+
+static void TempDbgDump(u8 src) // src: 0=VBlank, 1=HBlank
+{
+    u32 i;
+    u32 activeTasks = 0;
+    u32 firstTaskFunc = 0;
+
+    for (i = 0; i < NUM_TASKS; i++)
+    {
+        if (gTasks[i].isActive)
+        {
+            if (!firstTaskFunc)
+                firstTaskFunc = (u32)gTasks[i].func;
+            activeTasks++;
+        }
+    }
+    fatalf("TEMPDBG3 src%d chk%d stage%d cb2%x cb1%x fcb2%x state%d pal%d fade a%d y%d t%d bd%d wx%d rdy%d tasks%d tf%x disp%x bld%x/%x vcb%x hcb%x ie%x ime%x dst%x vc%d/%d plt%x buf%x",
+           src, sTempDbgCheckpoint, sTempDbgStage,
+           (u32)gMain.callback2, (u32)gMain.callback1, (u32)gFieldCallback2,
+           gMain.state, gWeatherPtr->palProcessingState,
+           gPaletteFade.active, gPaletteFade.y, gPaletteFade.targetY,
+           gPaletteFade.bufferTransferDisabled,
+           gWeatherPtr->currWeather, gWeatherPtr->readyForInit,
+           activeTasks, firstTaskFunc,
+           GetGpuReg(REG_OFFSET_DISPCNT), GetGpuReg(REG_OFFSET_BLDCNT),
+           GetGpuReg(REG_OFFSET_BLDY), (u32)gMain.vblankCallback,
+           (u32)gMain.hblankCallback, REG_IE, REG_IME, REG_DISPSTAT,
+           gMain.vblankCounter1, gMain.vblankCounter2,
+           ((vu16 *)PLTT)[0x11], gPlttBufferFaded[0x11]);
+}
+
+void TempDbgFieldWatchdog(void)
+{
+    static u16 sHealthyFrames;
+
+    if (!sTempDbgArmed)
+        return;
+    if (TempDbgFieldVisible())
+    {
+        if (++sHealthyFrames >= 120)
+        {
+            sTempDbgArmed = FALSE;
+            sHealthyFrames = 0;
+            TempDbgDisarmTimer3(); // TEMPDBG round 3
+        }
+        return;
+    }
+    sHealthyFrames = 0;
+    if (++sTempDbgFrames >= 600) // ~10 seconds from close
+        TempDbgDump(0);
+}
+
+void TempDbgTimerWatchdog(void)
+{
+    static u8 sSeconds;
+
+    if (!sTempDbgArmed)
+    {
+        sSeconds = 0;
+        return;
+    }
+    // TM3 ticks once per second and can nest inside VBlank/HBlank
+    // handlers; fire if VBlank ticking clearly failed to keep up.
+    if (++sSeconds >= 10 && sTempDbgFrames < 300)
+        TempDbgDump(2);
+}
+
+void TempDbgHBlankWatchdog(void)
+{
+    if (!sTempDbgArmed)
+        return;
+    // ~228 HBlanks per frame; fire only if VBlank ticking clearly
+    // failed to keep up (otherwise the VBlank watchdog owns the dump).
+    if (++sTempDbgHBlanks >= 600 * 228 && sTempDbgFrames < 300)
+        TempDbgDump(1);
+}
 
 static void OverworldBasic(void)
 {
@@ -1894,42 +2039,10 @@ static void OverworldBasic(void)
     }
     UpdateOverworldWildEncounter();
     sTempDbgStage = 5; // TEMPDBG
+    if (sTempDbgCheckpoint < 50)
+        TempDbgCheckpoint(50); // TEMPDBG
 }
 
-// TEMPDBG round 2: called from VBlankIntr (main.c), so it still runs
-// even if the main loop hangs inside OverworldBasic. If the field
-// fade-in state persists ~4 seconds in CB2_Overworld, dump the state
-// that distinguishes: stage stuck (hang before palette fade), fade
-// y stuck (transfer pending), weather state stuck (weather task).
-void TempDbgFieldWatchdog(void)
-{
-    static u16 sFadeFrames;
-    u32 i;
-    u32 activeTasks = 0;
-
-    if (gMain.callback2 != CB2_Overworld
-        || gWeatherPtr->palProcessingState != WEATHER_PAL_STATE_SCREEN_FADING_IN)
-    {
-        sFadeFrames = 0;
-        return;
-    }
-    if (++sFadeFrames < 240)
-        return;
-
-    for (i = 0; i < NUM_TASKS; i++)
-    {
-        if (gTasks[i].isActive)
-            activeTasks++;
-    }
-    fatalf("TEMPDBG2 stage%d state%d fade a%d y%d t%d m%d bd%d wx%d rdy%d cnt%d tasks%d disp%x bld%x/%x vcb%x",
-           sTempDbgStage, gMain.state,
-           gPaletteFade.active, gPaletteFade.y, gPaletteFade.targetY,
-           gPaletteFade.mode, gPaletteFade.bufferTransferDisabled,
-           gWeatherPtr->currWeather, gWeatherPtr->readyForInit,
-           gWeatherPtr->fadeScreenCounter, activeTasks,
-           GetGpuReg(REG_OFFSET_DISPCNT), GetGpuReg(REG_OFFSET_BLDCNT),
-           GetGpuReg(REG_OFFSET_BLDY), (u32)gMain.vblankCallback);
-}
 
 // This CB2 is used when starting
 void CB2_OverworldBasic(void)
@@ -2443,6 +2556,7 @@ static bool32 LoadMapInStepsLocal(u8 *state, bool32 a2)
 
 static bool32 ReturnToFieldLocal(u8 *state)
 {
+    TempDbgCheckpoint(20 + *state); // TEMPDBG round 3
     switch (*state)
     {
     case 0:
@@ -2470,6 +2584,7 @@ static bool32 ReturnToFieldLocal(u8 *state)
         if (RunFieldCallback())
         {
             DebugHeapCheck("field-callback-done"); // TEMPDBG
+            TempDbgCheckpoint(40); // TEMPDBG round 3
             (*state)++;
         }
         break;
