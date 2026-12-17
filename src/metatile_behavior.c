@@ -820,7 +820,9 @@ bool8 MetatileBehavior_IsIndoorEncounter(u8 metatileBehavior)
 
 bool8 MetatileBehavior_IsMountain(u8 metatileBehavior)
 {
-    if (metatileBehavior == MB_MOUNTAIN_TOP)
+    // MB_UNUSED_05 is used as the encounter-bearing variant of
+    // MB_MOUNTAIN_TOP (Mt. Chimney summit floor copy).
+    if (metatileBehavior == MB_MOUNTAIN_TOP || metatileBehavior == MB_UNUSED_05)
         return TRUE;
     else
         return FALSE;
