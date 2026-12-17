@@ -357,6 +357,7 @@ static void VBlankIntr(void)
         LinkVSync();
 
     gMain.vblankCounter1++;
+    TempDbgFieldWatchdog(); // TEMPDBG round 2
 
     if (gTrainerHillVBlankCounter && *gTrainerHillVBlankCounter < 0xFFFFFFFF)
         (*gTrainerHillVBlankCounter)++;

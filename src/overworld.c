@@ -1855,14 +1855,23 @@ u8 UpdateSpritePaletteWithTime(u8 paletteNum)
     return paletteNum;
 }
 
+// TEMPDBG round 2: last OverworldBasic stage reached, dumped by the
+// VBlank watchdog if the field fade-in hangs. 1=script 2=tasks
+// 3=sprites/camera 4=palette fade 5=frame done.
+static vu8 sTempDbgStage;
+
 static void OverworldBasic(void)
 {
+    sTempDbgStage = 1; // TEMPDBG
     ScriptContext_RunScript();
+    sTempDbgStage = 2; // TEMPDBG
     RunTasks();
+    sTempDbgStage = 3; // TEMPDBG
     AnimateSprites();
     CameraUpdate();
     UpdateCameraPanning();
     BuildOamBuffer();
+    sTempDbgStage = 4; // TEMPDBG
     UpdatePaletteFade();
     UpdateTilesetAnimations();
     DoScheduledBgTilemapCopiesToVram();
@@ -1884,6 +1893,42 @@ static void OverworldBasic(void)
         }
     }
     UpdateOverworldWildEncounter();
+    sTempDbgStage = 5; // TEMPDBG
+}
+
+// TEMPDBG round 2: called from VBlankIntr (main.c), so it still runs
+// even if the main loop hangs inside OverworldBasic. If the field
+// fade-in state persists ~4 seconds in CB2_Overworld, dump the state
+// that distinguishes: stage stuck (hang before palette fade), fade
+// y stuck (transfer pending), weather state stuck (weather task).
+void TempDbgFieldWatchdog(void)
+{
+    static u16 sFadeFrames;
+    u32 i;
+    u32 activeTasks = 0;
+
+    if (gMain.callback2 != CB2_Overworld
+        || gWeatherPtr->palProcessingState != WEATHER_PAL_STATE_SCREEN_FADING_IN)
+    {
+        sFadeFrames = 0;
+        return;
+    }
+    if (++sFadeFrames < 240)
+        return;
+
+    for (i = 0; i < NUM_TASKS; i++)
+    {
+        if (gTasks[i].isActive)
+            activeTasks++;
+    }
+    fatalf("TEMPDBG2 stage%d state%d fade a%d y%d t%d m%d bd%d wx%d rdy%d cnt%d tasks%d disp%x bld%x/%x vcb%x",
+           sTempDbgStage, gMain.state,
+           gPaletteFade.active, gPaletteFade.y, gPaletteFade.targetY,
+           gPaletteFade.mode, gPaletteFade.bufferTransferDisabled,
+           gWeatherPtr->currWeather, gWeatherPtr->readyForInit,
+           gWeatherPtr->fadeScreenCounter, activeTasks,
+           GetGpuReg(REG_OFFSET_DISPCNT), GetGpuReg(REG_OFFSET_BLDCNT),
+           GetGpuReg(REG_OFFSET_BLDY), (u32)gMain.vblankCallback);
 }
 
 // This CB2 is used when starting

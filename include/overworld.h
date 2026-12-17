@@ -28,6 +28,10 @@
 
 #define SKIP_OBJECT_EVENT_LOAD  1
 
+// TEMPDBG (Pokedex AREA crash hunt round 2, 2026-12-17): VBlank watchdog
+// that fatalfs if the field fade-in never completes. Remove with TEMPDBG.
+void TempDbgFieldWatchdog(void);
+
 // trigger a time-of-day blend once
 #define HOURS_BLEND_ONCE 25
 // don't update gTimeBlend
