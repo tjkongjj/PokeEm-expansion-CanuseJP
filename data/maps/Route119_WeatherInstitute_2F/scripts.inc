@@ -125,9 +125,24 @@ Route119_WeatherInstitute_2F_EventScript_ExplainCastform::
 	end
 
 Route119_WeatherInstitute_2F_EventScript_ScientistMentionWeather::
-	goto_if_set FLAG_SYS_GAME_CLEAR, Route119_WeatherInstitute_2F_EventScript_TryStartAbnormalWeather
+	goto_if_set FLAG_SYS_GAME_CLEAR, Route119_WeatherInstitute_2F_EventScript_OfferCastformAgain
 	msgbox Route119_WeatherInstitute_2F_Text_ChangingWeatherRidiculous, MSGBOX_DEFAULT
 	release
+	end
+
+Route119_WeatherInstitute_2F_EventScript_OfferCastformAgain::
+	msgbox Route119_WeatherInstitute_2F_Text_OfferCastformAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, Route119_WeatherInstitute_2F_EventScript_ReceiveCastformAgain
+	goto Route119_WeatherInstitute_2F_EventScript_TryStartAbnormalWeather
+	end
+
+Route119_WeatherInstitute_2F_EventScript_ReceiveCastformAgain::
+	msgbox Route119_WeatherInstitute_2F_Text_TakeCastformAgain, MSGBOX_DEFAULT
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_CASTFORM_NORMAL
+	givemon SPECIES_CASTFORM_NORMAL, 25, ITEM_MYSTIC_WATER
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, Route119_WeatherInstitute_2F_EventScript_ReceiveCastformParty
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, Route119_WeatherInstitute_2F_EventScript_ReceiveCastformPC
+	goto Common_EventScript_NoMoreRoomForPokemon
 	end
 
 Route119_WeatherInstitute_2F_EventScript_TryStartAbnormalWeather::
@@ -296,6 +311,12 @@ Route119_WeatherInstitute_2F_Text_PokemonChangesWithWeather:
 	.string ""
 	.string ""
 	.string "$"
+
+Route119_WeatherInstitute_2F_Text_OfferCastformAgain:
+	.string "研究所には ポワルンが\nたくさん いるんだよ\pもう 1匹\nもらって いくかい?$"
+
+Route119_WeatherInstitute_2F_Text_TakeCastformAgain:
+	.string "遠慮せずに\nもらって おくれよ$"
 
 Route119_WeatherInstitute_2F_Text_ChangingWeatherRidiculous:
 	.string "わたしも 長い 間\n雨の 研究を してるが\l天気を 自由自在に 変えるだなんて\l人間には 無理な 話 だよ"

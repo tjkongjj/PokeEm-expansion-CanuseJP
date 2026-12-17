@@ -573,8 +573,90 @@ static u8 PickWildMonNature(enum Species species)
     return GetSynchronizedNature(WILDMON_ORIGIN, species);
 }
 
+// Random cosmetic-form families (ratios decided 2026-12-01, gender forms 2026-12-17).
+// Rolled here so every wild path (land/water/fishing/rock/hidden/DexNav) benefits.
+// Unown is excluded: its letter is already randomized via personality
+// (RANDOM_UNOWN_LETTER below), and rolling the species would desync the two.
+static enum Species PickRandomWildForm(const enum Species *forms, u32 count)
+{
+    return forms[Random() % count];
+}
+
+static enum Species RollWildFormSpecies(enum Species species)
+{
+    static const enum Species sFlabebeForms[] = {SPECIES_FLABEBE_RED, SPECIES_FLABEBE_YELLOW, SPECIES_FLABEBE_ORANGE, SPECIES_FLABEBE_BLUE, SPECIES_FLABEBE_WHITE};
+    static const enum Species sFloetteForms[] = {SPECIES_FLOETTE_RED, SPECIES_FLOETTE_YELLOW, SPECIES_FLOETTE_ORANGE, SPECIES_FLOETTE_BLUE, SPECIES_FLOETTE_WHITE};
+    static const enum Species sFlorgesForms[] = {SPECIES_FLORGES_RED, SPECIES_FLORGES_YELLOW, SPECIES_FLORGES_ORANGE, SPECIES_FLORGES_BLUE, SPECIES_FLORGES_WHITE};
+    static const enum Species sScatterbugForms[] = {
+        SPECIES_SCATTERBUG_ICY_SNOW, SPECIES_SCATTERBUG_POLAR, SPECIES_SCATTERBUG_TUNDRA, SPECIES_SCATTERBUG_CONTINENTAL,
+        SPECIES_SCATTERBUG_GARDEN, SPECIES_SCATTERBUG_ELEGANT, SPECIES_SCATTERBUG_MEADOW, SPECIES_SCATTERBUG_MODERN,
+        SPECIES_SCATTERBUG_MARINE, SPECIES_SCATTERBUG_ARCHIPELAGO, SPECIES_SCATTERBUG_HIGH_PLAINS, SPECIES_SCATTERBUG_SANDSTORM,
+        SPECIES_SCATTERBUG_RIVER, SPECIES_SCATTERBUG_MONSOON, SPECIES_SCATTERBUG_SAVANNA, SPECIES_SCATTERBUG_SUN,
+        SPECIES_SCATTERBUG_OCEAN, SPECIES_SCATTERBUG_JUNGLE, SPECIES_SCATTERBUG_FANCY, SPECIES_SCATTERBUG_POKEBALL};
+    static const enum Species sBasculinForms[] = {SPECIES_BASCULIN_RED_STRIPED, SPECIES_BASCULIN_BLUE_STRIPED, SPECIES_BASCULIN_WHITE_STRIPED};
+    static const enum Species sMiniorForms[] = {
+        SPECIES_MINIOR_METEOR_RED, SPECIES_MINIOR_METEOR_ORANGE, SPECIES_MINIOR_METEOR_YELLOW, SPECIES_MINIOR_METEOR_GREEN,
+        SPECIES_MINIOR_METEOR_BLUE, SPECIES_MINIOR_METEOR_INDIGO, SPECIES_MINIOR_METEOR_VIOLET};
+    static const enum Species sSquawkabillyForms[] = {SPECIES_SQUAWKABILLY_GREEN, SPECIES_SQUAWKABILLY_BLUE, SPECIES_SQUAWKABILLY_YELLOW, SPECIES_SQUAWKABILLY_WHITE};
+    static const enum Species sTatsugiriForms[] = {SPECIES_TATSUGIRI_CURLY, SPECIES_TATSUGIRI_DROOPY, SPECIES_TATSUGIRI_STRETCHY};
+    static const enum Species sOricorioForms[] = {SPECIES_ORICORIO_BAILE, SPECIES_ORICORIO_POM_POM, SPECIES_ORICORIO_PAU, SPECIES_ORICORIO_SENSU};
+    static const enum Species sIndeedeeForms[] = {SPECIES_INDEEDEE_M, SPECIES_INDEEDEE_F};
+    static const enum Species sOinkologneForms[] = {SPECIES_OINKOLOGNE_M, SPECIES_OINKOLOGNE_F};
+    u32 roll;
+
+    switch (species)
+    {
+    case SPECIES_FLABEBE:
+        return PickRandomWildForm(sFlabebeForms, ARRAY_COUNT(sFlabebeForms));
+    case SPECIES_FLOETTE:
+        return PickRandomWildForm(sFloetteForms, ARRAY_COUNT(sFloetteForms));
+    case SPECIES_FLORGES:
+        return PickRandomWildForm(sFlorgesForms, ARRAY_COUNT(sFlorgesForms));
+    case SPECIES_SCATTERBUG:
+        // Form is preserved through Spewpa/Vivillon evolution data.
+        return PickRandomWildForm(sScatterbugForms, ARRAY_COUNT(sScatterbugForms));
+    case SPECIES_BASCULIN:
+        return PickRandomWildForm(sBasculinForms, ARRAY_COUNT(sBasculinForms));
+    case SPECIES_MINIOR:
+        return PickRandomWildForm(sMiniorForms, ARRAY_COUNT(sMiniorForms));
+    case SPECIES_SQUAWKABILLY:
+        return PickRandomWildForm(sSquawkabillyForms, ARRAY_COUNT(sSquawkabillyForms));
+    case SPECIES_TATSUGIRI:
+        return PickRandomWildForm(sTatsugiriForms, ARRAY_COUNT(sTatsugiriForms));
+    case SPECIES_ORICORIO_BAILE:
+    case SPECIES_ORICORIO_POM_POM:
+    case SPECIES_ORICORIO_PAU:
+    case SPECIES_ORICORIO_SENSU:
+        return PickRandomWildForm(sOricorioForms, ARRAY_COUNT(sOricorioForms));
+    case SPECIES_INDEEDEE:
+        return PickRandomWildForm(sIndeedeeForms, ARRAY_COUNT(sIndeedeeForms));
+    case SPECIES_OINKOLOGNE:
+        return PickRandomWildForm(sOinkologneForms, ARRAY_COUNT(sOinkologneForms));
+    case SPECIES_PUMPKABOO:
+    case SPECIES_GOURGEIST:
+        // Sizes: small 15% / average 50% / large 30% / super 5%.
+        roll = Random() % 100;
+        if (species == SPECIES_PUMPKABOO)
+            return roll < 15 ? SPECIES_PUMPKABOO_SMALL : roll < 65 ? SPECIES_PUMPKABOO_AVERAGE : roll < 95 ? SPECIES_PUMPKABOO_LARGE : SPECIES_PUMPKABOO_SUPER;
+        return roll < 15 ? SPECIES_GOURGEIST_SMALL : roll < 65 ? SPECIES_GOURGEIST_AVERAGE : roll < 95 ? SPECIES_GOURGEIST_LARGE : SPECIES_GOURGEIST_SUPER;
+    case SPECIES_SINISTEA:
+        return Random() % 100 < 70 ? SPECIES_SINISTEA_PHONY : SPECIES_SINISTEA_ANTIQUE;
+    case SPECIES_POLTEAGEIST:
+        return Random() % 100 < 70 ? SPECIES_POLTEAGEIST_PHONY : SPECIES_POLTEAGEIST_ANTIQUE;
+    case SPECIES_POLTCHAGEIST:
+        return Random() % 100 < 70 ? SPECIES_POLTCHAGEIST_COUNTERFEIT : SPECIES_POLTCHAGEIST_ARTISAN;
+    case SPECIES_SINISTCHA:
+        return Random() % 100 < 70 ? SPECIES_SINISTCHA_UNREMARKABLE : SPECIES_SINISTCHA_MASTERPIECE;
+    case SPECIES_GIMMIGHOUL_CHEST:
+        return Random() % 100 < 90 ? SPECIES_GIMMIGHOUL_CHEST : SPECIES_GIMMIGHOUL_ROAMING;
+    default:
+        return species;
+    }
+}
+
 void CreateWildMon(enum Species species, u8 level)
 {
+    species = RollWildFormSpecies(species);
     ZeroEnemyPartyMons();
     u32 personality = GetMonPersonality(species, GetSynchronizedGender(WILDMON_ORIGIN, species), PickWildMonNature(species), RANDOM_UNOWN_LETTER);
     CreateMonWithIVs(&gParties[B_TRAINER_OPPONENT_A][0], species, level, personality, OTID_STRUCT_PLAYER_ID, USE_RANDOM_IVS);
