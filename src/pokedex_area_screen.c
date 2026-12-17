@@ -920,6 +920,9 @@ static void ResetPokedexAreaMapBg(void)
 {
     SetBgAttribute(3, BG_ATTR_CHARBASEINDEX, 0);
     SetBgAttribute(3, BG_ATTR_PALETTEMODE, 0);
+    // BG_ATTR_METRIC is derived from the screen size; restore the
+    // info screen's 256x256 metric.
+    SetBgAttribute(3, BG_ATTR_SCREENSIZE, 0);
 }
 
 // Creates the circular sprites to highlight special areas (like caves) where a Pokemon can be found
@@ -956,6 +959,8 @@ static void CreateAreaMarkerSprites(void)
 static void DestroyAreaScreenSprites(void)
 {
     u16 i;
+
+    DestroyRegionMapPlayerIcon();
 
     // Destroy area marker sprites
     FreeSpriteTilesByTag(TAG_AREA_MARKER);

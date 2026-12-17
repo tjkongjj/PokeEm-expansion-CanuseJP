@@ -1488,6 +1488,13 @@ void CB2_OpenPokedex(void)
         gMain.state++;
         break;
     case 2:
+        // The field's BG tilemap buffers are static arrays, not heap
+        // allocations. Drop the pointers so the Pokedex buffer cleanup
+        // below never frees them; returning to the field re-sets them.
+        UnsetBgTilemapBuffer(0);
+        UnsetBgTilemapBuffer(1);
+        UnsetBgTilemapBuffer(2);
+        UnsetBgTilemapBuffer(3);
         sPokedexView = AllocZeroed(sizeof(struct PokedexView));
         ResetPokedexView(sPokedexView);
         CreateTask(Task_OpenPokedexMainPage, 0);
@@ -1974,6 +1981,7 @@ static bool8 LoadPokedexListPage(u8 page)
             return 0;
         SetVBlankCallback(NULL);
         sPokedexView->currentPage = page;
+        FreeWindowAndBgBuffers();
         ResetOtherVideoRegisters(0);
         SetGpuReg(REG_OFFSET_BG2VOFS, sPokedexView->initialVOffset);
         ResetBgsAndClearDma3BusyFlags(0);
@@ -2074,21 +2082,21 @@ void LoadPokedexBgPalette(bool8 isSearchResults)
 
 static void FreeWindowAndBgBuffers(void)
 {
+    u32 i;
     void *tilemapBuffer;
 
     FreeAllWindowBuffers();
-    tilemapBuffer = GetBgTilemapBuffer(0);
-    if (tilemapBuffer)
-        Free(tilemapBuffer);
-    tilemapBuffer = GetBgTilemapBuffer(1);
-    if (tilemapBuffer)
-        Free(tilemapBuffer);
-    tilemapBuffer = GetBgTilemapBuffer(2);
-    if (tilemapBuffer)
-        Free(tilemapBuffer);
-    tilemapBuffer = GetBgTilemapBuffer(3);
-    if (tilemapBuffer)
-        Free(tilemapBuffer);
+    for (i = 0; i < NUM_BACKGROUNDS; i++)
+    {
+        tilemapBuffer = GetBgTilemapBuffer(i);
+        if (tilemapBuffer)
+        {
+            Free(tilemapBuffer);
+            // Clear the pointer so a second cleanup at the next screen
+            // transition is a no-op instead of a double free.
+            UnsetBgTilemapBuffer(i);
+        }
+    }
 }
 
 bool32 ShouldSkipPokedexListEntry(enum NationalDexOrder dexNum)
@@ -3232,6 +3240,7 @@ static u8 LoadInfoScreen(struct PokedexListItem *item, u8 monSpriteId)
     gTasks[taskId].tSkipCry = FALSE;
     gTasks[taskId].tMonSpriteId = monSpriteId;
     gTasks[taskId].tTrainerSpriteId = SPRITE_NONE;
+    FreeWindowAndBgBuffers();
     ResetBgsAndClearDma3BusyFlags(0);
     InitBgsFromTemplates(0, sInfoScreen_BgTemplate, ARRAY_COUNT(sInfoScreen_BgTemplate));
     SetBgTilemapBuffer(3, AllocZeroed(BG_SCREEN_SIZE));
@@ -3381,21 +3390,7 @@ void Task_LoadInfoScreen(u8 taskId)
 
 void FreeInfoScreenWindowAndBgBuffers(void)
 {
-    void *tilemapBuffer;
-
-    FreeAllWindowBuffers();
-    tilemapBuffer = GetBgTilemapBuffer(0);
-    if (tilemapBuffer)
-        Free(tilemapBuffer);
-    tilemapBuffer = GetBgTilemapBuffer(1);
-    if (tilemapBuffer)
-        Free(tilemapBuffer);
-    tilemapBuffer = GetBgTilemapBuffer(2);
-    if (tilemapBuffer)
-        Free(tilemapBuffer);
-    tilemapBuffer = GetBgTilemapBuffer(3);
-    if (tilemapBuffer)
-        Free(tilemapBuffer);
+    FreeWindowAndBgBuffers();
 }
 
 void Task_HandleInfoScreenInput(u8 taskId)
@@ -4169,10 +4164,16 @@ static void Task_ExitCaughtMonPage(u8 taskId)
         FreeAllWindowBuffers();
         buffer = GetBgTilemapBuffer(2);
         if (buffer)
+        {
             Free(buffer);
+            UnsetBgTilemapBuffer(2);
+        }
         buffer = GetBgTilemapBuffer(3);
         if (buffer)
+        {
             Free(buffer);
+            UnsetBgTilemapBuffer(3);
+        }
 
         isShiny = (bool8)gTasks[taskId].tIsShiny;
         LoadDexMonPalette(taskId, isShiny);
@@ -5174,6 +5175,7 @@ static void Task_LoadSearchMenu(u8 taskId)
         if (!gPaletteFade.active)
         {
             sPokedexView->currentPage = PAGE_SEARCH;
+            FreeWindowAndBgBuffers();
             ResetOtherVideoRegisters(0);
             ResetBgsAndClearDma3BusyFlags(0);
             InitBgsFromTemplates(0, sSearchMenu_BgTemplate, ARRAY_COUNT(sSearchMenu_BgTemplate));
@@ -5236,21 +5238,7 @@ static void Task_LoadSearchMenu(u8 taskId)
 
 static void FreeSearchWindowAndBgBuffers(void)
 {
-    void *tilemapBuffer;
-
-    FreeAllWindowBuffers();
-    tilemapBuffer = GetBgTilemapBuffer(0);
-    if (tilemapBuffer)
-        Free(tilemapBuffer);
-    tilemapBuffer = GetBgTilemapBuffer(1);
-    if (tilemapBuffer)
-        Free(tilemapBuffer);
-    tilemapBuffer = GetBgTilemapBuffer(2);
-    if (tilemapBuffer)
-        Free(tilemapBuffer);
-    tilemapBuffer = GetBgTilemapBuffer(3);
-    if (tilemapBuffer)
-        Free(tilemapBuffer);
+    FreeWindowAndBgBuffers();
 }
 
 void Task_SwitchToSearchMenuTopBar(u8 taskId)

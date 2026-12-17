@@ -643,6 +643,7 @@ static bool8 LoadPokedexListPage(u8 page)
             return 0;
         SetVBlankCallback(NULL);
         sPokedexView->currentPage = page;
+        FreeInfoScreenWindowAndBgBuffers();
         ResetOtherVideoRegisters(0);
         SetGpuReg(REG_OFFSET_BG2VOFS, sPokedexView->initialVOffset);
         ResetBgsAndClearDma3BusyFlags(0);
@@ -4607,6 +4608,7 @@ bool32 TryLoadSearchMenu_HGSS(u8 taskId)
         if (!gPaletteFade.active)
         {
             sPokedexView->currentPage = PAGE_SEARCH;
+            FreeInfoScreenWindowAndBgBuffers();
             ResetOtherVideoRegisters(0);
             ResetBgsAndClearDma3BusyFlags(0);
             InitBgsFromTemplates(0, sSearchMenu_BgTemplate, ARRAY_COUNT(sSearchMenu_BgTemplate));

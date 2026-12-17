@@ -770,6 +770,19 @@ void CreateRegionMapPlayerIcon(u16 tileTag, u16 paletteTag)
     }
 }
 
+void DestroyRegionMapPlayerIcon(void)
+{
+    if (sRegionMap != NULL && sRegionMap->playerIconSprite != NULL)
+    {
+        DestroySpriteAndFreeResources(sRegionMap->playerIconSprite);
+        sRegionMap->playerIconSprite = NULL;
+    }
+    // The RegionMap struct may live inside a heap block the caller is
+    // about to free (Pokedex area screen); drop the pointer so the
+    // sprite callback can never read freed memory.
+    sRegionMap = NULL;
+}
+
 #define sY       data[0]
 #define sX       data[1]
 #define sVisible data[2]
