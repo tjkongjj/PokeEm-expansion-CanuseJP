@@ -732,6 +732,14 @@ void CreateRegionMapPlayerIcon(u16 tileTag, u16 paletteTag)
     struct SpritePalette palette = {sRegionMapPlayerIcon_BrendanPal, paletteTag};
     struct SpriteTemplate template = {tileTag, paletteTag, &sRegionMapPlayerIconOam, sRegionMapPlayerIconAnimTable, NULL, gDummySpriteAffineAnimTable, SpriteCallbackDummy};
 
+    // The template above is a stack local; CreateSprite keeps the
+    // pointer, so it dangles after this function returns. Save the
+    // tags for cleanup instead of reading them back through
+    // sprite->template (DestroySpriteAndFreeResources would read
+    // dead stack and free arbitrary sprite tile/palette ranges).
+    sRegionMap->playerIconTileTag = tileTag;
+    sRegionMap->playerIconPaletteTag = paletteTag;
+
     if (IsEventIslandMapSecId(gMapHeader.regionMapSectionId))
     {
         sRegionMap->playerIconSprite = NULL;
@@ -774,7 +782,11 @@ void DestroyRegionMapPlayerIcon(void)
 {
     if (sRegionMap != NULL && sRegionMap->playerIconSprite != NULL)
     {
-        DestroySpriteAndFreeResources(sRegionMap->playerIconSprite);
+        // Free by the tags saved at creation, not through
+        // sprite->template, which points to a dead stack local.
+        DestroySprite(sRegionMap->playerIconSprite);
+        FreeSpriteTilesByTag(sRegionMap->playerIconTileTag);
+        FreeSpritePaletteByTag(sRegionMap->playerIconPaletteTag);
         sRegionMap->playerIconSprite = NULL;
     }
     // The RegionMap struct may live inside a heap block the caller is
