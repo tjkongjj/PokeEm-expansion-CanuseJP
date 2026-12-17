@@ -217,6 +217,43 @@ const struct MemBlock *HeapHead(void)
     return (const struct MemBlock *)sHeapStart;
 }
 
+// TEMPDBG (Pokedex AREA crash hunt, 2026-12-17): see malloc.h.
+void DebugHeapCheck(const char *where)
+{
+    struct MemBlock *head = (struct MemBlock *)sHeapStart;
+    struct MemBlock *pos = head;
+    struct MemBlock *prev = NULL;
+    u32 total = 0;
+    int i = 0;
+
+    do
+    {
+        if (i > 4096)
+            fatalf("TEMPDBG %s heap loop blk%d", where, i);
+        if ((u8 *)pos < gHeap || (u8 *)pos >= gHeap + HEAP_SIZE)
+            fatalf("TEMPDBG %s heap addr blk%d %x", where, i, (u32)pos);
+        if (pos->magic != MALLOC_SYSTEM_ID)
+            fatalf("TEMPDBG %s heap magic blk%d addr%x magic%x alloc%d size%d",
+                   where, i, (u32)pos, pos->magic, pos->allocated, pos->size);
+        if (prev != NULL && pos->prev != prev)
+            fatalf("TEMPDBG %s heap prev blk%d addr%x prev%x want%x",
+                   where, i, (u32)pos, (u32)pos->prev, (u32)prev);
+        if (pos->next != head
+            && (u8 *)pos->next != (u8 *)pos + sizeof(struct MemBlock) + pos->size)
+            fatalf("TEMPDBG %s heap next blk%d addr%x size%d next%x",
+                   where, i, (u32)pos, pos->size, (u32)pos->next);
+        total += sizeof(struct MemBlock) + pos->size;
+        if (total > HEAP_SIZE)
+            fatalf("TEMPDBG %s heap total blk%d total%d", where, i, total);
+        prev = pos;
+        pos = pos->next;
+        i++;
+    } while (pos != head);
+
+    if (total != HEAP_SIZE)
+        fatalf("TEMPDBG %s heap sum total%d heap%d blocks%d", where, total, HEAP_SIZE, i);
+}
+
 const char *MemBlockLocation(const struct MemBlock *block)
 {
     if (!block->allocated)

@@ -58,6 +58,37 @@ EWRAM_DATA struct PokedexListItem *sPokedexListItem = NULL;
 
 COMMON_DATA void (*gPokedexVBlankCB)(void) = NULL;
 
+// TEMPDBG (Pokedex AREA crash hunt, 2026-12-17): heap + pic pool +
+// sprite/window sanity at screen-transition checkpoints. A corrupt
+// state shows the blue fatalf screen naming the checkpoint; reaching
+// the black screen with no blue screen means the hang is after the
+// last checkpoint. Remove with all TEMPDBG call sites.
+static void DebugDexCheck(const char *where)
+{
+    u32 i;
+
+    DebugHeapCheck(where);
+    DebugCheckPicSprites(where);
+    for (i = 0; i < MAX_SPRITES; i++)
+    {
+        if (!gSprites[i].inUse)
+            continue;
+        if ((u32)gSprites[i].callback < 0x08000000
+            || (u32)gSprites[i].callback >= 0x0A000000
+            || gSprites[i].template == NULL)
+            fatalf("TEMPDBG %s sprite%d cb%x tmpl%x", where, i,
+                   (u32)gSprites[i].callback, (u32)gSprites[i].template);
+    }
+    for (i = 0; i < WINDOWS_MAX; i++)
+    {
+        if (gWindows[i].window.bg != 0xFF && gWindows[i].window.bg >= NUM_BACKGROUNDS)
+            fatalf("TEMPDBG %s window%d bg%d", where, i, gWindows[i].window.bg);
+        if (gWindows[i].tileData != NULL
+            && (gWindows[i].tileData < gHeap || gWindows[i].tileData >= gHeap + HEAP_SIZE))
+            fatalf("TEMPDBG %s window%d tileData%x", where, i, (u32)gWindows[i].tileData);
+    }
+}
+
 struct SearchOptionText
 {
     const u8 *description;
@@ -1540,6 +1571,10 @@ static void CB2_Pokedex(void)
     AnimateSprites();
     BuildOamBuffer();
     UpdatePaletteFade();
+    // TEMPDBG: first frame after Task_ClosePokedex freed the view;
+    // sprite callbacks above ran with sPokedexView == NULL.
+    if (sPokedexView == NULL)
+        DebugDexCheck("close-animate");
 }
 
 static void Task_OpenPokedexMainPage(u8 taskId)
@@ -1756,13 +1791,16 @@ static void Task_ClosePokedex(u8 taskId)
                 gSaveBlock2Ptr->pokedex.mode = DEX_MODE_HOENN;
             gSaveBlock2Ptr->pokedex.order = sPokedexView->dexOrder;
         }
+        DebugDexCheck("close-start"); // TEMPDBG
         ClearMonSprites();
         FreeWindowAndBgBuffers();
+        DebugDexCheck("close-freed"); // TEMPDBG
         DestroyTask(taskId);
         SetMainCallback2(sPokedexFromScript ? CB2_ReturnToFieldContinueScript : CB2_ReturnToFieldWithOpenMenu);
         sPokedexFromScript = FALSE;
         m4aMPlayVolumeControl(&gMPlayInfo_BGM, TRACKS_ALL, 0x100);
         FREE_AND_SET_NULL(sPokedexView);
+        DebugHeapCheck("close-view-freed"); // TEMPDBG
     }
 }
 
@@ -3476,6 +3514,7 @@ void Task_SwitchScreensFromInfoScreen(u8 taskId)
     if (!gPaletteFade.active)
     {
         FreeAndDestroyMonPicSprite(gTasks[taskId].tMonSpriteId);
+        DebugDexCheck("info-to-area"); // TEMPDBG
         switch (sPokedexView->screenSwitchState)
         {
         case 1:
@@ -3561,6 +3600,7 @@ static void Task_SwitchScreensFromAreaScreen(u8 taskId)
 {
     if (!gPaletteFade.active)
     {
+        DebugDexCheck("area-exit"); // TEMPDBG
         if (TrySwitchScreensFromAreaScreen_HGSS(taskId))
             return;
 
@@ -3596,6 +3636,7 @@ static void Task_ExitInfoScreen(u8 taskId)
     {
         FreeAndDestroyMonPicSprite(gTasks[taskId].tMonSpriteId);
         FreeInfoScreenWindowAndBgBuffers();
+        DebugDexCheck("info-exit"); // TEMPDBG
         DestroyTask(taskId);
     }
 }

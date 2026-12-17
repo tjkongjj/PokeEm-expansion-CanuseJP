@@ -2410,6 +2410,7 @@ static bool32 ReturnToFieldLocal(u8 *state)
         else
             UpdateFollowingPokemon();
         SetCameraToTrackPlayer();
+        DebugHeapCheck("field-resume"); // TEMPDBG
         (*state)++;
         break;
     case 1:
@@ -2417,11 +2418,15 @@ static bool32 ReturnToFieldLocal(u8 *state)
         TryLoadTrainerHillEReaderPalette();
         FollowerNPC_BindToSurfBlobOnReloadScreen();
         ResumeORASDowseFieldEffect();
+        DebugHeapCheck("field-view"); // TEMPDBG
         (*state)++;
         break;
     case 2:
         if (RunFieldCallback())
+        {
+            DebugHeapCheck("field-callback-done"); // TEMPDBG
             (*state)++;
+        }
         break;
     case 3:
         return TRUE;
