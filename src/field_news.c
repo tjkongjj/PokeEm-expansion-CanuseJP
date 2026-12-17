@@ -2,6 +2,7 @@
 #include "field_news.h"
 #include "field_tasks.h"
 #include "bg.h"
+#include "dexnav.h"
 #include "gpu_regs.h"
 #include "main.h"
 #include "malloc.h"
@@ -27,8 +28,10 @@
 // with a SE_DING_DONG chime. 0:00 and 18:00 show a dedicated text
 // after the common "Xじの ポケモンニュース！" header.
 // The ticker never shows during battles, menus, scripts, palette
-// fades or while the map name popup is up; if it is interrupted it
-// restarts from the beginning once the field is free again.
+// fades, while the map name popup is up or while a DexNav search
+// window is up (both draw on BG0's top rows and the ticker scrolls
+// the whole BG0 layer); if it is interrupted it restarts from the
+// beginning once the field is free again.
 
 #if OW_FIELD_NEWS_TICKER
 
@@ -278,20 +281,22 @@ static bool8 FieldNews_ShouldHide(void)
         || ScriptContext_IsEnabled()
         || ArePlayerFieldControlsLocked()
         || gPaletteFade.active
-        || IsMapNamePopupActive();
+        || IsMapNamePopupActive()
+        || IsDexNavSearchActive();
 }
 
 /* Whether the band's BG0 tilemap rows may be cleared when stopping.
-   The start menu and the map name popup draw their own windows
-   over the top rows, so while either of them owns the screen the
-   tilemap is left alone; the restarted ticker repaints the rows
+   The start menu, the map name popup and the DexNav search window
+   draw their own windows over the top rows, so while any of them
+   owns the screen the tilemap is left alone; the restarted ticker
+   repaints the rows
    when it begins again. During scripts (dialogue) nothing else
    uses the top rows, so clearing is safe there.
    The BG offsets are separate: they shift the whole BG0 layer,
    so they are always restored on stop (see FieldNews_Stop). */
 static bool8 FieldNews_CanRestoreBg(void)
 {
-    if (IsMapNamePopupActive())
+    if (IsMapNamePopupActive() || IsDexNavSearchActive())
         return FALSE;
     if (ArePlayerFieldControlsLocked() && !ScriptContext_IsEnabled())
         return FALSE;

@@ -11,6 +11,7 @@
 #include "event_scripts.h"
 #include "field_effect.h"
 #include "field_effect_helpers.h"
+#include "field_news.h"
 #include "field_message_box.h"
 #include "field_player_avatar.h"
 #include "field_screen_effect.h"
@@ -959,9 +960,18 @@ bool32 TryStartDexNavSearch(void)
         return FALSE;
 
     HideMapNamePopUpWindow();
+    // The search window and the field news ticker both use BG0's
+    // top rows (and the ticker scrolls BG0), so fold the ticker
+    // away before the window is drawn; it restarts afterwards.
+    FieldNews_Abort();
     ChangeBgY_ScreenOff(0, 0, 0);
     PlaySE(SE_DEX_SEARCH);
     return InitDexNavSearch(val & DEXNAV_MASK_SPECIES, val >> 14);
+}
+
+bool8 IsDexNavSearchActive(void)
+{
+    return FlagGet(DN_FLAG_SEARCHING) && sDexNavSearchDataPtr != NULL;
 }
 
 void EndDexNavSearch(void)
@@ -2550,6 +2560,11 @@ bool32 TryFindHiddenPokemon(void)
         if (species == SPECIES_NONE)
             return FALSE;
 
+        // Same BG0 conflict as TryStartDexNavSearch: fold the
+        // field news ticker away before the search window is
+        // drawn (before DN_FLAG_SEARCHING is set, so the ticker
+        // may still clear its BG0 rows)
+        FieldNews_Abort();
         sDexNavSearchDataPtr = AllocZeroed(sizeof(struct DexNavSearch));
         FlagSet(DN_FLAG_SEARCHING);
         // init search data
