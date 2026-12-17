@@ -1874,6 +1874,7 @@ static vu8 sTempDbgArmed;
 static vu8 sTempDbgCheckpoint;
 static vu16 sTempDbgFrames;
 static vu32 sTempDbgHBlanks;
+static vu8 sTempDbgSeconds;
 
 static const u16 sTempDbgColors[] =
 {
@@ -1902,6 +1903,7 @@ void TempDbgArmClose(void)
     sTempDbgArmed = TRUE;
     sTempDbgFrames = 0;
     sTempDbgHBlanks = 0;
+    sTempDbgSeconds = 0;
     sTempDbgStage = 0;
     TempDbgCheckpoint(1);
     // Backup tick source if VBlank interrupt is dead/disabled.
@@ -1982,16 +1984,14 @@ void TempDbgFieldWatchdog(void)
 
 void TempDbgTimerWatchdog(void)
 {
-    static u8 sSeconds;
-
     if (!sTempDbgArmed)
     {
-        sSeconds = 0;
+        sTempDbgSeconds = 0;
         return;
     }
     // TM3 ticks once per second and can nest inside VBlank/HBlank
     // handlers; fire if VBlank ticking clearly failed to keep up.
-    if (++sSeconds >= 10 && sTempDbgFrames < 300)
+    if (++sTempDbgSeconds >= 10 && sTempDbgFrames < 300)
         TempDbgDump(2);
 }
 
