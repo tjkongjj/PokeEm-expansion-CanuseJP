@@ -266,7 +266,7 @@ const struct FollowerMsgInfoExtended gFollowerConditionalMessages[COND_MSG_COUNT
         .conditions =
         {
             MATCH_NOT_TYPES(TYPE_GHOST, TYPE_GHOST),
-            MATCH_MAPSEC(MAPSEC_MT_PYRE),
+            MATCH_MAPSEC(MAPSEC_MT_PYRE_HISUI),
             MATCH_MUSIC(MUS_MT_PYRE),
         },
     },

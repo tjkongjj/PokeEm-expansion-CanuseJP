@@ -144,6 +144,14 @@ static const mapsec_u16_t sRegionMap_SpecialPlaceLocations[][2] =
     {MAPSEC_ALTERING_CAVE,              MAPSEC_ROUTE_103},
     {MAPSEC_ARTISAN_CAVE,               MAPSEC_ROUTE_103},
     {MAPSEC_ABANDONED_SHIP,             MAPSEC_ROUTE_108},
+    // Regional-form evolution areas use cloned sections (see regions.h);
+    // on the town map and in the Pokedex AREA screen they are shown as
+    // their original sections. Mt. Pyre maps to Route 122 directly, like
+    // MAPSEC_MT_PYRE above, because the correction is a single pass.
+    {MAPSEC_ROUTE_109_ALOLA,            MAPSEC_ROUTE_109},
+    {MAPSEC_MOSSDEEP_CITY_GALAR,        MAPSEC_MOSSDEEP_CITY},
+    {MAPSEC_SHOAL_CAVE_GALAR,           MAPSEC_SHOAL_CAVE},
+    {MAPSEC_MT_PYRE_HISUI,              MAPSEC_ROUTE_122},
     {MAPSEC_NONE,                       MAPSEC_NONE}
 };
 

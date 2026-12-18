@@ -20,9 +20,9 @@
 #define DEXNAV_CHAIN_MAX                100 // 連続サーチ回数の上限。
 
 // 隠れたポケモンの設定。原作の十分な情報がないため、数値は近似値を使用する。
-#define HIDDEN_MON_STEP_COUNT       100  // 指定歩数ごとに隠れたポケモンの発見判定を行う。
-#define HIDDEN_MON_SEARCH_RATE      25   // 歩数による判定時に、隠れたポケモンを発見する確率（%）。
-#define HIDDEN_MON_PROBABILTY       15   // 通常の遭遇データと比べて、隠れたポケモンを選ぶ確率（%）。
+#define HIDDEN_MON_STEP_COUNT       50   // 指定歩数ごとに隠れたポケモンの発見判定を行う。
+#define HIDDEN_MON_SEARCH_RATE      50   // 歩数による判定時に、隠れたポケモンを発見する確率（%）。
+#define HIDDEN_MON_PROBABILTY       50   // 通常の遭遇データと比べて、隠れたポケモンを選ぶ確率（%）。
 
 //// サーチレベル別の確率
 // 参照: https://bulbapedia.bulbagarden.net/wiki/DexNav#Benefits

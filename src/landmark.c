@@ -55,13 +55,13 @@ static const struct Landmark Landmark_FossilManiacsHouse = {COMPOUND_STRING("{JP
 static const struct Landmark Landmark_HuntersHouse = {COMPOUND_STRING("{JPN}ハンターのこや"), FLAG_LANDMARK_HUNTERS_HOUSE};
 static const struct Landmark Landmark_SkyPillar = {COMPOUND_STRING("{JPN}そらのはしら"), FLAG_LANDMARK_SKY_PILLAR};
 static const struct Landmark Landmark_MirageTower = {COMPOUND_STRING("{JPN}げんえいのとう"), FLAG_LANDMARK_MIRAGE_TOWER};
-static const struct Landmark Landmark_AlteringCave = {COMPOUND_STRING("{JPN}へんげのどうくつ"), FLAG_LANDMARK_ALTERING_CAVE};
+static const struct Landmark Landmark_OldaleRuins = {COMPOUND_STRING("{JPN}コトキいせき"), FLAG_LANDMARK_ALTERING_CAVE};
 static const struct Landmark Landmark_DesertUnderpass = {COMPOUND_STRING("{JPN}さばくのちかどう"), FLAG_LANDMARK_DESERT_UNDERPASS};
 static const struct Landmark Landmark_TrainerHill = {COMPOUND_STRING("{JPN}トレーナーヒル"), FLAG_LANDMARK_TRAINER_HILL};
 
 static const struct Landmark *const Landmarks_Route103_2[]  =
 {
-    &Landmark_AlteringCave,
+    &Landmark_OldaleRuins,
     NULL,
 };
 
@@ -348,6 +348,7 @@ static const struct LandmarkList sLandmarkLists[] =
     {MAPSEC_ROUTE_134, 1, Landmarks_OceanCurrent},
     {MAPSEC_ROUTE_134, 2, Landmarks_Route134_2},
     {MAPSEC_MT_CHIMNEY, 2, Landmarks_MtChimney_2},
+    {MAPSEC_ROUTE_109_ALOLA, 0, Landmarks_Route109_0},
     {MAPSEC_NONE, 0, NULL},
 };
 

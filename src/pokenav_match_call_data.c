@@ -459,7 +459,7 @@ static const struct MatchCallStructTrainer sWinonaMatchCallHeader =
 static const struct MatchCallStructTrainer sTateLizaMatchCallHeader =
 {
     .type = MC_TYPE_LEADER,
-    .mapSec = MAPSEC_MOSSDEEP_CITY,
+    .mapSec = MAPSEC_MOSSDEEP_CITY_GALAR,
     .flag = FLAG_ENABLE_TATE_AND_LIZA_MATCH_CALL,
     .rematchTableIdx = REMATCH_TATE_AND_LIZA,
     .desc = COMPOUND_STRING("{JPN}神秘的なコンビ"),
