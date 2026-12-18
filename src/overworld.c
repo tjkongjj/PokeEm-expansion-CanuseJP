@@ -1875,6 +1875,7 @@ static vu8 sTempDbgCheckpoint;
 static vu16 sTempDbgFrames;
 static vu32 sTempDbgHBlanks;
 static vu8 sTempDbgSeconds;
+static vu16 sTempDbgHealthyFrames;
 
 static const u16 sTempDbgColors[] =
 {
@@ -1905,6 +1906,7 @@ void TempDbgArmClose(void)
     sTempDbgFrames = 0;
     sTempDbgHBlanks = 0;
     sTempDbgSeconds = 0;
+    sTempDbgHealthyFrames = 0;
     sTempDbgStage = 0;
     TempDbgCheckpoint(1);
     // Backup tick source if VBlank interrupt is dead/disabled.
@@ -1964,21 +1966,33 @@ static void TempDbgDump(u8 src) // src: 0=VBlank, 1=HBlank
 
 void TempDbgFieldWatchdog(void)
 {
-    static u16 sHealthyFrames;
-
     if (!sTempDbgArmed)
         return;
+    // chk50 is only set at the end of OverworldBasic, so reaching it
+    // proves the field resumed. If callback2 has since moved on to
+    // another screen (e.g. the Pokedex reopened from the still-open
+    // start menu before 120 healthy frames elapsed), the close under
+    // test succeeded; disarm instead of counting on into that screen
+    // and false-firing there (2026-12-18: chk50/stage5 dump inside
+    // the reopened Pokedex AREA screen, pal FADING_OUT from opening).
+    if (sTempDbgCheckpoint >= 50 && gMain.callback2 != CB2_Overworld)
+    {
+        sTempDbgArmed = FALSE;
+        sTempDbgHealthyFrames = 0;
+        TempDbgDisarmTimer3(); // TEMPDBG round 3
+        return;
+    }
     if (TempDbgFieldVisible())
     {
-        if (++sHealthyFrames >= 120)
+        if (++sTempDbgHealthyFrames >= 30)
         {
             sTempDbgArmed = FALSE;
-            sHealthyFrames = 0;
+            sTempDbgHealthyFrames = 0;
             TempDbgDisarmTimer3(); // TEMPDBG round 3
         }
         return;
     }
-    sHealthyFrames = 0;
+    sTempDbgHealthyFrames = 0;
     if (++sTempDbgFrames >= 600) // ~10 seconds from close
         TempDbgDump(0);
 }
