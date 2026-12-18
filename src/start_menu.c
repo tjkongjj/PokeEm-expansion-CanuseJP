@@ -785,7 +785,6 @@ static bool32 InitStartMenuStep(void)
 {
     s8 state = sInitStartMenuData[0];
 
-    TempDbgCheckpoint(30 + state); // TEMPDBG round 3
     switch (state)
     {
     case 0:

@@ -58,29 +58,6 @@ bool16 ResetAllPicSprites(void)
     return FALSE;
 }
 
-// TEMPDBG (Pokedex AREA crash hunt, 2026-12-17): see header.
-u32 DebugCheckPicSprites(const char *where)
-{
-    u32 i;
-    u32 count = 0;
-
-    for (i = 0; i < PICS_COUNT; i++)
-    {
-        if (!sSpritePics[i].active)
-            continue;
-        count++;
-        if (sSpritePics[i].spriteId >= MAX_SPRITES
-            || sSpritePics[i].frames < gHeap
-            || sSpritePics[i].frames >= gHeap + HEAP_SIZE
-            || (u8 *)sSpritePics[i].images < gHeap
-            || (u8 *)sSpritePics[i].images >= gHeap + HEAP_SIZE)
-            fatalf("TEMPDBG %s pic%d id%d frames%x images%x", where, i,
-                   sSpritePics[i].spriteId, (u32)sSpritePics[i].frames,
-                   (u32)sSpritePics[i].images);
-    }
-    return count;
-}
-
 static bool16 DecompressPic(u16 picId, u32 personality, bool8 isFrontPic, u8 *dest, bool8 isTrainer)
 {
     if (!isTrainer)

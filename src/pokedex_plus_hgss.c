@@ -737,8 +737,6 @@ static bool8 LoadPokedexListPage(u8 page)
     case 6:
         if (!gPaletteFade.active)
         {
-            DebugHeapCheck("list-loaded"); // TEMPDBG
-            DebugCheckPicSprites("list-loaded"); // TEMPDBG
             gMain.state = 0;
             return TRUE;
         }
@@ -1353,8 +1351,6 @@ bool32 Task_TryLoadInfoScreen_HGSS(u8 taskId)
         gMain.state++;
         break;
     case 10:
-        DebugHeapCheck("info-loaded"); // TEMPDBG
-        DebugCheckPicSprites("info-loaded"); // TEMPDBG
         gTasks[taskId].tScrolling = FALSE;
         gTasks[taskId].tMonSpriteDone = FALSE; // Reload next time screen comes up
         gTasks[taskId].tBgLoaded = TRUE;

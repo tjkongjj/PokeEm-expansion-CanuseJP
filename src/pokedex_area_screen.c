@@ -20,7 +20,6 @@
 #include "string_util.h"
 #include "text.h"
 #include "text_window.h"
-#include "trainer_pokemon_sprites.h" // TEMPDBG
 #include "trig.h"
 #include "pokedex_area_region_map.h"
 #include "wild_encounter.h"
@@ -718,11 +717,6 @@ static void Task_ShowPokedexAreaScreen(u8 taskId)
     switch (gTasks[taskId].tState)
     {
     case 0:
-        // TEMPDBG: pic pool must be empty before ResetSpriteData
-        // orphans its entries; fatalf names the count if not.
-        if (DebugCheckPicSprites("area-show") != 0)
-            fatalf("TEMPDBG area-show pic count %d", DebugCheckPicSprites("area-show"));
-        DebugHeapCheck("area-show");
         ResetSpriteData();
         FreeAllSpritePalettes();
         HideBg(3);
@@ -796,14 +790,8 @@ static void Task_UpdatePokedexAreaScreen(u8 taskId)
     switch (gTasks[taskId].tState)
     {
     case 0:
-        // TEMPDBG: labelIds are 0,0 here (fresh struct), so the two
-        // clears below hit WIN_INFO; heap-check before and after.
-        DebugHeapCheck("area-update-pre");
-        if (DebugCheckPicSprites("area-update") != 0)
-            fatalf("TEMPDBG area-update pic count %d", DebugCheckPicSprites("area-update"));
         ClearAreaWindowLabel(DEX_AREA_LABEL_TIME_OF_DAY);
         ClearAreaWindowLabel(DEX_AREA_LABEL_AREA_UNKNOWN);
-        DebugHeapCheck("area-update-post");
         ResetSpriteData();
         FreeAllSpritePalettes();
         ResetDrawAreaGlowState();

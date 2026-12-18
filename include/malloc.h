@@ -72,9 +72,4 @@ void PrintHeap(void);
 const struct MemBlock *HeapHead(void);
 const char *MemBlockLocation(const struct MemBlock *block);
 
-// TEMPDBG (Pokedex AREA crash hunt, 2026-12-17): walks the heap block
-// list and fatalf()s with the checkpoint name if it is corrupt.
-// Remove together with all TEMPDBG call sites once the cause is found.
-void DebugHeapCheck(const char *where);
-
 #endif // GUARD_ALLOC_H
