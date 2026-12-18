@@ -1438,6 +1438,168 @@ void FreeRegionMapIconResources(void)
     }
 }
 
+/*
+ *  Zoom transition and misc accessors for the interactive PokeNav
+ *  region map, restored from test-archive. The frontier base pruned
+ *  these when the PokeNav/Town maps were removed; the Fly map and
+ *  Pokedex area screen never called them.
+ */
+
+void BlendRegionMap(u16 color, u32 coeff)
+{
+    BlendPalettes(0x380, coeff, color);
+    CpuCopy16(&gPlttBufferFaded[BG_PLTT_ID(7)], &gPlttBufferUnfaded[BG_PLTT_ID(7)], 3 * PLTT_SIZE_4BPP);
+}
+
+static void FreeRegionMapCursorSprite(void)
+{
+    if (sRegionMap->cursorSprite != NULL)
+    {
+        DestroySprite(sRegionMap->cursorSprite);
+        FreeSpriteTilesByTag(sRegionMap->cursorTileTag);
+        FreeSpritePaletteByTag(sRegionMap->cursorPaletteTag);
+    }
+}
+
+static void HideRegionMapPlayerIcon(void)
+{
+    if (sRegionMap->playerIconSprite != NULL)
+    {
+        sRegionMap->playerIconSprite->invisible = TRUE;
+        sRegionMap->playerIconSprite->callback = SpriteCallbackDummy;
+    }
+}
+
+static void UnhideRegionMapPlayerIcon(void)
+{
+    if (sRegionMap->playerIconSprite != NULL)
+    {
+        if (sRegionMap->zoomed == TRUE)
+        {
+            sRegionMap->playerIconSprite->x = sRegionMap->playerIconSpritePosX * 16 - 0x30;
+            sRegionMap->playerIconSprite->y = sRegionMap->playerIconSpritePosY * 16 - 0x42;
+            sRegionMap->playerIconSprite->callback = SpriteCB_PlayerIconMapZoomed;
+            sRegionMap->playerIconSprite->invisible = FALSE;
+        }
+        else
+        {
+            sRegionMap->playerIconSprite->x = sRegionMap->playerIconSpritePosX * 8 + 4;
+            sRegionMap->playerIconSprite->y = sRegionMap->playerIconSpritePosY * 8 + 4;
+            sRegionMap->playerIconSprite->x2 = 0;
+            sRegionMap->playerIconSprite->y2 = 0;
+            sRegionMap->playerIconSprite->callback = SpriteCB_PlayerIconMapFull;
+            sRegionMap->playerIconSprite->invisible = FALSE;
+        }
+    }
+}
+
+void SetRegionMapDataForZoom(void)
+{
+    if (sRegionMap->zoomed == FALSE)
+    {
+        sRegionMap->scrollY = 0;
+        sRegionMap->scrollX = 0;
+        sRegionMap->unk_040 = 0;
+        sRegionMap->unk_03c = 0;
+        sRegionMap->unk_060 = sRegionMap->cursorPosX * 8 - 0x34;
+        sRegionMap->unk_062 = sRegionMap->cursorPosY * 8 - 0x44;
+        sRegionMap->unk_044 = (sRegionMap->unk_060 << 8) / 16;
+        sRegionMap->unk_048 = (sRegionMap->unk_062 << 8) / 16;
+        sRegionMap->zoomedCursorPosX = sRegionMap->cursorPosX;
+        sRegionMap->zoomedCursorPosY = sRegionMap->cursorPosY;
+        sRegionMap->unk_04c = 0x10000;
+        sRegionMap->unk_050 = -0x800;
+    }
+    else
+    {
+        sRegionMap->unk_03c = sRegionMap->scrollX * 0x100;
+        sRegionMap->unk_040 = sRegionMap->scrollY * 0x100;
+        sRegionMap->unk_060 = 0;
+        sRegionMap->unk_062 = 0;
+        sRegionMap->unk_044 = -(sRegionMap->unk_03c / 16);
+        sRegionMap->unk_048 = -(sRegionMap->unk_040 / 16);
+        sRegionMap->cursorPosX = sRegionMap->zoomedCursorPosX;
+        sRegionMap->cursorPosY = sRegionMap->zoomedCursorPosY;
+        sRegionMap->unk_04c = 0x8000;
+        sRegionMap->unk_050 = 0x800;
+    }
+    sRegionMap->unk_06e = 0;
+    FreeRegionMapCursorSprite();
+    HideRegionMapPlayerIcon();
+}
+
+bool8 UpdateRegionMapZoom(void)
+{
+    bool8 retVal;
+
+    if (sRegionMap->unk_06e >= 16)
+    {
+        return FALSE;
+    }
+    sRegionMap->unk_06e++;
+    if (sRegionMap->unk_06e == 16)
+    {
+        sRegionMap->unk_044 = 0;
+        sRegionMap->unk_048 = 0;
+        sRegionMap->scrollX = sRegionMap->unk_060;
+        sRegionMap->scrollY = sRegionMap->unk_062;
+        sRegionMap->unk_04c = (sRegionMap->zoomed == FALSE) ? (128 << 8) : (256 << 8);
+        sRegionMap->zoomed = !sRegionMap->zoomed;
+        sRegionMap->inputCallback = (sRegionMap->zoomed == FALSE) ? ProcessRegionMapInput_Full : ProcessRegionMapInput_Zoomed;
+        CreateRegionMapCursor(sRegionMap->cursorTileTag, sRegionMap->cursorPaletteTag);
+        UnhideRegionMapPlayerIcon();
+        retVal = FALSE;
+    }
+    else
+    {
+        sRegionMap->unk_03c += sRegionMap->unk_044;
+        sRegionMap->unk_040 += sRegionMap->unk_048;
+        sRegionMap->scrollX = sRegionMap->unk_03c >> 8;
+        sRegionMap->scrollY = sRegionMap->unk_040 >> 8;
+        sRegionMap->unk_04c += sRegionMap->unk_050;
+        if ((sRegionMap->unk_044 < 0 && sRegionMap->scrollX < sRegionMap->unk_060) || (sRegionMap->unk_044 > 0 && sRegionMap->scrollX > sRegionMap->unk_060))
+        {
+            sRegionMap->scrollX = sRegionMap->unk_060;
+            sRegionMap->unk_044 = 0;
+        }
+        if ((sRegionMap->unk_048 < 0 && sRegionMap->scrollY < sRegionMap->unk_062) || (sRegionMap->unk_048 > 0 && sRegionMap->scrollY > sRegionMap->unk_062))
+        {
+            sRegionMap->scrollY = sRegionMap->unk_062;
+            sRegionMap->unk_048 = 0;
+        }
+        if (sRegionMap->zoomed == FALSE)
+        {
+            if (sRegionMap->unk_04c < (128 << 8))
+            {
+                sRegionMap->unk_04c = (128 << 8);
+                sRegionMap->unk_050 = 0;
+            }
+        }
+        else
+        {
+            if (sRegionMap->unk_04c > (256 << 8))
+            {
+                sRegionMap->unk_04c = (256 << 8);
+                sRegionMap->unk_050 = 0;
+            }
+        }
+        retVal = TRUE;
+    }
+    CalcZoomScrollParams(sRegionMap->scrollX, sRegionMap->scrollY, 0x38, 0x48, sRegionMap->unk_04c >> 8, sRegionMap->unk_04c >> 8, 0);
+    return retVal;
+}
+
+void TrySetPlayerIconBlink(void)
+{
+    if (sRegionMap->playerIsInCave)
+        sRegionMap->blinkPlayerIcon = TRUE;
+}
+
+bool8 IsRegionMapZoomed(void)
+{
+    return sRegionMap->zoomed;
+}
+
 u8 DoRegionMapInputCallback(void)
 {
     return sRegionMap->inputCallback();
