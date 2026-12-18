@@ -706,8 +706,15 @@ void StartDodrioBerryPickingSolo(u16 partyId, MainCallback exitCallback)
     StartDodrioBerryPickingInternal(partyId, exitCallback, TRUE);
 }
 
+static void Task_EnableScriptContextNextFrame(u8 taskId)
+{
+    ScriptContext_Enable();
+    DestroyTask(taskId);
+}
+
 // Script special: VAR_0x8004 = party slot chosen with ChooseMonForWirelessMinigame
 // (set VAR_0x8005 = 1 before choosing). Returns to the field and resumes the script.
+
 void Special_StartSoloDodrioBerryPicking(void)
 {
     u16 partyId = gSpecialVar_0x8004;
@@ -717,7 +724,9 @@ void Special_StartSoloDodrioBerryPicking(void)
         || GetMonData(&gParties[B_TRAINER_PLAYER][partyId], MON_DATA_SPECIES) != SPECIES_DODRIO)
     {
         gSpecialVar_Result = FALSE;
-        ScriptContext_Enable();
+        // This special has waitstate=1: enabling immediately would be
+        // undone by the waitstate opcode that follows, freezing the script.
+        CreateTask(Task_EnableScriptContextNextFrame, 0);
         return;
     }
 

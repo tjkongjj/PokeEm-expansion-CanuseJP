@@ -450,8 +450,15 @@ void StartPokemonJumpSolo(u16 partyId, MainCallback exitCallback)
     StartPokemonJumpInternal(partyId, exitCallback, TRUE);
 }
 
+static void Task_EnableScriptContextNextFrame(u8 taskId)
+{
+    ScriptContext_Enable();
+    DestroyTask(taskId);
+}
+
 // Script special: VAR_0x8004 = party slot chosen with ChooseMonForWirelessMinigame
 // (set VAR_0x8005 = 0 before choosing). Returns to the field and resumes the script.
+
 void Special_StartSoloPokemonJump(void)
 {
     u16 partyId = gSpecialVar_0x8004;
@@ -461,7 +468,9 @@ void Special_StartSoloPokemonJump(void)
         || !IsSpeciesAllowedInPokemonJump(GetMonData(&gParties[B_TRAINER_PLAYER][partyId], MON_DATA_SPECIES)))
     {
         gSpecialVar_Result = FALSE;
-        ScriptContext_Enable();
+        // This special has waitstate=1: enabling immediately would be
+        // undone by the waitstate opcode that follows, freezing the script.
+        CreateTask(Task_EnableScriptContextNextFrame, 0);
         return;
     }
 
@@ -2175,7 +2184,9 @@ static int GetNumPlayersForBonus(u8 *atJumpPeak)
     }
 
     sPokemonJump->comm.receivedBonusFlags = flags;
-    if (flags)
+    // Same-time bonus needs at least 2 players; in solo play count is 1
+    // and ShowBonus/sSoundEffects would be indexed with -1.
+    if (flags && count >= 2)
         sPokemonJump->showBonus = TRUE;
 
     return count;
@@ -3610,6 +3621,9 @@ static const u8 sVenusaurStates[] = {
 static const struct CompressedSpriteSheet sSpriteSheet_Digits = {gMinigameDigits_Gfx, 0, TAG_DIGITS};
 static const struct SpritePalette sSpritePalette_Digits = {gMinigameDigits_Pal, TAG_DIGITS};
 
+static const u16 sPlayerNameWindowCoords_1Player[] = {
+    11, 6
+};
 static const u16 sPlayerNameWindowCoords_2Players[] = {
      6, 8,
     16, 8
@@ -3633,21 +3647,24 @@ static const u16 sPlayerNameWindowCoords_5Players[] = {
     20, 6
 };
 
-static const u16 *const sPlayerNameWindowCoords[MAX_RFU_PLAYERS - 1] =
+static const u16 *const sPlayerNameWindowCoords[MAX_RFU_PLAYERS] =
 {
+    sPlayerNameWindowCoords_1Player,
     sPlayerNameWindowCoords_2Players,
     sPlayerNameWindowCoords_3Players,
     sPlayerNameWindowCoords_4Players,
     sPlayerNameWindowCoords_5Players,
 };
 
+static const s16 sMonXCoords_1Player[] = {120};
 static const s16 sMonXCoords_2Players[] = {88, 152};
 static const s16 sMonXCoords_3Players[] = {88, 120, 152};
 static const s16 sMonXCoords_4Players[] = {56, 88, 152, 184};
 static const s16 sMonXCoords_5Players[] = {56, 88, 120, 152, 184};
 
-static const s16 *const sMonXCoords[MAX_RFU_PLAYERS - 1] =
+static const s16 *const sMonXCoords[MAX_RFU_PLAYERS] =
 {
+    sMonXCoords_1Player,
     sMonXCoords_2Players,
     sMonXCoords_3Players,
     sMonXCoords_4Players,
@@ -3657,7 +3674,7 @@ static const s16 *const sMonXCoords[MAX_RFU_PLAYERS - 1] =
 static void CreateJumpMonSprites(void)
 {
     int i, y, playersCount = GetNumPokeJumpPlayers();
-    const s16 *xCoords = sMonXCoords[playersCount - 2];
+    const s16 *xCoords = sMonXCoords[playersCount - 1];
 
     for (i = 0; i < playersCount; i++)
     {
@@ -3774,7 +3791,7 @@ static void AddPlayerNameWindows(void)
 {
     struct WindowTemplate window;
     int i, playersCount = GetNumPokeJumpPlayers();
-    const u16 *winCoords = sPlayerNameWindowCoords[playersCount - 2];
+    const u16 *winCoords = sPlayerNameWindowCoords[playersCount - 1];
 
     window.bg = BG_INTERFACE;
     window.width = 8;

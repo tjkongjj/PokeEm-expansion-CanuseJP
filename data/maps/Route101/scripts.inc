@@ -311,16 +311,43 @@ Route101_EventScript_TestSoloMinigame::
 	end
 
 Route101_EventScript_TestSoloJump::
-	closemessage
+	setvar VAR_0x8005, 0
+	special IsPokemonJumpSpeciesInParty
+	goto_if_eq VAR_RESULT, FALSE, Route101_EventScript_TestSoloJumpNoMon
+	msgbox Route101_Text_TestSoloEnterWhich, MSGBOX_DEFAULT
+	fadescreen FADE_TO_BLACK
+	setvar VAR_0x8005, 0
+	special ChooseMonForWirelessMinigame
+	goto_if_ge VAR_0x8004, PARTY_SIZE, Route101_EventScript_TestSoloAbort
 	special Special_StartSoloPokemonJump
-	waitstate
+	release
+	end
+
+Route101_EventScript_TestSoloJumpNoMon::
+	msgbox Route101_Text_TestSoloJumpNoMon, MSGBOX_DEFAULT
 	release
 	end
 
 Route101_EventScript_TestSoloDodrio::
-	closemessage
+	setvar VAR_0x8005, 1
+	special IsDodrioInParty
+	goto_if_eq VAR_RESULT, FALSE, Route101_EventScript_TestSoloDodrioNoMon
+	msgbox Route101_Text_TestSoloEnterWhich, MSGBOX_DEFAULT
+	fadescreen FADE_TO_BLACK
+	setvar VAR_0x8005, 1
+	special ChooseMonForWirelessMinigame
+	goto_if_ge VAR_0x8004, PARTY_SIZE, Route101_EventScript_TestSoloAbort
 	special Special_StartSoloDodrioBerryPicking
-	waitstate
+	release
+	end
+
+Route101_EventScript_TestSoloDodrioNoMon::
+	msgbox Route101_Text_TestSoloDodrioNoMon, MSGBOX_DEFAULT
+	release
+	end
+
+Route101_EventScript_TestSoloAbort::
+	closemessage
 	release
 	end
 
@@ -336,3 +363,16 @@ Route101_Text_TestSoloDodrio:
 
 Route101_Text_TestSoloCancel:
 	.string "{JPN}やめる$"
+
+Route101_Text_TestSoloEnterWhich:
+	.string "{JPN}どの ポケモンを\n"
+	.string "{JPN}参加 させる？$"
+
+Route101_Text_TestSoloJumpNoMon:
+	.string "{JPN}参加できる ポケモンが\n"
+	.string "{JPN}手持ちに いないよ$"
+
+Route101_Text_TestSoloDodrioNoMon:
+	.string "{JPN}手持ちに ドードリオが\n"
+	.string "{JPN}いないよ\p"
+	.string "{JPN}ドードリオを 連れてきてね$"
