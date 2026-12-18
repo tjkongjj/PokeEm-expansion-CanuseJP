@@ -34,7 +34,7 @@
 
 // The minimum score needed to receive a prize
 #define PRIZE_SCORE 3000
-#define SOLO_PRIZE_SCORE 2000
+#define SOLO_PRIZE_SCORE 1000
 
 // Difficulty increases as berries are eaten. The rate of new berries increases and the types of berries changes
 // When the max difficulty is reached it starts again from the beginning

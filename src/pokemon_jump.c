@@ -2027,7 +2027,7 @@ static void TryUpdateScore(void)
             if (sPokemonJump->comm.jumpsInRow < MAX_JUMPS)
                 sPokemonJump->comm.jumpsInRow++;
 
-            AddJumpScore(10);
+            AddJumpScore(sPokemonJump->solo ? 20 : 10);
             SetLinkTimeInterval(LINK_INTERVAL_SHORT);
         }
     }
@@ -2237,7 +2237,7 @@ struct {
 
 static bool32 HasEnoughScoreForPrize(void)
 {
-    u32 threshold = sPokemonJump->solo ? 2000 : sPrizeQuantityData[0].score;
+    u32 threshold = sPokemonJump->solo ? 500 : sPrizeQuantityData[0].score;
 
     if (sPokemonJump->comm.jumpScore >= threshold)
         return TRUE;
@@ -2270,8 +2270,8 @@ static u16 GetPrizeQuantity(void)
 
     if (sPokemonJump->solo)
     {
-        // 2000点ごとに1個、最大5個
-        quantity = sPokemonJump->comm.jumpScore / 2000;
+        // 500点ごとに1個、最大5個
+        quantity = sPokemonJump->comm.jumpScore / 500;
         return quantity > 5 ? 5 : quantity;
     }
 
