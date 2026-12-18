@@ -195,3 +195,54 @@ Route123_Text_RouteSignMtPyre:
 
 Route123_Text_BerryMastersHouse:
 	.string "「きのみ 名人の 家」$"
+
+Route123_EventScript_DodrioBerryOldMan::
+	lock
+	faceplayer
+	msgbox Route123_Text_DodrioBerryInvite, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Route123_EventScript_DodrioBerryDecline
+	setvar VAR_0x8005, 1
+	special IsDodrioInParty
+	goto_if_eq VAR_RESULT, FALSE, Route123_EventScript_DodrioBerryNoMon
+	msgbox Route123_Text_DodrioBerryEnterWhich, MSGBOX_DEFAULT
+	fadescreen FADE_TO_BLACK
+	setvar VAR_0x8005, 1
+	special ChooseMonForWirelessMinigame
+	goto_if_ge VAR_0x8004, PARTY_SIZE, Route123_EventScript_DodrioBerryAbort
+	special Special_StartSoloDodrioBerryPicking
+	release
+	end
+
+Route123_EventScript_DodrioBerryDecline::
+	msgbox Route123_Text_DodrioBerryDecline, MSGBOX_DEFAULT
+	release
+	end
+
+Route123_EventScript_DodrioBerryNoMon::
+	msgbox Route123_Text_DodrioBerryNoMon, MSGBOX_DEFAULT
+	release
+	end
+
+Route123_EventScript_DodrioBerryAbort::
+	closemessage
+	release
+	end
+
+Route123_Text_DodrioBerryInvite:
+	.string "{JPN}おお ドードリオの\n"
+	.string "{JPN}きのみとりを やって みんかね？\p"
+	.string "{JPN}上手に とれたら きのみを\n"
+	.string "{JPN}分けて あげよう$"
+
+Route123_Text_DodrioBerryDecline:
+	.string "{JPN}そうか\n"
+	.string "{JPN}また いつでも 来なさい$"
+
+Route123_Text_DodrioBerryEnterWhich:
+	.string "{JPN}どの ポケモンを\n"
+	.string "{JPN}参加 させる？$"
+
+Route123_Text_DodrioBerryNoMon:
+	.string "{JPN}手持ちに ドードリオが\n"
+	.string "{JPN}いないようじゃな\p"
+	.string "{JPN}ドードリオを 連れてきなさい$"

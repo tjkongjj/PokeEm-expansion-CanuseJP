@@ -1295,3 +1295,53 @@ RustboroCity_Text_YouCanHave2On2Battle:
 	.string ""
 	.string "$"
 
+
+RustboroCity_EventScript_PokemonJumpGirl::
+	lock
+	faceplayer
+	msgbox RustboroCity_Text_PokemonJumpInvite, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, RustboroCity_EventScript_PokemonJumpDecline
+	setvar VAR_0x8005, 0
+	special IsPokemonJumpSpeciesInParty
+	goto_if_eq VAR_RESULT, FALSE, RustboroCity_EventScript_PokemonJumpNoMon
+	msgbox RustboroCity_Text_PokemonJumpEnterWhich, MSGBOX_DEFAULT
+	fadescreen FADE_TO_BLACK
+	setvar VAR_0x8005, 0
+	special ChooseMonForWirelessMinigame
+	goto_if_ge VAR_0x8004, PARTY_SIZE, RustboroCity_EventScript_PokemonJumpAbort
+	special Special_StartSoloPokemonJump
+	release
+	end
+
+RustboroCity_EventScript_PokemonJumpDecline::
+	msgbox RustboroCity_Text_PokemonJumpDecline, MSGBOX_DEFAULT
+	release
+	end
+
+RustboroCity_EventScript_PokemonJumpNoMon::
+	msgbox RustboroCity_Text_PokemonJumpNoMon, MSGBOX_DEFAULT
+	release
+	end
+
+RustboroCity_EventScript_PokemonJumpAbort::
+	closemessage
+	release
+	end
+
+RustboroCity_Text_PokemonJumpInvite:
+	.string "{JPN}ねえねえ ポケモンと\n"
+	.string "{JPN}なわとび しない？\p"
+	.string "{JPN}たくさん 跳べたら\n"
+	.string "{JPN}きのみ あげるよ！$"
+
+RustboroCity_Text_PokemonJumpDecline:
+	.string "{JPN}そっか\n"
+	.string "{JPN}また あそぼうね$"
+
+RustboroCity_Text_PokemonJumpEnterWhich:
+	.string "{JPN}どの ポケモンを\n"
+	.string "{JPN}参加 させる？$"
+
+RustboroCity_Text_PokemonJumpNoMon:
+	.string "{JPN}参加できる ポケモンが\n"
+	.string "{JPN}手持ちに いないよ$"

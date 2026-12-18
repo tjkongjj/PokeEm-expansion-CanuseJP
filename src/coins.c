@@ -14,6 +14,7 @@ void PrintCoinsString(u32 coinAmount)
 {
     u32 xAlign;
 
+    FillWindowPixelBuffer(sCoinsWindowId, PIXEL_FILL(1));
     ConvertIntToDecimalStringN(gStringVar1, coinAmount, STR_CONV_MODE_RIGHT_ALIGN, MAX_COIN_DIGITS);
     StringExpandPlaceholders(gStringVar4, gText_Coins);
 
@@ -24,7 +25,11 @@ void PrintCoinsString(u32 coinAmount)
 void ShowCoinsWindow(u32 coinAmount, u8 x, u8 y)
 {
     struct WindowTemplate template;
-    SetWindowTemplateFields(&template, 0, x + 1, y + 1, 8, 2, 0xF, 0x141);
+    // Base block 0x160: the prize multichoice window (base 100, up to
+    // ~17x14 tiles with the JP prize labels) overwrites the old 0x141
+    // tiles in VRAM, garbling this window while the menu is open.
+    // 0x160..0x16F sits between that menu and the message box (0x194).
+    SetWindowTemplateFields(&template, 0, x + 1, y + 1, 8, 2, 0xF, 0x160);
     sCoinsWindowId = AddWindow(&template);
     FillWindowPixelBuffer(sCoinsWindowId, PIXEL_FILL(0));
     PutWindowTilemap(sCoinsWindowId);
