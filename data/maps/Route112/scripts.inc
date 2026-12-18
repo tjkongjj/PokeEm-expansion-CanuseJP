@@ -139,3 +139,7 @@ Route112_Text_MtChimneySign:
 Route112_Text_RouteSignLavaridge:
 	.string "ここは 112番道路\n{LEFT_ARROW} フエンタウン"
 	.string "$"
+
+Route112_EventScript_RaidDen::
+	setvar VAR_0x8004, 7
+	goto Common_EventScript_RaidDen

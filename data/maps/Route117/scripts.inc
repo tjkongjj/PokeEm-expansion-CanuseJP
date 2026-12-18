@@ -235,3 +235,7 @@ Route117_Text_RouteSignMauville:
 Route117_Text_DayCareSign:
 	.string "「ポケモン 育て屋」\n"
 	.string "あなたの ポケモン 育てます$"
+
+Route117_EventScript_RaidDen::
+	setvar VAR_0x8004, 6
+	goto Common_EventScript_RaidDen

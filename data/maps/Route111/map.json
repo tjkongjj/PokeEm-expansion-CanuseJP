@@ -639,6 +639,20 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Route111_EventScript_RockSmashTipFatMan",
       "flag": "FLAG_HIDE_ROUTE_111_ROCK_SMASH_TIP_GUY"
+    },
+    {
+      "local_id": "LOCALID_ROUTE111_RAID_DEN",
+      "graphics_id": "OBJ_EVENT_GFX_RAID_DEN",
+      "x": 29,
+      "y": 43,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_RAID_DEN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Route111_EventScript_RaidDen",
+      "flag": "FLAG_HIDE_RAID_DENS"
     }
   ],
   "warp_events": [

@@ -2964,6 +2964,11 @@ void TrySpawnObjectEvents(s16 cameraX, s16 cameraY)
     u8 i;
     u8 objectCount;
 
+    // Self-heal: saves that already hold the Flannery badge (or set it via
+    // debug) never ran the gym script that reveals the raid dens.
+    if (FlagGet(FLAG_BADGE04_GET) && FlagGet(FLAG_HIDE_RAID_DENS))
+        FlagClear(FLAG_HIDE_RAID_DENS);
+
     if (gMapHeader.events != NULL)
     {
         s16 left = gSaveBlock1Ptr->pos.x - 2;

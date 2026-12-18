@@ -296,3 +296,6 @@ Route101_Text_RouteSign:
 	.string "ここは 101番道路\n"
 	.string "{JPN}{UP_ARROW} コトキタウン$"
 
+Route101_EventScript_RaidDen::
+	setvar VAR_0x8004, 0
+	goto Common_EventScript_RaidDen

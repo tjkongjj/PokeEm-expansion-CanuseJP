@@ -3715,6 +3715,7 @@ void Special_SetupFrontierHubState(void)
     FlagSet(FLAG_BADGE06_GET);
     FlagSet(FLAG_BADGE07_GET);
     FlagSet(FLAG_BADGE08_GET);
+    FlagClear(FLAG_HIDE_RAID_DENS);
 
     FlagSet(FLAG_SYS_GAME_CLEAR);
     FlagSet(FLAG_SYS_FRONTIER_PASS);

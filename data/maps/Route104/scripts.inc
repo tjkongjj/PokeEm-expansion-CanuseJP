@@ -1167,3 +1167,6 @@ Route104_Text_BrendanPostBattle:
 	.string ""
 	.string "$"
 
+Route104_EventScript_RaidDen::
+	setvar VAR_0x8004, 2
+	goto Common_EventScript_RaidDen

@@ -23,3 +23,6 @@ GraniteCave_1F_Text_GetsDarkAheadHereYouGo:
 GraniteCave_1F_Text_ExplainFlash:
 	.string "秘伝 フラッシュを\nポケモンに 覚えさせて 使うとだな\p真っ暗な 洞窟も\n明るく 照らせるんだぞ!\pまあ 使うには ムロ ポケモンジムの\nジムバッジが 必要 だがな$"
 
+GraniteCave_1F_EventScript_RaidDen::
+	setvar VAR_0x8004, 4
+	goto Common_EventScript_RaidDen

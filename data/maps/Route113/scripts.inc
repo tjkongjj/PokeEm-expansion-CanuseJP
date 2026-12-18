@@ -162,3 +162,7 @@ Route113_Text_TrainerTipsRegisterKeyItems:
 Route113_Text_GlassWorkshopSign:
 	.string "「ガラス細工の お店」\n火山灰 から ガラスの 道具"
 	.string "$"
+
+Route113_EventScript_RaidDen::
+	setvar VAR_0x8004, 8
+	goto Common_EventScript_RaidDen

@@ -987,3 +987,7 @@ Route110_Text_KeepAnEyeOutForRival:
 	.string ""
 	.string ""
 	.string "$"
+
+Route110_EventScript_RaidDen::
+	setvar VAR_0x8004, 5
+	goto Common_EventScript_RaidDen

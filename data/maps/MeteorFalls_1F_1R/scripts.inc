@@ -307,3 +307,7 @@ MeteorFalls_1F_1R_Text_WhatsTeamMagmaDoingAtMtChimney:
 	.string "ソライシ『それにしても マグマだんは\n隕石 なんか 持っていって\lえんとつやまで\l何する つもり なんだろう……?"
 	.string ""
 	.string "$"
+
+MeteorFalls_1F_1R_EventScript_RaidDen::
+	setvar VAR_0x8004, 11
+	goto Common_EventScript_RaidDen

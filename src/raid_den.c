@@ -23,16 +23,18 @@ struct RaidStarDef
     u8 perfectIVs;
     u8 minBadges;
     u8 expireBadges;       // 0 = never expires
+    bool8 requiresGameClear;
 };
 
 static const struct RaidStarDef sRaidStars[6] = {
     //  star: total HP x1.4 / x1.6 / x1.9 / x2.5 / x3.0 / x3.5 (after Dynamax x1.5)
-    { 3823, 15,  20, 1, 1, 3 }, // 1 star: x0.93
-    { 4369, 25,  30, 1, 2, 4 }, // 2 star: x1.07
-    { 5188, 35,  40, 2, 3, 5 }, // 3 star: x1.27
-    { 6827, 45,  50, 3, 4, 0 }, // 4 star: x1.67
-    { 8192, 60,  90, 4, 7, 0 }, // 5 star: x2.00
-    { 9557, 80, 100, 5, 8, 0 }, // 6 star: x2.33
+    //  Boss level = badge cap -5 .. cap; star 6 is post-Hall-of-Fame.
+    { 3823, 35,  40, 1, 4, 6, FALSE }, // 1 star: x0.93, badges 4-5
+    { 4369, 45,  50, 1, 5, 7, FALSE }, // 2 star: x1.07, badges 5-6
+    { 5188, 55,  60, 2, 6, 0, FALSE }, // 3 star: x1.27, badge 6+
+    { 6827, 65,  70, 3, 7, 0, FALSE }, // 4 star: x1.67, badge 7+
+    { 8192, 75,  80, 4, 8, 0, FALSE }, // 5 star: x2.00, badge 8+
+    { 9557, 85, 100, 5, 8, 0, TRUE  }, // 6 star: x2.33, post-Hall-of-Fame
 };
 
 struct RaidDenDef
@@ -41,14 +43,29 @@ struct RaidDenDef
     u8 mapNum;
     u8 localId;
     u16 dailyFlag;
-    const u16 *speciesByStar[6];
+    u16 speciesByStar[6];
 };
 
-// No dens placed yet. The placeholder entry keeps the array non-empty;
-// raise NUM_RAID_DENS as real dens are added.
-#define NUM_RAID_DENS 0
-static const struct RaidDenDef sRaidDens[] = {
-    { 0 },
+// 14 dens (2026-12-18): Gigantamax species by star; empty slots in the
+// placement table are filled by re-listing the den's most recent species
+// (or its first species for stars before its debut), so every star pool
+// draw has a boss. Dens stay hidden until the Flannery badge.
+#define NUM_RAID_DENS 14
+static const struct RaidDenDef sRaidDens[NUM_RAID_DENS] = {
+    { 0, 20, 7, FLAG_DAILY_RAID_DEN_00, { SPECIES_EEVEE, SPECIES_EEVEE, SPECIES_EEVEE, SPECIES_SNORLAX, SPECIES_VENUSAUR, SPECIES_VENUSAUR } }, // 0: Route101
+    { 0, 22, 21, FLAG_DAILY_RAID_DEN_01, { SPECIES_KINGLER, SPECIES_KINGLER, SPECIES_KINGLER, SPECIES_KINGLER, SPECIES_INTELEON, SPECIES_INTELEON } }, // 1: Route103
+    { 0, 23, 35, FLAG_DAILY_RAID_DEN_02, { SPECIES_MEOWTH, SPECIES_MEOWTH, SPECIES_MACHAMP, SPECIES_MACHAMP, SPECIES_MACHAMP, SPECIES_URSHIFU_RAPID_STRIKE } }, // 2: Route104
+    { 3, 13, 14, FLAG_DAILY_RAID_DEN_03, { SPECIES_BUTTERFREE, SPECIES_BUTTERFREE, SPECIES_BUTTERFREE, SPECIES_BUTTERFREE, SPECIES_RILLABOOM, SPECIES_RILLABOOM } }, // 3: PetalburgWoods
+    { 3, 9, 3, FLAG_DAILY_RAID_DEN_04, { SPECIES_COPPERAJAH, SPECIES_COPPERAJAH, SPECIES_COPPERAJAH, SPECIES_COPPERAJAH, SPECIES_COPPERAJAH, SPECIES_MELMETAL } }, // 4: GraniteCave_1F
+    { 0, 29, 37, FLAG_DAILY_RAID_DEN_05, { SPECIES_GARBODOR, SPECIES_TOXTRICITY, SPECIES_TOXTRICITY, SPECIES_TOXTRICITY, SPECIES_TOXTRICITY, SPECIES_TOXTRICITY } }, // 5: Route110
+    { 0, 36, 27, FLAG_DAILY_RAID_DEN_06, { SPECIES_FLAPPLE, SPECIES_APPLETUN, SPECIES_ALCREMIE, SPECIES_HATTERENE, SPECIES_HATTERENE, SPECIES_HATTERENE } }, // 6: Route117
+    { 0, 31, 15, FLAG_DAILY_RAID_DEN_07, { SPECIES_CENTISKORCH, SPECIES_CENTISKORCH, SPECIES_CENTISKORCH, SPECIES_CENTISKORCH, SPECIES_CINDERACE, SPECIES_CINDERACE } }, // 7: Route112
+    { 0, 32, 17, FLAG_DAILY_RAID_DEN_08, { SPECIES_PIKACHU, SPECIES_CORVIKNIGHT, SPECIES_CORVIKNIGHT, SPECIES_CORVIKNIGHT, SPECIES_CORVIKNIGHT, SPECIES_CORVIKNIGHT } }, // 8: Route113
+    { 0, 33, 28, FLAG_DAILY_RAID_DEN_09, { SPECIES_GENGAR, SPECIES_GENGAR, SPECIES_GENGAR, SPECIES_LAPRAS, SPECIES_BLASTOISE, SPECIES_BLASTOISE } }, // 9: Route114
+    { 0, 34, 24, FLAG_DAILY_RAID_DEN_10, { SPECIES_DREDNAW, SPECIES_DREDNAW, SPECIES_DREDNAW, SPECIES_DREDNAW, SPECIES_DREDNAW, SPECIES_DREDNAW } }, // 10: Route115
+    { 3, 2, 11, FLAG_DAILY_RAID_DEN_11, { SPECIES_ORBEETLE, SPECIES_ORBEETLE, SPECIES_ORBEETLE, SPECIES_DURALUDON, SPECIES_DURALUDON, SPECIES_DURALUDON } }, // 11: MeteorFalls_1F_1R
+    { 3, 15, 8, FLAG_DAILY_RAID_DEN_12, { SPECIES_COALOSSAL, SPECIES_COALOSSAL, SPECIES_COALOSSAL, SPECIES_COALOSSAL, SPECIES_CHARIZARD, SPECIES_URSHIFU_SINGLE_STRIKE } }, // 12: JaggedPass
+    { 0, 30, 47, FLAG_DAILY_RAID_DEN_13, { SPECIES_SANDACONDA, SPECIES_SANDACONDA, SPECIES_GRIMMSNARL, SPECIES_GRIMMSNARL, SPECIES_GRIMMSNARL, SPECIES_GRIMMSNARL } }, // 13: Route111
 };
 
 struct RaidRewardDef
@@ -107,15 +124,9 @@ static u8 BuildStarPool(u8 *pool)
     for (i = 0; i < 6; i++)
     {
         if (badges >= sRaidStars[i].minBadges
-         && (sRaidStars[i].expireBadges == 0 || badges < sRaidStars[i].expireBadges))
+         && (sRaidStars[i].expireBadges == 0 || badges < sRaidStars[i].expireBadges)
+         && (!sRaidStars[i].requiresGameClear || FlagGet(FLAG_SYS_GAME_CLEAR)))
             pool[n++] = i + 1;
-    }
-    if (n == 0)
-    {
-        // TEST fallback: with no badges no star is unlocked yet, but keep the
-        // test den usable. Revisit when den placement is finalized.
-        pool[0] = 1;
-        n = 1;
     }
     return n;
 }
@@ -138,6 +149,8 @@ u8 GetRaidDenStarToday(u8 denId)
     if (denId >= NUM_RAID_DENS)
         return 1;
     n = BuildStarPool(pool);
+    if (n == 0)
+        return 1;
     {
         rng_value_t rng = SeedRaidDailyRng(denId);
         return pool[LocalRandom32(&rng) % n];
@@ -148,24 +161,19 @@ bool8 GetRaidDenBossToday(u8 denId, u16 *species, u8 *level)
 {
     u8 pool[6];
     u8 n, star;
-    const u16 *list;
-    u8 count = 0;
     const struct RaidStarDef *def;
 
     if (denId >= NUM_RAID_DENS)
         return FALSE;
     n = BuildStarPool(pool);
+    if (n == 0)
+        return FALSE;
     {
         rng_value_t rng = SeedRaidDailyRng(denId);
         star = pool[LocalRandom32(&rng) % n];
-        list = sRaidDens[denId].speciesByStar[star - 1];
-        if (list == NULL)
+        *species = sRaidDens[denId].speciesByStar[star - 1];
+        if (*species == SPECIES_NONE)
             return FALSE;
-        while (list[count] != SPECIES_NONE)
-            count++;
-        if (count == 0)
-            return FALSE;
-        *species = list[LocalRandom32(&rng) % count];
         def = &sRaidStars[star - 1];
         *level = def->levelMin + (LocalRandom32(&rng) % (def->levelMax - def->levelMin + 1));
         return TRUE;
@@ -199,6 +207,12 @@ bool8 IsRaidDenClosedToday(u8 denId)
     return FlagGet(sRaidDens[denId].dailyFlag);
 }
 
+// Special: gSpecialVar_0x8004 = denId, VAR_RESULT = closed today.
+void CheckRaidDenClosedToday(void)
+{
+    gSpecialVar_Result = IsRaidDenClosedToday(gSpecialVar_0x8004);
+}
+
 u16 GetRaidDenStatePaletteTag(u8 denId)
 {
     if (IsRaidDenClosedToday(denId))
@@ -225,6 +239,13 @@ void PrepareRaidBattle(void)
     CreateScriptedWildMon(species, level, ITEM_NONE);
     mon = &gParties[B_TRAINER_OPPONENT_A][0];
 
+    // All den species are Gigantamax species: the boss (and the caught
+    // Pokemon) carries the Gigantamax factor.
+    {
+        u32 gmaxFactor = TRUE;
+        SetMonData(mon, MON_DATA_GIGANTAMAX_FACTOR, &gmaxFactor);
+    }
+
     // Guarantee the star's number of perfect IVs (random stats).
     perfect = sRaidStars[star - 1].perfectIVs;
     for (i = 0; i < 6; i++)
@@ -240,6 +261,9 @@ void PrepareRaidBattle(void)
         SetMonData(mon, MON_DATA_HP_IV + stats[i], &iv);
     }
     CalculateMonStats(mon);
+
+    // One attempt per den per day: close the den as the battle starts.
+    FlagSet(sRaidDens[denId].dailyFlag);
 
     sRaidDenId = denId;
     sRaidStar = star;

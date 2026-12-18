@@ -143,3 +143,6 @@ Route115_Text_MeteorFallsSign:
 	.string "ここは りゅうせいのたき\n"
 	.string "通り抜けると ハジツゲタウン$"
 
+Route115_EventScript_RaidDen::
+	setvar VAR_0x8004, 10
+	goto Common_EventScript_RaidDen

@@ -807,3 +807,4 @@ gSpecials::
 	def_special FieldShowRegionMap, waitstate=1
 	def_special Special_StartSoloPokemonJump, waitstate=1
 	def_special Special_StartSoloDodrioBerryPicking, waitstate=1
+	def_special CheckRaidDenClosedToday

@@ -1654,6 +1654,7 @@
 #define FLAG_UNUSED_0x91D                           (SYSTEM_FLAGS + 0xBD) // Unused Flag
 #define FLAG_UNUSED_0x91E                           (SYSTEM_FLAGS + 0xBE) // Unused Flag
 #define FLAG_UNUSED_0x91F                           (SYSTEM_FLAGS + 0xBF) // Unused Flag
+#define FLAG_HIDE_RAID_DENS                         FLAG_UNUSED_0x91F // Raid dens hidden until Flannery badge (Dynamax unlock)
 
 // Daily Flags
 // These flags are cleared once per day
@@ -1683,19 +1684,19 @@
 
 #define FLAG_DAILY_PARTY_ROAMER_PARK_NORMAN_GIFT    (DAILY_FLAGS_START + 0x15)
 #define FLAG_UNUSED_0x935                           FLAG_DAILY_PARTY_ROAMER_PARK_NORMAN_GIFT
-#define FLAG_UNUSED_0x936                           (DAILY_FLAGS_START + 0x16) // Unused Flag
-#define FLAG_UNUSED_0x937                           (DAILY_FLAGS_START + 0x17) // Unused Flag
-#define FLAG_UNUSED_0x938                           (DAILY_FLAGS_START + 0x18) // Unused Flag
-#define FLAG_UNUSED_0x939                           (DAILY_FLAGS_START + 0x19) // Unused Flag
-#define FLAG_UNUSED_0x93A                           (DAILY_FLAGS_START + 0x1A) // Unused Flag
-#define FLAG_UNUSED_0x93B                           (DAILY_FLAGS_START + 0x1B) // Unused Flag
-#define FLAG_UNUSED_0x93C                           (DAILY_FLAGS_START + 0x1C) // Unused Flag
-#define FLAG_UNUSED_0x93D                           (DAILY_FLAGS_START + 0x1D) // Unused Flag
-#define FLAG_UNUSED_0x93E                           (DAILY_FLAGS_START + 0x1E) // Unused Flag
-#define FLAG_UNUSED_0x93F                           (DAILY_FLAGS_START + 0x1F) // Unused Flag
-#define FLAG_UNUSED_0x940                           (DAILY_FLAGS_START + 0x20) // Unused Flag
-#define FLAG_UNUSED_0x941                           (DAILY_FLAGS_START + 0x21) // Unused Flag
-#define FLAG_UNUSED_0x942                           (DAILY_FLAGS_START + 0x22) // Unused Flag
+#define FLAG_DAILY_RAID_DEN_01                           (DAILY_FLAGS_START + 0x16)  // Raid den 1 cleared/closed today
+#define FLAG_DAILY_RAID_DEN_02                           (DAILY_FLAGS_START + 0x17)  // Raid den 2 cleared/closed today
+#define FLAG_DAILY_RAID_DEN_03                           (DAILY_FLAGS_START + 0x18)  // Raid den 3 cleared/closed today
+#define FLAG_DAILY_RAID_DEN_04                           (DAILY_FLAGS_START + 0x19)  // Raid den 4 cleared/closed today
+#define FLAG_DAILY_RAID_DEN_05                           (DAILY_FLAGS_START + 0x1A)  // Raid den 5 cleared/closed today
+#define FLAG_DAILY_RAID_DEN_06                           (DAILY_FLAGS_START + 0x1B)  // Raid den 6 cleared/closed today
+#define FLAG_DAILY_RAID_DEN_07                           (DAILY_FLAGS_START + 0x1C)  // Raid den 7 cleared/closed today
+#define FLAG_DAILY_RAID_DEN_08                           (DAILY_FLAGS_START + 0x1D)  // Raid den 8 cleared/closed today
+#define FLAG_DAILY_RAID_DEN_09                           (DAILY_FLAGS_START + 0x1E)  // Raid den 9 cleared/closed today
+#define FLAG_DAILY_RAID_DEN_10                           (DAILY_FLAGS_START + 0x1F)  // Raid den 10 cleared/closed today
+#define FLAG_DAILY_RAID_DEN_11                           (DAILY_FLAGS_START + 0x20)  // Raid den 11 cleared/closed today
+#define FLAG_DAILY_RAID_DEN_12                           (DAILY_FLAGS_START + 0x21)  // Raid den 12 cleared/closed today
+#define FLAG_DAILY_RAID_DEN_13                           (DAILY_FLAGS_START + 0x22)  // Raid den 13 cleared/closed today
 #define FLAG_UNUSED_0x943                           (DAILY_FLAGS_START + 0x23) // Unused Flag
 #define FLAG_UNUSED_0x944                           (DAILY_FLAGS_START + 0x24) // Unused Flag
 #define FLAG_UNUSED_0x945                           (DAILY_FLAGS_START + 0x25) // Unused Flag

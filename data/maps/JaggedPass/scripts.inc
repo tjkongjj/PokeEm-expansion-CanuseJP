@@ -263,3 +263,7 @@ JaggedPass_Text_AutumnDefeat:
 JaggedPass_Text_AutumnPostBattle:
 	.string "少し 登った ところにある\nおかしな 出っ張りは 何かしら……?"
 	.string "$"
+
+JaggedPass_EventScript_RaidDen::
+	setvar VAR_0x8004, 12
+	goto Common_EventScript_RaidDen

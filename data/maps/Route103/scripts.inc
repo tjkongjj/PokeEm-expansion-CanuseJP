@@ -353,3 +353,7 @@ Route103_Text_ShortcutToOldale:
 Route103_Text_RouteSign:
 	.string "ここは 103番道路\n"
 	.string "{JPN}{DOWN_ARROW} コトキタウン$"
+
+Route103_EventScript_RaidDen::
+	setvar VAR_0x8004, 1
+	goto Common_EventScript_RaidDen

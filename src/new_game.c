@@ -254,6 +254,8 @@ void NewGameInitData(void)
     QuestMenu_ResetMenuSaveData();
     ClearFollowerNPCData();
     SetExpansionTestFlags();
+    // Raid dens appear once Dynamax is unlocked (Flannery badge).
+    FlagSet(FLAG_HIDE_RAID_DENS);
     if (!IS_FRLG)
     {
         // The frontier incident story is not used; mark it complete so the

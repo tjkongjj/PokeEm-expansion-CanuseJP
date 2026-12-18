@@ -463,3 +463,6 @@ PetalburgWoods_Text_TrainerTipsPP:
 	.string ""
 	.string "$"
 
+PetalburgWoods_EventScript_RaidDen::
+	setvar VAR_0x8004, 3
+	goto Common_EventScript_RaidDen

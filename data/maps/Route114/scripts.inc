@@ -194,3 +194,6 @@ Route114_Text_FossilManiacsHouseSign:
 Route114_Text_LanettesHouse:
 	.string "「マユミの 家」$"
 
+Route114_EventScript_RaidDen::
+	setvar VAR_0x8004, 9
+	goto Common_EventScript_RaidDen

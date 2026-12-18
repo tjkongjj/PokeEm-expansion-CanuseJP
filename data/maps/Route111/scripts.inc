@@ -666,3 +666,6 @@ Route111_Text_TrainerHillSign:
 	.string "{RIGHT_ARROW} トレーナーヒル 入り口\n"
 	.string "駆け上がれ! 熱き トレーナーたち!$"
 
+Route111_EventScript_RaidDen::
+	setvar VAR_0x8004, 13
+	goto Common_EventScript_RaidDen
