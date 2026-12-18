@@ -1299,8 +1299,25 @@ RustboroCity_Text_YouCanHave2On2Battle:
 RustboroCity_EventScript_PokemonJumpGirl::
 	lock
 	faceplayer
-	msgbox RustboroCity_Text_PokemonJumpInvite, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, RustboroCity_EventScript_PokemonJumpDecline
+	msgbox RustboroCity_Text_PokemonJumpInvite, MSGBOX_DEFAULT
+RustboroCity_EventScript_PokemonJumpMenu::
+	multichoice 19, 4, MULTI_MINIGAME_MENU, FALSE
+	switch VAR_RESULT
+	case 0, RustboroCity_EventScript_PokemonJumpJoin
+	case 1, RustboroCity_EventScript_PokemonJumpExplain
+	case 2, RustboroCity_EventScript_PokemonJumpPrize
+	case 3, RustboroCity_EventScript_PokemonJumpDecline
+	case MULTI_B_PRESSED, RustboroCity_EventScript_PokemonJumpDecline
+
+RustboroCity_EventScript_PokemonJumpExplain::
+	msgbox RustboroCity_Text_PokemonJumpExplain, MSGBOX_DEFAULT
+	goto RustboroCity_EventScript_PokemonJumpMenu
+
+RustboroCity_EventScript_PokemonJumpPrize::
+	msgbox RustboroCity_Text_PokemonJumpPrize, MSGBOX_DEFAULT
+	goto RustboroCity_EventScript_PokemonJumpMenu
+
+RustboroCity_EventScript_PokemonJumpJoin::
 	setvar VAR_0x8005, 0
 	special IsPokemonJumpSpeciesInParty
 	goto_if_eq VAR_RESULT, FALSE, RustboroCity_EventScript_PokemonJumpNoMon
@@ -1341,6 +1358,18 @@ RustboroCity_Text_PokemonJumpDecline:
 RustboroCity_Text_PokemonJumpEnterWhich:
 	.string "{JPN}どの ポケモンを\n"
 	.string "{JPN}参加 させる？$"
+
+RustboroCity_Text_PokemonJumpExplain:
+	.string "{JPN}Aボタンで ジャンプ！\n"
+	.string "{JPN}縄に 当たらないで 跳んでね\p"
+	.string "{JPN}跳べる ポケモンを\n"
+	.string "{JPN}手持ちに 連れてきてね$"
+
+RustboroCity_Text_PokemonJumpPrize:
+	.string "{JPN}500点ごとに きのみ1個\n"
+	.string "{JPN}最大5個 もらえるよ\p"
+	.string "{JPN}ヒメリ ラム オボン フィラ\n"
+	.string "{JPN}ウイ マゴ バンジ イアだよ$"
 
 RustboroCity_Text_PokemonJumpNoMon:
 	.string "{JPN}参加できる ポケモンが\n"

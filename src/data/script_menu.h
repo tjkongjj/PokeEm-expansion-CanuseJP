@@ -1220,6 +1220,14 @@ static const struct MenuAction MultichoiceList_FrontierBannedSpecies[] =
     { gText_Exit },
 };
 
+static const struct MenuAction sMultichoiceList_MinigameMenu[] =
+{
+    { COMPOUND_STRING("{JPN}参加する") },
+    { COMPOUND_STRING("{JPN}操作説明") },
+    { COMPOUND_STRING("{JPN}報酬") },
+    { COMPOUND_STRING("{JPN}やめる") },
+};
+
 static const struct MenuAction sMultichoiceList_FrontierRuleSettings[] =
 {
     { COMPOUND_STRING("{JPN}禁止ポケモン") },
@@ -1423,6 +1431,7 @@ static const struct MultichoiceListStruct sMultichoiceLists[] =
     [MULTI_PARTY_BATH_ADDITIVE]                      = MULTICHOICE(sMultichoiceList_PartyBathAdditive),
     [MULTI_INN_TEA]                                  = MULTICHOICE(sMultichoiceList_InnTea),
     [MULTI_FRONTIER_RULE_SETTINGS]                    = MULTICHOICE(sMultichoiceList_FrontierRuleSettings),
+    [MULTI_MINIGAME_MENU]                             = MULTICHOICE(sMultichoiceList_MinigameMenu),
 };
 
 const u8 *const gStdStrings[] =

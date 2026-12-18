@@ -199,8 +199,25 @@ Route123_Text_BerryMastersHouse:
 Route123_EventScript_DodrioBerryOldMan::
 	lock
 	faceplayer
-	msgbox Route123_Text_DodrioBerryInvite, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, Route123_EventScript_DodrioBerryDecline
+	msgbox Route123_Text_DodrioBerryInvite, MSGBOX_DEFAULT
+Route123_EventScript_DodrioBerryMenu::
+	multichoice 19, 4, MULTI_MINIGAME_MENU, FALSE
+	switch VAR_RESULT
+	case 0, Route123_EventScript_DodrioBerryJoin
+	case 1, Route123_EventScript_DodrioBerryExplain
+	case 2, Route123_EventScript_DodrioBerryPrize
+	case 3, Route123_EventScript_DodrioBerryDecline
+	case MULTI_B_PRESSED, Route123_EventScript_DodrioBerryDecline
+
+Route123_EventScript_DodrioBerryExplain::
+	msgbox Route123_Text_DodrioBerryExplain, MSGBOX_DEFAULT
+	goto Route123_EventScript_DodrioBerryMenu
+
+Route123_EventScript_DodrioBerryPrize::
+	msgbox Route123_Text_DodrioBerryPrize, MSGBOX_DEFAULT
+	goto Route123_EventScript_DodrioBerryMenu
+
+Route123_EventScript_DodrioBerryJoin::
 	setvar VAR_0x8005, 1
 	special IsDodrioInParty
 	goto_if_eq VAR_RESULT, FALSE, Route123_EventScript_DodrioBerryNoMon
@@ -241,6 +258,18 @@ Route123_Text_DodrioBerryDecline:
 Route123_Text_DodrioBerryEnterWhich:
 	.string "{JPN}どの ポケモンを\n"
 	.string "{JPN}参加 させる？$"
+
+Route123_Text_DodrioBerryExplain:
+	.string "{JPN}左 上 右キーで 3つの 頭を\n"
+	.string "{JPN}動かして きのみを とるんじゃ\p"
+	.string "{JPN}ドードリオを 手持ちに\n"
+	.string "{JPN}連れてくるんじゃよ$"
+
+Route123_Text_DodrioBerryPrize:
+	.string "{JPN}1000点以上 とれたら\n"
+	.string "{JPN}きのみを 3種 分けよう\p"
+	.string "{JPN}珍しい きのみも\n"
+	.string "{JPN}混ざって おるぞ$"
 
 Route123_Text_DodrioBerryNoMon:
 	.string "{JPN}手持ちに ドードリオが\n"
