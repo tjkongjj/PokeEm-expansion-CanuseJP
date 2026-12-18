@@ -2469,6 +2469,13 @@ bool32 TryFindHiddenPokemon(void)
 {
     u16 *stepPtr = GetVarPointer(DN_VAR_STEP_COUNTER);
 
+    // Detector mode is set at new game, but saves created before that
+    // wiring (or migrated saves) never get the flag and spontaneous
+    // discovery stays dead forever. Self-heal once the Pokedex is held,
+    // which is also when DexNav appears in the start menu.
+    if (FlagGet(FLAG_SYS_POKEDEX_GET) && !FlagGet(DN_FLAG_DETECTOR_MODE))
+        FlagSet(DN_FLAG_DETECTOR_MODE);
+
     if (DEXNAV_ENABLED == 0
             || !FlagGet(DN_FLAG_DETECTOR_MODE)
             || FlagGet(DN_FLAG_SEARCHING)
