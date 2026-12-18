@@ -805,3 +805,5 @@ gSpecials::
 	def_special GetSushiShopStatus
 	def_special StartSushiMinigame
 	def_special FieldShowRegionMap, waitstate=1
+	def_special Special_StartSoloPokemonJump, waitstate=1
+	def_special Special_StartSoloDodrioBerryPicking, waitstate=1

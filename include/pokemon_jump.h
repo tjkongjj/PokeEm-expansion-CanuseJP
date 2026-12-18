@@ -4,6 +4,8 @@
 #include "main.h"
 
 void StartPokemonJump(u16 partyId, MainCallback exitCallback);
+void StartPokemonJumpSolo(u16 partyId, MainCallback exitCallback);
+void Special_StartSoloPokemonJump(void);
 bool32 IsSpeciesAllowedInPokemonJump(enum Species species);
 void IsPokemonJumpSpeciesInParty(void);
 void ResetPokemonJumpRecords(void);

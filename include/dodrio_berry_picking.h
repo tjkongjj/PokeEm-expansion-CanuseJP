@@ -4,6 +4,8 @@
 #include "main.h"
 
 void StartDodrioBerryPicking(u16 partyId, MainCallback exitCallback);
+void StartDodrioBerryPickingSolo(u16 partyId, MainCallback exitCallback);
+void Special_StartSoloDodrioBerryPicking(void);
 void IsDodrioInParty(void);
 void ShowDodrioBerryPickingRecords(void);
 

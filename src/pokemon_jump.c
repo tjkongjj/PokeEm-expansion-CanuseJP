@@ -26,6 +26,7 @@
 #include "text_window.h"
 #include "trig.h"
 #include "pokemon.h"
+#include "overworld.h"
 #include "pokemon_jump.h"
 #include "constants/rgb.h"
 #include "constants/songs.h"
@@ -240,6 +241,7 @@ struct PokemonJump
     u8 playAgainState;
     bool8 allowVineUpdates;
     bool8 isLeader;
+    bool8 solo; // オフライン1人プレイ
     bool8 funcActive;
     bool8 allPlayersReady;
     u16 vineTimer;
@@ -408,13 +410,13 @@ static inline void TruncateToFirstWordOnly(u8 *);
 EWRAM_DATA static struct PokemonJump *sPokemonJump = NULL;
 EWRAM_DATA static struct PokemonJumpGfx *sPokemonJumpGfx = NULL;
 
-void StartPokemonJump(u16 partyId, MainCallback exitCallback)
+static void StartPokemonJumpInternal(u16 partyId, MainCallback exitCallback, bool32 solo)
 {
     u8 taskId;
 
-    if (gReceivedRemoteLinkPlayers)
+    if (solo || gReceivedRemoteLinkPlayers)
     {
-        sPokemonJump = Alloc(sizeof(*sPokemonJump));
+        sPokemonJump = AllocZeroed(sizeof(*sPokemonJump));
         if (sPokemonJump)
         {
             ResetTasks();
@@ -422,8 +424,11 @@ void StartPokemonJump(u16 partyId, MainCallback exitCallback)
             sPokemonJump->mainState = 0;
             sPokemonJump->exitCallback = exitCallback;
             sPokemonJump->taskId = taskId;
-            sPokemonJump->multiplayerId = GetMultiplayerId();
+            sPokemonJump->solo = solo;
+            sPokemonJump->multiplayerId = solo ? 0 : GetMultiplayerId();
             InitJumpMonInfo(&sPokemonJump->monInfo[sPokemonJump->multiplayerId], &gParties[B_TRAINER_PLAYER][partyId]);
+            if (solo)
+                StringCopy(sPokemonJump->players[0].name, gSaveBlock2Ptr->playerName);
             InitGame(sPokemonJump);
             SetWordTaskArg(taskId, 2, (u32)sPokemonJump);
             SetMainCallback2(CB2_PokemonJump);
@@ -435,6 +440,35 @@ void StartPokemonJump(u16 partyId, MainCallback exitCallback)
     SetMainCallback2(exitCallback);
 }
 
+void StartPokemonJump(u16 partyId, MainCallback exitCallback)
+{
+    StartPokemonJumpInternal(partyId, exitCallback, FALSE);
+}
+
+void StartPokemonJumpSolo(u16 partyId, MainCallback exitCallback)
+{
+    StartPokemonJumpInternal(partyId, exitCallback, TRUE);
+}
+
+// Script special: VAR_0x8004 = party slot chosen with ChooseMonForWirelessMinigame
+// (set VAR_0x8005 = 0 before choosing). Returns to the field and resumes the script.
+void Special_StartSoloPokemonJump(void)
+{
+    u16 partyId = gSpecialVar_0x8004;
+
+    if (partyId >= PARTY_SIZE
+        || GetMonData(&gParties[B_TRAINER_PLAYER][partyId], MON_DATA_IS_EGG)
+        || !IsSpeciesAllowedInPokemonJump(GetMonData(&gParties[B_TRAINER_PLAYER][partyId], MON_DATA_SPECIES)))
+    {
+        gSpecialVar_Result = FALSE;
+        ScriptContext_Enable();
+        return;
+    }
+
+    gSpecialVar_Result = TRUE;
+    StartPokemonJumpSolo(partyId, CB2_ReturnToFieldContinueScriptPlayMapMusic);
+}
+
 static void FreePokemonJump(void)
 {
     FreeWindowsAndDigitObj();
@@ -443,7 +477,7 @@ static void FreePokemonJump(void)
 
 static void InitGame(struct PokemonJump *jump)
 {
-    jump->numPlayers = GetLinkPlayerCount();
+    jump->numPlayers = jump->solo ? 1 : GetLinkPlayerCount();
     jump->comm.funcId = FUNC_RESET_GAME;
     jump->comm.data = 0;
     InitPlayerAndJumpTypes();
@@ -461,7 +495,7 @@ static void ResetForNewGame(struct PokemonJump *jump)
     jump->vineTimer = 0;
     jump->vineSpeed = 0;
     jump->updateScore = FALSE;
-    jump->isLeader = GetMultiplayerId() == 0;
+    jump->isLeader = jump->solo || GetMultiplayerId() == 0;
     jump->mainState = 0;
     jump->helperState = 0;
     jump->excellentsInRow = 0;
@@ -562,7 +596,8 @@ static void Task_StartPokemonJump(u8 taskId)
         SetVBlankCallback(NULL);
         ResetSpriteData();
         FreeAllSpritePalettes();
-        SetTaskWithPokeJumpStruct(Task_CommunicateMonInfo, 5);
+        if (!sPokemonJump->solo)
+            SetTaskWithPokeJumpStruct(Task_CommunicateMonInfo, 5);
         FadeOutMapMusic(4);
         sPokemonJump->mainState++;
         break;
@@ -570,8 +605,11 @@ static void Task_StartPokemonJump(u8 taskId)
         if (!FuncIsActiveTask(Task_CommunicateMonInfo))
         {
             StartPokeJumpGfx(&sPokemonJump->jumpGfx);
-            LoadWirelessStatusIndicatorSpriteGfx();
-            CreateWirelessStatusIndicatorSprite(0, 0);
+            if (!sPokemonJump->solo)
+            {
+                LoadWirelessStatusIndicatorSpriteGfx();
+                CreateWirelessStatusIndicatorSprite(0, 0);
+            }
             sPokemonJump->mainState++;
         }
         break;
@@ -583,7 +621,7 @@ static void Task_StartPokemonJump(u8 taskId)
         }
         break;
     case 3:
-        if (IsLinkTaskFinished())
+        if (sPokemonJump->solo || IsLinkTaskFinished())
         {
             BlendPalettes(PALETTES_ALL, 16, RGB_BLACK);
             BeginNormalPaletteFade(PALETTES_ALL, -1, 16, 0, RGB_BLACK);
@@ -653,6 +691,12 @@ static void RecvLinkData_Leader(void)
     u8 funcId;
     u16 playAgainState;
 
+    if (sPokemonJump->solo)
+    {
+        sPokemonJump->allPlayersReady = TRUE;
+        return;
+    }
+
     for (i = 1, numReady = 0; i < sPokemonJump->numPlayers; i++)
     {
         monState = sPokemonJump->players[i].monState;
@@ -710,6 +754,9 @@ static void Task_PokemonJump_Leader(u8 taskId)
 
 static void SendLinkData_Leader(void)
 {
+    if (sPokemonJump->solo)
+        return;
+
     if (!sPokemonJump->linkTimer)
         SendPacket_LeaderState(sPokemonJump->players, &sPokemonJump->comm);
 
@@ -1153,7 +1200,12 @@ static bool32 SavePokeJump(void)
         }
         break;
     case 2:
-        if (AreLinkQueuesEmpty())
+        if (sPokemonJump->solo)
+        {
+            TrySavingData(SAVE_NORMAL);
+            sPokemonJump->mainState++;
+        }
+        else if (AreLinkQueuesEmpty())
         {
             CreateTask(Task_LinkFullSave, 6);
             sPokemonJump->mainState++;
@@ -1424,6 +1476,11 @@ static bool32 DoPlayAgainPrompt(void)
             sPokemonJump->helperState++;
         break;
     case 4:
+        if (sPokemonJump->solo)
+        {
+            sPokemonJump->helperState = 6;
+            return FALSE;
+        }
         SetUpPokeJumpGfxFuncById(GFXFUNC_MSG_COMM_STANDBY);
         sPokemonJump->helperState++;
         break;
@@ -1443,6 +1500,30 @@ static bool32 DoPlayAgainPrompt(void)
 
 static bool32 ClosePokeJumpLink(void)
 {
+    if (sPokemonJump->solo)
+    {
+        // No link to close and no one dropped out: just fade out.
+        switch (sPokemonJump->helperState)
+        {
+        case 0:
+            ClearMessageWindow();
+            sPokemonJump->helperState++;
+            break;
+        case 1:
+            if (!RemoveMessageWindow())
+            {
+                BeginNormalPaletteFade(PALETTES_ALL, -1, 0, 16, RGB_BLACK);
+                sPokemonJump->helperState++;
+            }
+            break;
+        case 2:
+            if (!gPaletteFade.active)
+                return FALSE;
+            break;
+        }
+        return TRUE;
+    }
+
     switch (sPokemonJump->helperState)
     {
     case 0:
@@ -2145,7 +2226,9 @@ struct {
 
 static bool32 HasEnoughScoreForPrize(void)
 {
-    if (sPokemonJump->comm.jumpScore >= sPrizeQuantityData[0].score)
+    u32 threshold = sPokemonJump->solo ? 2000 : sPrizeQuantityData[0].score;
+
+    if (sPokemonJump->comm.jumpScore >= threshold)
         return TRUE;
     else
         return FALSE;
@@ -2174,6 +2257,13 @@ static u16 GetPrizeQuantity(void)
 {
     u32 quantity, i;
 
+    if (sPokemonJump->solo)
+    {
+        // 2000点ごとに1個、最大5個
+        quantity = sPokemonJump->comm.jumpScore / 2000;
+        return quantity > 5 ? 5 : quantity;
+    }
+
     quantity = 0;
     for (i = 0; i < ARRAY_COUNT(sPrizeQuantityData); i++)
     {
@@ -2196,7 +2286,7 @@ static u16 GetQuantityLimitedByBag(enum Item item, u16 quantity)
 
 static u16 GetNumPokeJumpPlayers(void)
 {
-    return GetLinkPlayerCount();
+    return sPokemonJump->solo ? 1 : GetLinkPlayerCount();
 }
 
 static u16 GetPokeJumpMultiplayerId(void)

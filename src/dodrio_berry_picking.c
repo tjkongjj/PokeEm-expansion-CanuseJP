@@ -13,6 +13,7 @@
 #include "m4a.h"
 #include "palette.h"
 #include "minigame_countdown.h"
+#include "overworld.h"
 #include "random.h"
 #include "save.h"
 #include "script.h"
@@ -33,6 +34,7 @@
 
 // The minimum score needed to receive a prize
 #define PRIZE_SCORE 3000
+#define SOLO_PRIZE_SCORE 2000
 
 // Difficulty increases as berries are eaten. The rate of new berries increases and the types of berries changes
 // When the max difficulty is reached it starts again from the beginning
@@ -234,7 +236,10 @@ struct DodrioGame
     /*0x0020*/ bool8 ALIGNED(4) isLeader;
     /*0x0024*/ u8 ALIGNED(4) numPlayers;
     /*0x0028*/ u8 ALIGNED(4) multiplayerId;
-    /*0x0029*/ u8 unused1[7];
+    /*0x0029*/ bool8 solo; // オフライン1人プレイ
+    /*0x002A*/ u8 soloPrizeBerryIds[3];
+    /*0x002D*/ u8 soloPrizeFailedIdx;
+    /*0x002E*/ u8 unused1[2];
     /*0x0030*/ u8 ALIGNED(4) countdownEndDelay;
     /*0x0034*/ u8 ALIGNED(4) posToPlayerId[MAX_RFU_PLAYERS];
     /*0x003C*/ u8 ALIGNED(4) unused2; // Set to 0, never read
@@ -661,17 +666,20 @@ static void (*const sMemberFuncs[])(void) =
     [FUNC_WAIT_END_GAME]  = WaitEndGame_Member
 };
 
-void StartDodrioBerryPicking(u16 partyId, MainCallback exitCallback)
+static void StartDodrioBerryPickingInternal(u16 partyId, MainCallback exitCallback, bool32 solo)
 {
     sExitingGame = FALSE;
 
-    if (gReceivedRemoteLinkPlayers && (sGame = AllocZeroed(sizeof(*sGame))))
+    if ((solo || gReceivedRemoteLinkPlayers) && (sGame = AllocZeroed(sizeof(*sGame))))
     {
         ResetTasksAndSprites();
+        sGame->solo = solo;
         InitDodrioGame(sGame);
         sGame->exitCallback = exitCallback;
-        sGame->multiplayerId = GetMultiplayerId();
+        sGame->multiplayerId = solo ? 0 : GetMultiplayerId();
         sGame->player = sGame->players[sGame->multiplayerId];
+        if (solo)
+            StringCopy(sGame->players[0].name, gSaveBlock2Ptr->playerName);
         InitMonInfo(&sGame->monInfo[sGame->multiplayerId], &gParties[B_TRAINER_PLAYER][partyId]);
         CreateTask(Task_StartDodrioGame, 1);
         SetMainCallback2(CB2_DodrioGame);
@@ -686,6 +694,35 @@ void StartDodrioBerryPicking(u16 partyId, MainCallback exitCallback)
         SetMainCallback2(exitCallback);
         return;
     }
+}
+
+void StartDodrioBerryPicking(u16 partyId, MainCallback exitCallback)
+{
+    StartDodrioBerryPickingInternal(partyId, exitCallback, FALSE);
+}
+
+void StartDodrioBerryPickingSolo(u16 partyId, MainCallback exitCallback)
+{
+    StartDodrioBerryPickingInternal(partyId, exitCallback, TRUE);
+}
+
+// Script special: VAR_0x8004 = party slot chosen with ChooseMonForWirelessMinigame
+// (set VAR_0x8005 = 1 before choosing). Returns to the field and resumes the script.
+void Special_StartSoloDodrioBerryPicking(void)
+{
+    u16 partyId = gSpecialVar_0x8004;
+
+    if (partyId >= PARTY_SIZE
+        || GetMonData(&gParties[B_TRAINER_PLAYER][partyId], MON_DATA_IS_EGG)
+        || GetMonData(&gParties[B_TRAINER_PLAYER][partyId], MON_DATA_SPECIES) != SPECIES_DODRIO)
+    {
+        gSpecialVar_Result = FALSE;
+        ScriptContext_Enable();
+        return;
+    }
+
+    gSpecialVar_Result = TRUE;
+    StartDodrioBerryPickingSolo(partyId, CB2_ReturnToFieldContinueScriptPlayMapMusic);
 }
 
 static void ResetTasksAndSprites(void)
@@ -736,9 +773,9 @@ static void InitDodrioGame(struct DodrioGame *game)
         game->playersAttemptingPick[i][1] = PLAYER_NONE;
     }
 
-    game->isLeader = GetMultiplayerId() == 0 ? TRUE : FALSE;
-    game->numPlayers = GetLinkPlayerCount();
-    game->posToPlayerId[0] = GetMultiplayerId();
+    game->isLeader = game->solo || GetMultiplayerId() == 0 ? TRUE : FALSE;
+    game->numPlayers = game->solo ? 1 : GetLinkPlayerCount();
+    game->posToPlayerId[0] = game->solo ? 0 : GetMultiplayerId();
     for (i = 1; i < game->numPlayers; i++)
     {
         game->posToPlayerId[i] = game->posToPlayerId[i - 1] + 1;
@@ -755,7 +792,8 @@ static void Task_StartDodrioGame(u8 taskId)
     {
     case 0:
         SetVBlankCallback(NULL);
-        CreateTask_(Task_CommunicateMonInfo, 4);
+        if (!sGame->solo)
+            CreateTask_(Task_CommunicateMonInfo, 4);
         sGame->startState++;
         break;
     case 1:
@@ -768,14 +806,15 @@ static void Task_StartDodrioGame(u8 taskId)
     case 2:
         if (!IsGfxFuncActive())
         {
-            Rfu_SetLinkStandbyCallback();
+            if (!sGame->solo)
+                Rfu_SetLinkStandbyCallback();
             sGame->startState++;
         }
         break;
     case 3:
-        if (IsLinkTaskFinished())
+        if (sGame->solo || IsLinkTaskFinished())
         {
-            if (gReceivedRemoteLinkPlayers)
+            if (!sGame->solo && gReceivedRemoteLinkPlayers)
             {
                 LoadWirelessStatusIndicatorSpriteGfx();
                 CreateWirelessStatusIndicatorSprite(0, 0);
@@ -877,11 +916,12 @@ static void DoCountdown(void)
         sGame->state++;
         break;
     case 1:
-        Rfu_SetLinkStandbyCallback();
+        if (!sGame->solo)
+            Rfu_SetLinkStandbyCallback();
         sGame->state++;
         break;
     case 2:
-        if (IsLinkTaskFinished())
+        if (sGame->solo || IsLinkTaskFinished())
         {
             sGame->state++;
             sGame->countdownEndDelay = 0;
@@ -894,12 +934,13 @@ static void DoCountdown(void)
     case 4:
         if (++sGame->countdownEndDelay > 5)
         {
-            Rfu_SetLinkStandbyCallback();
+            if (!sGame->solo)
+                Rfu_SetLinkStandbyCallback();
             sGame->state++;
         }
         break;
     case 5:
-        if (IsLinkTaskFinished())
+        if (sGame->solo || IsLinkTaskFinished())
             SetGameFunc(FUNC_WAIT_START);
         break;
     }
@@ -1054,7 +1095,12 @@ static void InitResults_Leader(void)
     switch (sGame->state)
     {
     case 0:
-        if (SendBlock(0, sGame->berryResults, sizeof(sGame->berryResults)))
+        if (sGame->solo)
+        {
+            sGame->playersReceived = sGame->numPlayers;
+            sGame->state = 2;
+        }
+        else if (SendBlock(0, sGame->berryResults, sizeof(sGame->berryResults)))
         {
             sGame->playersReceived = 0;
             sGame->state++;
@@ -1067,7 +1113,7 @@ static void InitResults_Leader(void)
         }
         break;
     case 2:
-        if (AllLinkBlocksReceived())
+        if (!sGame->solo && AllLinkBlocksReceived())
         {
             sGame->playersReceived = sGame->numPlayers;
         }
@@ -1150,8 +1196,15 @@ static void DoResults(void)
     case 1:
         if (!IsGfxFuncActive())
         {
-            SetGfxFuncById(GFXFUNC_MSG_COMM_STANDBY);
-            sGame->state++;
+            if (sGame->solo)
+            {
+                sGame->state = 5; // Skip communication standby / block exchange
+            }
+            else
+            {
+                SetGfxFuncById(GFXFUNC_MSG_COMM_STANDBY);
+                sGame->state++;
+            }
         }
         break;
     case 2:
@@ -1199,7 +1252,7 @@ static void AskPlayAgain(void)
     switch (sGame->state)
     {
     case 0:
-        if (GetHighestScore() >= PRIZE_SCORE)
+        if (GetHighestScore() >= (sGame->solo ? SOLO_PRIZE_SCORE : PRIZE_SCORE))
         {
             SetGfxFuncById(GFXFUNC_MSG_SAVING);
         }
@@ -1226,8 +1279,16 @@ static void AskPlayAgain(void)
     case 4:
         if (!IsGfxFuncActive())
         {
-            SetGfxFuncById(GFXFUNC_MSG_COMM_STANDBY);
-            sGame->state++;
+            if (sGame->solo)
+            {
+                sGame->playAgainStates[0] = GetPlayAgainState();
+                sGame->state = 8; // Skip communication standby / block exchange
+            }
+            else
+            {
+                SetGfxFuncById(GFXFUNC_MSG_COMM_STANDBY);
+                sGame->state++;
+            }
         }
         break;
     case 5:
@@ -1284,6 +1345,12 @@ static void AskPlayAgain(void)
 
 static void EndLink(void)
 {
+    if (sGame->solo)
+    {
+        SetGameFunc(FUNC_EXIT);
+        return;
+    }
+
     switch (sGame->state)
     {
     case 0:
@@ -1475,16 +1542,25 @@ static void RecvLinkData_Gameplay(void)
     u8 i;
     u8 numPlayers = sGame->numPlayers;
 
-    sGame->players[0].receivedGameStatePacket = RecvPacket_GameState(0,
-                                                  &sGame->players[0],
-                                                  &sGame->players[0].comm,
-                                                  &sGame->players[1].comm,
-                                                  &sGame->players[2].comm,
-                                                  &sGame->players[3].comm,
-                                                  &sGame->players[4].comm,
-                                                  &sGame->numGraySquares,
-                                                  &sGame->berriesFalling,
-                                                  &sGame->allReadyToEnd);
+    if (sGame->solo)
+    {
+        // The leader's berries live in sGame->player; mirror them where
+        // sprite/result code expects the leader's copy to be.
+        sGame->players[0].berries = sGame->player.berries;
+    }
+    else
+    {
+        sGame->players[0].receivedGameStatePacket = RecvPacket_GameState(0,
+                                                      &sGame->players[0],
+                                                      &sGame->players[0].comm,
+                                                      &sGame->players[1].comm,
+                                                      &sGame->players[2].comm,
+                                                      &sGame->players[3].comm,
+                                                      &sGame->players[4].comm,
+                                                      &sGame->numGraySquares,
+                                                      &sGame->berriesFalling,
+                                                      &sGame->allReadyToEnd);
+    }
     sGame->clearRecvCmds = TRUE;
 
     for (i = 1; i < numPlayers; i++)
@@ -1495,7 +1571,7 @@ static void RecvLinkData_Gameplay(void)
             sGame->clearRecvCmds = FALSE;
         }
     }
-    if (++sGame->clearRecvCmdTimer >= 60)
+    if (!sGame->solo && ++sGame->clearRecvCmdTimer >= 60)
     {
         if (sGame->clearRecvCmds)
         {
@@ -1552,6 +1628,9 @@ static void RecvLinkData_ReadyToEnd(void)
     u8 i;
     u8 numPlayers = sGame->numPlayers;
 
+    if (sGame->solo)
+        return;
+
     sGame->players[0].receivedGameStatePacket = RecvPacket_GameState(0,
                                                   &sGame->players[0],
                                                   &sGame->players[0].comm,
@@ -1572,7 +1651,7 @@ static void RecvLinkData_ReadyToEnd(void)
             sGame->clearRecvCmds = FALSE;
         }
     }
-    if (++sGame->clearRecvCmdTimer >= 60)
+    if (!sGame->solo && ++sGame->clearRecvCmdTimer >= 60)
     {
         if (sGame->clearRecvCmds)
         {
@@ -1609,6 +1688,9 @@ static void RecvLinkData_Leader(void)
 
 static void SendLinkData_Leader(void)
 {
+    if (sGame->solo)
+        return;
+
     switch (sGame->funcId)
     {
     case FUNC_PLAY_GAME:
@@ -2194,6 +2276,9 @@ static void SetAllDodrioDisabled(void)
 
 static void UpdateGame_Leader(void)
 {
+    if (sGame->solo)
+        sGame->players[0].berries = sGame->player.berries;
+
     UpdateBerrySprites();
     if (sGame->numGraySquares >= NUM_STATUS_SQUARES)
         SetAllDodrioDisabled();
@@ -2317,6 +2402,9 @@ static void TryIncrementDifficulty(u8 playerId)
 
 static u8 GetPlayerIdAtColumn(u8 column)
 {
+    if (sGame->solo)
+        return 0;
+
     return sPlayerIdAtColumn[sGame->numPlayers - 1][column];
 }
 
@@ -2388,7 +2476,7 @@ static u8 GetNewBerryIdByDifficulty(u8 difficulty, u8 column)
 static bool32 IsTotalBerriesMissedOver10(u16 berryResults[MAX_RFU_PLAYERS][NUM_BERRY_IDS])
 {
     int missed = 0, i = 0;
-    for (; i < GetLinkPlayerCount(); missed += berryResults[i][BERRY_MISSED], i++)
+    for (; i < (sGame->solo ? sGame->numPlayers : GetLinkPlayerCount()); missed += berryResults[i][BERRY_MISSED], i++)
         ;
 
     if (missed > 10)
@@ -2417,6 +2505,9 @@ static void IncrementBerryResult(u8 berryIdArg, u8 column, u8 playerId)
             break;
         switch (numPlayers)
         {
+        case 1:
+            sGame->berryResults[0][BERRY_MISSED]++;
+            break;
         case 5:
             switch (column)
             {
@@ -2608,6 +2699,16 @@ static void SetRandomPrize(void)
 {
     u8 i, prizeSet = 0, prizeIdx = 0;
 
+    if (sGame->solo)
+    {
+        // 3人用・4人用・5人用テーブルから1つずつ
+        for (i = 0; i < 3; i++)
+            sGame->soloPrizeBerryIds[i] = sPrizeBerryIds[i][Random() % ARRAY_COUNT(sPrizeBerryIds[0])];
+
+        sGame->berryResults[0][BERRY_PRIZE] = sGame->soloPrizeBerryIds[0];
+        return;
+    }
+
     switch (sGame->numPlayers)
     {
     case 4:  prizeSet = 1; break;
@@ -2705,7 +2806,7 @@ static u8 GetNumPlayers(void)
 
 static u8 *GetPlayerName(u8 id)
 {
-    if (gReceivedRemoteLinkPlayers)
+    if (!sGame->solo && gReceivedRemoteLinkPlayers)
         return gLinkPlayers[id].name;
     else
         return sGame->players[id].name;
@@ -2873,6 +2974,36 @@ static u8 TryGivePrize(void)
 {
     u8 multiplayerId = sGame->multiplayerId;
     enum Item itemId = GetPrizeItemId();
+
+    if (sGame->solo)
+    {
+        u8 i, result = PRIZE_RECEIVED;
+
+        if (GetScore(multiplayerId) < SOLO_PRIZE_SCORE)
+            return NO_PRIZE;
+
+        for (i = 0; i < 3; i++)
+        {
+            itemId = BerryTypeToItemId(sGame->soloPrizeBerryIds[i]);
+            if (!CheckBagHasSpace(itemId, 1))
+            {
+                if (result != PRIZE_NO_ROOM)
+                {
+                    result = PRIZE_NO_ROOM;
+                    sGame->soloPrizeFailedIdx = i;
+                }
+                continue;
+            }
+
+            AddBagItem(itemId, 1);
+            if (!CheckBagHasSpace(itemId, 1) && result == PRIZE_RECEIVED)
+            {
+                result = PRIZE_FILLED_BAG;
+                sGame->soloPrizeFailedIdx = i;
+            }
+        }
+        return result;
+    }
 
     if (GetScore(multiplayerId) != GetHighestScore())
         return NO_PRIZE;
@@ -3883,7 +4014,7 @@ static void SpriteCB_Dodrio(struct Sprite *sprite)
 
 static void StartDodrioMissedAnim(u8 unused)
 {
-    struct Sprite *sprite = &gSprites[*sDodrioSpriteIds[GetMultiplayerId()]];
+    struct Sprite *sprite = &gSprites[*sDodrioSpriteIds[sGame->multiplayerId]];
     sprite->sState = 1;
     sprite->sTimer = 0;
     sprite->sUnused1 = 0;
@@ -3893,7 +4024,7 @@ static void StartDodrioMissedAnim(u8 unused)
 
 static void StartDodrioIntroAnim(u8 unused)
 {
-    struct Sprite *sprite = &gSprites[*sDodrioSpriteIds[GetMultiplayerId()]];
+    struct Sprite *sprite = &gSprites[*sDodrioSpriteIds[sGame->multiplayerId]];
     sprite->sState = 2;
     sprite->sTimer = 0;
     sprite->sUnused1 = 0;
@@ -3950,7 +4081,7 @@ static u32 DoDodrioIntroAnim(struct Sprite *sprite)
         sprite->sState = 0;
         pickState = PICK_NONE;
     }
-    SetDodrioAnim(GetMultiplayerId(), pickState);
+    SetDodrioAnim(sGame->multiplayerId, pickState);
     return 0;
 }
 
@@ -4636,7 +4767,7 @@ static void ShowNames(void)
             sGfx->windowIds[i] = AddWindow(&window);
             ClearWindowTilemap(sGfx->windowIds[i]);
             FillWindowPixelBuffer(sGfx->windowIds[i], PIXEL_FILL(1));
-            if (playerId == GetMultiplayerId())
+            if (playerId == sGame->multiplayerId)
                 colorsId = COLORID_BLUE;
             name = GetPlayerName(playerId);
             AddTextPrinterParameterized3(sGfx->windowIds[i], FONT_NORMAL, left, 1, sTextColorTable[colorsId], TEXT_SKIP_DRAW, name);
@@ -4724,7 +4855,7 @@ static void PrintRankedScores(u8 numPlayers_)
         u32 points = scoreResults[playerId].score;
 
         AddTextPrinterParameterized(sGfx->windowIds[1], FONT_NORMAL, sRankingTexts[scoreResults[playerId].ranking], 8, sRankingYCoords[i], TEXT_SKIP_DRAW, NULL);
-        if (playerId == GetMultiplayerId())
+        if (playerId == sGame->multiplayerId)
             colorsId = COLORID_BLUE;
         name = GetPlayerName(playerId);
         AddTextPrinterParameterized3(sGfx->windowIds[1], FONT_NORMAL, 28, sRankingYCoords[i], sTextColorTable[colorsId], TEXT_SKIP_DRAW, name);
@@ -4767,7 +4898,7 @@ static void ShowResults(void)
         for (i = 0; i < numPlayers; i++)
         {
             u8 colorsId = COLORID_GRAY;
-            if (i == GetMultiplayerId())
+            if (i == sGame->multiplayerId)
                 colorsId = COLORID_BLUE;
 
             name = GetPlayerName(i);
@@ -4839,7 +4970,7 @@ static void ShowResults(void)
         {
             sGfx->timer = 0;
             PlaySE(SE_SELECT);
-            if (GetHighestScore() < PRIZE_SCORE)
+            if (GetHighestScore() < (sGame->solo ? SOLO_PRIZE_SCORE : PRIZE_SCORE))
             {
                 sGfx->state = 127; // Skip to end, past giving prize
             }
@@ -4864,15 +4995,33 @@ static void ShowResults(void)
         x = (224 - strWidth) / 2;
         AddTextPrinterParameterized(sGfx->windowIds[0], FONT_NORMAL, gText_AnnouncingPrizes, x, 1, TEXT_SKIP_DRAW, NULL);
         DynamicPlaceholderTextUtil_Reset();
-        CopyItemName(GetPrizeItemId(), gStringVar1);
-        DynamicPlaceholderTextUtil_SetPlaceholderPtr(0, gStringVar1);
-        DynamicPlaceholderTextUtil_ExpandPlaceholders(gStringVar4, gText_FirstPlacePrize);
+        if (sGame->solo)
+        {
+            static const u8 sText_SoloPrize[] = _("{JPN}{DYNAMIC 0}と {DYNAMIC 1}と\n{DYNAMIC 2}を プレゼント!!");
+
+            CopyItemName(BerryTypeToItemId(sGame->soloPrizeBerryIds[0]), gStringVar1);
+            CopyItemName(BerryTypeToItemId(sGame->soloPrizeBerryIds[1]), gStringVar2);
+            CopyItemName(BerryTypeToItemId(sGame->soloPrizeBerryIds[2]), gStringVar3);
+            DynamicPlaceholderTextUtil_SetPlaceholderPtr(0, gStringVar1);
+            DynamicPlaceholderTextUtil_SetPlaceholderPtr(1, gStringVar2);
+            DynamicPlaceholderTextUtil_SetPlaceholderPtr(2, gStringVar3);
+            DynamicPlaceholderTextUtil_ExpandPlaceholders(gStringVar4, sText_SoloPrize);
+        }
+        else
+        {
+            CopyItemName(GetPrizeItemId(), gStringVar1);
+            DynamicPlaceholderTextUtil_SetPlaceholderPtr(0, gStringVar1);
+            DynamicPlaceholderTextUtil_ExpandPlaceholders(gStringVar4, gText_FirstPlacePrize);
+        }
         AddTextPrinterParameterized(sGfx->windowIds[1], FONT_NORMAL, gStringVar4, 0, 1, TEXT_SKIP_DRAW, NULL);
         prizeState = TryGivePrize();
         if (prizeState != PRIZE_RECEIVED && prizeState != NO_PRIZE)
         {
             DynamicPlaceholderTextUtil_Reset();
-            CopyItemName(GetPrizeItemId(), gStringVar1);
+            if (sGame->solo)
+                CopyItemName(BerryTypeToItemId(sGame->soloPrizeBerryIds[sGame->soloPrizeFailedIdx]), gStringVar1);
+            else
+                CopyItemName(GetPrizeItemId(), gStringVar1);
             DynamicPlaceholderTextUtil_SetPlaceholderPtr(0, gStringVar1);
             if (prizeState == PRIZE_NO_ROOM)
                 DynamicPlaceholderTextUtil_ExpandPlaceholders(gStringVar4, gText_CantHoldAnyMore);
@@ -5025,7 +5174,10 @@ static void Msg_SavingDontTurnOff(void)
     case 2:
         if (!IsDma3ManagerBusyWithBgCopy())
         {
-            CreateTask(Task_LinkFullSave, 0);
+            if (sGame->solo)
+                TrySavingData(SAVE_NORMAL);
+            else
+                CreateTask(Task_LinkFullSave, 0);
             sGfx->state++;
         }
         break;
