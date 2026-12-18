@@ -506,8 +506,10 @@ static const u8 *GetInteractedMetatileScript(struct MapPosition *position, u8 me
     }
     if (MetatileBehavior_IsPC(metatileBehavior) == TRUE)
         return EventScript_PC;
-    // Sootopolis and Sky Pillar doors, the Trick House, Town Map posters and the
+    // Sootopolis and Sky Pillar doors, the Trick House and the
     // Running Shoes manual belonged to the removed Hoenn mainland maps.
+    if (MetatileBehavior_IsRegionMap(metatileBehavior) == TRUE)
+        return EventScript_RegionMap;
     if (MetatileBehavior_IsCableBoxResults1(metatileBehavior) == TRUE)
         return EventScript_CableBoxResults;
     if (MetatileBehavior_IsPokeblockFeeder(metatileBehavior) == TRUE)

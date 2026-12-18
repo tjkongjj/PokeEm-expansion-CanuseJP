@@ -51,7 +51,7 @@ static void Task_RunLoopedTask(u8);
 static void Task_Pokenav(u8);
 static void CB2_InitPokenavForTutorial(void);
 
-const struct PokenavCallbacks PokenavMenuCallbacks[15] =
+const struct PokenavCallbacks PokenavMenuCallbacks[16] =
 {
     [POKENAV_MAIN_MENU - POKENAV_MENU_IDS_START] =
     {
@@ -112,6 +112,16 @@ const struct PokenavCallbacks PokenavMenuCallbacks[15] =
         .isLoopTaskActive = IsMenuHandlerLoopedTaskActive,
         .free1 = FreeMenuHandlerSubstruct1,
         .free2 = FreeMenuHandlerSubstruct2,
+    },
+    [POKENAV_REGION_MAP - POKENAV_MENU_IDS_START] =
+    {
+        .init = PokenavCallback_Init_RegionMap,
+        .callback = GetRegionMapCallback,
+        .open = OpenPokenavRegionMap,
+        .createLoopTask = CreateRegionMapLoopedTask,
+        .isLoopTaskActive = IsRegionMapLoopedTaskActive,
+        .free1 = FreeRegionMapSubstruct1,
+        .free2 = FreeRegionMapSubstruct2,
     },
     [POKENAV_CONDITION_GRAPH_PARTY - POKENAV_MENU_IDS_START] =
     {

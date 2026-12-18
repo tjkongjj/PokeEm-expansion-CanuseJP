@@ -20,7 +20,14 @@
 
 #define GFXTAG_BLUE_LIGHT 1
 #define GFXTAG_OPTIONS    3
-#define GFXTAG_QUEST_LABEL 4
+// Sprite tile tags are shared across the whole Pokenav: 1 = blue
+// light, 2 = left header, 3 = options, 4 = region map player icon,
+// 5 = region map cursor, 6 = city zoom, 7 = match call cursor,
+// 8 = trainer pic, 9 = ribbon icons, 10 = list arrow, 100+ =
+// condition screens. The quest label must not reuse one of those:
+// with 4, GetSpriteTileStartByTag could return the player icon's
+// tile range after visiting the region map, garbling the label.
+#define GFXTAG_QUEST_LABEL 11
 
 #define PALTAG_BLUE_LIGHT 3
 #define PALTAG_OPTIONS_DEFAULT 4 // Includes green for Smart/Region Map and yellow for Tough
@@ -184,6 +191,7 @@ static const struct SpritePalette sPokenavOptionsSpritePalettes[] =
 };
 
 // Tile number, palette tag offset
+static const u16 sOptionsLabelGfx_RegionMap[] = {0x000, PALTAG_OPTIONS_DEFAULT - PALTAG_OPTIONS_START};
 static const u16 sOptionsLabelGfx_Condition[] = {0x020, PALTAG_OPTIONS_BLUE - PALTAG_OPTIONS_START};
 static const u16 sOptionsLabelGfx_MatchCall[] = {0x040, PALTAG_OPTIONS_RED - PALTAG_OPTIONS_START};
 static const u16 sOptionsLabelGfx_Ribbons[]   = {0x060, PALTAG_OPTIONS_PINK - PALTAG_OPTIONS_START};
@@ -212,6 +220,7 @@ struct
         .yStart = 42,
         .deltaY = 20,
         .gfx = {
+            sOptionsLabelGfx_RegionMap,
             sOptionsLabelGfx_Condition,
             sOptionsLabelGfx_Quest,
             sOptionsLabelGfx_SwitchOff
@@ -222,6 +231,7 @@ struct
         .yStart = 42,
         .deltaY = 20,
         .gfx = {
+            sOptionsLabelGfx_RegionMap,
             sOptionsLabelGfx_Condition,
             sOptionsLabelGfx_Ribbons,
             sOptionsLabelGfx_Quest,
@@ -233,6 +243,7 @@ struct
         .yStart = 42,
         .deltaY = 20,
         .gfx = {
+            sOptionsLabelGfx_RegionMap,
             sOptionsLabelGfx_Condition,
             sOptionsLabelGfx_MatchCall,
             sOptionsLabelGfx_Quest,
@@ -241,9 +252,10 @@ struct
     },
     [POKENAV_MENU_TYPE_UNLOCK_MC_RIBBONS] =
     {
-        .yStart = 42,
-        .deltaY = 20,
+        .yStart = 32,
+        .deltaY = 19,
         .gfx = {
+            sOptionsLabelGfx_RegionMap,
             sOptionsLabelGfx_Condition,
             sOptionsLabelGfx_MatchCall,
             sOptionsLabelGfx_Ribbons,
