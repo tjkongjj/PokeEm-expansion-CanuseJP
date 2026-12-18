@@ -2964,10 +2964,15 @@ void TrySpawnObjectEvents(s16 cameraX, s16 cameraY)
     u8 i;
     u8 objectCount;
 
-    // Self-heal: saves that already hold the Flannery badge (or set it via
-    // debug) never ran the gym script that reveals the raid dens.
-    if (FlagGet(FLAG_BADGE04_GET) && FlagGet(FLAG_HIDE_RAID_DENS))
+    // Keep raid den visibility in sync with the Flannery badge. This also
+    // self-heals saves created before FLAG_HIDE_RAID_DENS was set at new
+    // game, and saves that obtained the badge without running the gym script.
+    // Do this before checking object templates below so the updated flag
+    // applies to spawning on this same map entry.
+    if (FlagGet(FLAG_BADGE04_GET))
         FlagClear(FLAG_HIDE_RAID_DENS);
+    else
+        FlagSet(FLAG_HIDE_RAID_DENS);
 
     if (gMapHeader.events != NULL)
     {
