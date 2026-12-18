@@ -296,3 +296,43 @@ Route101_Text_RouteSign:
 	.string "ここは 101番道路\n"
 	.string "{JPN}{UP_ARROW} コトキタウン$"
 
+
+@ TEST ONLY: temporary solo minigame entry, remove after device check
+Route101_EventScript_TestSoloMinigame::
+	lock
+	faceplayer
+	msgbox Route101_Text_TestSoloMinigame, MSGBOX_DEFAULT
+	dynmultichoice 0, 0, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, Route101_Text_TestSoloJump, Route101_Text_TestSoloDodrio, Route101_Text_TestSoloCancel
+	switch VAR_RESULT
+	case 0, Route101_EventScript_TestSoloJump
+	case 1, Route101_EventScript_TestSoloDodrio
+	closemessage
+	release
+	end
+
+Route101_EventScript_TestSoloJump::
+	closemessage
+	special Special_StartSoloPokemonJump
+	waitstate
+	release
+	end
+
+Route101_EventScript_TestSoloDodrio::
+	closemessage
+	special Special_StartSoloDodrioBerryPicking
+	waitstate
+	release
+	end
+
+Route101_Text_TestSoloMinigame:
+	.string "{JPN}テスト用 ミニゲーム入口だよ\n"
+	.string "{JPN}どれを 遊ぶ？$"
+
+Route101_Text_TestSoloJump:
+	.string "{JPN}なわとび$"
+
+Route101_Text_TestSoloDodrio:
+	.string "{JPN}ドードリオの きのみとり$"
+
+Route101_Text_TestSoloCancel:
+	.string "{JPN}やめる$"
