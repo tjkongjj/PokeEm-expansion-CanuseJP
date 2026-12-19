@@ -67,3 +67,9 @@ MoveRelearner_Text_WhichXmoveShouldTeach:
 
 MoveRelearner_Text_ThankYouComeAgain:
 	.string "また おいで!$"
+
+MoveRelearner_Text_NoHeartScale:
+	.string "ハートのウロコが ないみたいだね\p持ってきたら 教えてあげるよ!$"
+
+MoveRelearner_Text_HandedOverHeartScale:
+	.string "{PLAYER}は お礼に\nハートのウロコを 1枚 あげた!$"

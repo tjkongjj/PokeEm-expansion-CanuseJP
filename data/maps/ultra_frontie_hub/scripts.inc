@@ -141,6 +141,7 @@ UltraFrontieHub_EventScript_FrontierMoveTutor::
 
 UltraFrontieHub_EventScript_StartFrontierMoveTutor::
 	closemessage
+	setvar VAR_TEMP_F, 0 @ Free mode
 	goto Common_EventScript_MoveRelearnerDynMultiChoice
 	end
 

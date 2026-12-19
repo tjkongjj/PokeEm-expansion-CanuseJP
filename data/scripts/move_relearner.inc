@@ -1,8 +1,16 @@
 Common_EventScript_MoveRelearner::
 	lockall
 	faceplayer
+	setvar VAR_TEMP_F, 0 @ Free mode (debug menu)
 	message MoveRelearner_Text_WouldLearnNewMoves
 	waitmessage
+	goto Common_EventScript_MoveRelearnerDynMultiChoice
+	end
+
+@ Paid mode: each successful teach costs 1 Heart Scale.
+@ Caller must already hold lockall and show any greeting.
+Common_EventScript_MoveRelearnerPaid::
+	setvar VAR_TEMP_F, 1
 	goto Common_EventScript_MoveRelearnerDynMultiChoice
 	end
 
@@ -76,6 +84,11 @@ MoveRelearner_EventScript_TeachFrontierFullMoves:
 	end
 
 MoveRelearner_EventScript_TeachMove::
+	compare VAR_TEMP_F, 1
+	goto_if_ne MoveRelearner_EventScript_TeachMoveChooseMon
+	checkitem ITEM_HEART_SCALE
+	goto_if_eq VAR_RESULT, FALSE, MoveRelearner_EventScript_NoHeartScale
+MoveRelearner_EventScript_TeachMoveChooseMon:
 	getpartysize
 	goto_if_eq VAR_RESULT, 0, MoveRelearner_EventScript_NoPkmn
 	msgbox MoveRelearner_Text_ChoosePkmn, MSGBOX_DEFAULT
@@ -88,6 +101,16 @@ MoveRelearner_EventScript_TeachMove::
 	call_if_eq VAR_RESULT, FALSE, MoveRelearner_EventScript_CantTeachMoveToPkmn
 	msgbox MoveRelearner_Text_WhichXmoveShouldTeach, MSGBOX_DEFAULT
 	special TeachMoveRelearnerMove
+	goto_if_eq VAR_RESULT, FALSE, MoveRelearner_EventScript_AnythingElse
+	compare VAR_TEMP_F, 1
+	goto_if_ne MoveRelearner_EventScript_AnythingElse
+	removeitem ITEM_HEART_SCALE
+	msgbox MoveRelearner_Text_HandedOverHeartScale, MSGBOX_DEFAULT
+	goto MoveRelearner_EventScript_AnythingElse
+	end
+
+MoveRelearner_EventScript_NoHeartScale:
+	msgbox MoveRelearner_Text_NoHeartScale, MSGBOX_DEFAULT
 	goto MoveRelearner_EventScript_AnythingElse
 	end
 

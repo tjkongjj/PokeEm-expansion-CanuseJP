@@ -5,11 +5,17 @@ LilycoveCity_MoveDeletersHouse_EventScript_MoveDeleter::
 	lockall
 	applymovement LOCALID_MOVE_DELETER, Common_Movement_FacePlayer
 	waitmovement 0
+	goto_if_ge VAR_MOVE_TUTOR_USE_COUNT, 10, LilycoveCity_MoveDeletersHouse_EventScript_UnlockedTutor
 	msgbox LilycoveCity_MoveDeletersHouse_Text_ICanMakeMonForgetMove, MSGBOX_YESNO
 	switch VAR_RESULT
 	case YES, LilycoveCity_MoveDeletersHouse_EventScript_ChooseMonAndMoveToForget
 	case NO, LilycoveCity_MoveDeletersHouse_EventScript_ComeAgain
 	releaseall
+	end
+
+LilycoveCity_MoveDeletersHouse_EventScript_UnlockedTutor::
+	msgbox LilycoveCity_MoveDeletersHouse_Text_UnlockedGreeting, MSGBOX_DEFAULT
+	goto Common_EventScript_MoveRelearnerPaid
 	end
 
 LilycoveCity_MoveDeletersHouse_EventScript_ChooseMonAndMoveToForget::
@@ -101,3 +107,6 @@ LilycoveCity_MoveDeletersHouse_Text_CantForgetSurf:
 	.string "{STR_VAR_1}は なみのりを\n"
 	.string "忘れたくない ようじゃ!$"
 
+
+LilycoveCity_MoveDeletersHouse_Text_UnlockedGreeting:
+	.string "えーと……\nそうじゃ わし わすれじいさん\pハジツゲの わざマニアから\n聞いておるぞ\p技を 教えることも\nできるようになったんじゃ!\p1回 教えるごとに\nハートのウロコを 1枚 もらうぞ\p忘れさせるのは\n今までどおり タダじゃ!$"

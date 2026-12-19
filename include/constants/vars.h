@@ -265,6 +265,7 @@
 #define VAR_UNUSED_0x40DB                                0x40DB // Unused Var
 #define VAR_BATTLE_CONNECTOR_CLEARS                      VAR_UNUSED_0x40DB // Battle Connector runs cleared (src/battle_connector.c)
 #define VAR_UNUSED_0x40DC                                0x40DC // Unused Var
+#define VAR_MOVE_TUTOR_USE_COUNT                         VAR_UNUSED_0x40DC // Fallarbor move tutor teaches; at 10 the full category menu unlocks
 #define VAR_GIFT_PICHU_SLOT                              0x40DD
 #define VAR_GIFT_UNUSED_1                                0x40DE // Var is written to, but never read
 #define VAR_GIFT_UNUSED_2                                0x40DF // Var is written to, but never read

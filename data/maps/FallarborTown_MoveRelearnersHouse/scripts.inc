@@ -5,10 +5,16 @@ FallarborTown_MoveRelearnersHouse_EventScript_MoveRelearner::
 	lockall
 	applymovement LOCALID_MOVE_RELEARNER, Common_Movement_FacePlayer
 	waitmovement 0
+	goto_if_ge VAR_MOVE_TUTOR_USE_COUNT, 10, FallarborTown_MoveRelearnersHouse_EventScript_UnlockedTutor
 	goto_if_set FLAG_TEMP_1, FallarborTown_MoveRelearnersHouse_EventScript_AskTeachMove
 	msgbox FallarborTown_MoveRelearnersHouse_Text_ImTheMoveTutor, MSGBOX_DEFAULT
 	setflag FLAG_TEMP_1
 	goto FallarborTown_MoveRelearnersHouse_EventScript_AskTeachMove
+	end
+
+FallarborTown_MoveRelearnersHouse_EventScript_UnlockedTutor::
+	msgbox FallarborTown_MoveRelearnersHouse_Text_UnlockedGreeting, MSGBOX_DEFAULT
+	goto Common_EventScript_MoveRelearnerPaid
 	end
 
 FallarborTown_MoveRelearnersHouse_EventScript_AskTeachMove::
@@ -39,7 +45,16 @@ FallarborTown_MoveRelearnersHouse_EventScript_ChooseMove::
 	goto_if_eq VAR_RESULT, FALSE, FallarborTown_MoveRelearnersHouse_EventScript_ChooseMon
 	msgbox FallarborTown_MoveRelearnersHouse_Text_HandedOverHeartScale, MSGBOX_DEFAULT
 	removeitem ITEM_HEART_SCALE
+	addvar VAR_MOVE_TUTOR_USE_COUNT, 1
+	goto_if_ge VAR_MOVE_TUTOR_USE_COUNT, 10, FallarborTown_MoveRelearnersHouse_EventScript_UnlockNow
+	buffernumberstring STR_VAR_1, VAR_MOVE_TUTOR_USE_COUNT
+	msgbox FallarborTown_MoveRelearnersHouse_Text_UseCountProgress, MSGBOX_DEFAULT
 	goto FallarborTown_MoveRelearnersHouse_EventScript_ComeBackWithHeartScale
+	end
+
+FallarborTown_MoveRelearnersHouse_EventScript_UnlockNow::
+	msgbox FallarborTown_MoveRelearnersHouse_Text_UnlockedNow, MSGBOX_DEFAULT
+	releaseall
 	end
 
 FallarborTown_MoveRelearnersHouse_EventScript_NoMoveToTeachMon::
@@ -58,7 +73,7 @@ FallarborTown_MoveRelearnersHouse_EventScript_ComeBackWithHeartScale::
 	end
 
 FallarborTown_MoveRelearnersHouse_Text_ImTheMoveTutor:
-	.string "僕 ポケモン わざマニア\pポケモンが 成長して 覚えていく\n技を 全て 知っていて\lポケモンに 教えることが できるんだ!\p僕が 今 集めている\nハートのウロコを くれたら\l知ってる 技を 教えてあげるよ!$"
+	.string "僕 ポケモン わざマニア\pポケモンが 成長して 覚えていく\n技を 全て 知っていて\lポケモンに 教えることが できるんだ!\p僕が 今 集めている\nハートのウロコを くれたら\l知ってる 技を 教えてあげるよ!\pそうそう 10回 教えたら\nいいことが あるかもね! お楽しみに!$"
 
 FallarborTown_MoveRelearnersHouse_Text_ThatsAHeartScaleWantMeToTeachMove:
 	.string "おおっ!\nそれは まさしく ハートのウロコ!\p技を 覚えさせたいんだね?$"
@@ -80,4 +95,13 @@ FallarborTown_MoveRelearnersHouse_Text_ComeBackWithHeartScale:
 
 FallarborTown_MoveRelearnersHouse_Text_CantTeachEgg:
 	.string "えっ?\nタマゴに 教えられる 技は ないよ$"
+
+FallarborTown_MoveRelearnersHouse_Text_UseCountProgress:
+	.string "これで {STR_VAR_1}回目だね!\p10回 教えたら 特別に\nいろんな 種類の 技を 教えるよ!$"
+
+FallarborTown_MoveRelearnersHouse_Text_UnlockedNow:
+	.string "これで 10回目だね!\p約束どおり 次からは\nミナモの おじいさんから 教わった\pすごい マニアな 知識を\n教えてあげる!\pレベルアップだけじゃなく\nタマゴわざや 教えわざも OKだよ!\p今は 技を 忘れさせてくれるけど\nあの人の 知識も すごいんだよ!\p今なら おじいさんも\n教えてくれるかもね!\pまた 話しかけてね!$"
+
+FallarborTown_MoveRelearnersHouse_Text_UnlockedGreeting:
+	.string "やあ! 特別な 技教えだよ!\p1回 教えるごとに\nハートのウロコを 1枚 もらうね!$"
 
