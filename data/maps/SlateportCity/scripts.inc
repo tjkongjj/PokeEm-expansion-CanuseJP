@@ -1288,7 +1288,7 @@ SlateportCity_Text_HarborSign:
 	.string "$"
 
 SlateportCity_Text_NameRatersHouseSign:
-	.string "「姓名 判断士 の 家」\nポケモンの 名前 占います"
+	.string "「せいめい はんだんし の いえ」\nそこに おおきく ばつが かかれている\p「しょくどう」 はじめました"
 	.string "$"
 
 SlateportCity_Text_ExplainBerries:
