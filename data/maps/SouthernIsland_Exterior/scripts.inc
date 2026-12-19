@@ -8,9 +8,22 @@ SouthernIsland_Exterior_OnFrame:
 	.2byte 0
 
 SouthernIsland_Exterior_OnTransition:
-	setflag FLAG_LANDMARK_SOUTHERN_ISLAND
+	call SouthernIsland_Exterior_EventScript_UpdateLandmark
 	call_if_unset FLAG_RECEIVED_MEGA_RING, SouthernIsland_Exterior_EventScript_HideMegaTutorial
 	end
+
+@ The Mega tutorial warp visit must not register the island on the
+@ region/fly map; only a later legitimate arrival (ship) does.
+SouthernIsland_Exterior_EventScript_UpdateLandmark::
+	goto_if_eq VAR_MEGA_TUTORIAL_STATE, 1, SouthernIsland_Exterior_EventScript_ClearLandmark
+	goto_if_eq VAR_MEGA_TUTORIAL_STATE, 2, SouthernIsland_Exterior_EventScript_ClearLandmark
+	goto_if_eq VAR_MEGA_TUTORIAL_STATE, 4, SouthernIsland_Exterior_EventScript_ClearLandmark
+	setflag FLAG_LANDMARK_SOUTHERN_ISLAND
+	return
+
+SouthernIsland_Exterior_EventScript_ClearLandmark::
+	clearflag FLAG_LANDMARK_SOUTHERN_ISLAND
+	return
 
 SouthernIsland_Exterior_EventScript_HideMegaTutorial::
 	goto_if_eq VAR_MEGA_TUTORIAL_STATE, 1, Common_EventScript_NopReturn

@@ -5,12 +5,24 @@ Route118_MapScripts::
 	.byte 0
 
 Route118_OnTransition:
+	call Route118_EventScript_ClearSouthernLandmark
 	call_if_unset FLAG_RECEIVED_MEGA_RING, Route118_EventScript_HideTutorialJirachi
 	call GabbyAndTy_EventScript_UpdateLocation
 	call_if_eq VAR_SHOULD_END_ABNORMAL_WEATHER, 1, AbnormalWeather_EventScript_HideMapNamePopup
 	call_if_eq VAR_ABNORMAL_WEATHER_LOCATION, ABNORMAL_WEATHER_ROUTE_118_EAST, AbnormalWeather_StartGroudonWeather
 	call_if_eq VAR_ABNORMAL_WEATHER_LOCATION, ABNORMAL_WEATHER_ROUTE_118_WEST, AbnormalWeather_StartGroudonWeather
 	end
+
+@ Self-heal for saves where the Mega tutorial visit already registered
+@ Southern Island: clear it unless the ship route is unlocked.
+Route118_EventScript_ClearSouthernLandmark::
+	goto_if_set FLAG_ENABLE_SHIP_SOUTHERN_ISLAND, Common_EventScript_NopReturn
+	goto_if_eq VAR_MEGA_TUTORIAL_STATE, 3, Route118_EventScript_DoClearSouthernLandmark
+	return
+
+Route118_EventScript_DoClearSouthernLandmark::
+	clearflag FLAG_LANDMARK_SOUTHERN_ISLAND
+	return
 
 Route118_OnLoad:
 	call_if_eq VAR_ABNORMAL_WEATHER_LOCATION, ABNORMAL_WEATHER_ROUTE_118_EAST, AbnormalWeather_EventScript_PlaceTilesRoute118East
