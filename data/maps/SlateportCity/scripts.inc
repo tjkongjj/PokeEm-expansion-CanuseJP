@@ -1131,7 +1131,7 @@ SlateportCity_Text_BuyTooMuch:
 	.string "$"
 
 SlateportCity_Text_GetNameRaterToHelpYou:
-	.string "ポケモンの ニックネームを 変えたいなら\n姓名 判断士に 頼むんだね!"
+	.string "ポケモンの ニックネームを 変えたいなら\n手持ちメニューで 変えられるんだね!"
 	.string "$"
 
 SlateportCity_Text_CantChangeTradeMonName:
