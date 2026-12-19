@@ -104,6 +104,7 @@ static const struct RaidRewardDef sRewardsStar3[] = {
     { ITEM_MAX_HONEY,     1,  75 },
     { ITEM_PP_UP,         1,  20 },
     { ITEM_RARE_CANDY,    1,  10 },
+    { ITEM_ABILITY_CAPSULE, 1,  5 },
 };
 static const struct RaidRewardDef sRewardsStar4[] = {
     { ITEM_DYNAMAX_CANDY,  4, 100 },
@@ -112,7 +113,7 @@ static const struct RaidRewardDef sRewardsStar4[] = {
     { ITEM_MAX_HONEY,      1, 100 },
     { ITEM_PP_UP,          1,  25 },
     { ITEM_RARE_CANDY,     1,  20 },
-    { ITEM_ABILITY_CAPSULE, 1,  5 },
+    { ITEM_ABILITY_CAPSULE, 1, 10 },
 };
 static const struct RaidRewardDef sRewardsStar5[] = {
     { ITEM_DYNAMAX_CANDY,  5, 100 },
@@ -121,7 +122,7 @@ static const struct RaidRewardDef sRewardsStar5[] = {
     { ITEM_MAX_HONEY,      2, 100 },
     { ITEM_PP_MAX,         1,  10 },
     { ITEM_RARE_CANDY,     1,  30 },
-    { ITEM_ABILITY_CAPSULE, 1, 10 },
+    { ITEM_ABILITY_CAPSULE, 1, 15 },
 };
 static const struct RaidRewardDef sRewardsStar6[] = {
     { ITEM_DYNAMAX_CANDY,  8, 100 },
@@ -130,7 +131,7 @@ static const struct RaidRewardDef sRewardsStar6[] = {
     { ITEM_MAX_HONEY,      2, 100 },
     { ITEM_PP_MAX,         1,  20 },
     { ITEM_RARE_CANDY,     2,  50 },
-    { ITEM_ABILITY_CAPSULE, 1, 15 },
+    { ITEM_ABILITY_CAPSULE, 1, 20 },
 };
 
 struct RaidRewardTableDef
