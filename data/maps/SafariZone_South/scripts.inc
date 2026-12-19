@@ -19,6 +19,8 @@ SafariZone_South_EventScript_EnterSafariZone::
 	end
 
 SafariZone_South_OnTransition:
+	setflag FLAG_HIDE_SAFARI_ZONE_SOUTH_CONSTRUCTION_WORKERS
+	clearflag FLAG_HIDE_SAFARI_ZONE_SOUTH_EAST_EXPANSION
 	call_if_eq VAR_SAFARI_WARP_STATE, SAFARI_WARP_ENTERING, SafariZone_South_EventScript_SetExitAttendantAside
 	end
 

@@ -18,7 +18,12 @@ NewMauville_Entrance_EventScript_CloseDoor::
 
 NewMauville_Entrance_OnTransition:
 	setflag FLAG_LANDMARK_NEW_MAUVILLE
+	call_if_ge VAR_NEW_MAUVILLE_STATE, 1, NewMauville_Entrance_EventScript_RemoveBasementKey
 	end
+
+NewMauville_Entrance_EventScript_RemoveBasementKey::
+	removeitem ITEM_BASEMENT_KEY
+	return
 
 NewMauville_Entrance_EventScript_Door::
 	lockall
@@ -30,6 +35,7 @@ NewMauville_Entrance_EventScript_Door::
 	msgbox NewMauville_Entrance_Text_UseBasementKey, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, NewMauville_Entrance_EventScript_DontOpenDoor
 	msgbox NewMauville_Entrance_Text_UsedBasementKey, MSGBOX_DEFAULT
+	removeitem ITEM_BASEMENT_KEY
 	setmetatile 3, 0, METATILE_Facility_NewMauvilleDoor_Open_Tile0, FALSE
 	setmetatile 4, 0, METATILE_Facility_NewMauvilleDoor_Open_Tile1, FALSE
 	setmetatile 5, 0, METATILE_Facility_NewMauvilleDoor_Open_Tile2, FALSE

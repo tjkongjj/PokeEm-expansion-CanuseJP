@@ -4,7 +4,49 @@ LilycoveCity_Harbor_MapScripts::
 
 LilycoveCity_Harbor_OnTransition:
 	setescapewarp MAP_LILYCOVE_CITY, 12, 33
+	call LilycoveCity_Harbor_EventScript_UnifyShipTickets
 	end
+
+@ 船チケット統一: 旧イベントチケットを持っていたら、ふねのチケット1枚に置き換える
+LilycoveCity_Harbor_EventScript_UnifyShipTickets::
+	checkitem ITEM_EON_TICKET
+	call_if_eq VAR_RESULT, TRUE, LilycoveCity_Harbor_EventScript_UnifyEonTicket
+	checkitem ITEM_AURORA_TICKET
+	call_if_eq VAR_RESULT, TRUE, LilycoveCity_Harbor_EventScript_UnifyAuroraTicket
+	checkitem ITEM_OLD_SEA_MAP
+	call_if_eq VAR_RESULT, TRUE, LilycoveCity_Harbor_EventScript_UnifyOldSeaMap
+	checkitem ITEM_MYSTIC_TICKET
+	call_if_eq VAR_RESULT, TRUE, LilycoveCity_Harbor_EventScript_UnifyMysticTicket
+	return
+
+LilycoveCity_Harbor_EventScript_UnifyEonTicket::
+	removeitem ITEM_EON_TICKET
+	setflag FLAG_ENABLE_SHIP_SOUTHERN_ISLAND
+	goto LilycoveCity_Harbor_EventScript_GiveUnifiedTicket
+
+LilycoveCity_Harbor_EventScript_UnifyAuroraTicket::
+	removeitem ITEM_AURORA_TICKET
+	setflag FLAG_ENABLE_SHIP_BIRTH_ISLAND
+	goto LilycoveCity_Harbor_EventScript_GiveUnifiedTicket
+
+LilycoveCity_Harbor_EventScript_UnifyOldSeaMap::
+	removeitem ITEM_OLD_SEA_MAP
+	setflag FLAG_ENABLE_SHIP_FARAWAY_ISLAND
+	goto LilycoveCity_Harbor_EventScript_GiveUnifiedTicket
+
+LilycoveCity_Harbor_EventScript_UnifyMysticTicket::
+	removeitem ITEM_MYSTIC_TICKET
+	setflag FLAG_ENABLE_SHIP_NAVEL_ROCK
+	goto LilycoveCity_Harbor_EventScript_GiveUnifiedTicket
+
+LilycoveCity_Harbor_EventScript_GiveUnifiedTicket::
+	checkitem ITEM_SS_TICKET
+	call_if_eq VAR_RESULT, FALSE, LilycoveCity_Harbor_EventScript_AddUnifiedTicket
+	return
+
+LilycoveCity_Harbor_EventScript_AddUnifiedTicket::
+	additem ITEM_SS_TICKET
+	return
 
 LilycoveCity_Harbor_EventScript_FerryAttendant::
 	lock
@@ -99,7 +141,7 @@ LilycoveCity_Harbor_EventScript_GoToBattleFrontier::
 LilycoveCity_Harbor_EventScript_GetEonTicketState::
 	setvar VAR_TEMP_E, 0
 	goto_if_unset FLAG_ENABLE_SHIP_SOUTHERN_ISLAND, Common_EventScript_NopReturn
-	checkitem ITEM_EON_TICKET
+	checkitem ITEM_SS_TICKET
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
 	setvar VAR_TEMP_E, 1
 	goto_if_set FLAG_SHOWN_EON_TICKET, Common_EventScript_NopReturn
@@ -109,7 +151,7 @@ LilycoveCity_Harbor_EventScript_GetEonTicketState::
 LilycoveCity_Harbor_EventScript_GetAuroraTicketState::
 	setvar VAR_TEMP_D, 0
 	goto_if_unset FLAG_ENABLE_SHIP_BIRTH_ISLAND, Common_EventScript_NopReturn
-	checkitem ITEM_AURORA_TICKET
+	checkitem ITEM_SS_TICKET
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
 	setvar VAR_TEMP_D, 1
 	goto_if_set FLAG_SHOWN_AURORA_TICKET, Common_EventScript_NopReturn
@@ -119,7 +161,7 @@ LilycoveCity_Harbor_EventScript_GetAuroraTicketState::
 LilycoveCity_Harbor_EventScript_GetOldSeaMapState::
 	setvar VAR_TEMP_C, 0
 	goto_if_unset FLAG_ENABLE_SHIP_FARAWAY_ISLAND, Common_EventScript_NopReturn
-	checkitem ITEM_OLD_SEA_MAP
+	checkitem ITEM_SS_TICKET
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
 	setvar VAR_TEMP_C, 1
 	goto_if_set FLAG_SHOWN_OLD_SEA_MAP, Common_EventScript_NopReturn
@@ -129,7 +171,7 @@ LilycoveCity_Harbor_EventScript_GetOldSeaMapState::
 LilycoveCity_Harbor_EventScript_GetMysticTicketState::
 	setvar VAR_TEMP_9, 0
 	goto_if_unset FLAG_ENABLE_SHIP_NAVEL_ROCK, Common_EventScript_NopReturn
-	checkitem ITEM_MYSTIC_TICKET
+	checkitem ITEM_SS_TICKET
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
 	setvar VAR_TEMP_9, 1
 	goto_if_set FLAG_SHOWN_MYSTIC_TICKET, Common_EventScript_NopReturn

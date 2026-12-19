@@ -7,7 +7,12 @@ JaggedPass_MapScripts::
 JaggedPass_OnResume:
 	setstepcallback STEP_CB_ASH
 	call_if_eq VAR_JAGGED_PASS_STATE, 0, JaggedPass_EventScript_CheckHasMagmaEmblem
+	call_if_ge VAR_JAGGED_PASS_STATE, 2, JaggedPass_EventScript_RemoveMagmaEmblem
 	end
+
+JaggedPass_EventScript_RemoveMagmaEmblem::
+	removeitem ITEM_MAGMA_EMBLEM
+	return
 
 JaggedPass_EventScript_CheckHasMagmaEmblem::
 	checkitem ITEM_MAGMA_EMBLEM
@@ -58,6 +63,7 @@ JaggedPass_EventScript_OpenMagmaHideout::
 	special DrawWholeMapView
 	delay 30
 	setvar VAR_JAGGED_PASS_STATE, 2
+	removeitem ITEM_MAGMA_EMBLEM
 	waitse
 	releaseall
 	end
