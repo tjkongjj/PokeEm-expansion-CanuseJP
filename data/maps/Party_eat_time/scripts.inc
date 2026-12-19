@@ -31,6 +31,7 @@ PartyEatTime_EventScript_RocketCook::
 	lock
 	faceplayer
 	msgbox PartyEatTime_Text_RocketCookGreeting, MSGBOX_DEFAULT
+	goto_if_unset FLAG_BADGE08_GET, PartyEatTime_EventScript_NotOpenYet
 	dynmultipush PartyEatTime_Text_Order, 0
 	dynmultipush PartyEatTime_Text_AbilityPatchExchange, 1
 	specialvar VAR_RESULT, Special_TeishokuyaHasGoldSymbol
@@ -140,7 +141,16 @@ PartyEatTime_EventScript_AbilityPatchExchangeBagFull::
 	release
 	end
 
+PartyEatTime_EventScript_NotOpenYet::
+	msgbox PartyEatTime_Text_NotOpenYet, MSGBOX_DEFAULT
+	release
+	end
+
 PartyEatTime_EventScript_Order::
+	checkitem ITEM_MAX_MUSHROOMS, 3
+	goto_if_eq VAR_RESULT, FALSE, PartyEatTime_EventScript_NotEnoughFee
+	checkitem ITEM_MAX_HONEY, 1
+	goto_if_eq VAR_RESULT, FALSE, PartyEatTime_EventScript_NotEnoughFee
 	msgbox PartyEatTime_Text_ChooseMealMon, MSGBOX_DEFAULT
 	special ChooseNonEggPartyMon
 	lock
@@ -195,8 +205,12 @@ PartyEatTime_EventScript_HandleMenuResult::
 	closemessage
 	goto_if_eq VAR_RESULT, MULTI_B_PRESSED, PartyEatTime_EventScript_Cancel
 	goto_if_eq VAR_RESULT, TEISHOKUYA_MENU_CANCEL, PartyEatTime_EventScript_Cancel
-	goto_if_eq VAR_RESULT, TEISHOKUYA_MENU_GIGANTAMAX, PartyEatTime_EventScript_ToggleGigantamax
-	goto_if_eq VAR_RESULT, TEISHOKUYA_MENU_PP_MAX, PartyEatTime_EventScript_MaxMovePP
+	copyvar VAR_0x8005, VAR_RESULT
+	removeitem ITEM_MAX_MUSHROOMS, 3
+	removeitem ITEM_MAX_HONEY, 1
+	goto_if_eq VAR_0x8005, TEISHOKUYA_MENU_GIGANTAMAX, PartyEatTime_EventScript_ToggleGigantamax
+	goto_if_eq VAR_0x8005, TEISHOKUYA_MENU_PP_MAX, PartyEatTime_EventScript_MaxMovePP
+	copyvar VAR_RESULT, VAR_0x8005
 	special Special_TeishokuyaChangeTeraType
 	goto PartyEatTime_EventScript_AfterOrder
 
@@ -218,6 +232,11 @@ PartyEatTime_EventScript_AfterOrder::
 	release
 	end
 
+PartyEatTime_EventScript_NotEnoughFee::
+	msgbox PartyEatTime_Text_NotEnoughFee, MSGBOX_DEFAULT
+	release
+	end
+
 PartyEatTime_EventScript_CantChooseEgg::
 	msgbox PartyEatTime_Text_CantChooseEgg, MSGBOX_DEFAULT
 	release
@@ -232,6 +251,15 @@ PartyEatTime_Text_RocketCookGreeting:
 	.string "{JPN}サカキさまー おれは いつになったら\n"
 	.string "飯屋の 仕事 やめれるんですか\p"
 	.string "なんで もうかっちまうんだよー$"
+
+PartyEatTime_Text_NotOpenYet:
+	.string "{JPN}まだ 開店準備中だ\n"
+	.string "ルネの バッジを とってから 来いや$"
+
+PartyEatTime_Text_NotEnoughFee:
+	.string "{JPN}注文には ダイキノコ3こ\n"
+	.string "ダイミツ1こが いるんだよ\p"
+	.string "レイドの 巣で 集めてきな$"
 
 PartyEatTime_Text_Order:
 	.string "{JPN}ちゅうもんする$"
