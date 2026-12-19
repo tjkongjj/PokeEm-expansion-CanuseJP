@@ -51,12 +51,17 @@ struct RaidDenDef
 // (or its first species for stars before its debut), so every star pool
 // draw has a boss. Dens stay hidden until the Flannery badge.
 #define NUM_RAID_DENS 14
+// Den indices whose star 4 Kubfu carries a one-time scroll reward
+// (see GrantKubfuScrollReward): Rapid Strike's den gives the Scroll
+// of Waters, Single Strike's den the Scroll of Darkness.
+#define RAID_DEN_ROUTE104   2
+#define RAID_DEN_JAGGED_PASS 12
 static const struct RaidDenDef sRaidDens[NUM_RAID_DENS] = {
     { 0, 20, 7, FLAG_DAILY_RAID_DEN_00, { SPECIES_EEVEE, SPECIES_EEVEE, SPECIES_EEVEE, SPECIES_SNORLAX, SPECIES_VENUSAUR, SPECIES_VENUSAUR } }, // 0: Route101
     { 0, 22, 21, FLAG_DAILY_RAID_DEN_01, { SPECIES_KINGLER, SPECIES_KINGLER, SPECIES_KINGLER, SPECIES_KINGLER, SPECIES_INTELEON, SPECIES_INTELEON } }, // 1: Route103
-    { 0, 23, 35, FLAG_DAILY_RAID_DEN_02, { SPECIES_MEOWTH, SPECIES_MEOWTH, SPECIES_MACHAMP, SPECIES_MACHAMP, SPECIES_MACHAMP, SPECIES_URSHIFU_RAPID_STRIKE } }, // 2: Route104
+    { 0, 23, 35, FLAG_DAILY_RAID_DEN_02, { SPECIES_MEOWTH, SPECIES_MEOWTH, SPECIES_MACHAMP, SPECIES_KUBFU, SPECIES_MACHAMP, SPECIES_URSHIFU_RAPID_STRIKE } }, // 2: Route104
     { 3, 13, 14, FLAG_DAILY_RAID_DEN_03, { SPECIES_BUTTERFREE, SPECIES_BUTTERFREE, SPECIES_BUTTERFREE, SPECIES_BUTTERFREE, SPECIES_RILLABOOM, SPECIES_RILLABOOM } }, // 3: PetalburgWoods
-    { 3, 9, 3, FLAG_DAILY_RAID_DEN_04, { SPECIES_COPPERAJAH, SPECIES_COPPERAJAH, SPECIES_COPPERAJAH, SPECIES_COPPERAJAH, SPECIES_COPPERAJAH, SPECIES_MELMETAL } }, // 4: GraniteCave_1F
+    { 3, 9, 3, FLAG_DAILY_RAID_DEN_04, { SPECIES_COPPERAJAH, SPECIES_COPPERAJAH, SPECIES_COPPERAJAH, SPECIES_MELTAN, SPECIES_COPPERAJAH, SPECIES_MELMETAL } }, // 4: GraniteCave_1F
     { 0, 29, 37, FLAG_DAILY_RAID_DEN_05, { SPECIES_GARBODOR, SPECIES_TOXTRICITY, SPECIES_TOXTRICITY, SPECIES_TOXTRICITY, SPECIES_TOXTRICITY, SPECIES_TOXTRICITY } }, // 5: Route110
     { 0, 36, 27, FLAG_DAILY_RAID_DEN_06, { SPECIES_FLAPPLE, SPECIES_APPLETUN, SPECIES_ALCREMIE, SPECIES_HATTERENE, SPECIES_HATTERENE, SPECIES_HATTERENE } }, // 6: Route117
     { 0, 31, 15, FLAG_DAILY_RAID_DEN_07, { SPECIES_CENTISKORCH, SPECIES_CENTISKORCH, SPECIES_CENTISKORCH, SPECIES_CENTISKORCH, SPECIES_CINDERACE, SPECIES_CINDERACE } }, // 7: Route112
@@ -64,7 +69,7 @@ static const struct RaidDenDef sRaidDens[NUM_RAID_DENS] = {
     { 0, 33, 28, FLAG_DAILY_RAID_DEN_09, { SPECIES_GENGAR, SPECIES_GENGAR, SPECIES_GENGAR, SPECIES_LAPRAS, SPECIES_BLASTOISE, SPECIES_BLASTOISE } }, // 9: Route114
     { 0, 34, 24, FLAG_DAILY_RAID_DEN_10, { SPECIES_DREDNAW, SPECIES_DREDNAW, SPECIES_DREDNAW, SPECIES_DREDNAW, SPECIES_DREDNAW, SPECIES_DREDNAW } }, // 10: Route115
     { 3, 2, 11, FLAG_DAILY_RAID_DEN_11, { SPECIES_ORBEETLE, SPECIES_ORBEETLE, SPECIES_ORBEETLE, SPECIES_DURALUDON, SPECIES_DURALUDON, SPECIES_DURALUDON } }, // 11: MeteorFalls_1F_1R
-    { 3, 15, 8, FLAG_DAILY_RAID_DEN_12, { SPECIES_COALOSSAL, SPECIES_COALOSSAL, SPECIES_COALOSSAL, SPECIES_COALOSSAL, SPECIES_CHARIZARD, SPECIES_URSHIFU_SINGLE_STRIKE } }, // 12: JaggedPass
+    { 3, 15, 8, FLAG_DAILY_RAID_DEN_12, { SPECIES_COALOSSAL, SPECIES_COALOSSAL, SPECIES_COALOSSAL, SPECIES_KUBFU, SPECIES_CHARIZARD, SPECIES_URSHIFU_SINGLE_STRIKE } }, // 12: JaggedPass
     { 0, 30, 47, FLAG_DAILY_RAID_DEN_13, { SPECIES_SANDACONDA, SPECIES_SANDACONDA, SPECIES_GRIMMSNARL, SPECIES_GRIMMSNARL, SPECIES_GRIMMSNARL, SPECIES_GRIMMSNARL } }, // 13: Route111
 };
 
@@ -327,8 +332,13 @@ void PrepareRaidBattle(void)
     CreateScriptedWildMon(species, level, ITEM_NONE);
     mon = &gParties[B_TRAINER_OPPONENT_A][0];
 
-    // All den species are Gigantamax species: the boss (and the caught
-    // Pokemon) carries the Gigantamax factor.
+    // Den species with a Gigantamax form carry the Gigantamax factor
+    // (kept on capture). Meltan/Kubfu (star 4 slots) have no such form,
+    // so it must not get the factor: BS_JumpIfCanGigantamax only checks
+    // the factor plus a non-NONE target, and GetGMaxTargetSpecies
+    // returns the species itself when there is no form, which would
+    // make plain Dynamax announce itself as Gigantamax.
+    if (GetGMaxTargetSpecies(species) != species)
     {
         u32 gmaxFactor = TRUE;
         SetMonData(mon, MON_DATA_GIGANTAMAX_FACTOR, &gmaxFactor);
@@ -419,6 +429,33 @@ static void RollRaidReward(u16 item, u8 count, u8 rate)
     }
 }
 
+// One-time scroll reward on catching the star 4 Kubfu: the scrolls
+// are key items and are not consumed on evolution use
+// (ItemUseCB_EvolutionStone skips removal for POCKET_KEY_ITEMS), so
+// one copy per style is enough to evolve any Kubfu afterwards.
+// Granted before the star table rolls so the guaranteed scroll is
+// never crowded out by MAX_RAID_REWARDS (star 4's table + gem can
+// fill all 8 rows); the last table/gem roll gives up its row
+// instead. If both bag and PC are full the grant fails silently
+// and is retried on the next Kubfu capture, since ownership is
+// what gates it.
+static void GrantKubfuScrollReward(void)
+{
+    u16 item;
+
+    if (!sResultCaught || sRaidSpecies != SPECIES_KUBFU)
+        return;
+    if (sRaidDenId == RAID_DEN_ROUTE104)
+        item = ITEM_SCROLL_OF_WATERS;
+    else if (sRaidDenId == RAID_DEN_JAGGED_PASS)
+        item = ITEM_SCROLL_OF_DARKNESS;
+    else
+        return;
+    if (CheckBagHasItem(item, 1) || CheckPCHasItem(item, 1))
+        return;
+    RollRaidReward(item, 1, 100);
+}
+
 void PrepareRaidResult(void)
 {
     u8 i;
@@ -433,6 +470,7 @@ void PrepareRaidResult(void)
     {
         const struct RaidRewardTableDef *table = &sRewardTablesByStar[sRaidStar - 1];
 
+        GrantKubfuScrollReward();
         for (i = 0; i < table->count; i++)
             RollRaidReward(table->rewards[i].item, table->rewards[i].count, table->rewards[i].rate);
 
