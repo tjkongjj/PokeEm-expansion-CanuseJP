@@ -75,17 +75,101 @@ struct RaidRewardDef
     u8 rate; // percent
 };
 
+// Star-common reward tables (2026-12-19, 案A): the same table for every
+// den, plus one flavor slot (the boss's primary-type gem x2 at 50%,
+// added in PrepareRaidResult). No money slot (Gigantamax Meowth's
+// G-Max Gold Rush covers money-making), and no bottle caps / mints /
+// ability patches, so raising and IV/nature hunting keep their effort.
+// Max Mushrooms / Max Honey are the future cafeteria fee currency, so
+// they drop from every star. At most 7 rows here + 1 gem = 8, which is
+// exactly MAX_RAID_REWARDS (result screen scrolls past 4 rows).
+static const struct RaidRewardDef sRewardsStar1[] = {
+    { ITEM_DYNAMAX_CANDY, 1, 100 },
+    { ITEM_EXP_CANDY_S,   2, 100 },
+    { ITEM_MAX_MUSHROOMS, 1,  50 },
+    { ITEM_MAX_HONEY,     1,  25 },
+    { ITEM_PP_UP,         1,  10 },
+};
+static const struct RaidRewardDef sRewardsStar2[] = {
+    { ITEM_DYNAMAX_CANDY, 2, 100 },
+    { ITEM_EXP_CANDY_M,   2, 100 },
+    { ITEM_MAX_MUSHROOMS, 1,  75 },
+    { ITEM_MAX_HONEY,     1,  50 },
+    { ITEM_PP_UP,         1,  15 },
+};
+static const struct RaidRewardDef sRewardsStar3[] = {
+    { ITEM_DYNAMAX_CANDY, 3, 100 },
+    { ITEM_EXP_CANDY_L,   1, 100 },
+    { ITEM_MAX_MUSHROOMS, 1, 100 },
+    { ITEM_MAX_HONEY,     1,  75 },
+    { ITEM_PP_UP,         1,  20 },
+    { ITEM_RARE_CANDY,    1,  10 },
+};
+static const struct RaidRewardDef sRewardsStar4[] = {
+    { ITEM_DYNAMAX_CANDY,  4, 100 },
+    { ITEM_EXP_CANDY_L,    2, 100 },
+    { ITEM_MAX_MUSHROOMS,  2, 100 },
+    { ITEM_MAX_HONEY,      1, 100 },
+    { ITEM_PP_UP,          1,  25 },
+    { ITEM_RARE_CANDY,     1,  20 },
+    { ITEM_ABILITY_CAPSULE, 1,  5 },
+};
+static const struct RaidRewardDef sRewardsStar5[] = {
+    { ITEM_DYNAMAX_CANDY,  5, 100 },
+    { ITEM_EXP_CANDY_XL,   2, 100 },
+    { ITEM_MAX_MUSHROOMS,  2, 100 },
+    { ITEM_MAX_HONEY,      2, 100 },
+    { ITEM_PP_MAX,         1,  10 },
+    { ITEM_RARE_CANDY,     1,  30 },
+    { ITEM_ABILITY_CAPSULE, 1, 10 },
+};
+static const struct RaidRewardDef sRewardsStar6[] = {
+    { ITEM_DYNAMAX_CANDY,  8, 100 },
+    { ITEM_EXP_CANDY_XL,   3, 100 },
+    { ITEM_MAX_MUSHROOMS,  3, 100 },
+    { ITEM_MAX_HONEY,      2, 100 },
+    { ITEM_PP_MAX,         1,  20 },
+    { ITEM_RARE_CANDY,     2,  50 },
+    { ITEM_ABILITY_CAPSULE, 1, 15 },
+};
+
 struct RaidRewardTableDef
 {
-    u16 species;
     const struct RaidRewardDef *rewards;
     u8 count;
 };
 
-// No reward tables yet (see NUM_RAID_DENS).
-#define NUM_RAID_REWARD_TABLES 0
-static const struct RaidRewardTableDef sRewardTables[] = {
-    { 0 },
+#define RAID_REWARD_TABLE(table) { table, ARRAY_COUNT(table) }
+static const struct RaidRewardTableDef sRewardTablesByStar[6] = {
+    RAID_REWARD_TABLE(sRewardsStar1),
+    RAID_REWARD_TABLE(sRewardsStar2),
+    RAID_REWARD_TABLE(sRewardsStar3),
+    RAID_REWARD_TABLE(sRewardsStar4),
+    RAID_REWARD_TABLE(sRewardsStar5),
+    RAID_REWARD_TABLE(sRewardsStar6),
+};
+
+// Primary type -> type gem (flavor slot). Indexed by enum Type;
+// TYPE_NONE / TYPE_MYSTERY / TYPE_STELLAR have no gem.
+static const u16 sTypeGems[NUMBER_OF_MON_TYPES] = {
+    [TYPE_NORMAL]   = ITEM_NORMAL_GEM,
+    [TYPE_FIGHTING] = ITEM_FIGHTING_GEM,
+    [TYPE_FLYING]   = ITEM_FLYING_GEM,
+    [TYPE_POISON]   = ITEM_POISON_GEM,
+    [TYPE_GROUND]   = ITEM_GROUND_GEM,
+    [TYPE_ROCK]     = ITEM_ROCK_GEM,
+    [TYPE_BUG]      = ITEM_BUG_GEM,
+    [TYPE_GHOST]    = ITEM_GHOST_GEM,
+    [TYPE_STEEL]    = ITEM_STEEL_GEM,
+    [TYPE_FIRE]     = ITEM_FIRE_GEM,
+    [TYPE_WATER]    = ITEM_WATER_GEM,
+    [TYPE_GRASS]    = ITEM_GRASS_GEM,
+    [TYPE_ELECTRIC] = ITEM_ELECTRIC_GEM,
+    [TYPE_PSYCHIC]  = ITEM_PSYCHIC_GEM,
+    [TYPE_ICE]      = ITEM_ICE_GEM,
+    [TYPE_DRAGON]   = ITEM_DRAGON_GEM,
+    [TYPE_DARK]     = ITEM_DARK_GEM,
+    [TYPE_FAIRY]    = ITEM_FAIRY_GEM,
 };
 
 // Current raid battle state (EWRAM only, not saved).
@@ -318,9 +402,25 @@ void SetRaidCaptureSkipReason(enum RaidCaptureSkipReason reason)
         sCaptureSkipReason = reason;
 }
 
+static void RollRaidReward(u16 item, u8 count, u8 rate)
+{
+    if (item == ITEM_NONE || sRewardCount >= MAX_RAID_REWARDS)
+        return;
+    // Bag full (e.g. 999 of everything) must not silently eat the
+    // reward: fall back to PC item storage. AddBagItem is
+    // all-or-nothing, so a failed add never partially consumes.
+    if ((Random() % 100) < rate
+     && (AddBagItem(item, count) || AddPCItem(item, count)))
+    {
+        sRewards[sRewardCount].item = item;
+        sRewards[sRewardCount].count = count;
+        sRewardCount++;
+    }
+}
+
 void PrepareRaidResult(void)
 {
-    u8 i, t;
+    u8 i;
 
     sResultSpecies = sRaidSpecies;
     sResultStar = sRaidStar;
@@ -328,28 +428,15 @@ void PrepareRaidResult(void)
     sResultCaptureSkipReason = sResultCaught ? RAID_CAPTURE_NOT_SKIPPED : sCaptureSkipReason;
     sRewardCount = 0;
 
-    if (sRaidActive)
+    if (sRaidActive && sRaidStar >= 1 && sRaidStar <= 6)
     {
-        for (t = 0; t < NUM_RAID_REWARD_TABLES; t++)
-        {
-            if (sRewardTables[t].species != sRaidSpecies)
-                continue;
-            for (i = 0; i < sRewardTables[t].count && sRewardCount < MAX_RAID_REWARDS; i++)
-            {
-                const struct RaidRewardDef *def = &sRewardTables[t].rewards[i];
+        const struct RaidRewardTableDef *table = &sRewardTablesByStar[sRaidStar - 1];
 
-                // Bag full (e.g. 999 of everything) must not silently
-                // eat the reward: fall back to PC item storage.
-                if ((Random() % 100) < def->rate
-                 && (AddBagItem(def->item, def->count) || AddPCItem(def->item, def->count)))
-                {
-                    sRewards[sRewardCount].item = def->item;
-                    sRewards[sRewardCount].count = def->count;
-                    sRewardCount++;
-                }
-            }
-            break;
-        }
+        for (i = 0; i < table->count; i++)
+            RollRaidReward(table->rewards[i].item, table->rewards[i].count, table->rewards[i].rate);
+
+        // Flavor slot: boss's primary-type gem x2 at 50%.
+        RollRaidReward(sTypeGems[GetSpeciesType(sRaidSpecies, 0)], 2, 50);
     }
     ClearRaidBattleState();
 }
