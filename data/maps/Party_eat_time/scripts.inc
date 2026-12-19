@@ -32,7 +32,7 @@ PartyEatTime_EventScript_RocketCook::
 	faceplayer
 	msgbox PartyEatTime_Text_RocketCookGreeting, MSGBOX_DEFAULT
 	dynmultipush PartyEatTime_Text_Order, 0
-	dynmultipush PartyEatTime_Text_AfterMealMint, 1
+	dynmultipush PartyEatTime_Text_AbilityPatchExchange, 1
 	specialvar VAR_RESULT, Special_TeishokuyaHasGoldSymbol
 	call_if_eq VAR_RESULT, TRUE, PartyEatTime_EventScript_PushShinyMeal
 	dynmultipush PartyEatTime_Text_Cancel, 2
@@ -40,7 +40,7 @@ PartyEatTime_EventScript_RocketCook::
 	closemessage
 	switch VAR_RESULT
 	case 0, PartyEatTime_EventScript_Order
-	case 1, PartyEatTime_EventScript_AfterMealMint
+	case 1, PartyEatTime_EventScript_AbilityPatchExchange
 	case 2, PartyEatTime_EventScript_Cancel
 	case TEISHOKUYA_MENU_SHINY_MEAL, PartyEatTime_EventScript_ShinyMeal
 	case MULTI_B_PRESSED, PartyEatTime_EventScript_Cancel
@@ -107,12 +107,36 @@ PartyEatTime_EventScript_ShinyMealFailed::
 	release
 	end
 
-PartyEatTime_EventScript_AfterMealMint::
-	msgbox PartyEatTime_Text_AfterMealMintPrompt, MSGBOX_DEFAULT
+PartyEatTime_EventScript_AbilityPatchExchange::
+	msgbox PartyEatTime_Text_AbilityPatchExchangePrompt, MSGBOX_YESNO
+	goto_if_ne VAR_RESULT, YES, PartyEatTime_EventScript_Cancel
 	closemessage
-	special Special_OpenMintItemGiver
-	waitstate
-	msgbox PartyEatTime_Text_AfterMealMintDone, MSGBOX_DEFAULT
+	checkitem ITEM_ABILITY_CAPSULE
+	goto_if_eq VAR_RESULT, FALSE, PartyEatTime_EventScript_AbilityPatchExchangeNotEnough
+	checkitem ITEM_HEART_SCALE
+	goto_if_eq VAR_RESULT, FALSE, PartyEatTime_EventScript_AbilityPatchExchangeNotEnough
+	checkitem ITEM_MAX_MUSHROOMS
+	goto_if_eq VAR_RESULT, FALSE, PartyEatTime_EventScript_AbilityPatchExchangeNotEnough
+	checkitem ITEM_MAX_HONEY
+	goto_if_eq VAR_RESULT, FALSE, PartyEatTime_EventScript_AbilityPatchExchangeNotEnough
+	checkitemspace ITEM_ABILITY_PATCH
+	goto_if_eq VAR_RESULT, FALSE, PartyEatTime_EventScript_AbilityPatchExchangeBagFull
+	removeitem ITEM_ABILITY_CAPSULE
+	removeitem ITEM_HEART_SCALE
+	removeitem ITEM_MAX_MUSHROOMS
+	removeitem ITEM_MAX_HONEY
+	giveitem ITEM_ABILITY_PATCH
+	msgbox PartyEatTime_Text_AbilityPatchExchangeDone, MSGBOX_DEFAULT
+	release
+	end
+
+PartyEatTime_EventScript_AbilityPatchExchangeNotEnough::
+	msgbox PartyEatTime_Text_AbilityPatchExchangeNotEnough, MSGBOX_DEFAULT
+	release
+	end
+
+PartyEatTime_EventScript_AbilityPatchExchangeBagFull::
+	msgbox PartyEatTime_Text_AbilityPatchExchangeBagFull, MSGBOX_DEFAULT
 	release
 	end
 
@@ -212,13 +236,23 @@ PartyEatTime_Text_RocketCookGreeting:
 PartyEatTime_Text_Order:
 	.string "{JPN}ちゅうもんする$"
 
-PartyEatTime_Text_AfterMealMint:
-	.string "{JPN}しょくごのミント$"
+PartyEatTime_Text_AbilityPatchExchange:
+	.string "{JPN}とくせいパッチこうかん$"
 
-PartyEatTime_Text_AfterMealMintPrompt:
-	.string "{JPN}……ブレスケア だからな？$"
+PartyEatTime_Text_AbilityPatchExchangePrompt:
+	.string "{JPN}とくせいカプセル ハートのウロコ\n"
+	.string "ダイキノコ ダイミツを 1こずつ\p"
+	.string "とくせいパッチと こうかんするか？$"
 
-PartyEatTime_Text_AfterMealMintDone:
+PartyEatTime_Text_AbilityPatchExchangeNotEnough:
+	.string "{JPN}ざいりょうが たりねえぞ\n"
+	.string "4しゅるい 1こずつ もってきな$"
+
+PartyEatTime_Text_AbilityPatchExchangeBagFull:
+	.string "{JPN}バッグに 空きが ねえぞ\n"
+	.string "整理してから また来いや$"
+
+PartyEatTime_Text_AbilityPatchExchangeDone:
 	.string "{JPN}ありゃーしゃー$"
 
 PartyEatTime_Text_RocketFastFood:
