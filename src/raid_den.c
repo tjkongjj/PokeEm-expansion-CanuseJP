@@ -207,10 +207,13 @@ bool8 IsRaidDenClosedToday(u8 denId)
     return FlagGet(sRaidDens[denId].dailyFlag);
 }
 
-// Special: gSpecialVar_0x8004 = denId, VAR_RESULT = closed today.
-void CheckRaidDenClosedToday(void)
+// Special: gSpecialVar_0x8004 = denId, returns closed today.
+// Must return the value: the script reads it with specialvar, which
+// overwrites VAR_RESULT with the special's return value (SpecialFunc
+// is u16 (*)(void)), so setting gSpecialVar_Result alone is lost.
+bool8 CheckRaidDenClosedToday(void)
 {
-    gSpecialVar_Result = IsRaidDenClosedToday(gSpecialVar_0x8004);
+    return IsRaidDenClosedToday(gSpecialVar_0x8004);
 }
 
 u16 GetRaidDenStatePaletteTag(u8 denId)

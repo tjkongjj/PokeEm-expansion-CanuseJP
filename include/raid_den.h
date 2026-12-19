@@ -27,7 +27,7 @@ struct RaidRewardEntry
 // Field side: den lookup and daily state (used by the den movement type).
 u8 GetRaidDenIdAtCurrentMap(u8 localId);
 bool8 IsRaidDenClosedToday(u8 denId);
-void CheckRaidDenClosedToday(void); // special: VAR_0x8004 = denId
+bool8 CheckRaidDenClosedToday(void); // special: VAR_0x8004 = denId, returns closed
 u8 GetRaidDenStarToday(u8 denId);
 u16 GetRaidDenStatePaletteTag(u8 denId);
 bool8 GetRaidDenBossToday(u8 denId, u16 *species, u8 *level);
