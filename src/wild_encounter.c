@@ -976,9 +976,9 @@ void rockSmashRNG(struct ScriptContext *ctx)
     if (OW_ROCK_SMASH_ITEMS >= GEN_6)
     {
         if (encounterChance != 0)
-            rockSmashResult = RandomWeighted(RNG_NONE, 1, 1, 1);// 1/3 chance to do each.
-        else 
-            rockSmashResult = RandomWeighted(RNG_NONE, 2, 0, 1);// 2/3 chance to do nothing, 1/3 chance of item
+            rockSmashResult = RandomWeighted(RNG_NONE, 1, 2, 2);// 1/5 nothing, 2/5 encounter, 2/5 item.
+        else
+            rockSmashResult = RandomWeighted(RNG_NONE, 3, 0, 2);// 3/5 chance to do nothing, 2/5 chance of item
         //By instead using RandomWeighted(RNG_NONE, 320, encounterChance, 320), you can adjust rock smash encounter odds by map.
     }
     else if (OW_ROCK_SMASH_ITEMS >= GEN_4)

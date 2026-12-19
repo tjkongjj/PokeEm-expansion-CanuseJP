@@ -186,8 +186,12 @@ static enum Item GetRockSmashRandomItem(void)
     u32 itemTable = gMapHeader.events->objectEvents[(gSpecialVar_LastTalked - 1)].trainerRange_berryTreeId;
     itemTable >>= 8;// remove data that is being used for probability
 
-    assertf(itemTable < ROCK_SMASH_ITEM_TABLE_COUNT, "Unassigned or invalid rock smash item table %d", itemTable)
+    // An explicitly assigned table (including FOSSIL and NONE) is respected as-is.
+    // Only rocks without a rock_smash_item_table field, which mapjson encodes as
+    // ROCK_SMASH_ITEM_TABLE_COUNT, fall back to a table based on the map type.
+    if (itemTable >= ROCK_SMASH_ITEM_TABLE_COUNT)
     {
+        assertf(itemTable == ROCK_SMASH_ITEM_TABLE_COUNT, "Invalid rock smash item table %d", itemTable);
         if ((gMapHeader.mapType == MAP_TYPE_OCEAN_ROUTE)
             || (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_SEAFLOOR_CAVERN_ROOM1)
             && (gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_SEAFLOOR_CAVERN_ROOM1)

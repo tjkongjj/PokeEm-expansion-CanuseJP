@@ -2,17 +2,13 @@
 #if OW_ROCK_SMASH_ITEMS >= GEN_6
 
 static const enum Item sGen6DefaultSmashTable[] = {
-    ITEM_STAR_PIECE,
     ITEM_HARD_STONE,
     ITEM_SOFT_SAND,
     ITEM_REVIVE,
     ITEM_MAX_REVIVE,
     ITEM_ETHER,
     ITEM_MAX_ETHER,
-    ITEM_PEARL,
-    ITEM_BIG_PEARL,
     ITEM_HEART_SCALE,
-    ITEM_NORMAL_GEM,
 };
 
 static const enum Item sGen6FossilSmashTable[] = {
