@@ -9,7 +9,7 @@ static const enum Item sStarterKeyItems[] =
     ITEM_Z_POWER_RING,
     ITEM_DYNAMAX_BAND,
     ITEM_TERA_ORB,
-    ITEM_MACH_BIKE,
+    ITEM_BICYCLE,
     ITEM_POKEBLOCK_CASE,
     ITEM_WAILMER_PAIL,
     ITEM_POWDER_JAR,

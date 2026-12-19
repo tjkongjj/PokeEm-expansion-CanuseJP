@@ -888,7 +888,7 @@ Route110_Text_ChallengeReactionWorst:
 	.string "$"
 
 Route110_Text_RatedForNumberOfCollisions:
-	.string "この サイクリングロード!\pキンセツから カイナに 向かって\nマッハじてんしゃで 走り抜ける\lレーサーの ぶつかった 回数と\lかかった タイムを 測って いるんだ!"
+	.string "この サイクリングロード!\pキンセツから カイナに 向かって\nマッハモードで 走り抜ける\lレーサーの ぶつかった 回数と\lかかった タイムを 測って いるんだ!"
 	.string ""
 	.string ""
 	.string ""
@@ -899,7 +899,7 @@ Route110_Text_AlwaysAimHigher:
 	.string "$"
 
 Route110_Text_AcroBikesDoNotQualify:
-	.string "この サイクリング ロードでは\nマッハじてんしゃ で 走り抜けた\lレーサーの ぶつかった 回数と\lかかった タイムを 測って いるんだ!\pダートじてんしゃ だと 曲がりやすいから\n記録は 測って あげないよ!"
+	.string "この サイクリング ロードでは\nマッハモード で 走り抜けた\lレーサーの ぶつかった 回数と\lかかった タイムを 測って いるんだ!\pマッハモード以外 だと 曲がりやすいから\n記録は 測って あげないよ!"
 	.string ""
 	.string ""
 	.string ""

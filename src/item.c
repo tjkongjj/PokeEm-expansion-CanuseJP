@@ -513,15 +513,34 @@ void CompactPCItems(void)
 
 void SwapRegisteredBike(void)
 {
-    switch (gSaveBlock1Ptr->registeredItem)
+    // Kept for the Rydel script special slot; bikes are unified now, so
+    // this just normalizes a registered old bike to the unified item.
+    ConvertOldBikesToBicycle();
+}
+
+// Existing saves may hold a mach/acro bike. Replace them with the unified
+// bicycle (bag and registered item). PC storage copies convert the same
+// way once withdrawn and used, since bike use calls this first.
+void ConvertOldBikesToBicycle(void)
+{
+    bool8 hadOldBike = FALSE;
+
+    if (CheckBagHasItem(ITEM_MACH_BIKE, 1))
     {
-    case ITEM_MACH_BIKE:
-        gSaveBlock1Ptr->registeredItem = ITEM_ACRO_BIKE;
-        break;
-    case ITEM_ACRO_BIKE:
-        gSaveBlock1Ptr->registeredItem = ITEM_MACH_BIKE;
-        break;
+        RemoveBagItem(ITEM_MACH_BIKE, CountTotalItemQuantityInBag(ITEM_MACH_BIKE));
+        hadOldBike = TRUE;
     }
+    if (CheckBagHasItem(ITEM_ACRO_BIKE, 1))
+    {
+        RemoveBagItem(ITEM_ACRO_BIKE, CountTotalItemQuantityInBag(ITEM_ACRO_BIKE));
+        hadOldBike = TRUE;
+    }
+    if (hadOldBike && !CheckBagHasItem(ITEM_BICYCLE, 1))
+        AddBagItem(ITEM_BICYCLE, 1);
+
+    if (gSaveBlock1Ptr->registeredItem == ITEM_MACH_BIKE
+     || gSaveBlock1Ptr->registeredItem == ITEM_ACRO_BIKE)
+        gSaveBlock1Ptr->registeredItem = ITEM_BICYCLE;
 }
 
 void CompactItemsInBagPocket(enum Pocket pocketId)

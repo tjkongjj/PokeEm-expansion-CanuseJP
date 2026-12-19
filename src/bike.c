@@ -1,7 +1,9 @@
 #include "global.h"
 #include "bike.h"
+#include "event_data.h"
 #include "event_object_movement.h"
 #include "field_player_avatar.h"
+#include "follower_npc.h"
 #include "fieldmap.h"
 #include "field_specials.h"
 #include "metatile_behavior.h"
@@ -158,8 +160,40 @@ static const struct BikeHistoryInputInfo sAcroBikeTricksList[] =
 };
 
 // code
+// Unified bike: one item, riding mode cycles standard -> mach -> acro on L.
+// Standard mode is both bike flags set (see MovePlayerOnBike dispatch below).
+static void Bike_TryCycleMode(void)
+{
+    u8 behavior = gObjectEvents[gPlayerAvatar.objectEventId].currentMetatileBehavior;
+    u8 nextFlags;
+
+    // Switching on a rail would strand the player in a mode that cannot
+    // ride it, and switching on Cycling Road would invalidate the record
+    // (the challenge is judged by the mode at entry).
+    if (MetatileBehavior_IsVerticalRail(behavior) || MetatileBehavior_IsHorizontalRail(behavior)
+     || MetatileBehavior_IsIsolatedVerticalRail(behavior) || MetatileBehavior_IsIsolatedHorizontalRail(behavior)
+     || FlagGet(FLAG_SYS_CYCLING_ROAD))
+        return;
+
+    if ((gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_BIKE) == PLAYER_AVATAR_FLAG_BIKE)
+        nextFlags = PLAYER_AVATAR_FLAG_MACH_BIKE; // standard -> mach
+    else if (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_MACH_BIKE)
+        nextFlags = PLAYER_AVATAR_FLAG_ACRO_BIKE; // mach -> acro
+    else
+        nextFlags = PLAYER_AVATAR_FLAG_BIKE; // acro -> standard
+
+    // The avatar transition clears bike state (speed / wheelie), so the
+    // new mode always starts from a standstill state.
+    SetPlayerAvatarTransitionFlags(nextFlags);
+    FollowerNPC_HandleBike();
+    PlaySE(SE_BIKE_BELL);
+}
+
 void MovePlayerOnBike(enum Direction direction, u16 newKeys, u16 heldKeys)
 {
+    if (newKeys & L_BUTTON)
+        Bike_TryCycleMode();
+
     if ((gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_MACH_BIKE) && (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_ACRO_BIKE))
         MovePlayerOnStandardBike(direction, newKeys, heldKeys);
     else if (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_MACH_BIKE)
@@ -1058,7 +1092,7 @@ static void AcroBikeTransition_WheelieLoweringMoving(enum Direction direction)
 
 void Bike_TryAcroBikeHistoryUpdate(u16 newKeys, u16 heldKeys)
 {
-    if (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_ACRO_BIKE)
+    if ((gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_BIKE) == PLAYER_AVATAR_FLAG_ACRO_BIKE)
         AcroBike_TryHistoryUpdate(newKeys, heldKeys);
 }
 
@@ -1270,7 +1304,7 @@ bool8 IsBikingDisallowedByPlayer(void)
 
 bool8 IsPlayerNotUsingAcroBikeOnBumpySlope(void)
 {
-    if (TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_ACRO_BIKE)
+    if ((gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_BIKE) == PLAYER_AVATAR_FLAG_ACRO_BIKE
         && MetatileBehavior_IsBumpySlope(gObjectEvents[gPlayerAvatar.objectEventId].currentMetatileBehavior))
         return FALSE;
     else
@@ -1279,6 +1313,7 @@ bool8 IsPlayerNotUsingAcroBikeOnBumpySlope(void)
 
 void GetOnOffBike(u8 transitionFlags)
 {
+    (void)transitionFlags; // mode is chosen with L while riding, not by item
     if (gPlayerAvatar.flags & (PLAYER_AVATAR_FLAG_MACH_BIKE | PLAYER_AVATAR_FLAG_ACRO_BIKE))
     {
         SetPlayerAvatarTransitionFlags(PLAYER_AVATAR_FLAG_ON_FOOT);
@@ -1288,7 +1323,8 @@ void GetOnOffBike(u8 transitionFlags)
     else
     {
         EndORASDowsing();
-        SetPlayerAvatarTransitionFlags(transitionFlags);
+        // Unified bike always mounts in standard mode; L cycles modes.
+        SetPlayerAvatarTransitionFlags(PLAYER_AVATAR_FLAG_BIKE);
         Overworld_SetSavedMusic(IS_FRLG ? MUS_RG_CYCLING : MUS_CYCLING);
         Overworld_ChangeMusicTo(IS_FRLG ? MUS_RG_CYCLING : MUS_CYCLING);
     }
@@ -1332,7 +1368,9 @@ enum PlayerSpeed GetPlayerSpeed(void)
 
     memcpy(machSpeeds, sMachBikeSpeeds, sizeof(machSpeeds));
 
-    if (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_MACH_BIKE)
+    if ((gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_BIKE) == PLAYER_AVATAR_FLAG_BIKE)
+        return PLAYER_SPEED_FASTER; // standard mode
+    else if (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_MACH_BIKE)
         return machSpeeds[gPlayerAvatar.bikeFrameCounter];
     else if (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_ACRO_BIKE)
         return PLAYER_SPEED_FASTER;
@@ -1347,7 +1385,7 @@ void Bike_HandleBumpySlopeJump(void)
     s16 x, y;
     u8 tileBehavior;
 
-    if (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_ACRO_BIKE)
+    if ((gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_BIKE) == PLAYER_AVATAR_FLAG_ACRO_BIKE)
     {
         PlayerGetDestCoords(&x, &y);
         tileBehavior = MapGridGetMetatileBehaviorAt(x, y);

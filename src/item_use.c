@@ -297,6 +297,7 @@ void ItemUseOutOfBattle_ExpShare(u8 taskId)
 void ItemUseOutOfBattle_Bike(u8 taskId)
 {
     s16 *data = gTasks[taskId].data;
+    ConvertOldBikesToBicycle();
     s16 coordsY;
     s16 coordsX;
     u8 behavior;
@@ -319,12 +320,8 @@ void ItemUseOutOfBattle_Bike(u8 taskId)
 
 static void ItemUseOnFieldCB_Bike(u8 taskId)
 {
-    if (GetItemSecondaryId(gSpecialVar_ItemId) == STANDARD_BIKE)
-        GetOnOffBike(PLAYER_AVATAR_FLAG_MACH_BIKE | PLAYER_AVATAR_FLAG_ACRO_BIKE);
-    else if (GetItemSecondaryId(gSpecialVar_ItemId) == MACH_BIKE)
-        GetOnOffBike(PLAYER_AVATAR_FLAG_MACH_BIKE);
-    else // ACRO_BIKE
-        GetOnOffBike(PLAYER_AVATAR_FLAG_ACRO_BIKE);
+    // Unified bike: always mount in standard mode, L cycles modes.
+    GetOnOffBike(PLAYER_AVATAR_FLAG_BIKE);
 
     FollowerNPC_HandleBike();
     ScriptUnfreezeObjectEvents();

@@ -1112,6 +1112,15 @@ static void DoPlayerAvatarTransition(void)
 
     if (flags != 0)
     {
+        // Both bike flags together mean standard mode of the unified bike.
+        // Running the mach and acro transitions in sequence would leave
+        // only the acro flag, so handle it as one transition instead.
+        if ((flags & PLAYER_AVATAR_FLAG_BIKE) == PLAYER_AVATAR_FLAG_BIKE)
+        {
+            PlayerAvatarTransition_MachBike(&gObjectEvents[gPlayerAvatar.objectEventId]);
+            gPlayerAvatar.flags |= PLAYER_AVATAR_FLAG_ACRO_BIKE;
+            flags &= ~PLAYER_AVATAR_FLAG_BIKE;
+        }
         for (i = 0; i < ARRAY_COUNT(sPlayerAvatarTransitionFuncs); i++, flags >>= 1)
         {
             if (flags & 1)

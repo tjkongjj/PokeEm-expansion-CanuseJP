@@ -13940,8 +13940,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .description = COMPOUND_STRING(
             "{JPN}おりたたみの じてんしゃ\n"
-            "ランニングシューズより\n"
-            "早く はしる"),
+            "乗っている間に Lボタンで\n"
+            "通常・マッハ・ダートを切替"),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
@@ -13953,34 +13953,34 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MACH_BIKE] =
     {
-        .name = ITEM_NAME("{JPN}マッハじてんしゃ"),
+        .name = ITEM_NAME("{JPN}じてんしゃ"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "{JPN}2ばい いじょうの\n"
-            "はやさで いどう できる\n"
-            "おりたたみの じてんしゃ"),
+            "{JPN}おりたたみの じてんしゃ\n"
+            "乗っている間に Lボタンで\n"
+            "通常・マッハ・ダートを切替"),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
         .fieldUseFunc = ItemUseOutOfBattle_Bike,
-        .secondaryId = MACH_BIKE,
+        .secondaryId = STANDARD_BIKE,
         .iconPic = gItemIcon_MachBike,
         .iconPalette = gItemIconPalette_MachBike,
     },
 
     [ITEM_ACRO_BIKE] =
     {
-        .name = ITEM_NAME("{JPN}ダートじてんしゃ"),
+        .name = ITEM_NAME("{JPN}じてんしゃ"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "{JPN}ジャンプや ウイリーの\n"
-            "アクションが できる\n"
-            "おりたたみの じてんしゃ"),
+            "{JPN}おりたたみの じてんしゃ\n"
+            "乗っている間に Lボタンで\n"
+            "通常・マッハ・ダートを切替"),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
         .fieldUseFunc = ItemUseOutOfBattle_Bike,
-        .secondaryId = ACRO_BIKE,
+        .secondaryId = STANDARD_BIKE,
         .iconPic = gItemIcon_AcroBike,
         .iconPalette = gItemIconPalette_AcroBike,
     },

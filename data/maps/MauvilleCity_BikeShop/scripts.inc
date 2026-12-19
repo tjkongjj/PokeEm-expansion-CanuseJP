@@ -4,7 +4,7 @@ MauvilleCity_BikeShop_MapScripts::
 MauvilleCity_BikeShop_EventScript_Rydel::
 	lock
 	faceplayer
-	goto_if_set FLAG_RECEIVED_BIKE, MauvilleCity_BikeShop_EventScript_AskSwitchBikes
+	goto_if_set FLAG_RECEIVED_BIKE, MauvilleCity_BikeShop_EventScript_ExplainModes
 	goto_if_set FLAG_DECLINED_BIKE, MauvilleCity_BikeShop_EventScript_SkipGreeting
 	msgbox MauvilleCity_BikeShop_Text_RydelGreeting, MSGBOX_DEFAULT
 	msgbox MauvilleCity_BikeShop_Text_DidYouComeFromFarAway, MSGBOX_YESNO
@@ -18,15 +18,6 @@ MauvilleCity_BikeShop_EventScript_SkipGreeting::
 	goto_if_eq VAR_RESULT, NO, MauvilleCity_BikeShop_EventScript_NotFar
 	end
 
-MauvilleCity_BikeShop_EventScript_ChooseBike::
-	message MauvilleCity_BikeShop_Text_ExplainBikesChooseWhichOne
-	waitmessage
-	multichoice 21, 8, MULTI_BIKE, TRUE
-	switch VAR_RESULT
-	case 0, MauvilleCity_BikeShop_EventScript_GetMachBike
-	case 1, MauvilleCity_BikeShop_EventScript_GetAcroBike
-	end
-
 MauvilleCity_BikeShop_EventScript_NotFar::
 	setflag FLAG_DECLINED_BIKE
 	msgbox MauvilleCity_BikeShop_Text_GuessYouDontNeedBike, MSGBOX_DEFAULT
@@ -35,66 +26,46 @@ MauvilleCity_BikeShop_EventScript_NotFar::
 
 MauvilleCity_BikeShop_EventScript_YesFar::
 	setflag FLAG_RECEIVED_BIKE
-	goto MauvilleCity_BikeShop_EventScript_ChooseBike
-	end
-
-MauvilleCity_BikeShop_EventScript_GetMachBike::
-	msgbox MauvilleCity_BikeShop_Text_ChoseMachBike, MSGBOX_DEFAULT
-	giveitem ITEM_MACH_BIKE
+	msgbox MauvilleCity_BikeShop_Text_GiveBike, MSGBOX_DEFAULT
+	giveitem ITEM_BICYCLE
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	goto MauvilleCity_BikeShop_EventScript_ComeBackToSwitchBikes
+	msgbox MauvilleCity_BikeShop_Text_ExplainModes, MSGBOX_DEFAULT
+	release
 	end
 
-MauvilleCity_BikeShop_EventScript_GetAcroBike::
-	msgbox MauvilleCity_BikeShop_Text_ChoseAcroBike, MSGBOX_DEFAULT
-	giveitem ITEM_ACRO_BIKE
-	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	goto MauvilleCity_BikeShop_EventScript_ComeBackToSwitchBikes
-	end
-
-MauvilleCity_BikeShop_EventScript_ComeBackToSwitchBikes::
-	msgbox MauvilleCity_BikeShop_Text_ComeBackToSwitchBikes, MSGBOX_DEFAULT
+@ Already received: convert any old mach/acro bike still held, hand over
+@ the unified bike if it is missing (e.g. bag was full), explain modes.
+MauvilleCity_BikeShop_EventScript_ExplainModes::
 	special SwapRegisteredBike
+	checkitem ITEM_BICYCLE
+	goto_if_eq VAR_RESULT, TRUE, MauvilleCity_BikeShop_EventScript_ExplainModesText
+	msgbox MauvilleCity_BikeShop_Text_GiveBike, MSGBOX_DEFAULT
+	giveitem ITEM_BICYCLE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+MauvilleCity_BikeShop_EventScript_ExplainModesText::
+	msgbox MauvilleCity_BikeShop_Text_ExplainModes, MSGBOX_DEFAULT
 	release
 	end
 
-MauvilleCity_BikeShop_EventScript_AskSwitchBikes::
-	msgbox MauvilleCity_BikeShop_Text_WantToSwitchBikes, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, YES, MauvilleCity_BikeShop_EventScript_SwitchBikes
-	goto_if_eq VAR_RESULT, NO, MauvilleCity_BikeShop_EventScript_KeepBike
-	end
+MauvilleCity_BikeShop_Text_RydelGreeting:
+	.string "……おや? こりゃまた ずいぶん\n元気そうな お客さんが 来たのう!\pわたしは 人呼んで ミスターカゼノ\nこの サイクルショップの オーナーさ!"
+	.string "$"
 
-@ If the player does not have a bike on them Rydel assumes its stored in the PC
-MauvilleCity_BikeShop_EventScript_SwitchBikes::
-	msgbox MauvilleCity_BikeShop_Text_IllSwitchBikes, MSGBOX_DEFAULT
-	checkitem ITEM_ACRO_BIKE
-	goto_if_eq VAR_RESULT, TRUE, MauvilleCity_BikeShop_EventScript_SwitchAcroForMach
-	checkitem ITEM_MACH_BIKE
-	goto_if_eq VAR_RESULT, TRUE, MauvilleCity_BikeShop_EventScript_SwitchMachForAcro
-	msgbox MauvilleCity_BikeShop_Text_OhYourBikeIsInPC, MSGBOX_DEFAULT
-	release
-	end
+MauvilleCity_BikeShop_Text_DidYouComeFromFarAway:
+	.string "カゼノ『君の ランニングシューズ\nものすごく 汚れて いるけど\lどこか 遠くから やって来たのかい?"
+	.string "$"
 
-MauvilleCity_BikeShop_EventScript_KeepBike::
-	msgbox MauvilleCity_BikeShop_Text_HappyYouLikeIt, MSGBOX_DEFAULT
-	release
-	end
+MauvilleCity_BikeShop_Text_GuessYouDontNeedBike:
+	.string "カゼノ『そうかい?\nじゃあ わたしの 自転車は\l必要 なさそうだね"
+	.string "$"
 
-MauvilleCity_BikeShop_EventScript_SwitchAcroForMach::
-	incrementgamestat GAME_STAT_TRADED_BIKES
-	msgbox MauvilleCity_BikeShop_Text_ExchangedAcroForMach, MSGBOX_DEFAULT
-	removeitem ITEM_ACRO_BIKE
-	giveitem ITEM_MACH_BIKE
-	goto MauvilleCity_BikeShop_EventScript_ComeBackToSwitchBikes
-	end
+MauvilleCity_BikeShop_Text_GiveBike:
+	.string "カゼノ『フムフム……\pなんと ミシロタウンから はるばると!?\nすごい 遠く じゃないか?\pわたしの 自転車が あれば\n心地よい 風を 感じながら\p楽に いろんな ところへ 行けるのに!\pよーし!\n君に 自転車を あげよう!"
+	.string "$"
 
-MauvilleCity_BikeShop_EventScript_SwitchMachForAcro::
-	incrementgamestat GAME_STAT_TRADED_BIKES
-	msgbox MauvilleCity_BikeShop_Text_ExchangedMachForAcro, MSGBOX_DEFAULT
-	removeitem ITEM_MACH_BIKE
-	giveitem ITEM_ACRO_BIKE
-	goto MauvilleCity_BikeShop_EventScript_ComeBackToSwitchBikes
-	end
+MauvilleCity_BikeShop_Text_ExplainModes:
+	.string "カゼノ『この 自転車は すごいぞ!\p乗っている間に Lボタンを 押すと\n通常・マッハ・ダートの 3つの モードを\p順番に 切り替えられるんだ!\pマッハモードは 全身で 風を 感じたい ときに!\nダートモードは テクニックを 楽しみたい ときに!\p交換に 来る 必要は もうないから\n好きな モードで 走り回ってくれ!"
+	.string "$"
 
 MauvilleCity_BikeShop_EventScript_Assistant::
 	msgbox MauvilleCity_BikeShop_Text_HandbooksAreInBack, MSGBOX_NPC
@@ -176,83 +147,6 @@ MauvilleCity_BikeShop_EventScript_ExitAcroHandbook::
 	release
 	end
 
-MauvilleCity_BikeShop_Text_RydelGreeting:
-	.string "……おや? こりゃまた ずいぶん\n元気そうな お客さんが 来たのう!\pわたしは 人呼んで ミスターカゼノ\nこの サイクルショップの オーナーさ!"
-	.string ""
-	.string ""
-	.string "$"
-
-MauvilleCity_BikeShop_Text_DidYouComeFromFarAway:
-	.string "カゼノ『君の ランニングシューズ\nものすごく 汚れて いるけど\lどこか 遠くから やって来たのかい?"
-	.string ""
-	.string "$"
-
-MauvilleCity_BikeShop_Text_GuessYouDontNeedBike:
-	.string "カゼノ『そうかい?\nじゃあ わたしの 自転車は\l必要 なさそうだね"
-	.string ""
-	.string "$"
-
-MauvilleCity_BikeShop_Text_ExplainBikesChooseWhichOne:
-	.string "カゼノ『フムフム……\pなんと ミシロタウンから はるばると!?\nすごい 遠く じゃないか?\pわたしの 自転車が あれば\n心地よい 風を 感じながら\l楽に いろんな ところへ 行けるのに!\pよーし!\n君に 自転車を あげよう!\pいや ちょっと 待て!\p自転車 には 2種類の\nタイプが あるのを 忘れとった!\pそれはな……\nマッハじてんしゃと ダートじてんしゃだ!\pマッハじてんしゃは\n全身で 風を 感じたい 人に!\pダートじてんしゃは\nテクニックを 楽しみたい 人に!\pおじさん 親切 だから\n君の 好きな 方を あげちゃうよ!\pさあ! どちらを 選ぶ?"
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string "$"
-
-MauvilleCity_BikeShop_Text_ChoseMachBike:
-	.string "{PLAYER}は\nマッハじてんしゃを 選んだ!$"
-
-MauvilleCity_BikeShop_Text_ChoseAcroBike:
-	.string "{PLAYER}は\nダートじてんしゃを 選んだ!$"
-
-MauvilleCity_BikeShop_Text_ComeBackToSwitchBikes:
-	.string "カゼノ『もしも 別の タイプと\n交換 したくなった ときには\lいつでも わたしに 声を かけてくれ!"
-	.string ""
-	.string "$"
-
-MauvilleCity_BikeShop_Text_WantToSwitchBikes:
-	.string "カゼノ『おや? 違う タイプの\n自転車に 乗り換えたく なったのかな?"
-	.string "$"
-
-MauvilleCity_BikeShop_Text_IllSwitchBikes:
-	.string "カゼノ『じゃあ 君が 今 持っている\n自転車を 交換 してあげよう!"
-	.string "$"
-
-MauvilleCity_BikeShop_Text_ExchangedMachForAcro:
-	.string "{PLAYER}は マッハじてんしゃを\nダートじてんしゃに 替えてもらった!"
-	.string "$"
-
-MauvilleCity_BikeShop_Text_ExchangedAcroForMach:
-	.string "{PLAYER}は ダートじてんしゃを\nマッハじてんしゃに 替えてもらった!"
-	.string "$"
-
-MauvilleCity_BikeShop_Text_HappyYouLikeIt:
-	.string "カゼノ『そうか そうか!\n気に入ってくれて 嬉しいぞ!"
-	.string "$"
-
-MauvilleCity_BikeShop_Text_OhYourBikeIsInPC:
-	.string "……おや?\n君に あげた 自転車 どうした?\pそうか パソコンに 預けてあるのか\pパソコンから 取り出して 持ってきたら\n交換して あげる からな!\p君の 冒険に……\n追い風が 吹くことを 祈ってるよ!"
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string ""
-	.string "$"
-
 MauvilleCity_BikeShop_Text_HandbooksAreInBack:
 	.string "僕は ここで 働き ながら\n自転車の 勉強を してるんだ\p自転車の 乗り方で\n何か 分からないことが あったら\p奥の部屋に 解説書が あるから\nそれを 読んでみると いいよ!"
 	.string ""
@@ -262,7 +156,7 @@ MauvilleCity_BikeShop_Text_HandbooksAreInBack:
 	.string "$"
 
 MauvilleCity_BikeShop_Text_MachHandbookWhichPage:
-	.string "マッハじてんしゃの\n解説書が 置いてある!\pどの ページを 読もうかな?"
+	.string "マッハモードの\n解説書が 置いてある!\pどの ページを 読もうかな?"
 	.string ""
 	.string "$"
 
@@ -277,7 +171,7 @@ MauvilleCity_BikeShop_Text_HowToRideMachBike:
 	.string "$"
 
 MauvilleCity_BikeShop_Text_HowToTurnMachBike:
-	.string "マッハじてんしゃは スピードが 速くて\n急に 止まることは できません\pだから 角を 曲がるときには\nちょっとした コツが 必要です!\p曲がりたい 角の 少し 手前で\n十字ボタンから 手を 離して\lスピードを 落として 曲がりましょう!\p……別の ページを 読みますか?"
+	.string "マッハモードは スピードが 速くて\n急に 止まることは できません\pだから 角を 曲がるときには\nちょっとした コツが 必要です!\p曲がりたい 角の 少し 手前で\n十字ボタンから 手を 離して\lスピードを 落として 曲がりましょう!\p……別の ページを 読みますか?"
 	.string ""
 	.string ""
 	.string ""
@@ -287,7 +181,7 @@ MauvilleCity_BikeShop_Text_HowToTurnMachBike:
 	.string "$"
 
 MauvilleCity_BikeShop_Text_SandySlopes:
-	.string "ホウエン地方には ところどころに\n小さな 砂の坂が あります!\pそこは 砂が 崩れやすい ために\n普通は 登ることが できませんが\pマッハじてんしゃに 乗っていれば\n登ることが できるのです!\p……別の ページを 読みますか?"
+	.string "ホウエン地方には ところどころに\n小さな 砂の坂が あります!\pそこは 砂が 崩れやすい ために\n普通は 登ることが できませんが\pマッハモードに していれば\n登ることが できるのです!\p……別の ページを 読みますか?"
 	.string ""
 	.string ""
 	.string ""
@@ -296,7 +190,7 @@ MauvilleCity_BikeShop_Text_SandySlopes:
 	.string "$"
 
 MauvilleCity_BikeShop_Text_AcroHandbookWhichPage:
-	.string "ダートじてんしゃの\n解説書が 置いてある!\pどの ページを 読もうかな?"
+	.string "ダートモードの\n解説書が 置いてある!\pどの ページを 読もうかな?"
 	.string ""
 	.string "$"
 
@@ -318,7 +212,7 @@ MauvilleCity_BikeShop_Text_BunnyHops:
 	.string "$"
 
 MauvilleCity_BikeShop_Text_Jumps:
-	.string "ダートじてんしゃに 乗っているとき\n十字ボタンと Bボタンを\l同時に 押すと ジャンプします!\p横へ 押せば 横に ジャンプ!\p後ろへ 押せば ジャンプしながら\n方向を 変えることが できます!\p……別の ページを 読みますか?"
+	.string "ダートモードに しているとき\n十字ボタンと Bボタンを\l同時に 押すと ジャンプします!\p横へ 押せば 横に ジャンプ!\p後ろへ 押せば ジャンプしながら\n方向を 変えることが できます!\p……別の ページを 読みますか?"
 	.string ""
 	.string ""
 	.string ""

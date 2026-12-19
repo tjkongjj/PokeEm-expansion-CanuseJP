@@ -225,10 +225,12 @@ void Special_BeginCyclingRoadChallenge(void)
 
 u16 GetPlayerAvatarBike(void)
 {
-    if (TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_ACRO_BIKE))
-        return 1;
-    if (TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_MACH_BIKE))
+    // Unified bike modes: 2 = mach mode (record qualifies),
+    // 1 = riding in another mode, 0 = not riding.
+    if ((TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_BIKE)) == PLAYER_AVATAR_FLAG_MACH_BIKE)
         return 2;
+    if (TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_BIKE))
+        return 1;
     return 0;
 }
 
