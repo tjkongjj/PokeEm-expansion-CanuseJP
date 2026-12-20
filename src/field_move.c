@@ -24,6 +24,11 @@ static bool32 HasBadgeForFieldMove(enum FieldMove fieldMove)
     return FlagGet(gFieldMoveInfo[fieldMove].arg + FLAG_BADGE01_GET);
 }
 
+static bool32 IsGameClear(enum FieldMove fieldMove)
+{
+    return FlagGet(FLAG_SYS_GAME_CLEAR);
+}
+
 const struct FieldMoveUnlock gFieldMoveUnlocks[FIELD_MOVE_UNLOCK_COUNT] =
 {
     [CANT_UNLOCK] =
@@ -40,6 +45,11 @@ const struct FieldMoveUnlock gFieldMoveUnlocks[FIELD_MOVE_UNLOCK_COUNT] =
     {
         .isUnlockedFunc = HasBadgeForFieldMove,
         .lockedMessage = gText_CantUseUntilNewBadge,
+    },
+    [GAME_CLEAR_UNLOCK] =
+    {
+        .isUnlockedFunc = IsGameClear,
+        .lockedMessage = gText_EmptyString2,
     },
 };
 
@@ -190,13 +200,13 @@ const struct FieldMoveInfo gFieldMoveInfo[FIELD_MOVES_COUNT] =
         .partyMsgID = PARTY_MSG_CANT_USE_HERE,
         .hideIfLocked = TRUE,
     },
-    // ゆうらん: そらをとぶと同じ解放条件で、そらをとぶの項目と並んで表示される
+    // ゆうらん: 殿堂入り後に通知なしで解禁（解禁前は項目自体を出さない）
     [FIELD_MOVE_SOARING] =
     {
         .fieldMoveFunc = SetUpFieldMove_Soaring,
-        .unlockType = BADGE_UNLOCK,
+        .unlockType = GAME_CLEAR_UNLOCK,
         .moveID = MOVE_FLY,
         .partyMsgID = PARTY_MSG_CANT_USE_HERE,
-        .arg = IS_FRLG ? FLAG_TO_BADGE(FLAG_BADGE03_GET) : FLAG_TO_BADGE(FLAG_BADGE06_GET),
+        .hideIfLocked = TRUE,
     },
 };

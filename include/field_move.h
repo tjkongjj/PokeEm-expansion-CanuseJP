@@ -15,6 +15,7 @@ enum FieldMoveUnlockType
     CANT_UNLOCK,
     ALWAYS_UNLOCKED,
     BADGE_UNLOCK,
+    GAME_CLEAR_UNLOCK,
     FIELD_MOVE_UNLOCK_COUNT
 };
 
