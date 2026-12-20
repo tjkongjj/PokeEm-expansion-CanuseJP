@@ -71,5 +71,7 @@ extern const struct Tileset gTileset_UnderwaterPrimary;
 extern const struct Tileset gTileset_ShadyForest;
 extern const struct Tileset gTileset_LugiaMovieAltar;
 extern const struct Tileset gTileset_AutumnRuins;
+extern const struct Tileset gTileset_UnderwaterSecondary;
+extern const struct Tileset gTileset_Volcano;
 
 #endif //GUARD_tilesets_H

@@ -998,6 +998,28 @@ const struct Tileset gTileset_AutumnRuins =
     .callback = NULL,
 };
 
+const struct Tileset gTileset_UnderwaterSecondary =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_UnderwaterSecondary,
+    .palettes = gTilesetPalettes_UnderwaterSecondary,
+    .metatiles = gMetatiles_UnderwaterSecondary,
+    .metatileAttributes = gMetatileAttributes_UnderwaterSecondary,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_Volcano =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Volcano,
+    .palettes = gTilesetPalettes_Volcano,
+    .metatiles = gMetatiles_Volcano,
+    .metatileAttributes = gMetatileAttributes_Volcano,
+    .callback = NULL,
+};
+
 #else
 
 // FRLG tilesets

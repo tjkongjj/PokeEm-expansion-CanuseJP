@@ -245,3 +245,9 @@ const u16 gMetatileAttributes_LugiaMovieAltar[] = INCBIN_U16("data/tilesets/seco
 
 const u16 gMetatiles_AutumnRuins[] = INCBIN_U16("data/tilesets/secondary/autumn_ruins/metatiles.bin");
 const u16 gMetatileAttributes_AutumnRuins[] = INCBIN_U16("data/tilesets/secondary/autumn_ruins/metatile_attributes.bin");
+
+const u16 gMetatiles_UnderwaterSecondary[] = INCBIN_U16("data/tilesets/secondary/underwater_secondary/metatiles.bin");
+const u16 gMetatileAttributes_UnderwaterSecondary[] = INCBIN_U16("data/tilesets/secondary/underwater_secondary/metatile_attributes.bin");
+
+const u16 gMetatiles_Volcano[] = INCBIN_U16("data/tilesets/secondary/volcano/metatiles.bin");
+const u16 gMetatileAttributes_Volcano[] = INCBIN_U16("data/tilesets/secondary/volcano/metatile_attributes.bin");
