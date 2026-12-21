@@ -1384,3 +1384,5 @@ Common_EventScript_FerryDepartIsland::
 	.include "data/maps/OldaleRuins_B2/scripts.inc"
 
 	.include "data/maps/OldaleRuins_B1/scripts.inc"
+
+	.include "data/maps/BirthIsland_Entrance/scripts.inc"

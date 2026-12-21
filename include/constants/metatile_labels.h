@@ -315,6 +315,10 @@
 #define METATILE_InsideOfTruck_ExitLight_Mid           0x210
 #define METATILE_InsideOfTruck_ExitLight_Top           0x208
 
+// gTileset_IslandHarbor
+#define METATILE_IslandHarbor_Door_Dewford  0x274
+#define METATILE_IslandHarbor_Door_Gym      0x399
+
 // gTileset_InsideShip
 #define METATILE_InsideShip_DoorIndent_Locked           0x234
 #define METATILE_InsideShip_DoorIndent_Unlocked         0x21A

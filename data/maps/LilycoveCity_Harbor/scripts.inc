@@ -107,7 +107,7 @@ LilycoveCity_Harbor_EventScript_GoToNavelRock::
 
 LilycoveCity_Harbor_EventScript_GoToBirthIsland::
 	call LilycoveCity_Harbor_EventScript_BoardFerry
-	warp MAP_BIRTH_ISLAND_HARBOR, 8, 4
+	warp MAP_BIRTH_ISLAND_HARBOR, 8, 7
 	waitstate
 	release
 	end
@@ -255,7 +255,7 @@ LilycoveCity_Harbor_EventScript_AuroraTicketFirstTime::
 LilycoveCity_Harbor_EventScript_GoToBirthIslandFirstTime::
 	closemessage
 	call LilycoveCity_Harbor_EventScript_BoardFerryWithSailor
-	warp MAP_BIRTH_ISLAND_HARBOR, 8, 4
+	warp MAP_BIRTH_ISLAND_HARBOR, 8, 7
 	waitstate
 	release
 	end

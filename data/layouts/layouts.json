@@ -5228,6 +5228,17 @@
       "border_filepath": "data/layouts/OldaleRuins_B2/border.bin",
       "blockdata_filepath": "data/layouts/OldaleRuins_B2/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BIRTH_ISLAND_ENTRANCE",
+      "name": "BirthIsland_Entrance_Layout",
+      "width": 30,
+      "height": 30,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Rustboro",
+      "border_filepath": "data/layouts/BirthIsland_Entrance/border.bin",
+      "blockdata_filepath": "data/layouts/BirthIsland_Entrance/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

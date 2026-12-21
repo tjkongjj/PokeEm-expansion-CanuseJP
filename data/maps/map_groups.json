@@ -414,7 +414,8 @@
     "NavelRock_Down10",
     "NavelRock_Down11",
     "NavelRock_Bottom",
-    "TrainerHill_Elevator"
+    "TrainerHill_Elevator",
+    "BirthIsland_Entrance"
   ],
   "gMapGroup_IndoorMiniMiniVilla": [
     "MiniMiniVilla_LocalRoom",

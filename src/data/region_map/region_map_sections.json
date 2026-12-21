@@ -1549,7 +1549,11 @@
     },
     {
       "id": "MAPSEC_BIRTH_ISLAND",
-      "name": "{JPN}たんじょうのしま"
+      "name": "{JPN}みかいのことう",
+      "x": 10,
+      "y": 8,
+      "width": 3,
+      "height": 2
     },
     {
       "id": "MAPSEC_FARAWAY_ISLAND",
