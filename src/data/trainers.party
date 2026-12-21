@@ -9009,47 +9009,50 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Altaria
-Level: 44
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Aerial Ace
-- Safeguard
-- Dragon Breath
-- Dragon Dance
+SPECIES_DELCATTY @ ITEM_SITRUS_BERRY
+Level: 76
+Ability: ABILITY_WONDER_SKIN
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
-Delcatty
-Level: 43
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Sing
-- Assist
-- Charm
-- Feint Attack
+SPECIES_ROSERADE @ ITEM_MIRACLE_SEED
+Level: 77
+Ability: ABILITY_NATURAL_CURE
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
-Roselia
-Level: 44
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Magical Leaf
-- Leech Seed
-- Giga Drain
-- Toxic
+SPECIES_ALTARIA @ ITEM_DRAGON_FANG
+Level: 77
+Ability: ABILITY_NATURAL_CURE
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
-Magneton
-Level: 41
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Supersonic
-- Thunderbolt
-- Tri Attack
-- Screech
+SPECIES_MAGNEZONE @ ITEM_MAGNET
+Level: 78
+Ability: ABILITY_ANALYTIC
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Dynamax Level: 10
+- MOVE_THUNDERBOLT
+- MOVE_FLASH_CANNON
+- MOVE_TRI_ATTACK
+- MOVE_THUNDER_WAVE
 
-Gardevoir
-Level: 45
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Double Team
-- Calm Mind
-- Psychic
-- Future Sight
+SPECIES_FLORGES @ ITEM_FAIRIUM_Z
+Level: 78
+Ability: ABILITY_FLOWER_VEIL
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_MOONBLAST
+- MOVE_PETAL_BLIZZARD
+- MOVE_WISH
+- MOVE_AROMATHERAPY
+
+SPECIES_GALLADE @ ITEM_GALLADITE
+Level: 82
+Ability: ABILITY_SHARPNESS
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_CLOSE_COMBAT
+- MOVE_PSYCHO_CUT
+- MOVE_LEAF_BLADE
+- MOVE_SWORDS_DANCE
 
 === TRAINER_BRENDAN_ROUTE_103_MUDKIP ===
 Name: ユウキ
@@ -9060,7 +9063,7 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Treecko
+SPECIES_TREECKO
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -9071,19 +9074,25 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Slugma
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SPECIES_LUCARIO @ ITEM_FIGHTINIUM_Z
+Level: 28
+Ability: ABILITY_INNER_FOCUS
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_AURA_SPHERE
+- MOVE_METAL_CLAW
+- MOVE_QUICK_ATTACK
+- MOVE_WORK_UP
 
-Wingull
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SPECIES_RUFFLET
+Level: 29
+Ability: ABILITY_KEEN_EYE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Grovyle
-Level: 20
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_GROVYLE
+Level: 32
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_BRENDAN_ROUTE_119_MUDKIP ===
 Name: ユウキ
@@ -9092,19 +9101,31 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Slugma
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_LUCARIO @ ITEM_SITRUS_BERRY
+Level: 57
+Ability: ABILITY_INNER_FOCUS
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Pelipper
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_BRAVIARY @ ITEM_SHARP_BEAK
+Level: 58
+Ability: ABILITY_SHEER_FORCE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Dynamax Level: 10
+- MOVE_BRAVE_BIRD
+- MOVE_CRUSH_CLAW
+- MOVE_ROCK_SLIDE
+- MOVE_TAILWIND
 
-Grovyle
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_AZUMARILL @ ITEM_MYSTIC_WATER
+Level: 59
+Ability: ABILITY_HUGE_POWER
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_SCEPTILE
+Level: 62
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_BRENDAN_ROUTE_103_TREECKO ===
 Name: ユウキ
@@ -9113,9 +9134,9 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Basic Trainer
 
-Torchic
+SPECIES_TORCHIC
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -9126,19 +9147,25 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Wingull
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SPECIES_LUCARIO @ ITEM_FIGHTINIUM_Z
+Level: 28
+Ability: ABILITY_INNER_FOCUS
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_AURA_SPHERE
+- MOVE_METAL_CLAW
+- MOVE_QUICK_ATTACK
+- MOVE_WORK_UP
 
-Lombre
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SPECIES_RUFFLET
+Level: 29
+Ability: ABILITY_KEEN_EYE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Combusken
-Level: 20
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_COMBUSKEN
+Level: 32
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_BRENDAN_ROUTE_119_TREECKO ===
 Name: ユウキ
@@ -9147,19 +9174,31 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Pelipper
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_LUCARIO @ ITEM_SITRUS_BERRY
+Level: 57
+Ability: ABILITY_INNER_FOCUS
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Lombre
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_BRAVIARY @ ITEM_SHARP_BEAK
+Level: 58
+Ability: ABILITY_SHEER_FORCE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Dynamax Level: 10
+- MOVE_BRAVE_BIRD
+- MOVE_CRUSH_CLAW
+- MOVE_ROCK_SLIDE
+- MOVE_TAILWIND
 
-Combusken
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_UMBREON @ ITEM_BLACK_GLASSES
+Level: 59
+Ability: ABILITY_SYNCHRONIZE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_BLAZIKEN
+Level: 62
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_BRENDAN_ROUTE_103_TORCHIC ===
 Name: ユウキ
@@ -9170,7 +9209,7 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Mudkip
+SPECIES_MUDKIP
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -9181,19 +9220,25 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Lombre
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SPECIES_LUCARIO @ ITEM_FIGHTINIUM_Z
+Level: 28
+Ability: ABILITY_INNER_FOCUS
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_AURA_SPHERE
+- MOVE_METAL_CLAW
+- MOVE_QUICK_ATTACK
+- MOVE_WORK_UP
 
-Slugma
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SPECIES_RUFFLET
+Level: 29
+Ability: ABILITY_KEEN_EYE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Marshtomp
-Level: 20
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_MARSHTOMP
+Level: 32
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_BRENDAN_ROUTE_119_TORCHIC ===
 Name: ユウキ
@@ -9202,19 +9247,31 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Lombre
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_LUCARIO @ ITEM_SITRUS_BERRY
+Level: 57
+Ability: ABILITY_INNER_FOCUS
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Slugma
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_BRAVIARY @ ITEM_SHARP_BEAK
+Level: 58
+Ability: ABILITY_SHEER_FORCE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Dynamax Level: 10
+- MOVE_BRAVE_BIRD
+- MOVE_CRUSH_CLAW
+- MOVE_ROCK_SLIDE
+- MOVE_TAILWIND
 
-Marshtomp
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_ARMAROUGE @ ITEM_CHARCOAL
+Level: 59
+Ability: ABILITY_FLASH_FIRE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_SWAMPERT
+Level: 62
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_MAY_ROUTE_103_MUDKIP ===
 Name: ハルカ
@@ -9225,7 +9282,7 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Treecko
+SPECIES_TREECKO
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -9236,19 +9293,25 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Wingull
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SPECIES_LUCARIO @ ITEM_FIGHTINIUM_Z
+Level: 28
+Ability: ABILITY_INNER_FOCUS
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_AURA_SPHERE
+- MOVE_METAL_CLAW
+- MOVE_QUICK_ATTACK
+- MOVE_WORK_UP
 
-Slugma
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SPECIES_RUFFLET
+Level: 29
+Ability: ABILITY_KEEN_EYE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Grovyle
-Level: 20
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_GROVYLE
+Level: 32
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_MAY_ROUTE_119_MUDKIP ===
 Name: ハルカ
@@ -9257,19 +9320,31 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Slugma
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_LUCARIO @ ITEM_SITRUS_BERRY
+Level: 57
+Ability: ABILITY_INNER_FOCUS
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Lombre
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_BRAVIARY @ ITEM_SHARP_BEAK
+Level: 58
+Ability: ABILITY_SHEER_FORCE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Dynamax Level: 10
+- MOVE_BRAVE_BIRD
+- MOVE_CRUSH_CLAW
+- MOVE_ROCK_SLIDE
+- MOVE_TAILWIND
 
-Grovyle
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_AZUMARILL @ ITEM_MYSTIC_WATER
+Level: 59
+Ability: ABILITY_HUGE_POWER
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_SCEPTILE
+Level: 62
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_MAY_ROUTE_103_TREECKO ===
 Name: ハルカ
@@ -9280,7 +9355,7 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Torchic
+SPECIES_TORCHIC
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -9291,19 +9366,25 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Wingull
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SPECIES_LUCARIO @ ITEM_FIGHTINIUM_Z
+Level: 28
+Ability: ABILITY_INNER_FOCUS
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_AURA_SPHERE
+- MOVE_METAL_CLAW
+- MOVE_QUICK_ATTACK
+- MOVE_WORK_UP
 
-Lombre
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SPECIES_RUFFLET
+Level: 29
+Ability: ABILITY_KEEN_EYE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Combusken
-Level: 20
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_COMBUSKEN
+Level: 32
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_MAY_ROUTE_119_TREECKO ===
 Name: ハルカ
@@ -9312,19 +9393,31 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Pelipper
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_LUCARIO @ ITEM_SITRUS_BERRY
+Level: 57
+Ability: ABILITY_INNER_FOCUS
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Lombre
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_BRAVIARY @ ITEM_SHARP_BEAK
+Level: 58
+Ability: ABILITY_SHEER_FORCE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Dynamax Level: 10
+- MOVE_BRAVE_BIRD
+- MOVE_CRUSH_CLAW
+- MOVE_ROCK_SLIDE
+- MOVE_TAILWIND
 
-Combusken
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_UMBREON @ ITEM_BLACK_GLASSES
+Level: 59
+Ability: ABILITY_SYNCHRONIZE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_BLAZIKEN
+Level: 62
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_MAY_ROUTE_103_TORCHIC ===
 Name: ハルカ
@@ -9335,7 +9428,7 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Mudkip
+SPECIES_MUDKIP
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -9346,19 +9439,25 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Lombre
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SPECIES_LUCARIO @ ITEM_FIGHTINIUM_Z
+Level: 28
+Ability: ABILITY_INNER_FOCUS
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_AURA_SPHERE
+- MOVE_METAL_CLAW
+- MOVE_QUICK_ATTACK
+- MOVE_WORK_UP
 
-Slugma
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SPECIES_RUFFLET
+Level: 29
+Ability: ABILITY_KEEN_EYE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Marshtomp
-Level: 20
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_MARSHTOMP
+Level: 32
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_MAY_ROUTE_119_TORCHIC ===
 Name: ハルカ
@@ -9367,19 +9466,31 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Lombre
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_LUCARIO @ ITEM_SITRUS_BERRY
+Level: 57
+Ability: ABILITY_INNER_FOCUS
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Slugma
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+SPECIES_BRAVIARY @ ITEM_SHARP_BEAK
+Level: 58
+Ability: ABILITY_SHEER_FORCE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+Dynamax Level: 10
+- MOVE_BRAVE_BIRD
+- MOVE_CRUSH_CLAW
+- MOVE_ROCK_SLIDE
+- MOVE_TAILWIND
 
-Marshtomp
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_ARMAROUGE @ ITEM_CHARCOAL
+Level: 59
+Ability: ABILITY_FLASH_FIRE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_SWAMPERT
+Level: 62
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_ISAAC_1 ===
 Name: セイジ
@@ -10324,15 +10435,16 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Lotad
-Level: 13
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+SPECIES_RIOLU
+Level: 18
+Ability: ABILITY_INNER_FOCUS
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Torchic
-Level: 15
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SPECIES_TORCHIC
+Level: 20
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_BRENDAN_RUSTBORO_MUDKIP ===
 Name: ユウキ
@@ -10341,15 +10453,16 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Wingull
-Level: 13
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+SPECIES_RIOLU
+Level: 18
+Ability: ABILITY_INNER_FOCUS
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Treecko
-Level: 15
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SPECIES_TREECKO
+Level: 20
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_PAXTON ===
 Name: ゴウゾウ
@@ -10447,15 +10560,16 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Slugma
-Level: 13
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+SPECIES_RIOLU
+Level: 18
+Ability: ABILITY_INNER_FOCUS
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Mudkip
-Level: 15
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SPECIES_MUDKIP
+Level: 20
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_MAY_RUSTBORO_MUDKIP ===
 Name: ハルカ
@@ -10464,15 +10578,16 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Wingull
-Level: 13
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+SPECIES_RIOLU
+Level: 18
+Ability: ABILITY_INNER_FOCUS
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Treecko
-Level: 15
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SPECIES_TREECKO
+Level: 20
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_MAXIE_MAGMA_HIDEOUT ===
 Name: マツブサ
@@ -11479,11 +11594,12 @@ Pic: Wally
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move
 
-Ralts
-Level: 16
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+SPECIES_RALTS
+Level: 28
+Ability: ABILITY_TRACE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_WALLY_VR_2 ===
 Name: ミツル
@@ -11493,47 +11609,50 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Altaria
-Level: 47
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Aerial Ace
-- Safeguard
-- Dragon Breath
-- Dragon Dance
+SPECIES_DELCATTY @ ITEM_SITRUS_BERRY
+Level: 78
+Ability: ABILITY_WONDER_SKIN
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
-Delcatty
-Level: 46
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Sing
-- Assist
-- Charm
-- Feint Attack
+SPECIES_ROSERADE @ ITEM_MIRACLE_SEED
+Level: 79
+Ability: ABILITY_NATURAL_CURE
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
-Roselia
-Level: 47
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Magical Leaf
-- Leech Seed
-- Giga Drain
-- Toxic
+SPECIES_ALTARIA @ ITEM_DRAGON_FANG
+Level: 79
+Ability: ABILITY_NATURAL_CURE
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
-Magneton
-Level: 44
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Supersonic
-- Thunderbolt
-- Tri Attack
-- Screech
+SPECIES_MAGNEZONE @ ITEM_MAGNET
+Level: 80
+Ability: ABILITY_ANALYTIC
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Dynamax Level: 10
+- MOVE_THUNDERBOLT
+- MOVE_FLASH_CANNON
+- MOVE_TRI_ATTACK
+- MOVE_THUNDER_WAVE
 
-Gardevoir
-Level: 48
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Double Team
-- Calm Mind
-- Psychic
-- Future Sight
+SPECIES_FLORGES @ ITEM_FAIRIUM_Z
+Level: 80
+Ability: ABILITY_FLOWER_VEIL
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_MOONBLAST
+- MOVE_PETAL_BLIZZARD
+- MOVE_WISH
+- MOVE_AROMATHERAPY
+
+SPECIES_GALLADE @ ITEM_GALLADITE
+Level: 84
+Ability: ABILITY_SHARPNESS
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_CLOSE_COMBAT
+- MOVE_PSYCHO_CUT
+- MOVE_LEAF_BLADE
+- MOVE_SWORDS_DANCE
 
 === TRAINER_WALLY_VR_3 ===
 Name: ミツル
@@ -11543,47 +11662,50 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Altaria
-Level: 50
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Aerial Ace
-- Safeguard
-- Dragon Breath
-- Dragon Dance
+SPECIES_DELCATTY @ ITEM_SITRUS_BERRY
+Level: 80
+Ability: ABILITY_WONDER_SKIN
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
-Delcatty
-Level: 49
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Sing
-- Assist
-- Charm
-- Feint Attack
+SPECIES_ROSERADE @ ITEM_MIRACLE_SEED
+Level: 81
+Ability: ABILITY_NATURAL_CURE
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
-Roselia
-Level: 50
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Magical Leaf
-- Leech Seed
-- Giga Drain
-- Toxic
+SPECIES_ALTARIA @ ITEM_DRAGON_FANG
+Level: 81
+Ability: ABILITY_NATURAL_CURE
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
-Magneton
-Level: 47
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Supersonic
-- Thunderbolt
-- Tri Attack
-- Screech
+SPECIES_MAGNEZONE @ ITEM_MAGNET
+Level: 82
+Ability: ABILITY_ANALYTIC
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Dynamax Level: 10
+- MOVE_THUNDERBOLT
+- MOVE_FLASH_CANNON
+- MOVE_TRI_ATTACK
+- MOVE_THUNDER_WAVE
 
-Gardevoir
-Level: 51
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Double Team
-- Calm Mind
-- Psychic
-- Future Sight
+SPECIES_FLORGES @ ITEM_FAIRIUM_Z
+Level: 82
+Ability: ABILITY_FLOWER_VEIL
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_MOONBLAST
+- MOVE_PETAL_BLIZZARD
+- MOVE_WISH
+- MOVE_AROMATHERAPY
+
+SPECIES_GALLADE @ ITEM_GALLADITE
+Level: 85
+Ability: ABILITY_SHARPNESS
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- MOVE_CLOSE_COMBAT
+- MOVE_PSYCHO_CUT
+- MOVE_LEAF_BLADE
+- MOVE_SWORDS_DANCE
 
 === TRAINER_WALLY_VR_4 ===
 Name: ミツル
@@ -11593,47 +11715,50 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Altaria
-Level: 53
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Aerial Ace
-- Safeguard
-- Dragon Breath
-- Dragon Dance
+SPECIES_DELCATTY @ ITEM_SITRUS_BERRY
+Level: 82
+Ability: ABILITY_WONDER_SKIN
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 
-Delcatty
-Level: 52
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Sing
-- Assist
-- Charm
-- Feint Attack
+SPECIES_ROSERADE @ ITEM_MIRACLE_SEED
+Level: 83
+Ability: ABILITY_NATURAL_CURE
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 
-Roselia
-Level: 53
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Magical Leaf
-- Leech Seed
-- Giga Drain
-- Toxic
+SPECIES_ALTARIA @ ITEM_DRAGON_FANG
+Level: 83
+Ability: ABILITY_NATURAL_CURE
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 
-Magneton
-Level: 50
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Supersonic
-- Thunderbolt
-- Tri Attack
-- Screech
+SPECIES_MAGNEZONE @ ITEM_MAGNET
+Level: 84
+Ability: ABILITY_ANALYTIC
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+Dynamax Level: 10
+- MOVE_THUNDERBOLT
+- MOVE_FLASH_CANNON
+- MOVE_TRI_ATTACK
+- MOVE_THUNDER_WAVE
 
-Gardevoir
-Level: 54
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Double Team
-- Calm Mind
-- Psychic
-- Future Sight
+SPECIES_FLORGES @ ITEM_FAIRIUM_Z
+Level: 84
+Ability: ABILITY_FLOWER_VEIL
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+- MOVE_MOONBLAST
+- MOVE_PETAL_BLIZZARD
+- MOVE_WISH
+- MOVE_AROMATHERAPY
+
+SPECIES_GALLADE @ ITEM_GALLADITE
+Level: 86
+Ability: ABILITY_SHARPNESS
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+- MOVE_CLOSE_COMBAT
+- MOVE_PSYCHO_CUT
+- MOVE_LEAF_BLADE
+- MOVE_SWORDS_DANCE
 
 === TRAINER_WALLY_VR_5 ===
 Name: ミツル
@@ -11643,47 +11768,50 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Altaria
-Level: 56
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Aerial Ace
-- Safeguard
-- Dragon Breath
-- Dragon Dance
+SPECIES_DELCATTY @ ITEM_SITRUS_BERRY
+Level: 84
+Ability: ABILITY_WONDER_SKIN
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
-Delcatty
-Level: 55
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Sing
-- Assist
-- Charm
-- Feint Attack
+SPECIES_ROSERADE @ ITEM_MIRACLE_SEED
+Level: 85
+Ability: ABILITY_NATURAL_CURE
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
-Roselia
-Level: 56
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Magical Leaf
-- Leech Seed
-- Giga Drain
-- Toxic
+SPECIES_ALTARIA @ ITEM_DRAGON_FANG
+Level: 85
+Ability: ABILITY_NATURAL_CURE
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
-Magneton
-Level: 53
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Supersonic
-- Thunderbolt
-- Tri Attack
-- Screech
+SPECIES_MAGNEZONE @ ITEM_MAGNET
+Level: 86
+Ability: ABILITY_ANALYTIC
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Dynamax Level: 10
+- MOVE_THUNDERBOLT
+- MOVE_FLASH_CANNON
+- MOVE_TRI_ATTACK
+- MOVE_THUNDER_WAVE
 
-Gardevoir
-Level: 57
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Double Team
-- Calm Mind
-- Psychic
-- Future Sight
+SPECIES_FLORGES @ ITEM_FAIRIUM_Z
+Level: 86
+Ability: ABILITY_FLOWER_VEIL
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_MOONBLAST
+- MOVE_PETAL_BLIZZARD
+- MOVE_WISH
+- MOVE_AROMATHERAPY
+
+SPECIES_GALLADE @ ITEM_GALLADITE
+Level: 88
+Ability: ABILITY_SHARPNESS
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_CLOSE_COMBAT
+- MOVE_PSYCHO_CUT
+- MOVE_LEAF_BLADE
+- MOVE_SWORDS_DANCE
 
 === TRAINER_BRENDAN_LILYCOVE_MUDKIP ===
 Name: ユウキ
@@ -11691,24 +11819,33 @@ Class: Rival
 Pic: Brendan
 Gender: Male
 Music: Male
+Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Tropius
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_LUCARIO @ ITEM_SITRUS_BERRY
+Level: 67
+Ability: ABILITY_INNER_FOCUS
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Slugma
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_BRAVIARY @ ITEM_SHARP_BEAK
+Level: 68
+Ability: ABILITY_SHEER_FORCE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Pelipper
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_AZUMARILL @ ITEM_MYSTIC_WATER
+Level: 68
+Ability: ABILITY_HUGE_POWER
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Grovyle
-Level: 34
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+SPECIES_EXCADRILL @ ITEM_SOFT_SAND
+Level: 69
+Ability: ABILITY_MOLD_BREAKER
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_SCEPTILE @ ITEM_SCEPTILITE
+Level: 72
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_BRENDAN_LILYCOVE_TREECKO ===
 Name: ユウキ
@@ -11716,24 +11853,33 @@ Class: Rival
 Pic: Brendan
 Gender: Male
 Music: Male
+Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Tropius
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_LUCARIO @ ITEM_SITRUS_BERRY
+Level: 67
+Ability: ABILITY_INNER_FOCUS
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Pelipper
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_BRAVIARY @ ITEM_SHARP_BEAK
+Level: 68
+Ability: ABILITY_SHEER_FORCE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Ludicolo
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_UMBREON @ ITEM_BLACK_GLASSES
+Level: 68
+Ability: ABILITY_SYNCHRONIZE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Combusken
-Level: 34
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+SPECIES_EXCADRILL @ ITEM_SOFT_SAND
+Level: 69
+Ability: ABILITY_MOLD_BREAKER
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_BLAZIKEN @ ITEM_BLAZIKENITE
+Level: 72
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_BRENDAN_LILYCOVE_TORCHIC ===
 Name: ユウキ
@@ -11741,24 +11887,33 @@ Class: Rival
 Pic: Brendan
 Gender: Male
 Music: Male
+Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Tropius
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_LUCARIO @ ITEM_SITRUS_BERRY
+Level: 67
+Ability: ABILITY_INNER_FOCUS
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Ludicolo
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_BRAVIARY @ ITEM_SHARP_BEAK
+Level: 68
+Ability: ABILITY_SHEER_FORCE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Slugma
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_ARMAROUGE @ ITEM_CHARCOAL
+Level: 68
+Ability: ABILITY_FLASH_FIRE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Marshtomp
-Level: 34
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+SPECIES_EXCADRILL @ ITEM_SOFT_SAND
+Level: 69
+Ability: ABILITY_MOLD_BREAKER
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_SWAMPERT @ ITEM_SWAMPERTITE
+Level: 72
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_MAY_LILYCOVE_MUDKIP ===
 Name: ハルカ
@@ -11766,24 +11921,33 @@ Class: Rival
 Pic: May
 Gender: Female
 Music: Female
+Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Tropius
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_LUCARIO @ ITEM_SITRUS_BERRY
+Level: 67
+Ability: ABILITY_INNER_FOCUS
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Slugma
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_BRAVIARY @ ITEM_SHARP_BEAK
+Level: 68
+Ability: ABILITY_SHEER_FORCE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Pelipper
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_AZUMARILL @ ITEM_MYSTIC_WATER
+Level: 68
+Ability: ABILITY_HUGE_POWER
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Grovyle
-Level: 34
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+SPECIES_EXCADRILL @ ITEM_SOFT_SAND
+Level: 69
+Ability: ABILITY_MOLD_BREAKER
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_SCEPTILE @ ITEM_SCEPTILITE
+Level: 72
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_MAY_LILYCOVE_TREECKO ===
 Name: ハルカ
@@ -11791,24 +11955,33 @@ Class: Rival
 Pic: May
 Gender: Female
 Music: Female
+Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Tropius
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_LUCARIO @ ITEM_SITRUS_BERRY
+Level: 67
+Ability: ABILITY_INNER_FOCUS
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Pelipper
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_BRAVIARY @ ITEM_SHARP_BEAK
+Level: 68
+Ability: ABILITY_SHEER_FORCE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Ludicolo
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_UMBREON @ ITEM_BLACK_GLASSES
+Level: 68
+Ability: ABILITY_SYNCHRONIZE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Combusken
-Level: 34
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+SPECIES_EXCADRILL @ ITEM_SOFT_SAND
+Level: 69
+Ability: ABILITY_MOLD_BREAKER
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_BLAZIKEN @ ITEM_BLAZIKENITE
+Level: 72
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_MAY_LILYCOVE_TORCHIC ===
 Name: ハルカ
@@ -11816,24 +11989,33 @@ Class: Rival
 Pic: May
 Gender: Female
 Music: Female
+Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Tropius
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_LUCARIO @ ITEM_SITRUS_BERRY
+Level: 67
+Ability: ABILITY_INNER_FOCUS
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Ludicolo
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_BRAVIARY @ ITEM_SHARP_BEAK
+Level: 68
+Ability: ABILITY_SHEER_FORCE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Slugma
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+SPECIES_ARMAROUGE @ ITEM_CHARCOAL
+Level: 68
+Ability: ABILITY_FLASH_FIRE
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Marshtomp
-Level: 34
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+SPECIES_EXCADRILL @ ITEM_SOFT_SAND
+Level: 69
+Ability: ABILITY_MOLD_BREAKER
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SPECIES_SWAMPERT @ ITEM_SWAMPERTITE
+Level: 72
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_JONAH ===
 Name: ヨシノリ
@@ -13471,15 +13653,16 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Lotad
-Level: 13
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+SPECIES_RIOLU
+Level: 18
+Ability: ABILITY_INNER_FOCUS
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Torchic
-Level: 15
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SPECIES_TORCHIC
+Level: 20
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_MAY_RUSTBORO_TORCHIC ===
 Name: ハルカ
@@ -13488,15 +13671,16 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Try To Faint / Ace Pokemon
 
-Torkoal
-Level: 13
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+SPECIES_RIOLU
+Level: 18
+Ability: ABILITY_INNER_FOCUS
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
-Mudkip
-Level: 15
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+SPECIES_MUDKIP
+Level: 20
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 
 === TRAINER_ROXANNE_2 ===
 Name: ツツジ
