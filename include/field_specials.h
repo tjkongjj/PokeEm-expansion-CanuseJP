@@ -15,6 +15,8 @@ void UpdateTrainerFansAfterLinkBattle(void);
 void IncrementBirthIslandRockStepCount(void);
 bool8 AbnormalWeatherHasExpired(void);
 bool32 IsCurrentMapAbnormalWeatherLocation(void);
+void EnsurePostHoFLegendaryCaveLocations(void);
+void ResetPostHoFLegendaryCaveLocations(void);
 bool8 ShouldDoBrailleRegicePuzzle(void);
 bool32 ShouldDoWallyCall(void);
 bool32 ShouldDoScottFortreeCall(void);

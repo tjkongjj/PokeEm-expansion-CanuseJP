@@ -159,6 +159,7 @@ Route119_WeatherInstitute_2F_EventScript_TryStartAbnormalWeather::
 	end
 
 Route119_WeatherInstitute_2F_EventScript_LegendaryCavesPostHoF::
+	special GetPostHoFLegendaryCaveMapNames
 	msgbox Route119_WeatherInstitute_2F_Text_LegendaryCavesPostHoF, MSGBOX_DEFAULT
 	release
 	end
@@ -349,4 +350,4 @@ Route119_WeatherInstitute_2F_Text_NoAbnormalWeather:
 	.string "異常 気象は\nもう 観測 されなく なりました\pたまに 雨が 降っても\nそれは 恵みの雨と 言えるでしょう!$"
 
 Route119_WeatherInstitute_2F_Text_LegendaryCavesPostHoF:
-	.string "グラードンは 114ばんどうろの\nりくのどうくつに\pカイオーガは 105ばんすいどうの\nうみのどうくつに いるようです$"
+	.string "現在 {STR_VAR_1}で\n日照りが 発生 しています!\p{STR_VAR_2}では\n激しい 大雨が 降っています!$"

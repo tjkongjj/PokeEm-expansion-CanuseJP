@@ -506,6 +506,8 @@ gSpecials::
 	def_special DoDomeConfetti
 	def_special CreateAbnormalWeatherEvent
 	def_special GetAbnormalWeatherMapNameAndType
+	def_special EnsurePostHoFLegendaryCaveLocations
+	def_special GetPostHoFLegendaryCaveMapNames
 	def_special GetMartEmployeeObjectEventId
 	def_special SaveForBattleTowerLink, waitstate=1
 	def_special Unused_SetWeatherSunny

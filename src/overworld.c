@@ -484,7 +484,9 @@ static void Overworld_ResetStateAfterWhiteOut(void)
     if (VarGet(VAR_SHOULD_END_ABNORMAL_WEATHER) == 1)
     {
         VarSet(VAR_SHOULD_END_ABNORMAL_WEATHER, 0);
-        VarSet(VAR_ABNORMAL_WEATHER_LOCATION, ABNORMAL_WEATHER_NONE);
+        // Post-Hall of Fame cave locations last the whole day.
+        if (!FlagGet(FLAG_SYS_GAME_CLEAR))
+            VarSet(VAR_ABNORMAL_WEATHER_LOCATION, ABNORMAL_WEATHER_NONE);
     }
     FollowerNPC_TryRemoveFollowerOnWhiteOut();
 }

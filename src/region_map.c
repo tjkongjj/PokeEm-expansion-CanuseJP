@@ -474,7 +474,15 @@ static mapsec_u16_t GetTerraOrMarineCaveMapSecId(void)
 {
     s16 idx;
 
-    idx = VarGet(VAR_ABNORMAL_WEATHER_LOCATION) - 1;
+    // Inside Marine Cave post-Hall of Fame, report Kyogre's cave route.
+    if (FlagGet(FLAG_SYS_GAME_CLEAR)
+        && (gMapHeader.regionMapSectionId == MAPSEC_MARINE_CAVE
+            || gMapHeader.regionMapSectionId == MAPSEC_UNDERWATER_MARINE_CAVE)
+        && VarGet(VAR_KYOGRE_CAVE_LOCATION) >= MARINE_CAVE_LOCATIONS_START
+        && VarGet(VAR_KYOGRE_CAVE_LOCATION) <= ABNORMAL_WEATHER_LOCATIONS)
+        idx = VarGet(VAR_KYOGRE_CAVE_LOCATION) - 1;
+    else
+        idx = VarGet(VAR_ABNORMAL_WEATHER_LOCATION) - 1;
 
     if (idx < 0 || idx > ABNORMAL_WEATHER_LOCATIONS - 1)
         idx = 0;
@@ -486,7 +494,9 @@ static void GetMarineCaveCoords(u16 *x, u16 *y)
 {
     u16 idx;
 
-    idx = VarGet(VAR_ABNORMAL_WEATHER_LOCATION);
+    idx = VarGet(VAR_KYOGRE_CAVE_LOCATION);
+    if (idx < MARINE_CAVE_LOCATIONS_START || idx > ABNORMAL_WEATHER_LOCATIONS)
+        idx = VarGet(VAR_ABNORMAL_WEATHER_LOCATION);
     if (idx < MARINE_CAVE_LOCATIONS_START || idx > ABNORMAL_WEATHER_LOCATIONS)
     {
         idx = MARINE_CAVE_LOCATIONS_START;

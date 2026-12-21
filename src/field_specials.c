@@ -3501,16 +3501,94 @@ bool8 IsDestinationBoxFull(void)
     return FALSE;
 }
 
+// Post-Hall of Fame, Groudon and Kyogre each respawn daily at an
+// independently random vanilla cave location. Groudon's location is
+// kept in VAR_ABNORMAL_WEATHER_LOCATION (Terra Cave range) and
+// Kyogre's in VAR_KYOGRE_CAVE_LOCATION (Marine Cave range). Locations
+// are cleared on day change (ResetPostHoFLegendaryCaveLocations) and
+// re-rolled lazily here, which also self-heals existing saves.
+void EnsurePostHoFLegendaryCaveLocations(void)
+{
+    u16 groudonLocation;
+    u16 kyogreLocation;
+
+    if (!FlagGet(FLAG_SYS_GAME_CLEAR))
+    {
+        // Pre-Hall of Fame the single vanilla event lives in
+        // VAR_ABNORMAL_WEATHER_LOCATION; mirror a Marine Cave event
+        // into VAR_KYOGRE_CAVE_LOCATION so route scripts can check
+        // one var per species in both eras.
+        u16 location = VarGet(VAR_ABNORMAL_WEATHER_LOCATION);
+        if (location >= MARINE_CAVE_LOCATIONS_START
+            && location < MARINE_CAVE_LOCATIONS_START + MARINE_CAVE_LOCATIONS)
+            VarSet(VAR_KYOGRE_CAVE_LOCATION, location);
+        else
+            VarSet(VAR_KYOGRE_CAVE_LOCATION, ABNORMAL_WEATHER_NONE);
+        return;
+    }
+
+    groudonLocation = VarGet(VAR_ABNORMAL_WEATHER_LOCATION);
+    if (groudonLocation < TERRA_CAVE_LOCATIONS_START
+        || groudonLocation >= TERRA_CAVE_LOCATIONS_START + TERRA_CAVE_LOCATIONS)
+        VarSet(VAR_ABNORMAL_WEATHER_LOCATION,
+               (Random() % TERRA_CAVE_LOCATIONS) + TERRA_CAVE_LOCATIONS_START);
+
+    kyogreLocation = VarGet(VAR_KYOGRE_CAVE_LOCATION);
+    if (kyogreLocation < MARINE_CAVE_LOCATIONS_START
+        || kyogreLocation >= MARINE_CAVE_LOCATIONS_START + MARINE_CAVE_LOCATIONS)
+        VarSet(VAR_KYOGRE_CAVE_LOCATION,
+               (Random() % MARINE_CAVE_LOCATIONS) + MARINE_CAVE_LOCATIONS_START);
+
+    VarSet(VAR_ABNORMAL_WEATHER_STEP_COUNTER, 0);
+}
+
+void ResetPostHoFLegendaryCaveLocations(void)
+{
+    // Leave a pre-Hall of Fame vanilla event untouched.
+    if (!FlagGet(FLAG_SYS_GAME_CLEAR))
+        return;
+    VarSet(VAR_ABNORMAL_WEATHER_LOCATION, ABNORMAL_WEATHER_NONE);
+    VarSet(VAR_KYOGRE_CAVE_LOCATION, ABNORMAL_WEATHER_NONE);
+    VarSet(VAR_ABNORMAL_WEATHER_STEP_COUNTER, 0);
+}
+
+// Saves Groudon's cave map name in gStringVar1 and Kyogre's in
+// gStringVar2 for the Weather Institute guidance.
+void GetPostHoFLegendaryCaveMapNames(void)
+{
+    static const u8 sAbnormalWeatherMapNumbers[] = {
+        MAP_NUM(MAP_ROUTE114),
+        MAP_NUM(MAP_ROUTE114),
+        MAP_NUM(MAP_ROUTE115),
+        MAP_NUM(MAP_ROUTE115),
+        MAP_NUM(MAP_ROUTE116),
+        MAP_NUM(MAP_ROUTE116),
+        MAP_NUM(MAP_ROUTE118),
+        MAP_NUM(MAP_ROUTE118),
+        MAP_NUM(MAP_ROUTE105),
+        MAP_NUM(MAP_ROUTE105),
+        MAP_NUM(MAP_ROUTE125),
+        MAP_NUM(MAP_ROUTE125),
+        MAP_NUM(MAP_ROUTE127),
+        MAP_NUM(MAP_ROUTE127),
+        MAP_NUM(MAP_ROUTE129),
+        MAP_NUM(MAP_ROUTE129)
+    };
+
+    EnsurePostHoFLegendaryCaveLocations();
+    GetMapName(gStringVar1, sAbnormalWeatherMapNumbers[VarGet(VAR_ABNORMAL_WEATHER_LOCATION) - 1], 0);
+    GetMapName(gStringVar2, sAbnormalWeatherMapNumbers[VarGet(VAR_KYOGRE_CAVE_LOCATION) - 1], 0);
+}
+
 void CreateAbnormalWeatherEvent(void)
 {
     u16 randomValue;
 
-    // Post-Hall of Fame both caves are fixed (Route 114 / Route 105)
-    // and Groudon/Kyogre respawn daily, so no random event is created.
+    // Post-Hall of Fame both caves respawn daily at random vanilla
+    // locations; there is no single either/or event to create.
     if (FlagGet(FLAG_SYS_GAME_CLEAR))
     {
-        VarSet(VAR_ABNORMAL_WEATHER_LOCATION, ABNORMAL_WEATHER_NONE);
-        VarSet(VAR_ABNORMAL_WEATHER_STEP_COUNTER, 0);
+        EnsurePostHoFLegendaryCaveLocations();
         return;
     }
 
@@ -3592,12 +3670,25 @@ bool32 IsCurrentMapAbnormalWeatherLocation(void)
         MAP_NUM(MAP_ROUTE129)
     };
     u16 abnormalWeather = VarGet(VAR_ABNORMAL_WEATHER_LOCATION);
+    u16 kyogreLocation = VarGet(VAR_KYOGRE_CAVE_LOCATION);
 
-    if (abnormalWeather == ABNORMAL_WEATHER_NONE || abnormalWeather > ABNORMAL_WEATHER_LOCATIONS)
+    if (gSaveBlock1Ptr->location.mapGroup != 0)
         return FALSE;
 
-    return gSaveBlock1Ptr->location.mapGroup == 0
-        && gSaveBlock1Ptr->location.mapNum == sAbnormalWeatherMapNumbers[abnormalWeather - 1];
+    if (abnormalWeather != ABNORMAL_WEATHER_NONE
+        && abnormalWeather <= ABNORMAL_WEATHER_LOCATIONS
+        && !FlagGet(FLAG_DAILY_GROUDON_DONE)
+        && gSaveBlock1Ptr->location.mapNum == sAbnormalWeatherMapNumbers[abnormalWeather - 1])
+        return TRUE;
+
+    if (FlagGet(FLAG_SYS_GAME_CLEAR)
+        && kyogreLocation >= MARINE_CAVE_LOCATIONS_START
+        && kyogreLocation <= ABNORMAL_WEATHER_LOCATIONS
+        && !FlagGet(FLAG_DAILY_KYOGRE_DONE)
+        && gSaveBlock1Ptr->location.mapNum == sAbnormalWeatherMapNumbers[kyogreLocation - 1])
+        return TRUE;
+
+    return FALSE;
 }
 
 bool8 AbnormalWeatherHasExpired(void)
@@ -3625,6 +3716,10 @@ bool8 AbnormalWeatherHasExpired(void)
 
     u16 steps = VarGet(VAR_ABNORMAL_WEATHER_STEP_COUNTER);
     u16 abnormalWeather = VarGet(VAR_ABNORMAL_WEATHER_LOCATION);
+
+    // Post-Hall of Fame locations last the whole day.
+    if (FlagGet(FLAG_SYS_GAME_CLEAR))
+        return FALSE;
 
     if (abnormalWeather == ABNORMAL_WEATHER_NONE)
         return FALSE;

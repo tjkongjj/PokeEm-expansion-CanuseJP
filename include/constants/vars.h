@@ -228,6 +228,7 @@
 #define VAR_TRICK_HOUSE_PUZZLE_7_STATE_2                 0x40B6 // Leftover from RS, never set
 #define VAR_SLATEPORT_FAN_CLUB_STATE                     0x40B7
 #define VAR_UNUSED_0x40B8                                0x40B8 // Unused Var
+#define VAR_KYOGRE_CAVE_LOCATION                         VAR_UNUSED_0x40B8 // Post-HoF Kyogre cave location (ABNORMAL_WEATHER_ROUTE_105_NORTH..129_EAST)
 #define VAR_MT_PYRE_STATE                                0x40B9
 #define VAR_NEW_MAUVILLE_STATE                           0x40BA
 #define VAR_UNUSED_0x40BB                                0x40BB // Unused Var

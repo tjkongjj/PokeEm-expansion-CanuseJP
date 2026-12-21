@@ -5,10 +5,10 @@ Route105_MapScripts::
 	.byte 0
 
 Route105_OnLoad:
+	special EnsurePostHoFLegendaryCaveLocations
 	call_if_unset FLAG_REGI_DOORS_OPENED, Route105_CloseRegiEntrance
-	call_if_set FLAG_SYS_GAME_CLEAR, AbnormalWeather_EventScript_PlaceTilesRoute105North
-	call_if_eq VAR_ABNORMAL_WEATHER_LOCATION, ABNORMAL_WEATHER_ROUTE_105_NORTH, AbnormalWeather_EventScript_PlaceTilesRoute105North
-	call_if_eq VAR_ABNORMAL_WEATHER_LOCATION, ABNORMAL_WEATHER_ROUTE_105_SOUTH, AbnormalWeather_EventScript_PlaceTilesRoute105South
+	call_if_eq VAR_KYOGRE_CAVE_LOCATION, ABNORMAL_WEATHER_ROUTE_105_NORTH, AbnormalWeather_EventScript_TryPlaceTilesRoute105North
+	call_if_eq VAR_KYOGRE_CAVE_LOCATION, ABNORMAL_WEATHER_ROUTE_105_SOUTH, AbnormalWeather_EventScript_TryPlaceTilesRoute105South
 	end
 
 Route105_CloseRegiEntrance::
@@ -17,9 +17,10 @@ Route105_CloseRegiEntrance::
 	return
 
 Route105_OnTransition:
+	special EnsurePostHoFLegendaryCaveLocations
 	call_if_eq VAR_SHOULD_END_ABNORMAL_WEATHER, 1, AbnormalWeather_EventScript_HideMapNamePopup
-	call_if_eq VAR_ABNORMAL_WEATHER_LOCATION, ABNORMAL_WEATHER_ROUTE_105_NORTH, AbnormalWeather_StartKyogreWeather
-	call_if_eq VAR_ABNORMAL_WEATHER_LOCATION, ABNORMAL_WEATHER_ROUTE_105_SOUTH, AbnormalWeather_StartKyogreWeather
+	call_if_eq VAR_KYOGRE_CAVE_LOCATION, ABNORMAL_WEATHER_ROUTE_105_NORTH, AbnormalWeather_TryStartKyogreWeather
+	call_if_eq VAR_KYOGRE_CAVE_LOCATION, ABNORMAL_WEATHER_ROUTE_105_SOUTH, AbnormalWeather_TryStartKyogreWeather
 	end
 
 Route105_OnFrame:

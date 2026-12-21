@@ -158,6 +158,78 @@ AbnormalWeather_EventScript_PlaceTilesRoute129East::
 	setmetatile 43, 22, METATILE_General_RoughWater, FALSE
 	return
 
+AbnormalWeather_EventScript_TryPlaceTilesRoute114North::
+	call_if_unset FLAG_DAILY_GROUDON_DONE, AbnormalWeather_EventScript_PlaceTilesRoute114North
+	return
+
+AbnormalWeather_EventScript_TryPlaceTilesRoute114South::
+	call_if_unset FLAG_DAILY_GROUDON_DONE, AbnormalWeather_EventScript_PlaceTilesRoute114South
+	return
+
+AbnormalWeather_EventScript_TryPlaceTilesRoute115West::
+	call_if_unset FLAG_DAILY_GROUDON_DONE, AbnormalWeather_EventScript_PlaceTilesRoute115West
+	return
+
+AbnormalWeather_EventScript_TryPlaceTilesRoute115East::
+	call_if_unset FLAG_DAILY_GROUDON_DONE, AbnormalWeather_EventScript_PlaceTilesRoute115East
+	return
+
+AbnormalWeather_EventScript_TryPlaceTilesRoute116North::
+	call_if_unset FLAG_DAILY_GROUDON_DONE, AbnormalWeather_EventScript_PlaceTilesRoute116North
+	return
+
+AbnormalWeather_EventScript_TryPlaceTilesRoute116South::
+	call_if_unset FLAG_DAILY_GROUDON_DONE, AbnormalWeather_EventScript_PlaceTilesRoute116South
+	return
+
+AbnormalWeather_EventScript_TryPlaceTilesRoute118East::
+	call_if_unset FLAG_DAILY_GROUDON_DONE, AbnormalWeather_EventScript_PlaceTilesRoute118East
+	return
+
+AbnormalWeather_EventScript_TryPlaceTilesRoute118West::
+	call_if_unset FLAG_DAILY_GROUDON_DONE, AbnormalWeather_EventScript_PlaceTilesRoute118West
+	return
+
+AbnormalWeather_EventScript_TryPlaceTilesRoute105North::
+	call_if_unset FLAG_DAILY_KYOGRE_DONE, AbnormalWeather_EventScript_PlaceTilesRoute105North
+	return
+
+AbnormalWeather_EventScript_TryPlaceTilesRoute105South::
+	call_if_unset FLAG_DAILY_KYOGRE_DONE, AbnormalWeather_EventScript_PlaceTilesRoute105South
+	return
+
+AbnormalWeather_EventScript_TryPlaceTilesRoute125West::
+	call_if_unset FLAG_DAILY_KYOGRE_DONE, AbnormalWeather_EventScript_PlaceTilesRoute125West
+	return
+
+AbnormalWeather_EventScript_TryPlaceTilesRoute125East::
+	call_if_unset FLAG_DAILY_KYOGRE_DONE, AbnormalWeather_EventScript_PlaceTilesRoute125East
+	return
+
+AbnormalWeather_EventScript_TryPlaceTilesRoute127North::
+	call_if_unset FLAG_DAILY_KYOGRE_DONE, AbnormalWeather_EventScript_PlaceTilesRoute127North
+	return
+
+AbnormalWeather_EventScript_TryPlaceTilesRoute127South::
+	call_if_unset FLAG_DAILY_KYOGRE_DONE, AbnormalWeather_EventScript_PlaceTilesRoute127South
+	return
+
+AbnormalWeather_EventScript_TryPlaceTilesRoute129West::
+	call_if_unset FLAG_DAILY_KYOGRE_DONE, AbnormalWeather_EventScript_PlaceTilesRoute129West
+	return
+
+AbnormalWeather_EventScript_TryPlaceTilesRoute129East::
+	call_if_unset FLAG_DAILY_KYOGRE_DONE, AbnormalWeather_EventScript_PlaceTilesRoute129East
+	return
+
+AbnormalWeather_TryStartGroudonWeather::
+	call_if_unset FLAG_DAILY_GROUDON_DONE, AbnormalWeather_StartGroudonWeather
+	return
+
+AbnormalWeather_TryStartKyogreWeather::
+	call_if_unset FLAG_DAILY_KYOGRE_DONE, AbnormalWeather_StartKyogreWeather
+	return
+
 AbnormalWeather_EventScript_HideMapNamePopup::
 	setflag FLAG_HIDE_MAP_NAME_POPUP
 	return
@@ -179,7 +251,6 @@ AbnormalWeather_EventScript_EndEventAndCleanup_1::
 
 AbnormalWeather_EventScript_ClearAbnormalWeatherPostHoF::
 	lockall
-	setvar VAR_ABNORMAL_WEATHER_LOCATION, ABNORMAL_WEATHER_NONE
 	setvar VAR_SHOULD_END_ABNORMAL_WEATHER, 0
 	clearflag FLAG_HIDE_MAP_NAME_POPUP
 	releaseall
@@ -390,7 +461,8 @@ AbnormalWeather_EventScript_CleanupRoute129East::
 	return
 
 AbnormalWeather_Underwater_SetupEscapeWarp::
-	switch VAR_ABNORMAL_WEATHER_LOCATION
+	special EnsurePostHoFLegendaryCaveLocations
+	switch VAR_KYOGRE_CAVE_LOCATION
 	case ABNORMAL_WEATHER_ROUTE_105_NORTH, AbnormalWeather_Underwater_SetupEscapeWarpRoute105North
 	case ABNORMAL_WEATHER_ROUTE_105_SOUTH, AbnormalWeather_Underwater_SetupEscapeWarpRoute105South
 	case ABNORMAL_WEATHER_ROUTE_125_WEST, AbnormalWeather_Underwater_SetupEscapeWarpRoute125West
