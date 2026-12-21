@@ -25,7 +25,21 @@ SkyPillar_Top_EventScript_SetCleanLayout::
 	return
 
 SkyPillar_Top_EventScript_TryShowRayquaza::
+	call_if_set FLAG_SYS_GAME_CLEAR, SkyPillar_Top_EventScript_TryShowRayquazaPostHoF
+	call_if_unset FLAG_SYS_GAME_CLEAR, SkyPillar_Top_EventScript_TryShowRayquazaPreHoF
+	return
+
+SkyPillar_Top_EventScript_TryShowRayquazaPostHoF::
+	call_if_unset FLAG_DAILY_RAYQUAZA_DONE, SkyPillar_Top_EventScript_ShowRayquaza
+	call_if_set FLAG_DAILY_RAYQUAZA_DONE, SkyPillar_Top_EventScript_HideRayquaza
+	return
+
+SkyPillar_Top_EventScript_TryShowRayquazaPreHoF::
 	call_if_unset FLAG_DEFEATED_RAYQUAZA, SkyPillar_Top_EventScript_ShowRayquaza
+	return
+
+SkyPillar_Top_EventScript_HideRayquaza::
+	setflag FLAG_HIDE_SKY_PILLAR_TOP_RAYQUAZA_STILL
 	return
 
 SkyPillar_Top_EventScript_ShowRayquaza::
@@ -54,16 +68,17 @@ SkyPillar_Top_EventScript_Rayquaza::
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, SkyPillar_Top_EventScript_DefeatedRayquaza
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, SkyPillar_Top_EventScript_RanFromRayquaza
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, SkyPillar_Top_EventScript_RanFromRayquaza
-	setflag FLAG_DEFEATED_RAYQUAZA
+	call SkyPillar_Top_EventScript_MarkRayquazaDone
 	releaseall
 	end
 
 SkyPillar_Top_EventScript_DefeatedRayquaza::
-	setflag FLAG_DEFEATED_RAYQUAZA
+	call SkyPillar_Top_EventScript_MarkRayquazaDone
 	goto SkyPillar_Top_EventScript_DefeatedRayquaza2
 	end
 
 SkyPillar_Top_EventScript_RanFromRayquaza::
+	call_if_set FLAG_SYS_GAME_CLEAR, SkyPillar_Top_EventScript_MarkRayquazaDone
 	setvar VAR_0x8004, SPECIES_RAYQUAZA
 	goto SkyPillar_Top_EventScript_RanFromRayquaza2
 	end
@@ -83,6 +98,15 @@ SkyPillar_Top_EventScript_RanFromRayquaza2::
 	msgbox gText_LegendaryFlewAway, MSGBOX_DEFAULT
 	releaseall
 	end
+
+SkyPillar_Top_EventScript_MarkRayquazaDone::
+	setflag FLAG_DEFEATED_RAYQUAZA
+	call_if_set FLAG_SYS_GAME_CLEAR, SkyPillar_Top_EventScript_SetDailyRayquazaDone
+	return
+
+SkyPillar_Top_EventScript_SetDailyRayquazaDone::
+	setflag FLAG_DAILY_RAYQUAZA_DONE
+	return
 
 SkyPillar_Top_EventScript_AwakenRayquaza::
 	lockall

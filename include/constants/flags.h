@@ -1697,9 +1697,9 @@
 #define FLAG_DAILY_RAID_DEN_11                           (DAILY_FLAGS_START + 0x20)  // Raid den 11 cleared/closed today
 #define FLAG_DAILY_RAID_DEN_12                           (DAILY_FLAGS_START + 0x21)  // Raid den 12 cleared/closed today
 #define FLAG_DAILY_RAID_DEN_13                           (DAILY_FLAGS_START + 0x22)  // Raid den 13 cleared/closed today
-#define FLAG_UNUSED_0x943                           (DAILY_FLAGS_START + 0x23) // Unused Flag
-#define FLAG_UNUSED_0x944                           (DAILY_FLAGS_START + 0x24) // Unused Flag
-#define FLAG_UNUSED_0x945                           (DAILY_FLAGS_START + 0x25) // Unused Flag
+#define FLAG_DAILY_GROUDON_DONE                     (DAILY_FLAGS_START + 0x23) // Post-HoF Groudon attempted today
+#define FLAG_DAILY_KYOGRE_DONE                      (DAILY_FLAGS_START + 0x24) // Post-HoF Kyogre attempted today
+#define FLAG_DAILY_RAYQUAZA_DONE                    (DAILY_FLAGS_START + 0x25) // Post-HoF Rayquaza attempted today
 #define FLAG_UNUSED_0x946                           (DAILY_FLAGS_START + 0x26) // Unused Flag
 #define FLAG_UNUSED_0x947                           (DAILY_FLAGS_START + 0x27) // Unused Flag
 #define FLAG_UNUSED_0x948                           (DAILY_FLAGS_START + 0x28) // Unused Flag

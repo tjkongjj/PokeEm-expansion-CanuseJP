@@ -3503,7 +3503,18 @@ bool8 IsDestinationBoxFull(void)
 
 void CreateAbnormalWeatherEvent(void)
 {
-    u16 randomValue = Random();
+    u16 randomValue;
+
+    // Post-Hall of Fame both caves are fixed (Route 114 / Route 105)
+    // and Groudon/Kyogre respawn daily, so no random event is created.
+    if (FlagGet(FLAG_SYS_GAME_CLEAR))
+    {
+        VarSet(VAR_ABNORMAL_WEATHER_LOCATION, ABNORMAL_WEATHER_NONE);
+        VarSet(VAR_ABNORMAL_WEATHER_STEP_COUNTER, 0);
+        return;
+    }
+
+    randomValue = Random();
     VarSet(VAR_ABNORMAL_WEATHER_STEP_COUNTER, 0);
 
     if (FlagGet(FLAG_DEFEATED_KYOGRE) == TRUE)

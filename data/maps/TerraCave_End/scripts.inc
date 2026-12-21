@@ -14,8 +14,22 @@ TerraCave_End_EventScript_TryRemoveGroudon::
 	return
 
 TerraCave_End_OnTransition:
-	call_if_unset FLAG_DEFEATED_GROUDON, TerraCave_End_EventScript_ShowGroudon
+	call_if_set FLAG_SYS_GAME_CLEAR, TerraCave_End_EventScript_TryShowGroudonPostHoF
+	call_if_unset FLAG_SYS_GAME_CLEAR, TerraCave_End_EventScript_TryShowGroudonPreHoF
 	end
+
+TerraCave_End_EventScript_TryShowGroudonPostHoF::
+	call_if_unset FLAG_DAILY_GROUDON_DONE, TerraCave_End_EventScript_ShowGroudon
+	call_if_set FLAG_DAILY_GROUDON_DONE, TerraCave_End_EventScript_HideGroudon
+	return
+
+TerraCave_End_EventScript_TryShowGroudonPreHoF::
+	call_if_unset FLAG_DEFEATED_GROUDON, TerraCave_End_EventScript_ShowGroudon
+	return
+
+TerraCave_End_EventScript_HideGroudon::
+	setflag FLAG_HIDE_TERRA_CAVE_GROUDON
+	return
 
 TerraCave_End_EventScript_ShowGroudon::
 	clearflag FLAG_HIDE_TERRA_CAVE_GROUDON
@@ -42,21 +56,34 @@ TerraCave_End_EventScript_Groudon::
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, TerraCave_End_EventScript_DefeatedGroudon
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, TerraCave_End_EventScript_RanFromGroudon
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, TerraCave_End_EventScript_RanFromGroudon
-	setvar VAR_SHOULD_END_ABNORMAL_WEATHER, 1
-	setflag FLAG_DEFEATED_GROUDON
+	call TerraCave_End_EventScript_MarkGroudonDone
 	releaseall
 	end
 
 TerraCave_End_EventScript_DefeatedGroudon::
-	setvar VAR_SHOULD_END_ABNORMAL_WEATHER, 1
-	setflag FLAG_DEFEATED_GROUDON
+	call TerraCave_End_EventScript_MarkGroudonDone
 	goto Common_EventScript_RemoveStaticPokemon
 	end
 
 TerraCave_End_EventScript_RanFromGroudon::
+	call_if_set FLAG_SYS_GAME_CLEAR, TerraCave_End_EventScript_MarkGroudonDone
 	setvar VAR_0x8004, SPECIES_GROUDON
 	goto Common_EventScript_LegendaryFlewAway
 	end
+
+TerraCave_End_EventScript_MarkGroudonDone::
+	setflag FLAG_DEFEATED_GROUDON
+	call_if_set FLAG_SYS_GAME_CLEAR, TerraCave_End_EventScript_SetDailyGroudonDone
+	call_if_unset FLAG_SYS_GAME_CLEAR, TerraCave_End_EventScript_EndAbnormalWeather
+	return
+
+TerraCave_End_EventScript_SetDailyGroudonDone::
+	setflag FLAG_DAILY_GROUDON_DONE
+	return
+
+TerraCave_End_EventScript_EndAbnormalWeather::
+	setvar VAR_SHOULD_END_ABNORMAL_WEATHER, 1
+	return
 
 TerraCave_End_Movement_GroudonApproach:
 	init_affine_anim

@@ -146,6 +146,7 @@ Route119_WeatherInstitute_2F_EventScript_ReceiveCastformAgain::
 	end
 
 Route119_WeatherInstitute_2F_EventScript_TryStartAbnormalWeather::
+	goto_if_set FLAG_SYS_GAME_CLEAR, Route119_WeatherInstitute_2F_EventScript_LegendaryCavesPostHoF
 	setvar VAR_0x8004, 0
 	call_if_set FLAG_DEFEATED_KYOGRE, Route119_WeatherInstitute_2F_EventScript_LegendaryDefeated
 	call_if_set FLAG_DEFEATED_GROUDON, Route119_WeatherInstitute_2F_EventScript_LegendaryDefeated
@@ -154,6 +155,11 @@ Route119_WeatherInstitute_2F_EventScript_TryStartAbnormalWeather::
 	specialvar VAR_RESULT, GetAbnormalWeatherMapNameAndType
 	goto_if_eq VAR_RESULT, 1, Route119_WeatherInstitute_2F_EventScript_KyogreWeather
 	msgbox Route119_WeatherInstitute_2F_Text_GroudonWeather, MSGBOX_DEFAULT
+	release
+	end
+
+Route119_WeatherInstitute_2F_EventScript_LegendaryCavesPostHoF::
+	msgbox Route119_WeatherInstitute_2F_Text_LegendaryCavesPostHoF, MSGBOX_DEFAULT
 	release
 	end
 
@@ -341,3 +347,6 @@ Route119_WeatherInstitute_2F_Text_KyogreWeather:
 
 Route119_WeatherInstitute_2F_Text_NoAbnormalWeather:
 	.string "異常 気象は\nもう 観測 されなく なりました\pたまに 雨が 降っても\nそれは 恵みの雨と 言えるでしょう!$"
+
+Route119_WeatherInstitute_2F_Text_LegendaryCavesPostHoF:
+	.string "グラードンは 114ばんどうろの\nりくのどうくつに\pカイオーガは 105ばんすいどうの\nうみのどうくつに いるようです$"

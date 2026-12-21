@@ -14,8 +14,22 @@ MarineCave_End_EventScript_TryRemoveKyogre::
 	return
 
 MarineCave_End_OnTransition:
-	call_if_unset FLAG_DEFEATED_KYOGRE, MarineCave_End_EventScript_ShowKyogre
+	call_if_set FLAG_SYS_GAME_CLEAR, MarineCave_End_EventScript_TryShowKyogrePostHoF
+	call_if_unset FLAG_SYS_GAME_CLEAR, MarineCave_End_EventScript_TryShowKyogrePreHoF
 	end
+
+MarineCave_End_EventScript_TryShowKyogrePostHoF::
+	call_if_unset FLAG_DAILY_KYOGRE_DONE, MarineCave_End_EventScript_ShowKyogre
+	call_if_set FLAG_DAILY_KYOGRE_DONE, MarineCave_End_EventScript_HideKyogre
+	return
+
+MarineCave_End_EventScript_TryShowKyogrePreHoF::
+	call_if_unset FLAG_DEFEATED_KYOGRE, MarineCave_End_EventScript_ShowKyogre
+	return
+
+MarineCave_End_EventScript_HideKyogre::
+	setflag FLAG_HIDE_MARINE_CAVE_KYOGRE
+	return
 
 MarineCave_End_EventScript_ShowKyogre::
 	clearflag FLAG_HIDE_MARINE_CAVE_KYOGRE
@@ -42,21 +56,34 @@ MarineCave_End_EventScript_Kyogre::
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, MarineCave_End_EventScript_DefeatedKyogre
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, MarineCave_End_EventScript_RanFromKyogre
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, MarineCave_End_EventScript_RanFromKyogre
-	setvar VAR_SHOULD_END_ABNORMAL_WEATHER, 1
-	setflag FLAG_DEFEATED_KYOGRE
+	call MarineCave_End_EventScript_MarkKyogreDone
 	releaseall
 	end
 
 MarineCave_End_EventScript_DefeatedKyogre::
-	setvar VAR_SHOULD_END_ABNORMAL_WEATHER, 1
-	setflag FLAG_DEFEATED_KYOGRE
+	call MarineCave_End_EventScript_MarkKyogreDone
 	goto Common_EventScript_RemoveStaticPokemon
 	end
 
 MarineCave_End_EventScript_RanFromKyogre::
+	call_if_set FLAG_SYS_GAME_CLEAR, MarineCave_End_EventScript_MarkKyogreDone
 	setvar VAR_0x8004, SPECIES_KYOGRE
 	goto Common_EventScript_LegendaryFlewAway
 	end
+
+MarineCave_End_EventScript_MarkKyogreDone::
+	setflag FLAG_DEFEATED_KYOGRE
+	call_if_set FLAG_SYS_GAME_CLEAR, MarineCave_End_EventScript_SetDailyKyogreDone
+	call_if_unset FLAG_SYS_GAME_CLEAR, MarineCave_End_EventScript_EndAbnormalWeather
+	return
+
+MarineCave_End_EventScript_SetDailyKyogreDone::
+	setflag FLAG_DAILY_KYOGRE_DONE
+	return
+
+MarineCave_End_EventScript_EndAbnormalWeather::
+	setvar VAR_SHOULD_END_ABNORMAL_WEATHER, 1
+	return
 
 MarineCave_End_Movement_KyogreApproach:
 	init_affine_anim

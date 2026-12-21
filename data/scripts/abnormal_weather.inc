@@ -171,9 +171,18 @@ AbnormalWeather_StartGroudonWeather::
 	return
 
 AbnormalWeather_EventScript_EndEventAndCleanup_1::
+	goto_if_set FLAG_SYS_GAME_CLEAR, AbnormalWeather_EventScript_ClearAbnormalWeatherPostHoF
 	lockall
 	goto_if_ge VAR_ABNORMAL_WEATHER_LOCATION, MARINE_CAVE_LOCATIONS_START, AbnormalWeather_EventScript_ShowRainEndedMessage
 	goto AbnormalWeather_EventScript_ShowSunEndedMessage
+	end
+
+AbnormalWeather_EventScript_ClearAbnormalWeatherPostHoF::
+	lockall
+	setvar VAR_ABNORMAL_WEATHER_LOCATION, ABNORMAL_WEATHER_NONE
+	setvar VAR_SHOULD_END_ABNORMAL_WEATHER, 0
+	clearflag FLAG_HIDE_MAP_NAME_POPUP
+	releaseall
 	end
 
 AbnormalWeather_EventScript_EndEventAndCleanup_2::
