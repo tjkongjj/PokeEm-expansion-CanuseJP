@@ -666,14 +666,14 @@ bool32 IsGymLeaderGimmickShowcase(enum Gimmick gimmick)
 }
 
 // The Mega Evolution tutorial battle on Southern Island (player and Steven
-// against Ushio and Kagari) is fought before the player receives the Mega
+// against Izumi and Homura) is fought before the player receives the Mega
 // Ring, and every Pokemon holding a Mega Stone may Mega Evolve: the usual
 // once-per-trainer limit does not apply to Mega Evolution in this battle.
 bool32 IsMegaTutorialBattle(void)
 {
     return (gBattleTypeFlags & BATTLE_TYPE_MULTI)
         && TRAINER_BATTLE_PARAM.opponentA == TRAINER_MATT
-        && TRAINER_BATTLE_PARAM.opponentB == TRAINER_KAGARI
+        && TRAINER_BATTLE_PARAM.opponentB == TRAINER_HOMURA
         && gPartnerTrainerId == TRAINER_PARTNER(PARTNER_STEVEN);
 }
 

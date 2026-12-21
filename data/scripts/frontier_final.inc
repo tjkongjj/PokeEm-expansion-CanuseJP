@@ -18,7 +18,6 @@ FinalStory_EventScript_SetupBeach::
 	setflag FLAG_TEMP_1A
 	setflag FLAG_TEMP_1B
 	setflag FLAG_TEMP_1F
-	call_if_set FLAG_STORY_PATH_OPEN, FinalStory_EventScript_ShowBeachRift
 	special FrontierStory_ShouldGather
 	call_if_eq VAR_RESULT, TRUE, FinalStory_EventScript_SetupGathering
 	return
@@ -351,13 +350,9 @@ FinalStory_EventScript_AskFinalBattle:
 	goto_if_eq VAR_RESULT, NO, FinalStory_EventScript_FinalNotYet
 	call FrontierStory_EventScript_ChooseReleaseParty
 	goto_if_eq VAR_RESULT, FALSE, FinalStory_EventScript_FinalNotYet
-	setmultitrainerbattle TRAINER_POKEVIRUS_FINAL, FrontierStory_Text_PokevirusDefeat, TRAINER_POKEVIRUS_FINAL, FrontierStory_Text_PokevirusDefeat, PARTNER_ROCKET_COOK
-	special FrontierStory_PrepareFinalBattle
-	setvar VAR_0x8005, MULTI_BATTLE_2_VS_1 | MULTI_BATTLE_CHOOSE_MONS
-	callnative BattleSetup_StartMultiBattle
-	waitstate
-	special FrontierStory_EndStoryBattle
+	@ The final battle was removed with the frontier base story.
 	special LoadPlayerParty
+	goto FinalStory_EventScript_FinalNotYet
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, FinalStory_EventScript_PokevirusSpeaks
 	msgbox FinalStory_Text_CookLostFinal, MSGBOX_DEFAULT
 	releaseall

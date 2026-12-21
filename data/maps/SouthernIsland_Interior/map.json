@@ -98,8 +98,8 @@
       "flag": "FLAG_HIDE_MEGA_TUTORIAL_SOUTHERN"
     },
     {
-      "local_id": "LOCALID_SOUTHERN_MEGA_USHIO",
-      "graphics_id": "OBJ_EVENT_GFX_AQUA_MEMBER_M",
+      "local_id": "LOCALID_SOUTHERN_MEGA_IZUMI",
+      "graphics_id": "OBJ_EVENT_GFX_AQUA_MEMBER_F",
       "x": 12,
       "y": 11,
       "elevation": 3,
@@ -113,7 +113,7 @@
     },
     {
       "local_id": "LOCALID_SOUTHERN_MEGA_GRUNT_AQUA",
-      "graphics_id": "OBJ_EVENT_GFX_AQUA_MEMBER_F",
+      "graphics_id": "OBJ_EVENT_GFX_AQUA_MEMBER_M",
       "x": 11,
       "y": 10,
       "elevation": 3,
@@ -127,7 +127,7 @@
     },
     {
       "local_id": "LOCALID_SOUTHERN_MEGA_GRUNT_MAGMA",
-      "graphics_id": "OBJ_EVENT_GFX_MAGMA_MEMBER_M",
+      "graphics_id": "OBJ_EVENT_GFX_MAGMA_MEMBER_F",
       "x": 15,
       "y": 10,
       "elevation": 3,
@@ -140,8 +140,8 @@
       "flag": "FLAG_HIDE_MEGA_TUTORIAL_SOUTHERN"
     },
     {
-      "local_id": "LOCALID_SOUTHERN_MEGA_KAGARI",
-      "graphics_id": "OBJ_EVENT_GFX_MAGMA_MEMBER_F",
+      "local_id": "LOCALID_SOUTHERN_MEGA_HOMURA",
+      "graphics_id": "OBJ_EVENT_GFX_MAGMA_MEMBER_M",
       "x": 14,
       "y": 11,
       "elevation": 3,

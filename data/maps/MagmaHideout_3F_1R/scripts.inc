@@ -7,7 +7,7 @@ MagmaHideout_3F_1R_EventScript_Grunt9::
 	end
 
 MagmaHideout_3F_1R_EventScript_Grunt16::
-	trainerbattle_single TRAINER_GRUNT_MAGMA_HIDEOUT_16, MagmaHideout_3F_1R_Text_Grunt16Intro, MagmaHideout_3F_1R_Text_Grunt16Defeat
+	trainerbattle_single TRAINER_HOMURA_MAGMA_HIDEOUT, MagmaHideout_3F_1R_Text_Grunt16Intro, MagmaHideout_3F_1R_Text_Grunt16Defeat
 	msgbox MagmaHideout_3F_1R_Text_Grunt16PostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -24,7 +24,7 @@ MagmaHideout_3F_1R_Text_Grunt9PostBattle:
 	.string "$"
 
 MagmaHideout_3F_1R_Text_Grunt16Intro:
-	.string "アタシたちは リーダーが 目指している\n素晴らしい 目的を\l実現 するために 集まったの!\pアクアだん だろうが\n通りすがりの お子さま だろうが\l邪魔を するなら 許さないわ!"
+	.string "ウヒョヒョ! オレたちは リーダーが\n目指している 素晴らしい 目的を\l実現 するために 集まったんだ!\pアクアだん だろうが\n通りすがりの お子さま だろうが\l邪魔を するなら 許さねえ!"
 	.string ""
 	.string ""
 	.string ""
@@ -32,11 +32,11 @@ MagmaHideout_3F_1R_Text_Grunt16Intro:
 	.string "$"
 
 MagmaHideout_3F_1R_Text_Grunt16Defeat:
-	.string "ひえー 侮れない 人!"
+	.string "ウヒョ…… 侮れない 人だぜ!"
 	.string "$"
 
 MagmaHideout_3F_1R_Text_Grunt16PostBattle:
-	.string "いい? 正しいのは マグマだんよ!\nアクアだんの 言うことなんか\l嘘 ばっかりだから 信じちゃ ダメよ!"
+	.string "ウヒョヒョ! 正しいのは マグマだんだ!\nアクアだんの 言うことなんか\l嘘 ばっかりだから 信じちゃ ダメだぜ!"
 	.string ""
 	.string ""
 	.string "$"

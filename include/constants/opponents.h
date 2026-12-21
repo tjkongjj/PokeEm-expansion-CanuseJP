@@ -856,23 +856,27 @@
 #define TRAINER_EVERETT                     850
 #define TRAINER_RED                         851
 #define TRAINER_LEAF                        852
-#define TRAINER_BRENDAN_PLACEHOLDER         853
-#define TRAINER_MAY_PLACEHOLDER             854
-// Story-only use of the unreferenced placeholder slot. Do not move the saved flag boundary.
-#define TRAINER_NOBUO_RELEASE               TRAINER_BRENDAN_PLACEHOLDER
-#define TRAINER_POKEVIRUS_FINAL             TRAINER_MAY_PLACEHOLDER
-// Mega Evolution tutorial (Route 118 / Southern Island): Kagari reuses the
-// Magma Hideout female grunt slot, whose party is defined as Kagari.
-#define TRAINER_KAGARI                      TRAINER_GRUNT_MAGMA_HIDEOUT_16
-#define TRAINER_KAZUKI_RELEASE              855
-#define TRAINER_POKEVIRUS                   856
-#define TRAINER_KAZUKI_RESORT               857
-#define TRAINER_YORIKO_RELEASE              858
-#define TRAINER_EISUKE_RELEASE              859
-#define TRAINER_REIKA_RELEASE               860
-#define TRAINER_IKUE_RELEASE                861
-#define TRAINER_TOSHIO_RELEASE              862
-#define TRAINER_YAYOI_RELEASE               863
+// The frontier base story's eleven trainer slots (853-863: eight release
+// battles, Pokevirus, its final battle, and Kazuki's inn rematch) were
+// removed with that story. Two slots now hold the hideout Izumi/Homura
+// battles, split from their Mega Evolution tutorial slots (TRAINER_MATT /
+// TRAINER_HOMURA, Lv50 Mega solo). The other nine are spare placeholders:
+// defined in trainers.party so every ID has a party, but never referenced.
+// Do not move the saved flag boundary (TRAINERS_COUNT stays 864).
+#define TRAINER_IZUMI_AQUA_HIDEOUT          853
+#define TRAINER_HOMURA_MAGMA_HIDEOUT        854
+#define TRAINER_SPARE_855                   855
+#define TRAINER_SPARE_856                   856
+#define TRAINER_SPARE_857                   857
+#define TRAINER_SPARE_858                   858
+#define TRAINER_SPARE_859                   859
+#define TRAINER_SPARE_860                   860
+#define TRAINER_SPARE_861                   861
+#define TRAINER_SPARE_862                   862
+#define TRAINER_SPARE_863                   863
+// Mega Evolution tutorial (Route 118 / Southern Island): Homura reuses the
+// Magma Hideout grunt slot, whose party is defined as Homura.
+#define TRAINER_HOMURA                      TRAINER_GRUNT_MAGMA_HIDEOUT_16
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is no space for additional trainers before trainer flag space overflows
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled

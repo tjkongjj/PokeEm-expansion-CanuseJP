@@ -46,15 +46,6 @@ TEST("Frontier story scripts: all seven shared release routes have a battle dest
     EXPECT_EQ(seen, ((1u << STORY_TARGET_COUNT) - 1) & ~1u);
 }
 
-TEST("Frontier story scripts: Nobuo fights beside Pokevirus against the cook")
-{
-    const u8 *script = PyramidStory_EventScript_ReleaseBattle;
-    EXPECT_EQ(script[0], SCR_OP_CALLNATIVE);
-    EXPECT_EQ(ReadHalfword(script + 5), TRAINER_NOBUO_RELEASE);
-    EXPECT_EQ(ReadHalfword(script + 11), TRAINER_POKEVIRUS);
-    EXPECT_EQ(ReadHalfword(script + 17), PARTNER_ROCKET_COOK);
-    EXPECT_EQ(script[19], SCR_OP_CALL);
-}
 
 TEST("Frontier story scripts: the Pyramid lobby hides its scene actors until the release battle")
 {

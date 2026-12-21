@@ -54,15 +54,13 @@ static bool32 IsAreaOpen(u32 area)
 {
     static const u16 flags[] = {FLAG_BATH_ROCK_BUILT, FLAG_BATH_WATERFALL_BUILT,
         FLAG_BATH_SAUNA_BUILT, FLAG_BATH_DEEP_BUILT, FLAG_BATH_DEEP_BUILT};
-    return area < ARRAY_COUNT(flags) && VarGet(VAR_FRONTIER_INTRO_STATE) == FRONTIER_INTRO_COMPLETE
-        && FlagGet(flags[area]);
+    return area < ARRAY_COUNT(flags) && FlagGet(flags[area]);
 }
 
 static bool32 IsSoloRescued(u32 id)
 {
-    if (id < NAMED_STORY_COUNT)
-        return FrontierStory_GetNamedState(id) == NAMED_STORY_RESCUED;
-    return FrontierStory_IsTargetRescued(id - NAMED_STORY_COUNT);
+    // Everyone can visit from the start (see party_eat_visitors.c).
+    return id < BATH_SOLO_VISITOR_COUNT;
 }
 
 static bool32 IsVisitEligible(u32 visit, u32 area)

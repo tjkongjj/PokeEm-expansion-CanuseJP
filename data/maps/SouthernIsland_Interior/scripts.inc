@@ -169,11 +169,11 @@ SouthernIsland_Interior_EventScript_MegaTutorial::
 	waitmovement 0
 	msgbox SouthernIsland_Interior_Text_MegaStevenBeautiful, MSGBOX_DEFAULT
 	msgbox SouthernIsland_Interior_Text_MegaStevenRealize, MSGBOX_DEFAULT
-	msgbox SouthernIsland_Interior_Text_MegaKagariIntro, MSGBOX_DEFAULT
-	msgbox SouthernIsland_Interior_Text_MegaUshioIntro, MSGBOX_DEFAULT
+	msgbox SouthernIsland_Interior_Text_MegaIzumiIntro, MSGBOX_DEFAULT
+	msgbox SouthernIsland_Interior_Text_MegaHomuraIntro, MSGBOX_DEFAULT
 	msgbox SouthernIsland_Interior_Text_MegaGruntsIntro, MSGBOX_DEFAULT
-	msgbox SouthernIsland_Interior_Text_MegaKagariDemand, MSGBOX_DEFAULT
-	msgbox SouthernIsland_Interior_Text_MegaUshioDemand, MSGBOX_DEFAULT
+	msgbox SouthernIsland_Interior_Text_MegaIzumiDemand, MSGBOX_DEFAULT
+	msgbox SouthernIsland_Interior_Text_MegaHomuraDemand, MSGBOX_DEFAULT
 	msgbox SouthernIsland_Interior_Text_MegaStevenCooperate, MSGBOX_DEFAULT
 	closemessage
 	message SouthernIsland_Interior_Text_MegaChooseLati
@@ -184,7 +184,7 @@ SouthernIsland_Interior_EventScript_MegaTutorial::
 	@ multi_fixed_2_vs_2 without its leading SavePlayerParty: the rental setup
 	@ already saved the real party, and saving again here would overwrite it
 	@ with the rental, so LoadPlayerParty below would restore the rental.
-	setmultitrainerbattle TRAINER_MATT, SouthernIsland_Interior_Text_MegaUshioDefeat, TRAINER_KAGARI, SouthernIsland_Interior_Text_MegaKagariDefeat, PARTNER_STEVEN
+	setmultitrainerbattle TRAINER_MATT, SouthernIsland_Interior_Text_MegaIzumiDefeat, TRAINER_HOMURA, SouthernIsland_Interior_Text_MegaHomuraDefeat, PARTNER_STEVEN
 	setvar VAR_0x8005, MULTI_BATTLE_2_VS_2
 	callnative BattleSetup_StartMultiBattle
 	waitstate
@@ -200,12 +200,12 @@ SouthernIsland_Interior_EventScript_MegaTutorial::
 
 SouthernIsland_Interior_EventScript_MegaTutorialWon::
 	applymovement LOCALID_SOUTHERN_MEGA_GRUNT_AQUA, SouthernIsland_Interior_Movement_MegaGruntAquaExit
-	applymovement LOCALID_SOUTHERN_MEGA_USHIO, SouthernIsland_Interior_Movement_MegaUshioExit
-	applymovement LOCALID_SOUTHERN_MEGA_KAGARI, SouthernIsland_Interior_Movement_MegaKagariExit
+	applymovement LOCALID_SOUTHERN_MEGA_IZUMI, SouthernIsland_Interior_Movement_MegaIzumiExit
+	applymovement LOCALID_SOUTHERN_MEGA_HOMURA, SouthernIsland_Interior_Movement_MegaHomuraExit
 	applymovement LOCALID_SOUTHERN_MEGA_GRUNT_MAGMA, SouthernIsland_Interior_Movement_MegaGruntMagmaExit
 	waitmovement 0
-	removeobject LOCALID_SOUTHERN_MEGA_USHIO
-	removeobject LOCALID_SOUTHERN_MEGA_KAGARI
+	removeobject LOCALID_SOUTHERN_MEGA_IZUMI
+	removeobject LOCALID_SOUTHERN_MEGA_HOMURA
 	removeobject LOCALID_SOUTHERN_MEGA_GRUNT_AQUA
 	removeobject LOCALID_SOUTHERN_MEGA_GRUNT_MAGMA
 	applymovement LOCALID_SOUTHERN_MEGA_LATIAS, Common_Movement_FaceDown
@@ -270,7 +270,7 @@ SouthernIsland_Interior_Movement_MegaGruntAquaExit:
 	walk_down
 	step_end
 
-SouthernIsland_Interior_Movement_MegaUshioExit:
+SouthernIsland_Interior_Movement_MegaIzumiExit:
 	walk_left
 	walk_down
 	walk_down
@@ -283,7 +283,7 @@ SouthernIsland_Interior_Movement_MegaUshioExit:
 	walk_down
 	step_end
 
-SouthernIsland_Interior_Movement_MegaKagariExit:
+SouthernIsland_Interior_Movement_MegaHomuraExit:
 	walk_right
 	walk_down
 	walk_down
@@ -321,20 +321,20 @@ SouthernIsland_Interior_Text_MegaStevenBeautiful:
 SouthernIsland_Interior_Text_MegaStevenRealize:
 	.string "ダイゴ『……ム? …… なるほど\nキミは この2人が 来ることに\p気づいて ボクたちを 呼んだわけだ$"
 
-SouthernIsland_Interior_Text_MegaKagariIntro:
-	.string "カガリ『オーッホッホ!\nわれわれ マグマ団の 邪魔を\pしようと いうの!?$"
+SouthernIsland_Interior_Text_MegaIzumiIntro:
+	.string "イズミ『オーッホッホ!\n我々 アクア団の 邪魔を\pしようと いうの!?$"
 
-SouthernIsland_Interior_Text_MegaUshioIntro:
-	.string "ウシオ『ウヒョ? 誰だ?\nお前たちは?$"
+SouthernIsland_Interior_Text_MegaHomuraIntro:
+	.string "ホムラ『ウヒョ? 誰だ?\nお前たちは?$"
 
 SouthernIsland_Interior_Text_MegaGruntsIntro:
 	.string "したっぱ『はっ!? そっちの\nちっこいのは オレ達 アタシ達の\p邪魔を しやがると ウワサの\n子どもですよ! でもって そっちの\pスカした にいちゃんは …… ……\nえーっと どっかで 見た 気がする\pんだけど ……$"
 
-SouthernIsland_Interior_Text_MegaKagariDemand:
-	.string "カガリ『オーッホッホ! その ポケモンが\n持ってる メガストーンが マグマ団の\p求めるもの 邪魔するなら\n覚悟しなさーい!$"
+SouthernIsland_Interior_Text_MegaIzumiDemand:
+	.string "イズミ『オーッホッホ! その ポケモンが\n持ってる メガストーンが アクア団の\p求めるもの 邪魔するなら\n覚悟しなさーい!$"
 
-SouthernIsland_Interior_Text_MegaUshioDemand:
-	.string "ウシオ『ウヒョヒョ! その ポケモンが\n持っている メガストーンが アクア団の\p野望を 達成するには 必要なんだ!\n誰だか 知らないが 邪魔を するなら\p容赦は しないぜ!$"
+SouthernIsland_Interior_Text_MegaHomuraDemand:
+	.string "ホムラ『ウヒョヒョ! その ポケモンが\n持っている メガストーンが マグマ団の\p野望を 達成するには 必要なんだ!\n誰だか 知らないが 邪魔を するなら\p容赦は しないぜ!$"
 
 SouthernIsland_Interior_Text_MegaStevenCooperate:
 	.string "ダイゴ『ボクも 協力する 一緒に\nラティオスと ラティアスを 守ろう!\pポケモンも メガストーンも\n彼らのような 悪党の手に\p渡すわけには いかない!$"
@@ -348,11 +348,11 @@ SouthernIsland_Interior_Text_MegaLatias:
 SouthernIsland_Interior_Text_MegaLatios:
 	.string "ラティオス$"
 
-SouthernIsland_Interior_Text_MegaUshioDefeat:
-	.string "ウシオ『ウヒョ……\nやられたぜ……$"
+SouthernIsland_Interior_Text_MegaHomuraDefeat:
+	.string "ホムラ『ウヒョ……\nやられたぜ……$"
 
-SouthernIsland_Interior_Text_MegaKagariDefeat:
-	.string "カガリ『オーッホッホ……\n覚えてなさーい!$"
+SouthernIsland_Interior_Text_MegaIzumiDefeat:
+	.string "イズミ『オーッホッホ……\n覚えてなさーい!$"
 
 SouthernIsland_Interior_Text_MegaStevenAfterBattle:
 	.string "ダイゴ『ふう……\nお疲れさま {PLAYER}{KUN}\p素晴らしい 活躍だったよ このコの\n持つ メガストーンも 守り抜くことが\pできたのは きみの おかげだ$"

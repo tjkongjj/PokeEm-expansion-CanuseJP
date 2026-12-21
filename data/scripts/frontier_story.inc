@@ -36,14 +36,13 @@ FrontierStory_EventScript_StartReleaseBattle::
 @ ---------------------------------------------------------------------------
 @ Hub: Pecharunt, Darkrai, and the scenes that happen there
 
+@ The frontier base story was removed, so the hub story people (Darkrai,
+@ Kazuki, a rescued person and Pecharunt) are always hidden.
 FrontierStory_EventScript_SetupHub::
 	setflag FLAG_TEMP_11
 	setflag FLAG_TEMP_12
 	setflag FLAG_TEMP_13
-	call_if_set FLAG_STORY_DARKRAI_JOINED, FrontierStory_EventScript_ShowHubDarkrai
-	call_if_eq VAR_TOWER_STORY_STATE, TOWER_STORY_RETURNED, TowerStory_EventScript_SetupHubCare
-	special FrontierStory_FindReturnedTarget
-	call_if_ne VAR_RESULT, STORY_TARGET_COUNT, FrontierStory_EventScript_SetupHubRescue
+	setflag FLAG_TEMP_14
 	return
 
 FrontierStory_EventScript_ShowHubDarkrai::
@@ -224,13 +223,11 @@ FrontierStory_EventScript_BoardEast::
 @ ---------------------------------------------------------------------------
 @ Battle Tower: Kazuki
 
+@ Kazuki was a frontier base story target; he no longer appears in the lobby.
 TowerStory_EventScript_SetupLobby::
 	setflag FLAG_TEMP_11
 	setflag FLAG_TEMP_12
 	setflag FLAG_TEMP_13
-	goto_if_ne VAR_FRONTIER_INTRO_STATE, FRONTIER_INTRO_COMPLETE, FrontierStory_EventScript_Return
-	goto_if_ge VAR_TOWER_STORY_STATE, TOWER_STORY_RETURNED, FrontierStory_EventScript_Return
-	clearflag FLAG_TEMP_11
 	return
 
 @ Once per visit, after any challenge result (VAR_TEMP_2 0 -> 1). The first time the lobby is
@@ -364,8 +361,9 @@ TowerStory_EventScript_AskReleaseBattle::
 	goto_if_eq VAR_RESULT, NO, TowerStory_EventScript_ReleaseRetreat
 	call FrontierStory_EventScript_ChooseReleaseParty
 	goto_if_eq VAR_RESULT, FALSE, TowerStory_EventScript_ReleaseRetreat
-	setmultitrainerbattle TRAINER_KAZUKI_RELEASE, TowerStory_Text_KazukiReleaseDefeat, TRAINER_POKEVIRUS, FrontierStory_Text_PokevirusDefeat, PARTNER_ROCKET_COOK
-	call FrontierStory_EventScript_StartReleaseBattle
+	@ Release battles were removed with the frontier base story.
+	special LoadPlayerParty
+	goto TowerStory_EventScript_ReleaseRetreat
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, TowerStory_EventScript_KazukiReleased
 	msgbox FrontierStory_Text_CookLostRelease, MSGBOX_DEFAULT
 	goto TowerStory_EventScript_ClearReleaseScene
@@ -827,39 +825,39 @@ FrontierStory_EventScript_TargetReleased::
 	end
 
 DomeStory_EventScript_ReleaseBattle::
-	setmultitrainerbattle TRAINER_REIKA_RELEASE, DomeStory_Text_ReikaReleaseDefeat, TRAINER_POKEVIRUS, FrontierStory_Text_PokevirusDefeat, PARTNER_ROCKET_COOK
-	call FrontierStory_EventScript_StartReleaseBattle
-	goto FrontierStory_EventScript_TargetBattleDone
+	@ Release battles were removed with the frontier base story.
+	special LoadPlayerParty
+	goto FrontierStory_EventScript_TargetRetreat
 
 PalaceStory_EventScript_ReleaseBattle::
-	setmultitrainerbattle TRAINER_IKUE_RELEASE, PalaceStory_Text_IkueReleaseDefeat, TRAINER_POKEVIRUS, FrontierStory_Text_PokevirusDefeat, PARTNER_ROCKET_COOK
-	call FrontierStory_EventScript_StartReleaseBattle
-	goto FrontierStory_EventScript_TargetBattleDone
+	@ Release battles were removed with the frontier base story.
+	special LoadPlayerParty
+	goto FrontierStory_EventScript_TargetRetreat
 
 FactoryStory_EventScript_ReleaseBattle::
-	setmultitrainerbattle TRAINER_TOSHIO_RELEASE, FactoryStory_Text_ToshioReleaseDefeat, TRAINER_POKEVIRUS, FrontierStory_Text_PokevirusDefeat, PARTNER_ROCKET_COOK
-	call FrontierStory_EventScript_StartReleaseBattle
-	goto FrontierStory_EventScript_TargetBattleDone
+	@ Release battles were removed with the frontier base story.
+	special LoadPlayerParty
+	goto FrontierStory_EventScript_TargetRetreat
 
 ArenaStory_EventScript_ReleaseBattle::
-	setmultitrainerbattle TRAINER_EISUKE_RELEASE, ArenaStory_Text_EisukeReleaseDefeat, TRAINER_POKEVIRUS, FrontierStory_Text_PokevirusDefeat, PARTNER_ROCKET_COOK
-	call FrontierStory_EventScript_StartReleaseBattle
-	goto FrontierStory_EventScript_TargetBattleDone
+	@ Release battles were removed with the frontier base story.
+	special LoadPlayerParty
+	goto FrontierStory_EventScript_TargetRetreat
 
 PikeStory_EventScript_ReleaseBattle::
-	setmultitrainerbattle TRAINER_YAYOI_RELEASE, PikeStory_Text_YayoiReleaseDefeat, TRAINER_POKEVIRUS, FrontierStory_Text_PokevirusDefeat, PARTNER_ROCKET_COOK
-	call FrontierStory_EventScript_StartReleaseBattle
-	goto FrontierStory_EventScript_TargetBattleDone
+	@ Release battles were removed with the frontier base story.
+	special LoadPlayerParty
+	goto FrontierStory_EventScript_TargetRetreat
 
 PyramidStory_EventScript_ReleaseBattle::
-	setmultitrainerbattle TRAINER_NOBUO_RELEASE, PyramidStory_Text_NobuoReleaseDefeat, TRAINER_POKEVIRUS, FrontierStory_Text_PokevirusDefeat, PARTNER_ROCKET_COOK
-	call FrontierStory_EventScript_StartReleaseBattle
-	goto FrontierStory_EventScript_TargetBattleDone
+	@ Release battles were removed with the frontier base story.
+	special LoadPlayerParty
+	goto FrontierStory_EventScript_TargetRetreat
 
 ContestStory_EventScript_ReleaseBattle::
-	setmultitrainerbattle TRAINER_YORIKO_RELEASE, ContestStory_Text_YorikoReleaseDefeat, TRAINER_POKEVIRUS, FrontierStory_Text_PokevirusDefeat, PARTNER_ROCKET_COOK
-	call FrontierStory_EventScript_StartReleaseBattle
-	goto FrontierStory_EventScript_TargetBattleDone
+	@ Release battles were removed with the frontier base story.
+	special LoadPlayerParty
+	goto FrontierStory_EventScript_TargetRetreat
 
 @ In the hub straight after their release battle (VAR_TEMP_5 0 -> 1 -> 0), at the table on the
 @ left, shown as themselves (VAR_HUB_RESCUED_GFX).
@@ -1239,6 +1237,10 @@ InnStory_EventScript_Guest::
 InnStory_EventScript_Kazuki::
 	lock
 	faceplayer
+	@ The inn rematch was removed with the frontier base story.
+	msgbox TowerStory_Text_InnKazukiLater, MSGBOX_DEFAULT
+	release
+	end
 	msgbox TowerStory_Text_InnKazukiChallenge, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, InnStory_EventScript_KazukiDecline
 	msgbox TowerStory_Text_InnKazukiHere, MSGBOX_DEFAULT
@@ -1246,7 +1248,6 @@ InnStory_EventScript_Kazuki::
 	special SavePlayerParty
 	special FrontierStory_PrepareMatchedBattle
 	setflag FLAG_EXPANSION_NO_WHITEOUT
-	trainerbattle_no_intro TRAINER_KAZUKI_RESORT, TowerStory_Text_InnKazukiDefeat
 	special FrontierStory_EndStoryBattle
 	clearflag FLAG_EXPANSION_NO_WHITEOUT
 	special LoadPlayerParty

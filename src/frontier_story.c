@@ -85,8 +85,14 @@ static const u8 sStoryTargetLocalIds[STORY_TARGET_COUNT] =
 
 static bool32 IsStoryActive(void)
 {
-    // Saves from before the opening keep the old Frontier as it was.
-    return VarGet(VAR_FRONTIER_INTRO_STATE) == FRONTIER_INTRO_COMPLETE;
+    // The frontier base story (the network, the release battles, Darkrai
+    // joining, the inn and the depths) was removed: its trainer slots were
+    // reused and its entrances closed. Everything gated on this stays off:
+    // lobby targets, fever/release scenes, Brain and guest infection text,
+    // camp visitors, inn guests, contest scenes and named talks. The people
+    // themselves remain as cafeteria/bath visitors (see the rescued checks
+    // below, which now report everyone as available from the start).
+    return FALSE;
 }
 
 static u32 GetNamedState(u32 id)
@@ -121,8 +127,9 @@ static u32 GetGuestNamedId(u16 trainerId)
 
 bool32 FrontierStory_IsGuestRescued(u16 trainerId)
 {
-    u32 id = GetGuestNamedId(trainerId);
-    return IsStoryActive() && id != NAMED_STORY_NONE && GetNamedState(id) == NAMED_STORY_RESCUED;
+    // No story to rescue anyone from: every guest can visit the cafeteria
+    // and the bath (and offer a bath expansion) from the start.
+    return GetGuestNamedId(trainerId) != NAMED_STORY_NONE;
 }
 
 static const u8 *GetNamedName(u32 id)
@@ -140,7 +147,9 @@ const u8 *FrontierStory_GetNamedName(u32 id)
 
 u32 FrontierStory_GetNamedState(u32 id)
 {
-    return id < NAMED_STORY_COUNT ? GetNamedState(id) : NAMED_STORY_INFECTED;
+    // Reported as rescued so cafeteria/bath visitors include everyone from
+    // the start; the saved story states themselves are no longer used.
+    return id < NAMED_STORY_COUNT ? NAMED_STORY_RESCUED : NAMED_STORY_INFECTED;
 }
 
 void FrontierStory_SetNamedState(u32 id, u32 state)
@@ -697,7 +706,8 @@ static const struct StoryTargetRescue sStoryTargetRescues[STORY_TARGET_COUNT] =
 
 bool32 FrontierStory_IsTargetRescued(u32 target)
 {
-    return IsStoryActive() && target < STORY_TARGET_COUNT && FlagGet(sRescuedFlags[target]);
+    // As above: the eight lobby people are ordinary visitors now.
+    return target < STORY_TARGET_COUNT;
 }
 
 const u8 *FrontierStory_GetTargetName(u32 target)
@@ -938,15 +948,9 @@ void FrontierStory_BufferInnGuestText(void)
 // What passers-by talk about: how many scenarios are rescued, or the ending.
 u32 FrontierStory_GetCrowdStage(void)
 {
-    u32 rescued = CountRescued();
-
-    if (FlagGet(FLAG_STORY_POKEVIRUS_FADED))
-        return CROWD_STAGE_AFTER_ENDING;
-    if (rescued >= 4)
-        return CROWD_STAGE_PATH_OPEN;
-    if (rescued >= 2)
-        return CROWD_STAGE_FEW_RESCUED;
-    return rescued == 1 ? CROWD_STAGE_FIRST_RESCUE : CROWD_STAGE_NONE_RESCUED;
+    // With the story removed, passers-by and regulars always use the
+    // after-ending lines instead of the network/infection ones.
+    return CROWD_STAGE_AFTER_ENDING;
 }
 
 // How a passer-by talks, by how they look; CROWD_VOICE_COUNT for anyone else.

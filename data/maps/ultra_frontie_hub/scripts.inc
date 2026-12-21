@@ -7,22 +7,16 @@ ultra_frontie_hub_MapScripts::
 UltraFrontieHub_OnLoad:
 	special Special_RestoreResortInterior
 	setflag FLAG_TEMP_10
+	@ The frontier base story was removed: Darkrai, Pecharunt and the rescued
+	@ people no longer appear in the hub (FLAG_TEMP_11 to FLAG_TEMP_14 hide them).
 	call FrontierStory_EventScript_SetupHub
-	call FinalStory_EventScript_SetupEndingHub
-	special FrontierPokevirus_CheckEpilogue
-	copyvar VAR_TEMP_6, VAR_RESULT
 	goto_if_ne VAR_FRONTIER_INTRO_STATE, FRONTIER_INTRO_ARRIVAL, UltraFrontieHub_OnLoad_Done
 	clearflag FLAG_TEMP_10
 UltraFrontieHub_OnLoad_Done:
 	end
 
 UltraFrontieHub_OnFrame:
-	map_script_2 VAR_TEMP_6, 1, FinalStory_EventScript_PokevirusEpilogue
-	map_script_2 VAR_STORY_ENDING_STATE, ENDING_STATE_HUB, FinalStory_EventScript_EndingHub
 	map_script_2 VAR_FRONTIER_INTRO_STATE, FRONTIER_INTRO_ARRIVAL, FrontierIntro_EventScript_Arrival
-	map_script_2 VAR_TOWER_STORY_STATE, TOWER_STORY_RETURNED, TowerStory_EventScript_HubCare
-	map_script_2 VAR_TEMP_5, 1, FrontierStory_EventScript_HubRescue
-	map_script_2 VAR_TEMP_2, 0, FrontierStory_EventScript_HubArrival
 	.2byte 0
 
 UltraFrontieHub_OnTransition:

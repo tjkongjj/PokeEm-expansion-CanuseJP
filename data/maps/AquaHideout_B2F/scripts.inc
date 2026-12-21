@@ -23,7 +23,7 @@ AquaHideout_B2F_EventScript_MattNoticePlayer::
 	end
 
 AquaHideout_B2F_EventScript_Matt::
-	trainerbattle_single TRAINER_MATT, AquaHideout_B2F_Text_MattIntro, AquaHideout_B2F_Text_MattDefeat, AquaHideout_B2F_EventScript_SubmarineEscape
+	trainerbattle_single TRAINER_IZUMI_AQUA_HIDEOUT, AquaHideout_B2F_Text_MattIntro, AquaHideout_B2F_Text_MattDefeat, AquaHideout_B2F_EventScript_SubmarineEscape
 	msgbox AquaHideout_B2F_Text_MattPostBattle, MSGBOX_DEFAULT
 	release
 	end
@@ -87,16 +87,16 @@ AquaHideout_B2F_EventScript_Grunt8::
 	end
 
 AquaHideout_B2F_Text_MattIntro:
-	.string "ウヒョヒョ……\pもう ここまで 来たのか!\n思って いたより やるな!\pだが ここまでだ!\nおれは これまでの 下っ端ども とは\l一味 違う!\p時間稼ぎ なんか しねえで\nおまえを コテンパンに してやるぜ!$"
+	.string "オーッホッホ!\pもう ここまで 来たのね!\n思って いたより やるじゃない!\pでも ここまでよ!\nあたしは これまでの 下っ端ども とは\l一味 違うの!\p時間稼ぎ なんか しないで\nやっつけて あげるわね!$"
 
 AquaHideout_B2F_Text_MattDefeat:
-	.string "ウヒョヒョ……\n負けちまったか……$"
+	.string "オーッホッホ……\n負けちゃったわ……$"
 
 AquaHideout_B2F_Text_OurBossGotThroughHisPreparations:
-	.string "ウヒョヒョ……!\pおれが おまえと\n遊んで やっている 間に\lリーダーの 準備が 整ったぜ!$"
+	.string "オーッホッホ!\pあたしが あなたと\n遊んで あげている 間に\lリーダーの 準備が 整ったわ!$"
 
 AquaHideout_B2F_Text_MattPostBattle:
-	.string "ウヒョヒョ……!\pリーダーは どこかの 海底にある\n洞窟へ 出発 したぜ!\p追いかける つもりなら ミナモの 先に\n広がる でっかい 海を\l探し回って みるが いいぜ!\pそれで 見つかれば いいけどな……\nウヒョヒョヒョ!$"
+	.string "オーッホッホ!\pリーダーは どこかの 海底にある\n洞窟へ 出発 したわ!\p追いかける つもりなら ミナモの 先に\n広がる でっかい 海を\l探し回って みるが いいわ!\pそれで 見つかれば いいけどね……\nオーッホッホ!$"
 
 AquaHideout_B2F_Text_Grunt4Intro:
 	.string "わっはっは 待ちくたびれたぞ!\nおいらとも 勝負 してもらおうか!$"

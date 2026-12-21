@@ -27,10 +27,9 @@ static bool32 IsDiningRoom(void)
 
 static bool32 IsRescued(u32 id)
 {
-    if (VarGet(VAR_FRONTIER_INTRO_STATE) != FRONTIER_INTRO_COMPLETE || id >= VISITOR_COUNT)
-        return FALSE;
-    return id < NAMED_STORY_COUNT ? FrontierStory_GetNamedState(id) == NAMED_STORY_RESCUED
-        : FrontierStory_IsTargetRescued(id - NAMED_STORY_COUNT);
+    // The frontier base story was removed, so everyone (Brains, guests and
+    // the eight lobby people) can be a cafeteria visitor from the start.
+    return id < VISITOR_COUNT;
 }
 
 static void PlaceVisitor(u32 slot, u32 id)

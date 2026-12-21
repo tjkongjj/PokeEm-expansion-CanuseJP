@@ -42,7 +42,6 @@ static const struct BathVisit sBathVisits[BATH_VISIT_SCENE_COUNT] =
     },
     [BATH_VISIT_PECHARUNT] = {
         .area = BATH_VISITOR_AREA_WATERFALL, .count = 2,
-        .flags = {FLAG_STORY_DARKRAI_JOINED, FLAG_STORY_CURE_FOUND, FLAG_STORY_POKEVIRUS_FADED},
         .actors = {
             {0, OBJ_EVENT_GFX_SPECIES(PECHARUNT), 11, 9, MOVEMENT_TYPE_FACE_UP},
             {0, OBJ_EVENT_GFX_SPECIES(DARKRAI), 15, 10, MOVEMENT_TYPE_FACE_LEFT},
