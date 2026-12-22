@@ -810,3 +810,6 @@ gSpecials::
 	def_special Special_StartSoloPokemonJump, waitstate=1
 	def_special Special_StartSoloDodrioBerryPicking, waitstate=1
 	def_special CheckRaidDenClosedToday
+	def_special Special_FurfrouTrimCheckMon
+	def_special Special_FurfrouTrimIsSame
+	def_special Special_FurfrouTrimApply

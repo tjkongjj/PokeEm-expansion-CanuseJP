@@ -1252,6 +1252,21 @@ static const struct MenuAction sMultichoiceList_ContestBpShopScarves[] =
     {gText_Exit},
 };
 
+static const struct MenuAction sMultichoiceList_FurfrouTrim[] =
+{
+    {COMPOUND_STRING("{JPN}ハートカット")},
+    {COMPOUND_STRING("{JPN}スターカット")},
+    {COMPOUND_STRING("{JPN}ダイヤカット")},
+    {COMPOUND_STRING("{JPN}レディカット")},
+    {COMPOUND_STRING("{JPN}マダムカット")},
+    {COMPOUND_STRING("{JPN}ジェントルカット")},
+    {COMPOUND_STRING("{JPN}クイーンカット")},
+    {COMPOUND_STRING("{JPN}カブキカット")},
+    {COMPOUND_STRING("{JPN}キングダムカット")},
+    {COMPOUND_STRING("{JPN}ノーマルに もどす")},
+    {gText_Exit},
+};
+
 struct MultichoiceListStruct
 {
     const struct MenuAction *list;
@@ -1432,6 +1447,7 @@ static const struct MultichoiceListStruct sMultichoiceLists[] =
     [MULTI_INN_TEA]                                  = MULTICHOICE(sMultichoiceList_InnTea),
     [MULTI_FRONTIER_RULE_SETTINGS]                    = MULTICHOICE(sMultichoiceList_FrontierRuleSettings),
     [MULTI_MINIGAME_MENU]                             = MULTICHOICE(sMultichoiceList_MinigameMenu),
+    [MULTI_FURFROU_TRIM]                              = MULTICHOICE(sMultichoiceList_FurfrouTrim),
 };
 
 const u8 *const gStdStrings[] =

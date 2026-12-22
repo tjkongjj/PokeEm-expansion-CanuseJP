@@ -5687,6 +5687,45 @@ bool8 DoesPlayerPartyContainSpecies(void)
     return FALSE;
 }
 
+// Furfrou trim salon. Menu order in MULTI_FURFROU_TRIM: the nine trims, then back to natural.
+static const enum Species sFurfrouTrimSpecies[] = {
+    SPECIES_FURFROU_HEART,
+    SPECIES_FURFROU_STAR,
+    SPECIES_FURFROU_DIAMOND,
+    SPECIES_FURFROU_DEBUTANTE,
+    SPECIES_FURFROU_MATRON,
+    SPECIES_FURFROU_DANDY,
+    SPECIES_FURFROU_LA_REINE,
+    SPECIES_FURFROU_KABUKI,
+    SPECIES_FURFROU_PHARAOH,
+    SPECIES_FURFROU_NATURAL,
+};
+
+// gSpecialVar_0x8004: party slot. Returns TRUE if that mon is a Furfrou (any form).
+bool8 Special_FurfrouTrimCheckMon(void)
+{
+    enum Species species = GetMonData(&gParties[B_TRAINER_PLAYER][gSpecialVar_0x8004], MON_DATA_SPECIES_OR_EGG, NULL);
+    return GetBaseSpecies(species) == SPECIES_FURFROU;
+}
+
+// gSpecialVar_0x8004: party slot, gSpecialVar_0x8005: trim menu index.
+// Returns TRUE if the mon already has the chosen trim (no charge).
+bool8 Special_FurfrouTrimIsSame(void)
+{
+    enum Species species = GetMonData(&gParties[B_TRAINER_PLAYER][gSpecialVar_0x8004], MON_DATA_SPECIES, NULL);
+    return species == sFurfrouTrimSpecies[gSpecialVar_0x8005];
+}
+
+// gSpecialVar_0x8004: party slot, gSpecialVar_0x8005: trim menu index.
+void Special_FurfrouTrimApply(void)
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][gSpecialVar_0x8004];
+    enum Species targetSpecies = sFurfrouTrimSpecies[gSpecialVar_0x8005];
+    SetMonData(mon, MON_DATA_SPECIES, &targetSpecies);
+    TrySetDayLimitToFormChange(mon);
+    CalculateMonStats(mon);
+}
+
 static const u8 sSlotMachineIndices[] = {
     0,
     0,
