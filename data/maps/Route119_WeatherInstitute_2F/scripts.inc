@@ -160,7 +160,25 @@ Route119_WeatherInstitute_2F_EventScript_TryStartAbnormalWeather::
 
 Route119_WeatherInstitute_2F_EventScript_LegendaryCavesPostHoF::
 	special GetPostHoFLegendaryCaveMapNames
+	goto_if_unset FLAG_DAILY_GROUDON_DONE, Route119_WeatherInstitute_2F_EventScript_GroudonWeatherPostHoF
+	goto_if_unset FLAG_DAILY_KYOGRE_DONE, Route119_WeatherInstitute_2F_EventScript_KyogreOnlyWeatherPostHoF
+	msgbox Route119_WeatherInstitute_2F_Text_NoLegendaryWeatherPostHoF, MSGBOX_DEFAULT
+	release
+	end
+
+Route119_WeatherInstitute_2F_EventScript_GroudonWeatherPostHoF::
+	goto_if_unset FLAG_DAILY_KYOGRE_DONE, Route119_WeatherInstitute_2F_EventScript_BothWeatherPostHoF
+	msgbox Route119_WeatherInstitute_2F_Text_GroudonOnlyWeatherPostHoF, MSGBOX_DEFAULT
+	release
+	end
+
+Route119_WeatherInstitute_2F_EventScript_BothWeatherPostHoF::
 	msgbox Route119_WeatherInstitute_2F_Text_LegendaryCavesPostHoF, MSGBOX_DEFAULT
+	release
+	end
+
+Route119_WeatherInstitute_2F_EventScript_KyogreOnlyWeatherPostHoF::
+	msgbox Route119_WeatherInstitute_2F_Text_KyogreOnlyWeatherPostHoF, MSGBOX_DEFAULT
 	release
 	end
 
@@ -351,3 +369,12 @@ Route119_WeatherInstitute_2F_Text_NoAbnormalWeather:
 
 Route119_WeatherInstitute_2F_Text_LegendaryCavesPostHoF:
 	.string "現在 {STR_VAR_1}で\n日照りが 発生 しています!\p{STR_VAR_2}では\n激しい 大雨が 降っています!$"
+
+Route119_WeatherInstitute_2F_Text_GroudonOnlyWeatherPostHoF:
+	.string "現在 {STR_VAR_1}で\n日照りが 発生 しています!$"
+
+Route119_WeatherInstitute_2F_Text_KyogreOnlyWeatherPostHoF:
+	.string "現在 {STR_VAR_2}で\n激しい 大雨が 降っています!$"
+
+Route119_WeatherInstitute_2F_Text_NoLegendaryWeatherPostHoF:
+	.string "今日は 異常 気象は\n観測 されていません\pまた 明日\n聞きに 来て ください!$"
