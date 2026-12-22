@@ -7970,6 +7970,30 @@
         },
         {
           "map": "MAP_ROUTE113",
+          "base_label": "gRoute113_Evening",
+          "hidden_mons": {
+            "encounter_rate": 0,
+            "mons": [
+              {
+                "min_level": 32,
+                "max_level": 35,
+                "species": "SPECIES_CUTIEFLY"
+              },
+              {
+                "min_level": 32,
+                "max_level": 35,
+                "species": "SPECIES_ROCKRUFF_OWN_TEMPO"
+              },
+              {
+                "min_level": 32,
+                "max_level": 35,
+                "species": "SPECIES_PONYTA_GALAR"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_ROUTE113",
           "base_label": "gRoute113_Night",
           "land_mons": {
             "encounter_rate": 20,
@@ -8033,6 +8057,26 @@
                 "min_level": 34,
                 "max_level": 35,
                 "species": "SPECIES_TINKATUFF"
+              }
+            ]
+          },
+          "hidden_mons": {
+            "encounter_rate": 0,
+            "mons": [
+              {
+                "min_level": 32,
+                "max_level": 35,
+                "species": "SPECIES_CUTIEFLY"
+              },
+              {
+                "min_level": 32,
+                "max_level": 35,
+                "species": "SPECIES_ROCKRUFF_OWN_TEMPO"
+              },
+              {
+                "min_level": 32,
+                "max_level": 35,
+                "species": "SPECIES_PONYTA_GALAR"
               }
             ]
           }

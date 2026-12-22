@@ -989,15 +989,22 @@ static enum Species DetermineEggSpeciesAndParentSlots(struct DayCare *daycare, u
         eggSpecies = P_SCATTERBUG_LINE_FORM_BREED;
     else if (GetBaseSpecies(eggSpecies) == SPECIES_FURFROU)
         eggSpecies = SPECIES_FURFROU;
-    else if (eggSpecies == SPECIES_SINISTEA_ANTIQUE)
-        eggSpecies = SPECIES_SINISTEA_PHONY;
-    else if (eggSpecies == SPECIES_POLTCHAGEIST_ARTISAN)
-        eggSpecies = SPECIES_POLTCHAGEIST_COUNTERFEIT;
     // To avoid single-stage Totem Pokemon to breed more of themselves.
     else if (eggSpecies == SPECIES_MIMIKYU_TOTEM_DISGUISED)
         eggSpecies = SPECIES_MIMIKYU_DISGUISED;
     else if (eggSpecies == SPECIES_TOGEDEMARU_TOTEM)
         eggSpecies = SPECIES_TOGEDEMARU;
+
+    // Unlike in the official games, the Antique/Artisan forms are inherited
+    // from the species-determining parent (the non-Ditto parent when bred
+    // with Ditto), so those forms remain obtainable through breeding.
+    // Phony/Counterfeit parents keep producing Phony/Counterfeit eggs.
+    if (species[parentSlots[0]] == SPECIES_SINISTEA_ANTIQUE
+     || species[parentSlots[0]] == SPECIES_POLTEAGEIST_ANTIQUE)
+        eggSpecies = SPECIES_SINISTEA_ANTIQUE;
+    else if (species[parentSlots[0]] == SPECIES_POLTCHAGEIST_ARTISAN
+     || species[parentSlots[0]] == SPECIES_SINISTCHA_MASTERPIECE)
+        eggSpecies = SPECIES_POLTCHAGEIST_ARTISAN;
 
     // Make Ditto the "mother" slot if the other daycare mon is male.
     if (IS_DITTO(species[parentSlots[1]]) && GetBoxMonGender(&daycare->mons[parentSlots[0]].mon) != MON_FEMALE)
