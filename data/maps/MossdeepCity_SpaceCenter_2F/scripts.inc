@@ -113,6 +113,8 @@ MossdeepCity_SpaceCenter_2F_EventScript_ScientistMagma::
 MossdeepCity_SpaceCenter_2F_EventScript_Gentleman::
 	lock
 	faceplayer
+	goto_if_eq VAR_MOSSDEEP_CITY_STATE, 2, MossdeepCity_SpaceCenter_2F_EventScript_GentlemanMagma
+	goto_if_unset FLAG_RECEIVED_PSYCHIUM_Z, MossdeepCity_SpaceCenter_2F_EventScript_PsychiumZBattle
 	goto_if_set FLAG_SYS_GAME_CLEAR, MossdeepCity_SpaceCenter_2F_EventScript_GentlemanNormal
 	goto_if_eq VAR_MOSSDEEP_CITY_STATE, 2, MossdeepCity_SpaceCenter_2F_EventScript_GentlemanMagma
 	goto_if_lt VAR_MOSSDEEP_CITY_STATE, 2, MossdeepCity_SpaceCenter_2F_EventScript_GentlemanNormal
@@ -422,3 +424,33 @@ MossdeepCity_SpaceCenter_2F_Text_MaxieWeWillGiveUp:
 
 MossdeepCity_SpaceCenter_2F_Text_StevenThankYouComeSeeMeAtHome:
 	.string "ダイゴ『ふう 危ない ところ だった\n{PLAYER}{KUN} ありがとう\p力を 貸してくれた お礼に\nいいものを あげるから\l後で 家まで 来ておくれ\pボクの家は カナズミ じゃないよ\nこの島に あるんだ$"
+
+MossdeepCity_SpaceCenter_2F_EventScript_PsychiumZBattle::
+	trainerbattle_single TRAINER_Z_PSYCHIUM_GENTLEMAN, MossdeepCity_SpaceCenter_2F_Text_PsychiumZIntro, MossdeepCity_SpaceCenter_2F_Text_PsychiumZDefeat, MossdeepCity_SpaceCenter_2F_EventScript_PsychiumZGive
+	goto_if_unset FLAG_RECEIVED_PSYCHIUM_Z, MossdeepCity_SpaceCenter_2F_EventScript_PsychiumZGiveTalk
+	msgbox MossdeepCity_SpaceCenter_2F_Text_PsychiumZPostBattle, MSGBOX_DEFAULT
+	release
+	end
+
+MossdeepCity_SpaceCenter_2F_EventScript_PsychiumZGiveTalk::
+	goto MossdeepCity_SpaceCenter_2F_EventScript_PsychiumZGive
+
+MossdeepCity_SpaceCenter_2F_EventScript_PsychiumZGive::
+	msgbox MossdeepCity_SpaceCenter_2F_Text_PsychiumZGive, MSGBOX_DEFAULT
+	giveitem ITEM_PSYCHIUM_Z
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_PSYCHIUM_Z
+	release
+	end
+
+MossdeepCity_SpaceCenter_2F_Text_PsychiumZIntro:
+	.string "{JPN}宇宙に 思いを はせるのも\nいいが 勝負も いいものだ\p私の エスパーに 勝てたら\nエスパーZを ゆずろう$"
+
+MossdeepCity_SpaceCenter_2F_Text_PsychiumZDefeat:
+	.string "{JPN}読みが 外れて しまった……$"
+
+MossdeepCity_SpaceCenter_2F_Text_PsychiumZGive:
+	.string "{JPN}約束の エスパーZだ\n受け取ってくれたまえ$"
+
+MossdeepCity_SpaceCenter_2F_Text_PsychiumZPostBattle:
+	.string "{JPN}エスパーの Zワザは\n心を 澄ませて 撃つのだよ$"

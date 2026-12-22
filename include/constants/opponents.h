@@ -860,19 +860,19 @@
 // battles, Pokevirus, its final battle, and Kazuki's inn rematch) were
 // removed with that story. Two slots now hold the hideout Izumi/Homura
 // battles, split from their Mega Evolution tutorial slots (TRAINER_MATT /
-// TRAINER_HOMURA, Lv50 Mega solo). The other nine are spare placeholders:
-// defined in trainers.party so every ID has a party, but never referenced.
+// TRAINER_HOMURA, Lv50 Mega solo). Slots 855-862 are the type-Z crystal
+// event battles (2026-12-22); 863 remains a spare placeholder.
 // Do not move the saved flag boundary (TRAINERS_COUNT stays 864).
 #define TRAINER_IZUMI_AQUA_HIDEOUT          853
 #define TRAINER_HOMURA_MAGMA_HIDEOUT        854
-#define TRAINER_SPARE_855                   855
-#define TRAINER_SPARE_856                   856
-#define TRAINER_SPARE_857                   857
-#define TRAINER_SPARE_858                   858
-#define TRAINER_SPARE_859                   859
-#define TRAINER_SPARE_860                   860
-#define TRAINER_SPARE_861                   861
-#define TRAINER_SPARE_862                   862
+#define TRAINER_Z_FIRIUM_KINDLER                   855
+#define TRAINER_Z_ICIUM_BEAUTY                   856
+#define TRAINER_Z_POISONIUM_NINJA                   857
+#define TRAINER_Z_BUGINIUM_LYLE                   858
+#define TRAINER_Z_ROCKIUM_HIKER                   859
+#define TRAINER_Z_DRAGONIUM_TAMER                   860
+#define TRAINER_Z_DARKINIUM_GRUNT                   861
+#define TRAINER_Z_PSYCHIUM_GENTLEMAN                   862
 #define TRAINER_SPARE_863                   863
 // Mega Evolution tutorial (Route 118 / Southern Island): Homura reuses the
 // Magma Hideout grunt slot, whose party is defined as Homura.

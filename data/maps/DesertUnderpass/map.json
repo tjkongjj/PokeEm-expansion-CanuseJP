@@ -123,6 +123,23 @@
     }
   ],
   "coord_events": [],
-  "bg_events": [],
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 130,
+      "y": 10,
+      "elevation": 0,
+      "item": "ITEM_GARCHOMPITE_Z",
+      "flag": "FLAG_HIDDEN_ITEM_MEGA_GARCHOMPITE_Z"
+    },
+    {
+      "type": "hidden_item",
+      "x": 124,
+      "y": 9,
+      "elevation": 0,
+      "item": "ITEM_GLIMMORANITE",
+      "flag": "FLAG_HIDDEN_ITEM_MEGA_GLIMMORANITE"
+    }
+  ],
   "region": "REGION_HOENN"
 }

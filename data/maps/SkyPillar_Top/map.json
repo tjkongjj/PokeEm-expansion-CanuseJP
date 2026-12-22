@@ -63,5 +63,14 @@
       "script": "SkyPillar_Top_EventScript_AwakenRayquaza"
     }
   ],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 26,
+      "y": 3,
+      "elevation": 3,
+      "item": "ITEM_DRAGONINITE",
+      "flag": "FLAG_HIDDEN_ITEM_MEGA_DRAGONINITE"
+    }
+  ]
 }

@@ -24,6 +24,15 @@
     }
   ],
   "coord_events": [],
-  "bg_events": [],
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 30,
+      "y": 16,
+      "elevation": 4,
+      "item": "ITEM_GOLURKITE",
+      "flag": "FLAG_HIDDEN_ITEM_MEGA_GOLURKITE"
+    }
+  ],
   "region": "REGION_HOENN"
 }

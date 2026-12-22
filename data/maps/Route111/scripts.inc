@@ -539,9 +539,27 @@ Route111_EventScript_Celia::
 	end
 
 Route111_EventScript_Bryan::
-	trainerbattle_single TRAINER_BRYAN, Route111_Text_BryanIntro, Route111_Text_BryanDefeat
+	trainerbattle_single TRAINER_BRYAN, Route111_Text_BryanIntro, Route111_Text_BryanDefeat, Route111_EventScript_BryanGiveGroundiumZ
+	goto_if_unset FLAG_RECEIVED_GROUNDIUM_Z, Route111_EventScript_BryanGiveGroundiumZTalk
 	msgbox Route111_Text_BryanPostBattle, MSGBOX_AUTOCLOSE
 	end
+
+Route111_EventScript_BryanGiveGroundiumZTalk::
+	lock
+	faceplayer
+	goto Route111_EventScript_BryanGiveGroundiumZ
+
+Route111_EventScript_BryanGiveGroundiumZ::
+	msgbox Route111_Text_BryanGiveGroundiumZ, MSGBOX_DEFAULT
+	giveitem ITEM_GROUNDIUM_Z
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_GROUNDIUM_Z
+	release
+	end
+
+Route111_Text_BryanGiveGroundiumZ:
+	.string "{JPN}ヒロトシ『砂漠の 遺跡で 見つけた\nジメンZを ゆずろう$"
+
 
 Route111_EventScript_Branden::
 	trainerbattle_single TRAINER_BRANDEN, Route111_Text_BrandenIntro, Route111_Text_BrandenDefeat
@@ -669,3 +687,20 @@ Route111_Text_TrainerHillSign:
 Route111_EventScript_RaidDen::
 	setvar VAR_0x8004, 13
 	goto Common_EventScript_RaidDen
+
+@ Mega Stone hidden placement (2026-12-22): post-Hall-of-Fame gate, so this
+@ is a sign-type bg_event + script instead of a hidden_item.
+Route111_EventScript_Garchompite::
+	goto_if_set FLAG_HIDDEN_ITEM_MEGA_GARCHOMPITE, Route111_EventScript_GarchompiteEnd
+	goto_if_unset FLAG_SYS_GAME_CLEAR, Route111_EventScript_GarchompiteEnd
+	lock
+	msgbox Route111_Text_Garchompite, MSGBOX_DEFAULT
+	giveitem ITEM_GARCHOMPITE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_HIDDEN_ITEM_MEGA_GARCHOMPITE
+	release
+Route111_EventScript_GarchompiteEnd::
+	end
+
+Route111_Text_Garchompite:
+	.string "{JPN}砂の 中に 何か\n光るものが ある!$"

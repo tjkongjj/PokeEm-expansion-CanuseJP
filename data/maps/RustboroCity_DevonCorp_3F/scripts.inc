@@ -6,7 +6,16 @@ RustboroCity_DevonCorp_3F_MapScripts::
 
 RustboroCity_DevonCorp_3F_OnTransition:
 	call_if_eq VAR_DEVON_CORP_3F_STATE, 0, RustboroCity_DevonCorp_3F_EventScript_SetEmployeePos
+	call_if_set FLAG_BADGE03_GET, RustboroCity_DevonCorp_3F_EventScript_CheckSteeliumZRescue
 	end
+
+RustboroCity_DevonCorp_3F_EventScript_CheckSteeliumZRescue::
+	call_if_unset FLAG_RECEIVED_STEELIUM_Z, RustboroCity_DevonCorp_3F_EventScript_ShowEmployeeForSteeliumZ
+	return
+
+RustboroCity_DevonCorp_3F_EventScript_ShowEmployeeForSteeliumZ::
+	clearflag FLAG_HIDE_RUSTBORO_CITY_DEVON_CORP_3F_EMPLOYEE
+	return
 
 RustboroCity_DevonCorp_3F_EventScript_SetEmployeePos::
 	setobjectxyperm LOCALID_DEVON_CORP_3F_EMPLOYEE, 3, 2
@@ -181,6 +190,11 @@ RustboroCity_DevonCorp_3F_EventScript_MrStoneAfterFavor::
 RustboroCity_DevonCorp_3F_EventScript_Employee::
 	lock
 	faceplayer
+	goto_if_unset FLAG_BADGE03_GET, RustboroCity_DevonCorp_3F_EventScript_EmployeeOriginal
+	goto_if_unset FLAG_RECEIVED_STEELIUM_Z, RustboroCity_DevonCorp_3F_EventScript_GiveSteeliumZ
+	goto RustboroCity_DevonCorp_3F_EventScript_EmployeeOriginal
+
+RustboroCity_DevonCorp_3F_EventScript_EmployeeOriginal::
 	goto_if_set FLAG_RECEIVED_REPEAT_BALL, RustboroCity_DevonCorp_3F_EventScript_EmployeeBalls
 	msgbox RustboroCity_DevonCorp_3F_Text_VisitCaptSternShipyard, MSGBOX_DEFAULT
 	release
@@ -302,3 +316,19 @@ RustboroCity_DevonCorp_3F_Text_RareRocksDisplay:
 	.string "$"
 
 
+
+RustboroCity_DevonCorp_3F_EventScript_GiveSteeliumZ::
+	msgbox RustboroCity_DevonCorp_3F_Text_GiveSteeliumZ, MSGBOX_DEFAULT
+	giveitem ITEM_STEELIUM_Z
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_STEELIUM_Z
+	call_if_set FLAG_DELIVERED_DEVON_GOODS, RustboroCity_DevonCorp_3F_EventScript_HideEmployeeAfterSteeliumZ
+	release
+	end
+
+RustboroCity_DevonCorp_3F_EventScript_HideEmployeeAfterSteeliumZ::
+	setflag FLAG_HIDE_RUSTBORO_CITY_DEVON_CORP_3F_EMPLOYEE
+	return
+
+RustboroCity_DevonCorp_3F_Text_GiveSteeliumZ:
+	.string "{JPN}バッジを 3つも 集めたんですね\nデボンの 試作品 ハガネZを\p特別に おゆずり します$"

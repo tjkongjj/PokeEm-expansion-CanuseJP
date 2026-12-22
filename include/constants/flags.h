@@ -827,6 +827,122 @@
 #define FLAG_HIDE_MEGA_TUTORIAL_SOUTHERN              FLAG_UNUSED_0x28C // Tutorial cast on Southern Island Interior
 #define FLAG_RECEIVED_CRYSTAL_CASE                    FLAG_UNUSED_0x28D // Crystal case from Brawly (Dewford gym)
 
+// Mega Stone / Z-Crystal placement (2026-12-22). One-shot allocation from
+// the verified free bands 0x28E-0x2BB, 0x4D5-0x4EF, 0x8E8-0x91E.
+// Do not reuse these IDs for anything else.
+#define FLAG_HIDDEN_ITEM_MEGA_ABOMASITE                         FLAG_UNUSED_0x28E // hidden ABOMASITE
+#define FLAG_HIDDEN_ITEM_MEGA_ABSOLITE                          FLAG_UNUSED_0x28F // hidden ABSOLITE
+#define FLAG_HIDDEN_ITEM_MEGA_AERODACTYLITE                     FLAG_UNUSED_0x290 // hidden AERODACTYLITE
+#define FLAG_HIDDEN_ITEM_MEGA_ALAKAZITE                         FLAG_UNUSED_0x291 // hidden ALAKAZITE
+#define FLAG_HIDDEN_ITEM_MEGA_AMPHAROSITE                       FLAG_UNUSED_0x292 // hidden AMPHAROSITE
+#define FLAG_HIDDEN_ITEM_MEGA_BANETTITE                         FLAG_UNUSED_0x293 // hidden BANETTITE
+#define FLAG_HIDDEN_ITEM_MEGA_BLASTOISINITE                     FLAG_UNUSED_0x294 // hidden BLASTOISINITE
+#define FLAG_HIDDEN_ITEM_MEGA_CHARIZARDITE_X                    FLAG_UNUSED_0x295 // hidden CHARIZARDITE_X
+#define FLAG_HIDDEN_ITEM_MEGA_CHARIZARDITE_Y                    FLAG_UNUSED_0x296 // hidden CHARIZARDITE_Y
+#define FLAG_HIDDEN_ITEM_MEGA_GLALITITE                         FLAG_UNUSED_0x297 // hidden GLALITITE
+#define FLAG_HIDDEN_ITEM_MEGA_HERACRONITE                       FLAG_UNUSED_0x298 // hidden HERACRONITE
+#define FLAG_HIDDEN_ITEM_MEGA_HOUNDOOMINITE                     FLAG_UNUSED_0x299 // hidden HOUNDOOMINITE
+#define FLAG_HIDDEN_ITEM_MEGA_KANGASKHANITE                     FLAG_UNUSED_0x29A // hidden KANGASKHANITE
+#define FLAG_HIDDEN_ITEM_MEGA_MANECTITE                         FLAG_UNUSED_0x29B // hidden MANECTITE
+#define FLAG_HIDDEN_ITEM_MEGA_MAWILITE                          FLAG_UNUSED_0x29C // hidden MAWILITE
+#define FLAG_HIDDEN_ITEM_MEGA_MEDICHAMITE                       FLAG_UNUSED_0x29D // hidden MEDICHAMITE
+#define FLAG_HIDDEN_ITEM_MEGA_MEWTWONITE_X                      FLAG_UNUSED_0x29E // hidden MEWTWONITE_X
+#define FLAG_HIDDEN_ITEM_MEGA_MEWTWONITE_Y                      FLAG_UNUSED_0x29F // hidden MEWTWONITE_Y
+#define FLAG_HIDDEN_ITEM_MEGA_PINSIRITE                         FLAG_UNUSED_0x2A0 // hidden PINSIRITE
+#define FLAG_HIDDEN_ITEM_MEGA_SABLENITE                         FLAG_UNUSED_0x2A1 // hidden SABLENITE
+#define FLAG_HIDDEN_ITEM_MEGA_SCIZORITE                         FLAG_UNUSED_0x2A2 // hidden SCIZORITE
+#define FLAG_HIDDEN_ITEM_MEGA_STEELIXITE                        FLAG_UNUSED_0x2A3 // hidden STEELIXITE
+#define FLAG_HIDDEN_ITEM_MEGA_TYRANITARITE                      FLAG_UNUSED_0x2A4 // hidden TYRANITARITE
+#define FLAG_HIDDEN_ITEM_MEGA_VENUSAURITE                       FLAG_UNUSED_0x2A5 // hidden VENUSAURITE
+#define FLAG_HIDDEN_ITEM_MEGA_GYARADOSITE                       FLAG_UNUSED_0x2A6 // hidden GYARADOSITE
+#define FLAG_HIDDEN_ITEM_MEGA_GENGARITE                         FLAG_UNUSED_0x2A7 // hidden GENGARITE
+#define FLAG_HIDDEN_ITEM_MEGA_AUDINITE                          FLAG_UNUSED_0x2A8 // hidden AUDINITE
+#define FLAG_HIDDEN_ITEM_MEGA_GARCHOMPITE                       FLAG_UNUSED_0x2A9 // hidden GARCHOMPITE
+#define FLAG_HIDDEN_ITEM_MEGA_SALAMENCITE                       FLAG_UNUSED_0x2AA // hidden SALAMENCITE
+#define FLAG_HIDDEN_ITEM_MEGA_ABSOLITE_Z                        FLAG_UNUSED_0x2AB // hidden ABSOLITE_Z
+#define FLAG_HIDDEN_ITEM_MEGA_GARCHOMPITE_Z                     FLAG_UNUSED_0x2AC // hidden GARCHOMPITE_Z
+#define FLAG_HIDDEN_ITEM_MEGA_LUCARIONITE_Z                     FLAG_UNUSED_0x2AD // hidden LUCARIONITE_Z
+#define FLAG_HIDDEN_ITEM_MEGA_RAICHUNITE_X                      FLAG_UNUSED_0x2AE // hidden RAICHUNITE_X
+#define FLAG_HIDDEN_ITEM_MEGA_RAICHUNITE_Y                      FLAG_UNUSED_0x2AF // hidden RAICHUNITE_Y
+#define FLAG_HIDDEN_ITEM_MEGA_BARBARACITE                       FLAG_UNUSED_0x2B0 // hidden BARBARACITE
+#define FLAG_HIDDEN_ITEM_MEGA_BAXCALIBRITE                      FLAG_UNUSED_0x2B1 // hidden BAXCALIBRITE
+#define FLAG_HIDDEN_ITEM_MEGA_CHANDELURITE                      FLAG_UNUSED_0x2B2 // hidden CHANDELURITE
+#define FLAG_HIDDEN_ITEM_MEGA_CLEFABLITE                        FLAG_UNUSED_0x2B3 // hidden CLEFABLITE
+#define FLAG_HIDDEN_ITEM_MEGA_CRABOMINITE                       FLAG_UNUSED_0x2B4 // hidden CRABOMINITE
+#define FLAG_HIDDEN_ITEM_MEGA_DRAGALGITE                        FLAG_UNUSED_0x2B5 // hidden DRAGALGITE
+#define FLAG_HIDDEN_ITEM_MEGA_DRAMPANITE                        FLAG_UNUSED_0x2B6 // hidden DRAMPANITE
+#define FLAG_HIDDEN_ITEM_MEGA_EELEKTROSSITE                     FLAG_UNUSED_0x2B7 // hidden EELEKTROSSITE
+#define FLAG_HIDDEN_ITEM_MEGA_EXCADRITE                         FLAG_UNUSED_0x2B8 // hidden EXCADRITE
+#define FLAG_HIDDEN_ITEM_MEGA_FALINKSITE                        FLAG_UNUSED_0x2B9 // hidden FALINKSITE
+#define FLAG_HIDDEN_ITEM_MEGA_GLIMMORANITE                      FLAG_UNUSED_0x2BA // hidden GLIMMORANITE
+#define FLAG_HIDDEN_ITEM_MEGA_GOLISOPITE                        FLAG_UNUSED_0x2BB // hidden GOLISOPITE
+#define FLAG_HIDDEN_ITEM_MEGA_MALAMARITE                        FLAG_UNUSED_0x4D5 // hidden MALAMARITE
+#define FLAG_HIDDEN_ITEM_MEGA_PYROARITE                         FLAG_UNUSED_0x4D6 // hidden PYROARITE
+#define FLAG_HIDDEN_ITEM_MEGA_SCOLIPITE                         FLAG_UNUSED_0x4D7 // hidden SCOLIPITE
+#define FLAG_HIDDEN_ITEM_MEGA_SCOVILLAINITE                     FLAG_UNUSED_0x4D8 // hidden SCOVILLAINITE
+#define FLAG_HIDDEN_ITEM_MEGA_SKARMORITE                        FLAG_UNUSED_0x4D9 // hidden SKARMORITE
+#define FLAG_HIDDEN_ITEM_MEGA_STARAPTITE                        FLAG_UNUSED_0x4DA // hidden STARAPTITE
+#define FLAG_HIDDEN_ITEM_MEGA_STARMINITE                        FLAG_UNUSED_0x4DB // hidden STARMINITE
+#define FLAG_HIDDEN_ITEM_MEGA_VICTREEBELITE                     FLAG_UNUSED_0x4DC // hidden VICTREEBELITE
+#define FLAG_HIDDEN_ITEM_MEGA_FROSLASSITE                       FLAG_UNUSED_0x4DD // hidden FROSLASSITE
+#define FLAG_HIDDEN_ITEM_MEGA_DRAGONINITE                       FLAG_UNUSED_0x4DE // hidden DRAGONINITE
+#define FLAG_HIDDEN_ITEM_MEGA_GOLURKITE                         FLAG_UNUSED_0x4DF // hidden GOLURKITE
+#define FLAG_HIDDEN_ITEM_MEGA_BEEDRILLITE                       FLAG_UNUSED_0x4E0 // hidden BEEDRILLITE
+#define FLAG_HIDDEN_ITEM_MEGA_HEATRANITE                        FLAG_UNUSED_0x4E1 // hidden HEATRANITE
+#define FLAG_RECEIVED_WATERIUM_Z                                FLAG_UNUSED_0x4E2 // received WATERIUM_Z
+#define FLAG_RECEIVED_FIRIUM_Z                                  FLAG_UNUSED_0x4E3 // received FIRIUM_Z
+#define FLAG_RECEIVED_ELECTRIUM_Z                               FLAG_UNUSED_0x4E4 // received ELECTRIUM_Z
+#define FLAG_RECEIVED_GRASSIUM_Z                                FLAG_UNUSED_0x4E5 // received GRASSIUM_Z
+#define FLAG_RECEIVED_ICIUM_Z                                   FLAG_UNUSED_0x4E6 // received ICIUM_Z
+#define FLAG_RECEIVED_GROUNDIUM_Z                               FLAG_UNUSED_0x4E7 // received GROUNDIUM_Z
+#define FLAG_RECEIVED_FLYINIUM_Z                                FLAG_UNUSED_0x4E8 // received FLYINIUM_Z
+#define FLAG_RECEIVED_POISONIUM_Z                               FLAG_UNUSED_0x4E9 // received POISONIUM_Z
+#define FLAG_RECEIVED_BUGINIUM_Z                                FLAG_UNUSED_0x4EA // received BUGINIUM_Z
+#define FLAG_RECEIVED_ROCKIUM_Z                                 FLAG_UNUSED_0x4EB // received ROCKIUM_Z
+#define FLAG_RECEIVED_GHOSTIUM_Z                                FLAG_UNUSED_0x4EC // received GHOSTIUM_Z
+#define FLAG_RECEIVED_DRAGONIUM_Z                               FLAG_UNUSED_0x4ED // received DRAGONIUM_Z
+#define FLAG_RECEIVED_DARKINIUM_Z                               FLAG_UNUSED_0x4EE // received DARKINIUM_Z
+#define FLAG_RECEIVED_STEELIUM_Z                                FLAG_UNUSED_0x4EF // received STEELIUM_Z
+#define FLAG_RECEIVED_FAIRIUM_Z                                 FLAG_UNUSED_0x8E8 // received FAIRIUM_Z
+#define FLAG_RECEIVED_NORMALIUM_Z                               FLAG_UNUSED_0x8E9 // received NORMALIUM_Z
+#define FLAG_RECEIVED_PIKANIUM_Z                                FLAG_UNUSED_0x8EA // received PIKANIUM_Z
+#define FLAG_RECEIVED_EEVIUM_Z                                  FLAG_UNUSED_0x8EB // received EEVIUM_Z
+#define FLAG_RECEIVED_SNORLIUM_Z                                FLAG_UNUSED_0x8EC // received SNORLIUM_Z
+#define FLAG_RECEIVED_MEWNIUM_Z                                 FLAG_UNUSED_0x8ED // received MEWNIUM_Z
+#define FLAG_RECEIVED_DECIDIUM_Z                                FLAG_UNUSED_0x8EE // received DECIDIUM_Z
+#define FLAG_RECEIVED_INCINIUM_Z                                FLAG_UNUSED_0x8EF // received INCINIUM_Z
+#define FLAG_RECEIVED_PRIMARIUM_Z                               FLAG_UNUSED_0x8F0 // received PRIMARIUM_Z
+#define FLAG_RECEIVED_LYCANIUM_Z                                FLAG_UNUSED_0x8F1 // received LYCANIUM_Z
+#define FLAG_RECEIVED_MIMIKIUM_Z                                FLAG_UNUSED_0x8F2 // received MIMIKIUM_Z
+#define FLAG_RECEIVED_KOMMONIUM_Z                               FLAG_UNUSED_0x8F3 // received KOMMONIUM_Z
+#define FLAG_RECEIVED_ALORAICHIUM_Z                             FLAG_UNUSED_0x8F4 // received ALORAICHIUM_Z
+#define FLAG_RECEIVED_AGGRONITE                                 FLAG_UNUSED_0x8F5 // received AGGRONITE
+#define FLAG_RECEIVED_ALTARIANITE                               FLAG_UNUSED_0x8F6 // received ALTARIANITE
+#define FLAG_RECEIVED_GARDEVOIRITE                              FLAG_UNUSED_0x8F7 // received GARDEVOIRITE
+#define FLAG_RECEIVED_PIDGEOTITE                                FLAG_UNUSED_0x8F8 // received PIDGEOTITE
+#define FLAG_RECEIVED_SLOWBRONITE                               FLAG_UNUSED_0x8F9 // received SLOWBRONITE
+#define FLAG_RECEIVED_HOENN_STARTER_STONE                       FLAG_UNUSED_0x8FA // received HOENN_STARTER_STONE
+#define FLAG_RECEIVED_GALLADITE                                 FLAG_UNUSED_0x8FB // received GALLADITE
+#define FLAG_RECEIVED_METAGROSSITE                              FLAG_UNUSED_0x8FC // received METAGROSSITE
+#define FLAG_RECEIVED_LOPUNNITE                                 FLAG_UNUSED_0x8FD // received LOPUNNITE
+#define FLAG_RECEIVED_CAMERUPTITE                               FLAG_UNUSED_0x8FE // received CAMERUPTITE
+#define FLAG_RECEIVED_SHARPEDONITE                              FLAG_UNUSED_0x8FF // received SHARPEDONITE
+#define FLAG_RECEIVED_CHIMECHITE                                FLAG_UNUSED_0x900 // received CHIMECHITE
+#define FLAG_RECEIVED_MEOWSTICITE                               FLAG_UNUSED_0x901 // received MEOWSTICITE
+#define FLAG_RECEIVED_SCRAFTINITE                               FLAG_UNUSED_0x902 // received SCRAFTINITE
+#define FLAG_RECEIVED_TATSUGIRINITE                             FLAG_UNUSED_0x903 // received TATSUGIRINITE
+#define FLAG_RECEIVED_HAWLUCHANITE                              FLAG_UNUSED_0x904 // received HAWLUCHANITE
+#define FLAG_RECEIVED_LUCARIONITE                               FLAG_UNUSED_0x905 // received LUCARIONITE
+#define FLAG_RECEIVED_ROTOM_CATALOG                             FLAG_UNUSED_0x906 // received ROTOM_CATALOG
+#define FLAG_RAID_FIRST_PIKASHUNIUM_Z                           FLAG_UNUSED_0x907 // RAID_FIRST_PIKASHUNIUM_Z
+#define FLAG_RAID_FIRST_FLOETTITE                               FLAG_UNUSED_0x908 // RAID_FIRST_FLOETTITE
+#define FLAG_PIDGEOTITE_VENIPEDE_FOUND                          FLAG_UNUSED_0x909 // PIDGEOTITE_VENIPEDE_FOUND
+#define FLAG_HIDE_STONE_SELLER_ROUTE114                         FLAG_UNUSED_0x90A // hide STONE_SELLER_ROUTE114
+#define FLAG_HIDE_STONE_SELLER_ROUTE110                         FLAG_UNUSED_0x90B // hide STONE_SELLER_ROUTE110
+#define FLAG_HIDE_STONE_SELLER_ROUTE123                         FLAG_UNUSED_0x90C // hide STONE_SELLER_ROUTE123
+#define FLAG_HIDE_STONE_SELLER_ROUTE134                         FLAG_UNUSED_0x90D // hide STONE_SELLER_ROUTE134
+#define FLAG_RECEIVED_PSYCHIUM_Z                         FLAG_UNUSED_0x90E // received PSYCHIUM_Z (spare band)
+
 // Compatibility aliases for the verification ROM/debug menu wording.
 #define FLAG_EXPANSION_DEXNAV_DISPLAY                 FLAG_EXPANSION_DEXNAV_GET
 #define FLAG_EXPANSION_DEXNAV_DETECT                  FLAG_EXPANSION_DEXNAV_DETECTOR_MODE

@@ -66,5 +66,14 @@
     }
   ],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 25,
+      "y": 5,
+      "elevation": 3,
+      "item": "ITEM_BEEDRILLITE",
+      "flag": "FLAG_HIDDEN_ITEM_MEGA_BEEDRILLITE"
+    }
+  ]
 }

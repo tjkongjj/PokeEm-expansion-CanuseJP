@@ -474,6 +474,14 @@
       "elevation": 3,
       "item": "ITEM_NUGGET",
       "flag": "FLAG_HIDDEN_ITEM_ROUTE_113_NUGGET"
+    },
+    {
+      "type": "hidden_item",
+      "x": 54,
+      "y": 2,
+      "elevation": 3,
+      "item": "ITEM_SKARMORITE",
+      "flag": "FLAG_HIDDEN_ITEM_MEGA_SKARMORITE"
     }
   ],
   "region": "REGION_HOENN"

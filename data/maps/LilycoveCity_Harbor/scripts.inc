@@ -616,3 +616,54 @@ LilycoveCity_Harbor_Text_SailorFerryAvailable:
 	.string "カイナの 造船所の みんな\n"
 	.string "大変 だったろうな\l"
 	.string "これからは おれが 忙しくなるぞ!$"
+
+LilycoveCity_Harbor_EventScript_AlolaSailor::
+	lock
+	faceplayer
+	goto_if_set FLAG_RECEIVED_DECIDIUM_Z, LilycoveCity_Harbor_EventScript_CheckIncineroar
+	setvar VAR_0x8004, SPECIES_DECIDUEYE
+	specialvar VAR_RESULT, DoesPlayerPartyContainSpecies
+	goto_if_eq VAR_RESULT, FALSE, LilycoveCity_Harbor_EventScript_CheckIncineroar
+	msgbox LilycoveCity_Harbor_Text_GiveDecidiumZ, MSGBOX_DEFAULT
+	giveitem ITEM_DECIDIUM_Z
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_DECIDIUM_Z
+
+LilycoveCity_Harbor_EventScript_CheckIncineroar::
+	goto_if_set FLAG_RECEIVED_INCINIUM_Z, LilycoveCity_Harbor_EventScript_CheckPrimarina
+	setvar VAR_0x8004, SPECIES_INCINEROAR
+	specialvar VAR_RESULT, DoesPlayerPartyContainSpecies
+	goto_if_eq VAR_RESULT, FALSE, LilycoveCity_Harbor_EventScript_CheckPrimarina
+	msgbox LilycoveCity_Harbor_Text_GiveInciniumZ, MSGBOX_DEFAULT
+	giveitem ITEM_INCINIUM_Z
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_INCINIUM_Z
+
+LilycoveCity_Harbor_EventScript_CheckPrimarina::
+	goto_if_set FLAG_RECEIVED_PRIMARIUM_Z, LilycoveCity_Harbor_EventScript_AlolaSailorNormal
+	setvar VAR_0x8004, SPECIES_PRIMARINA
+	specialvar VAR_RESULT, DoesPlayerPartyContainSpecies
+	goto_if_eq VAR_RESULT, FALSE, LilycoveCity_Harbor_EventScript_AlolaSailorNormal
+	msgbox LilycoveCity_Harbor_Text_GivePrimariumZ, MSGBOX_DEFAULT
+	giveitem ITEM_PRIMARIUM_Z
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_PRIMARIUM_Z
+	release
+	end
+
+LilycoveCity_Harbor_EventScript_AlolaSailorNormal::
+	msgbox LilycoveCity_Harbor_Text_AlolaSailorNormal, MSGBOX_DEFAULT
+	release
+	end
+
+LilycoveCity_Harbor_Text_GiveDecidiumZ:
+	.string "{JPN}おっ ジュナイパーか!\nアローラの ポケモンだな\pキミに これを 授けよう\nジュナイパーZ だ$"
+
+LilycoveCity_Harbor_Text_GiveInciniumZ:
+	.string "{JPN}おっ ガオガエンか!\nアローラの ポケモンだな\pキミに これを 授けよう\nガオガエンZ だ$"
+
+LilycoveCity_Harbor_Text_GivePrimariumZ:
+	.string "{JPN}おっ アシレーヌか!\nアローラの ポケモンだな\pキミに これを 授けよう\nアシレーヌZ だ$"
+
+LilycoveCity_Harbor_Text_AlolaSailorNormal:
+	.string "{JPN}おれは アローラ帰りの 船員さ\n向こうの ポケモンを 見せて くれよ$"

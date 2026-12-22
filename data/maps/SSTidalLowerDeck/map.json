@@ -60,6 +60,14 @@
       "elevation": 0,
       "item": "ITEM_LEFTOVERS",
       "flag": "FLAG_HIDDEN_ITEM_SS_TIDAL_LOWER_DECK_LEFTOVERS"
+    },
+    {
+      "type": "hidden_item",
+      "x": 15,
+      "y": 9,
+      "elevation": 3,
+      "item": "ITEM_BLASTOISINITE",
+      "flag": "FLAG_HIDDEN_ITEM_MEGA_BLASTOISINITE"
     }
   ]
 }

@@ -2,7 +2,19 @@ LilycoveCity_House1_MapScripts::
 	.byte 0
 
 LilycoveCity_House1_EventScript_ExpertM::
-	msgbox LilycoveCity_House1_Text_PokemonPartnersNotTools, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_RECEIVED_MEOWSTICITE, LilycoveCity_House1_EventScript_ExpertMNormal
+	msgbox LilycoveCity_House1_Text_GiveMeowsticite, MSGBOX_DEFAULT
+	giveitem ITEM_MEOWSTICITE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_MEOWSTICITE
+	release
+	end
+
+LilycoveCity_House1_EventScript_ExpertMNormal::
+	msgbox LilycoveCity_House1_Text_PokemonPartnersNotTools, MSGBOX_DEFAULT
+	release
 	end
 
 LilycoveCity_House1_EventScript_Kecleon::
@@ -21,3 +33,6 @@ LilycoveCity_House1_Text_PokemonPartnersNotTools:
 LilycoveCity_House1_Text_Kecleon:
 	.string "カクレオン『るろろ……?$"
 
+
+LilycoveCity_House1_Text_GiveMeowsticite:
+	.string "{JPN}君は ポケモンを 大切に\nしておるようじゃな\pニャオニクスナイトを\n預けよう$"

@@ -4,7 +4,17 @@ AquaHideout_B2F_MapScripts::
 
 AquaHideout_B2F_OnTransition:
 	call_if_set FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, AquaHideout_B2F_EventScript_PreventMattNoticing
+	call_if_unset FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, AquaHideout_B2F_EventScript_HideDarkiniumGrunt
+	call_if_set FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, AquaHideout_B2F_EventScript_ShowDarkiniumGrunt
 	end
+
+AquaHideout_B2F_EventScript_HideDarkiniumGrunt::
+	removeobject LOCALID_AQUA_HIDEOUT_B2F_DARKINIUM_GRUNT
+	return
+
+AquaHideout_B2F_EventScript_ShowDarkiniumGrunt::
+	addobject LOCALID_AQUA_HIDEOUT_B2F_DARKINIUM_GRUNT
+	return
 
 AquaHideout_B2F_EventScript_PreventMattNoticing::
 	setvar VAR_TEMP_1, 1
@@ -124,3 +134,38 @@ AquaHideout_B2F_Text_Grunt8Defeat:
 
 AquaHideout_B2F_Text_Grunt8PostBattle:
 	.string "これからは ポケモン勝負の\nコツも 覚えて おかないと なあ……$"
+
+AquaHideout_B2F_EventScript_DarkiniumZ::
+	goto_if_unset FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, AquaHideout_B2F_EventScript_DarkiniumZHidden
+	trainerbattle_single TRAINER_Z_DARKINIUM_GRUNT, AquaHideout_B2F_Text_DarkiniumZIntro, AquaHideout_B2F_Text_DarkiniumZDefeat, AquaHideout_B2F_EventScript_DarkiniumZGive
+	goto_if_unset FLAG_RECEIVED_DARKINIUM_Z, AquaHideout_B2F_EventScript_DarkiniumZGiveTalk
+	msgbox AquaHideout_B2F_Text_DarkiniumZPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+AquaHideout_B2F_EventScript_DarkiniumZHidden::
+	end
+
+AquaHideout_B2F_EventScript_DarkiniumZGiveTalk::
+	lock
+	faceplayer
+	goto AquaHideout_B2F_EventScript_DarkiniumZGive
+
+AquaHideout_B2F_EventScript_DarkiniumZGive::
+	msgbox AquaHideout_B2F_Text_DarkiniumZGive, MSGBOX_DEFAULT
+	giveitem ITEM_DARKINIUM_Z
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_DARKINIUM_Z
+	release
+	end
+
+AquaHideout_B2F_Text_DarkiniumZIntro:
+	.string "{JPN}リーダーたちは 行って しまった\nオレだけ 置いてけぼりだ\pせめて 勝負で 勝てたら\nアクZを ゆずってやる!$"
+
+AquaHideout_B2F_Text_DarkiniumZDefeat:
+	.string "{JPN}置いてけぼりの 上に\n負けまで した……$"
+
+AquaHideout_B2F_Text_DarkiniumZGive:
+	.string "{JPN}約束の アクZだ\n受け取ってくれ$"
+
+AquaHideout_B2F_Text_DarkiniumZPostBattle:
+	.string "{JPN}オレも いつか 海の 彼方へ\n出て いきたいなあ$"

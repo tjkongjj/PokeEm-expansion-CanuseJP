@@ -18,7 +18,19 @@ MossdeepCity_House1_EventScript_NeutralNature::
 	end
 
 MossdeepCity_House1_EventScript_Woman::
-	msgbox MossdeepCity_House1_Text_HusbandCanTellPokeblockMonLikes, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_RECEIVED_CHIMECHITE, MossdeepCity_House1_EventScript_WomanNormal
+	msgbox MossdeepCity_House1_Text_GiveChimechite, MSGBOX_DEFAULT
+	giveitem ITEM_CHIMECHITE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_CHIMECHITE
+	release
+	end
+
+MossdeepCity_House1_EventScript_WomanNormal::
+	msgbox MossdeepCity_House1_Text_HusbandCanTellPokeblockMonLikes, MSGBOX_DEFAULT
+	release
 	end
 
 MossdeepCity_House1_Text_HmmYourPokemon:
@@ -32,3 +44,6 @@ MossdeepCity_House1_Text_DoesntLikeOrDislikePokeblocks:
 
 MossdeepCity_House1_Text_HusbandCanTellPokeblockMonLikes:
 	.string "旦那ったら 見ただけで\nポケモンが 好きな ポロック 分かるのよ$"
+
+MossdeepCity_House1_Text_GiveChimechite:
+	.string "{JPN}あら トレーナーさん\nチリーンナイトを どうぞ\p風鈴みたいで すてきでしょ?$"

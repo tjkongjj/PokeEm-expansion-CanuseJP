@@ -82,3 +82,45 @@ FallarborTown_Text_TownSign:
 FallarborTown_Text_MoveTutorSign:
 	.string "「わざおしえマニアの 家」\nポケモンの 技 教えます!$"
 
+
+FallarborTown_EventScript_VenipedeChild::
+	lock
+	faceplayer
+	goto_if_set FLAG_RECEIVED_PIDGEOTITE, FallarborTown_EventScript_VenipedeChildThanks
+	goto_if_set FLAG_PIDGEOTITE_VENIPEDE_FOUND, FallarborTown_EventScript_VenipedeChildRemind
+	msgbox FallarborTown_Text_VenipedeChildAsk, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FallarborTown_EventScript_VenipedeChildDecline
+	setflag FLAG_PIDGEOTITE_VENIPEDE_FOUND
+	msgbox FallarborTown_Text_VenipedeChildAccepted, MSGBOX_DEFAULT
+	release
+	end
+
+FallarborTown_EventScript_VenipedeChildDecline::
+	msgbox FallarborTown_Text_VenipedeChildDecline, MSGBOX_DEFAULT
+	release
+	end
+
+FallarborTown_EventScript_VenipedeChildRemind::
+	msgbox FallarborTown_Text_VenipedeChildRemind, MSGBOX_DEFAULT
+	release
+	end
+
+FallarborTown_EventScript_VenipedeChildThanks::
+	msgbox FallarborTown_Text_VenipedeChildThanks, MSGBOX_DEFAULT
+	release
+	end
+
+FallarborTown_Text_VenipedeChildAsk:
+	.string "{JPN}ねえねえ まいごの フシデを\nひろったの\pデボンの ふだが ついてたよ\nカナズミの デボンに とどけて?$"
+
+FallarborTown_Text_VenipedeChildAccepted:
+	.string "{JPN}やった! ありがとう!\nフシデを おねがいね!$"
+
+FallarborTown_Text_VenipedeChildDecline:
+	.string "{JPN}えー…… こまったなあ$"
+
+FallarborTown_Text_VenipedeChildRemind:
+	.string "{JPN}フシデを カナズミの デボンに\nとどけてね!$"
+
+FallarborTown_Text_VenipedeChildThanks:
+	.string "{JPN}フシデ とどけて くれたんだね\nありがとう!$"

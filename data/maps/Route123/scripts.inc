@@ -4,6 +4,7 @@ Route123_MapScripts::
 
 Route123_OnTransition:
 	special SetRoute123Weather
+	call StoneSeller_EventScript_UpdateLocation
 	end
 
 Route123_EventScript_GigaDrainGirl::

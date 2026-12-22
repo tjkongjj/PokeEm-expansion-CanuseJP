@@ -10,7 +10,31 @@ RusturfTunnel_OnFrame:
 
 RusturfTunnel_OnTransition:
 	call_if_eq VAR_RUSTURF_TUNNEL_STATE, 2, RusturfTunnel_EventScript_SetAquaGruntAndPeekoPos
+	call_if_set FLAG_RUSTURF_TUNNEL_OPENED, RusturfTunnel_EventScript_UpdateStoneNpcVisibility
 	end
+
+RusturfTunnel_EventScript_UpdateStoneNpcVisibility::
+	call RusturfTunnel_EventScript_UpdateBoyfriendVisibility
+	call RusturfTunnel_EventScript_UpdateWandaVisibility
+	return
+
+RusturfTunnel_EventScript_UpdateBoyfriendVisibility::
+	goto_if_set FLAG_RECEIVED_AGGRONITE, RusturfTunnel_EventScript_HideBoyfriend
+	clearflag FLAG_HIDE_RUSTURF_TUNNEL_WANDAS_BOYFRIEND
+	return
+
+RusturfTunnel_EventScript_HideBoyfriend::
+	setflag FLAG_HIDE_RUSTURF_TUNNEL_WANDAS_BOYFRIEND
+	return
+
+RusturfTunnel_EventScript_UpdateWandaVisibility::
+	goto_if_set FLAG_RECEIVED_GARDEVOIRITE, RusturfTunnel_EventScript_HideWanda
+	clearflag FLAG_HIDE_RUSTURF_TUNNEL_WANDA
+	return
+
+RusturfTunnel_EventScript_HideWanda::
+	setflag FLAG_HIDE_RUSTURF_TUNNEL_WANDA
+	return
 
 RusturfTunnel_EventScript_SetAquaGruntAndPeekoPos::
 	setobjectxyperm LOCALID_RUSTURF_TUNNEL_PEEKO, 13, 4
@@ -20,6 +44,20 @@ RusturfTunnel_EventScript_SetAquaGruntAndPeekoPos::
 RusturfTunnel_EventScript_Wanda::
 	lock
 	faceplayer
+	goto_if_unset FLAG_RUSTURF_TUNNEL_OPENED, RusturfTunnel_EventScript_WandaNormal
+	goto_if_set FLAG_RECEIVED_GARDEVOIRITE, RusturfTunnel_EventScript_WandaNormal
+	msgbox RusturfTunnel_Text_GiveGardevoirite, MSGBOX_DEFAULT
+	giveitem ITEM_GARDEVOIRITE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_GARDEVOIRITE
+	msgbox RusturfTunnel_Text_GaveGardevoirite, MSGBOX_DEFAULT
+	closemessage
+	applymovement VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
+	waitmovement 0
+	release
+	end
+
+RusturfTunnel_EventScript_WandaNormal::
 	msgbox RusturfTunnel_Text_BoyfriendOnOtherSideOfRock, MSGBOX_DEFAULT
 	closemessage
 	applymovement VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
@@ -30,6 +68,11 @@ RusturfTunnel_EventScript_Wanda::
 RusturfTunnel_EventScript_WandasBoyfriend::
 	lock
 	faceplayer
+	goto_if_set FLAG_RECEIVED_AGGRONITE, RusturfTunnel_EventScript_BoyfriendNormal
+	checkitem ITEM_HM_ROCK_SMASH
+	goto_if_eq VAR_RESULT, TRUE, RusturfTunnel_EventScript_GiveAggronite
+
+RusturfTunnel_EventScript_BoyfriendNormal::
 	goto_if_set FLAG_TEMP_1, RusturfTunnel_EventScript_AlreadySpokenTo
 	setflag FLAG_TEMP_1
 	msgbox RusturfTunnel_Text_WhyCantTheyKeepDigging, MSGBOX_DEFAULT
@@ -58,6 +101,7 @@ RusturfTunnel_EventScript_ClearTunnelScene::
 	giveitem ITEM_HM_STRENGTH
 	setflag FLAG_RECEIVED_HM_STRENGTH
 	msgbox RusturfTunnel_Text_ExplainStrength, MSGBOX_DEFAULT
+	call RusturfTunnel_EventScript_TryGiveAggroniteInScene
 	closemessage
 	call_if_eq VAR_TEMP_1, 1, RusturfTunnel_EventScript_BoyfriendApproachWanda1
 	call_if_eq VAR_TEMP_1, 2, RusturfTunnel_EventScript_BoyfriendApproachWanda2
@@ -464,3 +508,37 @@ RusturfTunnel_Text_MikeDefeat:
 RusturfTunnel_Text_MikePostBattle:
 	.string "ここって ポケモンを 守るため\n開発 工事を やめたんだろ?\lそれって いい 話 だよな$"
 
+
+RusturfTunnel_EventScript_GiveAggronite::
+	msgbox RusturfTunnel_Text_GiveAggronite, MSGBOX_DEFAULT
+	giveitem ITEM_AGGRONITE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_AGGRONITE
+	msgbox RusturfTunnel_Text_GaveAggronite, MSGBOX_DEFAULT
+	closemessage
+	applymovement VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
+	waitmovement 0
+	release
+	end
+
+RusturfTunnel_EventScript_TryGiveAggroniteInScene::
+	goto_if_set FLAG_RECEIVED_AGGRONITE, RusturfTunnel_EventScript_TryGiveAggroniteReturn
+	msgbox RusturfTunnel_Text_GiveAggronite, MSGBOX_DEFAULT
+	giveitem ITEM_AGGRONITE
+	goto_if_eq VAR_RESULT, FALSE, RusturfTunnel_EventScript_TryGiveAggroniteReturn
+	setflag FLAG_RECEIVED_AGGRONITE
+
+RusturfTunnel_EventScript_TryGiveAggroniteReturn::
+	return
+
+RusturfTunnel_Text_GiveAggronite:
+	.string "{JPN}いわくだきを 持っているのか!\nこの 岩も 砕けるはずだ\p頼む 彼女に 会わせて くれ!\nお礼に これを 受け取って くれ$"
+
+RusturfTunnel_Text_GaveAggronite:
+	.string "{JPN}ボスゴドラナイトだ\n岩みたいに 硬い 石だろ?$"
+
+RusturfTunnel_Text_GiveGardevoirite:
+	.string "{JPN}トンネルを 開けて くれて\n本当に ありがとう\pお礼に これを どうぞ$"
+
+RusturfTunnel_Text_GaveGardevoirite:
+	.string "{JPN}サーナイトナイトよ\n彼と 幸せに なるわね$"

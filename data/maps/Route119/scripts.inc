@@ -608,3 +608,34 @@ Route119_Text_TrainerTipsDecoration:
 	.string ""
 	.string ""
 	.string "$"
+
+Route119_EventScript_PoisoniumZ::
+	trainerbattle_single TRAINER_Z_POISONIUM_NINJA, Route119_Text_PoisoniumZIntro, Route119_Text_PoisoniumZDefeat, Route119_EventScript_PoisoniumZGive
+	goto_if_unset FLAG_RECEIVED_POISONIUM_Z, Route119_EventScript_PoisoniumZGiveTalk
+	msgbox Route119_Text_PoisoniumZPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route119_EventScript_PoisoniumZGiveTalk::
+	lock
+	faceplayer
+	goto Route119_EventScript_PoisoniumZGive
+
+Route119_EventScript_PoisoniumZGive::
+	msgbox Route119_Text_PoisoniumZGive, MSGBOX_DEFAULT
+	giveitem ITEM_POISONIUM_Z
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_POISONIUM_Z
+	release
+	end
+
+Route119_Text_PoisoniumZIntro:
+	.string "{JPN}研究所の 近くで\nどくの 修行中だ\pオレの どくに 勝てたら\nドクZを ゆずるぜ!$"
+
+Route119_Text_PoisoniumZDefeat:
+	.string "{JPN}どくが 回って きた……$"
+
+Route119_Text_PoisoniumZGive:
+	.string "{JPN}約束の ドクZだ\n受け取ってくれ$"
+
+Route119_Text_PoisoniumZPostBattle:
+	.string "{JPN}ドクの Zワザは\nじわじわ 効くのが いいんだ$"

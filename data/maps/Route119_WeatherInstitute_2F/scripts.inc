@@ -121,8 +121,21 @@ Route119_WeatherInstitute_2F_EventScript_ReceivedCastformFanfare::
 Route119_WeatherInstitute_2F_EventScript_ExplainCastform::
 	msgbox Route119_WeatherInstitute_2F_Text_PokemonChangesWithWeather, MSGBOX_DEFAULT
 	setflag FLAG_RECEIVED_CASTFORM
+	goto_if_unset FLAG_RECEIVED_FLYINIUM_Z, Route119_WeatherInstitute_2F_EventScript_GiveFlyiniumZ
 	release
 	end
+
+Route119_WeatherInstitute_2F_EventScript_GiveFlyiniumZ::
+	msgbox Route119_WeatherInstitute_2F_Text_GiveFlyiniumZ, MSGBOX_DEFAULT
+	giveitem ITEM_FLYINIUM_Z
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_FLYINIUM_Z
+	release
+	end
+
+Route119_WeatherInstitute_2F_Text_GiveFlyiniumZ:
+	.string "{JPN}研究所を 守ってくれた\nお礼に ヒコウZも どうぞ$"
+
 
 Route119_WeatherInstitute_2F_EventScript_ScientistMentionWeather::
 	goto_if_set FLAG_SYS_GAME_CLEAR, Route119_WeatherInstitute_2F_EventScript_OfferCastformAgain
@@ -239,9 +252,15 @@ Route119_WeatherInstitute_2F_Movement_ScientistApproachPlayer:
 Route119_WeatherInstitute_2F_EventScript_WeatherScientist::
 	lock
 	faceplayer
-	goto_if_set FLAG_RECEIVED_CASTFORM, Route119_WeatherInstitute_2F_EventScript_ScientistMentionWeather
+	goto_if_set FLAG_RECEIVED_CASTFORM, Route119_WeatherInstitute_2F_EventScript_CheckFlyiniumZ
 	goto Route119_WeatherInstitute_2F_EventScript_ReceiveCastform
 	end
+
+Route119_WeatherInstitute_2F_EventScript_CheckFlyiniumZ::
+	goto_if_unset FLAG_RECEIVED_FLYINIUM_Z, Route119_WeatherInstitute_2F_EventScript_GiveFlyiniumZ
+	goto Route119_WeatherInstitute_2F_EventScript_ScientistMentionWeather
+	end
+
 
 Route119_WeatherInstitute_2F_Text_Grunt2Intro:
 	.string "この 研究所で 生み出された\nポケモンは 天気と 関係ある って\l聞いたから いただきに 来たのさ!"

@@ -428,7 +428,45 @@ MauvilleCity_GameCorner_EventScript_Woman2::
 	end
 
 MauvilleCity_GameCorner_EventScript_Gentleman::
-	msgbox MauvilleCity_GameCorner_Text_RouletteOnlyLuck, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_RECEIVED_PIKANIUM_Z, MauvilleCity_GameCorner_EventScript_CheckScraftinite
+	setvar VAR_0x8004, SPECIES_PIKACHU
+	specialvar VAR_RESULT, DoesPlayerPartyContainSpecies
+	goto_if_eq VAR_RESULT, TRUE, MauvilleCity_GameCorner_EventScript_GivePikaniumZ
+	goto MauvilleCity_GameCorner_EventScript_CheckScraftinite
+	end
+
+MauvilleCity_GameCorner_EventScript_GivePikaniumZ::
+	msgbox MauvilleCity_GameCorner_Text_GivePikaniumZ, MSGBOX_DEFAULT
+	giveitem ITEM_PIKANIUM_Z
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_PIKANIUM_Z
+	release
+	end
+
+MauvilleCity_GameCorner_EventScript_CheckScraftinite::
+	goto_if_set FLAG_RECEIVED_SCRAFTINITE, MauvilleCity_GameCorner_EventScript_GentlemanNormal
+	msgbox MauvilleCity_GameCorner_Text_OfferScraftinite, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MauvilleCity_GameCorner_EventScript_GentlemanNormal
+	checkcoins VAR_TEMP_1
+	goto_if_lt VAR_TEMP_1, 3000, MauvilleCity_GameCorner_EventScript_NotEnoughCoinsScraftinite
+	giveitem ITEM_SCRAFTINITE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	removecoins 3000
+	setflag FLAG_RECEIVED_SCRAFTINITE
+	msgbox MauvilleCity_GameCorner_Text_GaveScraftinite, MSGBOX_DEFAULT
+	release
+	end
+
+MauvilleCity_GameCorner_EventScript_NotEnoughCoinsScraftinite::
+	msgbox MauvilleCity_GameCorner_Text_NotEnoughCoinsScraftinite, MSGBOX_DEFAULT
+	release
+	end
+
+MauvilleCity_GameCorner_EventScript_GentlemanNormal::
+	msgbox MauvilleCity_GameCorner_Text_RouletteOnlyLuck, MSGBOX_DEFAULT
+	release
 	end
 
 MauvilleCity_GameCorner_EventScript_Girl::
@@ -782,3 +820,15 @@ MauvilleCity_GameCorner_Text_HeresSomeSlotsInfo:
 MauvilleCity_GameCorner_Text_CantPlayWithNoCoinCase:
 	.string "コインケースを\n持っていないので 遊べません!$"
 
+
+MauvilleCity_GameCorner_Text_GivePikaniumZ:
+	.string "{JPN}おお! その ピカチュウ\nいい 顔を しているね\pキミに これを 授けよう\nピカチュウZ だよ$"
+
+MauvilleCity_GameCorner_Text_OfferScraftinite:
+	.string "{JPN}景品には ないけどね\nズルズキナイトを 持っているんだ\pコイン 3000枚と\n交換 しないかい?$"
+
+MauvilleCity_GameCorner_Text_NotEnoughCoinsScraftinite:
+	.string "{JPN}コインが 足りない ようだね\nまた おいで$"
+
+MauvilleCity_GameCorner_Text_GaveScraftinite:
+	.string "{JPN}まいど ありがとう\n大事に 使って おくれ$"

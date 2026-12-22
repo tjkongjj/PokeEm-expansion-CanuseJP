@@ -408,6 +408,14 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "SootopolisCity_EventScript_CitySign"
+    },
+    {
+      "type": "hidden_item",
+      "x": 37,
+      "y": 19,
+      "elevation": 3,
+      "item": "ITEM_SABLENITE",
+      "flag": "FLAG_HIDDEN_ITEM_MEGA_SABLENITE"
     }
   ],
   "region": "REGION_HOENN"

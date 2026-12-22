@@ -596,6 +596,19 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Route123_EventScript_DodrioBerryOldMan",
       "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_MAN_4",
+      "x": 78,
+      "y": 15,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "StoneSeller_EventScript_Route123",
+      "flag": "FLAG_HIDE_STONE_SELLER_ROUTE123"
     }
   ],
   "warp_events": [
@@ -848,6 +861,30 @@
       "elevation": 3,
       "item": "ITEM_RARE_CANDY",
       "flag": "FLAG_HIDDEN_ITEM_ROUTE_123_RARE_CANDY"
+    },
+    {
+      "type": "hidden_item",
+      "x": 16,
+      "y": 1,
+      "elevation": 3,
+      "item": "ITEM_ABOMASITE",
+      "flag": "FLAG_HIDDEN_ITEM_MEGA_ABOMASITE"
+    },
+    {
+      "type": "hidden_item",
+      "x": 133,
+      "y": 18,
+      "elevation": 3,
+      "item": "ITEM_GYARADOSITE",
+      "flag": "FLAG_HIDDEN_ITEM_MEGA_GYARADOSITE"
+    },
+    {
+      "type": "hidden_item",
+      "x": 13,
+      "y": 4,
+      "elevation": 3,
+      "item": "ITEM_SCOVILLAINITE",
+      "flag": "FLAG_HIDDEN_ITEM_MEGA_SCOVILLAINITE"
     }
   ],
   "region": "REGION_HOENN"

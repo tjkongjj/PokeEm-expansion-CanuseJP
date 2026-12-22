@@ -19,6 +19,12 @@ FarawayIsland_Entrance_EventScript_ClearWeather::
 FarawayIsland_Entrance_EventScript_Sailor::
 	lock
 	faceplayer
+	goto_if_set FLAG_RECEIVED_MEWNIUM_Z, FarawayIsland_Entrance_EventScript_SailorNormal
+	setvar VAR_0x8004, SPECIES_MEW
+	specialvar VAR_RESULT, DoesPlayerPartyContainSpecies
+	goto_if_eq VAR_RESULT, TRUE, FarawayIsland_Entrance_EventScript_GiveMewniumZ
+
+FarawayIsland_Entrance_EventScript_SailorNormal::
 	msgbox FarawayIsland_Entrance_Text_SailorReturn, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, FarawayIsland_Entrance_EventScript_AsYouLike
 	msgbox EventTicket_Text_SailHome, MSGBOX_DEFAULT
@@ -43,3 +49,14 @@ FarawayIsland_Entrance_EventScript_Sign::
 	msgbox FarawayIsland_Entrance_Text_Sign, MSGBOX_SIGN
 	end
 
+
+FarawayIsland_Entrance_EventScript_GiveMewniumZ::
+	msgbox FarawayIsland_Entrance_Text_GiveMewniumZ, MSGBOX_DEFAULT
+	giveitem ITEM_MEWNIUM_Z
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_MEWNIUM_Z
+	release
+	end
+
+FarawayIsland_Entrance_Text_GiveMewniumZ:
+	.string "{JPN}まさか ミュウを\n連れて いるのか!?\pキミに これを 授けよう\nミュウZ だ$"

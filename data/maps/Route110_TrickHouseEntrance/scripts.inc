@@ -21,6 +21,7 @@ Route110_TrickHouseEntrance_OnTransition:
 	call_if_eq VAR_TRICK_HOUSE_ENTRANCE_STATE, 5, Route110_TrickHouseEntrance_EventScript_CheckReadyForNextPuzzle
 	call_if_eq VAR_TRICK_HOUSE_ENTRANCE_STATE, 3, Route110_TrickHouseEntrance_EventScript_CheckReadyForNextPuzzle
 	call_if_eq VAR_TRICK_HOUSE_ENTRANCE_STATE, 0, Route110_TrickHouseEntrance_EventScript_CheckReadyForNextPuzzle
+	call_if_eq VAR_TRICK_HOUSE_ENTRANCE_STATE, 4, Route110_TrickHouseEntrance_EventScript_CheckNormaliumZRescue
 	switch VAR_TRICK_HOUSE_ENTRANCE_STATE
 	case 0, Route110_TrickHouseEntrance_EventScript_ReadyBeingWatchedTrigger
 	case 1, Route110_TrickHouseEntrance_EventScript_SetNotBeingWatched1
@@ -220,6 +221,7 @@ Route110_TrickHouseEntrance_EventScript_UnusedRelease::
 
 Route110_TrickHouseEntrance_EventScript_TrickMaster::
 	lockall
+	goto_if_ge VAR_TRICK_HOUSE_LEVEL, 2, Route110_TrickHouseEntrance_EventScript_CheckNormaliumZ
 	switch VAR_TRICK_HOUSE_ENTRANCE_STATE
 	case 0, Route110_TrickHouseEntrance_EventScript_FoundTrickMaster
 	case 2, Route110_TrickHouseEntrance_EventScript_GiveReward
@@ -768,3 +770,41 @@ Route110_TrickHousePuzzle_Text_SecretCodeWrittenOnIt:
 
 Route110_TrickHouseEntrance_Text_DoorLockedWriteSecretCodeHere:
 	.string "扉には カギが かかっている!\p……よく見ると 扉に 文字が 書いてある\n「ここに 合言葉を 書き付けよ」$"
+
+Route110_TrickHouseEntrance_EventScript_CheckNormaliumZRescue::
+	goto_if_set FLAG_RECEIVED_NORMALIUM_Z, Route110_TrickHouseEntrance_EventScript_NormaliumZRescueReturn
+	goto_if_lt VAR_TRICK_HOUSE_LEVEL, 2, Route110_TrickHouseEntrance_EventScript_NormaliumZRescueReturn
+	setvar VAR_TRICK_HOUSE_ENTRANCE_STATE, 3
+Route110_TrickHouseEntrance_EventScript_NormaliumZRescueReturn::
+	return
+
+Route110_TrickHouseEntrance_EventScript_CheckNormaliumZ::
+	goto_if_set FLAG_RECEIVED_NORMALIUM_Z, Route110_TrickHouseEntrance_EventScript_TrickMasterSwitch
+	goto_if_eq VAR_TRICK_HOUSE_ENTRANCE_STATE, 2, Route110_TrickHouseEntrance_EventScript_GiveNormaliumZ
+	goto_if_eq VAR_TRICK_HOUSE_ENTRANCE_STATE, 3, Route110_TrickHouseEntrance_EventScript_GiveNormaliumZ
+	goto_if_eq VAR_TRICK_HOUSE_ENTRANCE_STATE, 6, Route110_TrickHouseEntrance_EventScript_GiveNormaliumZ
+	goto Route110_TrickHouseEntrance_EventScript_TrickMasterSwitch
+
+Route110_TrickHouseEntrance_EventScript_TrickMasterSwitch::
+	switch VAR_TRICK_HOUSE_ENTRANCE_STATE
+	case 0, Route110_TrickHouseEntrance_EventScript_FoundTrickMaster
+	case 2, Route110_TrickHouseEntrance_EventScript_GiveReward
+	case 3, Route110_TrickHouseEntrance_EventScript_StillMakingPuzzle
+	case 6, Route110_TrickHouseEntrance_EventScript_MechadollReward
+	end
+
+Route110_TrickHouseEntrance_EventScript_GiveNormaliumZ::
+	msgbox Route110_TrickHouseEntrance_Text_GiveNormaliumZ, MSGBOX_DEFAULT
+	giveitem ITEM_NORMALIUM_Z
+	goto_if_eq VAR_RESULT, FALSE, Route110_TrickHouseEntrance_EventScript_NormaliumZBagFull
+	setflag FLAG_RECEIVED_NORMALIUM_Z
+	releaseall
+	end
+
+Route110_TrickHouseEntrance_EventScript_NormaliumZBagFull::
+	call Common_EventScript_BagIsFull
+	releaseall
+	end
+
+Route110_TrickHouseEntrance_Text_GiveNormaliumZ:
+	.string "{JPN}パズルを 2つも 解いた 君に\n特別な ごほうびだ!\pノーマルZを\n受け取りたまえ!$"

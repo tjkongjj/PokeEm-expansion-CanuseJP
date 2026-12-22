@@ -120,9 +120,35 @@ MagmaHideout_4F_EventScript_Grunt13::
 	end
 
 MagmaHideout_4F_EventScript_Tabitha::
-	trainerbattle_single TRAINER_TABITHA_MAGMA_HIDEOUT, MagmaHideout_4F_Text_TabithaIntro, MagmaHideout_4F_Text_TabithaDefeat
+	checktrainerflag TRAINER_TABITHA_MAGMA_HIDEOUT
+	goto_if TRUE, MagmaHideout_4F_EventScript_TabithaPostBattleTalk
+	trainerbattle_single TRAINER_TABITHA_MAGMA_HIDEOUT, MagmaHideout_4F_Text_TabithaIntro, MagmaHideout_4F_Text_TabithaDefeat, MagmaHideout_4F_EventScript_TabithaDefeated
 	msgbox MagmaHideout_4F_Text_TabithaPostBattle, MSGBOX_AUTOCLOSE
 	end
+
+MagmaHideout_4F_EventScript_TabithaDefeated::
+	msgbox MagmaHideout_4F_Text_TabithaPostBattle, MSGBOX_DEFAULT
+	call MagmaHideout_4F_EventScript_TryGiveCameruptite
+	release
+	end
+
+MagmaHideout_4F_EventScript_TabithaPostBattleTalk::
+	lock
+	faceplayer
+	msgbox MagmaHideout_4F_Text_TabithaPostBattle, MSGBOX_DEFAULT
+	call MagmaHideout_4F_EventScript_TryGiveCameruptite
+	release
+	end
+
+MagmaHideout_4F_EventScript_TryGiveCameruptite::
+	goto_if_set FLAG_RECEIVED_CAMERUPTITE, MagmaHideout_4F_EventScript_TryGiveCameruptiteReturn
+	msgbox MagmaHideout_4F_Text_GiveCameruptite, MSGBOX_DEFAULT
+	giveitem ITEM_CAMERUPTITE
+	goto_if_eq VAR_RESULT, FALSE, MagmaHideout_4F_EventScript_TryGiveCameruptiteReturn
+	setflag FLAG_RECEIVED_CAMERUPTITE
+
+MagmaHideout_4F_EventScript_TryGiveCameruptiteReturn::
+	return
 
 MagmaHideout_4F_Text_Grunt11Intro:
 	.string "オレも グラードンを 見たいのに\nまだ シッポすら 見せて もらえなくて\pイライラ してるんだ……\pあっ!\nグラードンのこと 言っちゃった!"
@@ -221,3 +247,6 @@ MagmaHideout_4F_Text_MaxieImGoingAfterGroudon:
 	.string ""
 	.string ""
 	.string "$"
+
+MagmaHideout_4F_Text_GiveCameruptite:
+	.string "{JPN}ウヒョ! 強さに 免じて\nバクーダナイトを やろう!$"

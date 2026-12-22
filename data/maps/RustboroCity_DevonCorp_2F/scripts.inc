@@ -14,6 +14,17 @@ RustboroCity_DevonCorp_2F_EventScript_TalkToPokemonScientist::
 	lock
 	faceplayer
 	call_if_eq VAR_FOSSIL_RESURRECTION_STATE, 1, RustboroCity_DevonCorp_2F_EventScript_SetFossilReady
+	goto_if_unset FLAG_PIDGEOTITE_VENIPEDE_FOUND, RustboroCity_DevonCorp_2F_EventScript_TalkToPokemonScientistNormal
+	goto_if_set FLAG_RECEIVED_PIDGEOTITE, RustboroCity_DevonCorp_2F_EventScript_TalkToPokemonScientistNormal
+	msgbox RustboroCity_DevonCorp_2F_Text_ReceiveVenipede, MSGBOX_DEFAULT
+	giveitem ITEM_PIDGEOTITE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_PIDGEOTITE
+	msgbox RustboroCity_DevonCorp_2F_Text_GavePidgeotite, MSGBOX_DEFAULT
+	release
+	end
+
+RustboroCity_DevonCorp_2F_EventScript_TalkToPokemonScientistNormal::
 	msgbox RustboroCity_DevonCorp_2F_Text_DeviceForTalkingToPokemon, MSGBOX_DEFAULT
 	release
 	end
@@ -767,3 +778,9 @@ RustboroCity_DevonCorp_2F_Text_WhatToWorkOnNext:
 	.string "$"
 
 
+
+RustboroCity_DevonCorp_2F_Text_ReceiveVenipede:
+	.string "{JPN}その フシデは 社長の\nまいごの ポケモンです!\p届けて くださり\nありがとう ございます\p社長からの お礼です\nピジョットナイトを どうぞ$"
+
+RustboroCity_DevonCorp_2F_Text_GavePidgeotite:
+	.string "{JPN}フシデは 社長に\n届けて おきますね$"

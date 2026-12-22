@@ -2,7 +2,24 @@ LilycoveCity_DepartmentStore_1F_MapScripts::
 	.byte 0
 
 LilycoveCity_DepartmentStore_1F_EventScript_Greeter::
-	msgbox LilycoveCity_DepartmentStore_1F_Text_WelcomeToDeptStore, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_RECEIVED_ROTOM_CATALOG, LilycoveCity_DepartmentStore_1F_EventScript_GreeterNormal
+	setvar VAR_0x8004, SPECIES_ROTOM
+	specialvar VAR_RESULT, DoesPlayerPartyContainSpecies
+	goto_if_eq VAR_RESULT, TRUE, LilycoveCity_DepartmentStore_1F_EventScript_GiveRotomCatalog
+
+LilycoveCity_DepartmentStore_1F_EventScript_GreeterNormal::
+	msgbox LilycoveCity_DepartmentStore_1F_Text_WelcomeToDeptStore, MSGBOX_DEFAULT
+	release
+	end
+
+LilycoveCity_DepartmentStore_1F_EventScript_GiveRotomCatalog::
+	msgbox LilycoveCity_DepartmentStore_1F_Text_GiveRotomCatalog, MSGBOX_DEFAULT
+	giveitem ITEM_ROTOM_CATALOG
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_ROTOM_CATALOG
+	release
 	end
 
 LilycoveCity_DepartmentStore_1F_EventScript_LotteryClerk::
@@ -164,3 +181,6 @@ LilycoveCity_DepartmentStore_1F_Text_WirelessCommIsFun:
 LilycoveCity_DepartmentStore_1F_Text_SpreadWordAboutWirelessComm:
 	.string "{JPN}無線 通信の 楽しさを\nたくさんの 人に 伝えたいなー$"
 
+
+LilycoveCity_DepartmentStore_1F_Text_GiveRotomCatalog:
+	.string "{JPN}あら ロトムを お連れですね\nロトムカタログを どうぞ\p家電に 入る 姿を\n選べますよ$"

@@ -270,9 +270,48 @@ PetalburgWoods_EventScript_Sign2::
 	end
 
 PetalburgWoods_EventScript_Lyle::
+	goto_if_unset FLAG_BADGE02_GET, PetalburgWoods_EventScript_LyleOriginal
+	goto_if_not_defeated TRAINER_LYLE, PetalburgWoods_EventScript_LyleOriginal
+	goto_if_set FLAG_RECEIVED_BUGINIUM_Z, PetalburgWoods_EventScript_LylePostBattle
+	trainerbattle_single TRAINER_Z_BUGINIUM_LYLE, PetalburgWoods_Text_LyleBuginiumZIntro, PetalburgWoods_Text_LyleBuginiumZDefeat, PetalburgWoods_EventScript_LyleBuginiumZGive
+	goto_if_unset FLAG_RECEIVED_BUGINIUM_Z, PetalburgWoods_EventScript_LyleBuginiumZGiveTalk
+	msgbox PetalburgWoods_Text_LyleBuginiumZPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+PetalburgWoods_EventScript_LyleOriginal::
 	trainerbattle_single TRAINER_LYLE, PetalburgWoods_Text_GoBugPokemonTeam, PetalburgWoods_Text_ICouldntWin
 	msgbox PetalburgWoods_Text_ImOutOfPokeBalls, MSGBOX_AUTOCLOSE
 	end
+
+PetalburgWoods_EventScript_LylePostBattle::
+	msgbox PetalburgWoods_Text_LyleBuginiumZPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+PetalburgWoods_EventScript_LyleBuginiumZGiveTalk::
+	lock
+	faceplayer
+	goto PetalburgWoods_EventScript_LyleBuginiumZGive
+
+PetalburgWoods_EventScript_LyleBuginiumZGive::
+	msgbox PetalburgWoods_Text_LyleBuginiumZGive, MSGBOX_DEFAULT
+	giveitem ITEM_BUGINIUM_Z
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_BUGINIUM_Z
+	release
+	end
+
+PetalburgWoods_Text_LyleBuginiumZIntro:
+	.string "{JPN}バッジを 2つも 集めたんだね\nぼくも 強く なったんだ\pぼくの むしに 勝てたら\nムシZを あげるよ!$"
+
+PetalburgWoods_Text_LyleBuginiumZDefeat:
+	.string "{JPN}やっぱり 強いね……$"
+
+PetalburgWoods_Text_LyleBuginiumZGive:
+	.string "{JPN}約束の ムシZだよ\n受け取ってね$"
+
+PetalburgWoods_Text_LyleBuginiumZPostBattle:
+	.string "{JPN}むしポケモンは\nぼくの 自慢 なんだ$"
+
 
 PetalburgWoods_EventScript_James::
 	trainerbattle_single TRAINER_JAMES_1, PetalburgWoods_Text_InstantlyPopularWithBugPokemon, PetalburgWoods_Text_CantBePopularIfILose, PetalburgWoods_EventScript_TryRegisterJames

@@ -16,12 +16,16 @@ MeteorFalls_StevensCave_EventScript_Steven::
 	trainerbattle_no_intro TRAINER_STEVEN, MeteorFalls_StevensCave_Text_StevenDefeat
 	msgbox MeteorFalls_StevensCave_Text_MyPredictionCameTrue, MSGBOX_DEFAULT
 	setflag FLAG_DEFEATED_METEOR_FALLS_STEVEN
+	call MeteorFalls_StevensCave_EventScript_TryGiveStarterStone
+	call MeteorFalls_StevensCave_EventScript_TryGiveMetagrossite
 	release
 	end
 
 MeteorFalls_StevensCave_EventScript_Defeated::
 	applymovement LOCALID_METEOR_FALLS_STEVEN, Common_Movement_FacePlayer
 	waitmovement 0
+	call MeteorFalls_StevensCave_EventScript_TryGiveStarterStone
+	call MeteorFalls_StevensCave_EventScript_TryGiveMetagrossite
 	msgbox MeteorFalls_StevensCave_Text_MyPredictionCameTrue, MSGBOX_DEFAULT
 	release
 	end
@@ -54,3 +58,47 @@ MeteorFalls_StevensCave_Text_MyPredictionCameTrue:
 	.string ""
 	.string ""
 	.string "$"
+
+MeteorFalls_StevensCave_EventScript_TryGiveStarterStone::
+	goto_if_set FLAG_RECEIVED_HOENN_STARTER_STONE, MeteorFalls_StevensCave_EventScript_TryGiveStoneReturn
+	msgbox MeteorFalls_StevensCave_Text_GiveStarterStone, MSGBOX_DEFAULT
+	switch VAR_STARTER_MON
+	case 0, MeteorFalls_StevensCave_EventScript_GiveSceptilite
+	case 1, MeteorFalls_StevensCave_EventScript_GiveBlazikenite
+	case 2, MeteorFalls_StevensCave_EventScript_GiveSwampertite
+	return
+
+MeteorFalls_StevensCave_EventScript_GiveSceptilite::
+	giveitem ITEM_SCEPTILITE
+	goto_if_eq VAR_RESULT, FALSE, MeteorFalls_StevensCave_EventScript_TryGiveStoneReturn
+	setflag FLAG_RECEIVED_HOENN_STARTER_STONE
+	return
+
+MeteorFalls_StevensCave_EventScript_GiveBlazikenite::
+	giveitem ITEM_BLAZIKENITE
+	goto_if_eq VAR_RESULT, FALSE, MeteorFalls_StevensCave_EventScript_TryGiveStoneReturn
+	setflag FLAG_RECEIVED_HOENN_STARTER_STONE
+	return
+
+MeteorFalls_StevensCave_EventScript_GiveSwampertite::
+	giveitem ITEM_SWAMPERTITE
+	goto_if_eq VAR_RESULT, FALSE, MeteorFalls_StevensCave_EventScript_TryGiveStoneReturn
+	setflag FLAG_RECEIVED_HOENN_STARTER_STONE
+	return
+
+MeteorFalls_StevensCave_EventScript_TryGiveMetagrossite::
+	goto_if_set FLAG_RECEIVED_METAGROSSITE, MeteorFalls_StevensCave_EventScript_TryGiveStoneReturn
+	msgbox MeteorFalls_StevensCave_Text_GiveMetagrossite, MSGBOX_DEFAULT
+	giveitem ITEM_METAGROSSITE
+	goto_if_eq VAR_RESULT, FALSE, MeteorFalls_StevensCave_EventScript_TryGiveStoneReturn
+	setflag FLAG_RECEIVED_METAGROSSITE
+	return
+
+MeteorFalls_StevensCave_EventScript_TryGiveStoneReturn::
+	return
+
+MeteorFalls_StevensCave_Text_GiveStarterStone:
+	.string "{JPN}ダイゴ『そうだ 君の 相棒に\n合う 石を 持って いたんだ\p受け取って くれるかな$"
+
+MeteorFalls_StevensCave_Text_GiveMetagrossite:
+	.string "{JPN}ダイゴ『ボクの 相棒と 同じ\nメタグロスナイトだ\p君なら 使いこなせるはずだよ$"

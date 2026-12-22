@@ -222,6 +222,14 @@
       "elevation": 3,
       "item": "ITEM_RARE_CANDY",
       "flag": "FLAG_HIDDEN_ITEM_MT_PYRE_SUMMIT_RARE_CANDY"
+    },
+    {
+      "type": "hidden_item",
+      "x": 38,
+      "y": 23,
+      "elevation": 3,
+      "item": "ITEM_BANETTITE",
+      "flag": "FLAG_HIDDEN_ITEM_MEGA_BANETTITE"
     }
   ]
 }

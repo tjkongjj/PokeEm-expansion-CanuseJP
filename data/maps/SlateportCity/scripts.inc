@@ -199,6 +199,15 @@ SlateportCity_EventScript_MonHasEffortRibbon::
 SlateportCity_EventScript_Cook::
 	lock
 	faceplayer
+	goto_if_set FLAG_RECEIVED_TATSUGIRINITE, SlateportCity_EventScript_CookNormal
+	msgbox SlateportCity_Text_GiveTatsugirinite, MSGBOX_DEFAULT
+	giveitem ITEM_TATSUGIRINITE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_TATSUGIRINITE
+	release
+	end
+
+SlateportCity_EventScript_CookNormal::
 	call_if_eq VAR_SLATEPORT_CITY_STATE, 1, SlateportCity_EventScript_CookSternInterview
 	msgbox SlateportCity_Text_SeaweedFullOfLife, MSGBOX_DEFAULT
 	release
@@ -1389,3 +1398,6 @@ SlateportCity_Text_TakingBattleTentChallenge:
 	.string ""
 	.string ""
 	.string "$"
+
+SlateportCity_Text_GiveTatsugirinite:
+	.string "{JPN}市場で 見つけた 掘り出し物だ\nシャリタツナイトを やろう$"

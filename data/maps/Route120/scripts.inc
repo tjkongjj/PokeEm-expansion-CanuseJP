@@ -213,6 +213,7 @@ Route120_EventScript_StevenGiveDeconScope::
 	msgbox Route120_Text_StevenGiveDevonScope, MSGBOX_DEFAULT
 	giveitem ITEM_DEVON_SCOPE
 	setflag FLAG_RECEIVED_DEVON_SCOPE
+	call Route120_EventScript_TryGiveStarterStone
 	msgbox Route120_Text_StevenGoodbye, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_ROUTE120_STEVEN, Common_Movement_WalkInPlaceFasterDown
@@ -423,3 +424,36 @@ Route120_Text_RouteSignFortree:
 Route120_Text_RouteSign121:
 	.string "{RIGHT_ARROW} 121番 道路\n{LEFT_ARROW} 120番 道路"
 	.string "$"
+
+Route120_EventScript_TryGiveStarterStone::
+	goto_if_set FLAG_RECEIVED_HOENN_STARTER_STONE, Route120_EventScript_TryGiveStarterStoneReturn
+	msgbox Route120_Text_GiveStarterStone, MSGBOX_DEFAULT
+	switch VAR_STARTER_MON
+	case 0, Route120_EventScript_GiveSceptilite
+	case 1, Route120_EventScript_GiveBlazikenite
+	case 2, Route120_EventScript_GiveSwampertite
+	return
+
+Route120_EventScript_GiveSceptilite::
+	giveitem ITEM_SCEPTILITE
+	goto_if_eq VAR_RESULT, FALSE, Route120_EventScript_TryGiveStarterStoneReturn
+	setflag FLAG_RECEIVED_HOENN_STARTER_STONE
+	return
+
+Route120_EventScript_GiveBlazikenite::
+	giveitem ITEM_BLAZIKENITE
+	goto_if_eq VAR_RESULT, FALSE, Route120_EventScript_TryGiveStarterStoneReturn
+	setflag FLAG_RECEIVED_HOENN_STARTER_STONE
+	return
+
+Route120_EventScript_GiveSwampertite::
+	giveitem ITEM_SWAMPERTITE
+	goto_if_eq VAR_RESULT, FALSE, Route120_EventScript_TryGiveStarterStoneReturn
+	setflag FLAG_RECEIVED_HOENN_STARTER_STONE
+	return
+
+Route120_EventScript_TryGiveStarterStoneReturn::
+	return
+
+Route120_Text_GiveStarterStone:
+	.string "{JPN}ダイゴ『そうだ 君の 相棒に\n合う 石を 持って いたんだ\p受け取って くれるかな$"

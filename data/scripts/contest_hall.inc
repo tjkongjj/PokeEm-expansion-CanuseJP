@@ -1136,6 +1136,7 @@ ContestHall_EventScript_VObjectAudienceLookAround::
 ContestHall_EventScript_GiveWinnerPrize::
 	goto_if_eq VAR_CONTEST_TYPE, CONTEST_TYPE_LINK, ContestHall_EventScript_EndLinkContest
 	call ContestHall_EventScript_GiveWinnerBattlePoints
+	call ContestHall_EventScript_GiveOneTimeWinRewards
 	call ContestHall_EventScript_CheckShouldSkipPrize
 	call_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_ClearSkipPrize
 	goto_if_set FLAG_TEMP_2, ContestHall_EventScript_SkipPrize
@@ -1198,6 +1199,59 @@ ContestHall_EventScript_AddBattlePoints::
 
 ContestHall_EventScript_NoBattlePoints::
 	return
+
+@ One-time win rewards, hooked before CheckShouldSkipPrize so the
+@ prize-skip path (same mon already won this contest) cannot eat
+@ them. Fairium Z: Normal rank Cute win at the small stage venue
+@ without the Beginner flag (Fallarbor). Lucarionite: Hyper rank
+@ win at Lilycove (Hyper flag set). Each is gated by its received
+@ flag, set only after a successful giveitem, so a full bag leaves
+@ the flag unset and the next qualifying win retries.
+ContestHall_EventScript_GiveOneTimeWinRewards::
+	special GetContestWinnerId
+	goto_if_ne VAR_0x8005, 3, ContestHall_EventScript_Ret
+	call ContestHall_EventScript_GiveFairiumZIfEligible
+	call ContestHall_EventScript_GiveLucarioniteIfEligible
+	return
+
+ContestHall_EventScript_GiveFairiumZIfEligible::
+	goto_if_set FLAG_RECEIVED_FAIRIUM_Z, ContestHall_EventScript_Ret
+	goto_if_unset FLAG_CONTEST_SMALL_STAGE_ACTIVE, ContestHall_EventScript_Ret
+	goto_if_set FLAG_CONTEST_BEGINNER_ACTIVE, ContestHall_EventScript_Ret
+	goto_if_ne VAR_CONTEST_RANK, CONTEST_RANK_NORMAL, ContestHall_EventScript_Ret
+	goto_if_ne VAR_CONTEST_CATEGORY, CONTEST_CATEGORY_CUTE, ContestHall_EventScript_Ret
+	lockall
+	msgbox ContestHall_Text_OneTimeWinPrize, MSGBOX_DEFAULT
+	releaseall
+	giveitem ITEM_FAIRIUM_Z
+	goto_if_eq VAR_RESULT, FALSE, ContestHall_EventScript_OneTimeWinPrizeBagFull
+	setflag FLAG_RECEIVED_FAIRIUM_Z
+	return
+
+ContestHall_EventScript_GiveLucarioniteIfEligible::
+	goto_if_set FLAG_RECEIVED_LUCARIONITE, ContestHall_EventScript_Ret
+	goto_if_unset FLAG_CONTEST_HYPER_RANK_ACTIVE, ContestHall_EventScript_Ret
+	goto_if_ne VAR_CONTEST_RANK, CONTEST_RANK_HYPER, ContestHall_EventScript_Ret
+	lockall
+	msgbox ContestHall_Text_OneTimeWinPrize, MSGBOX_DEFAULT
+	releaseall
+	giveitem ITEM_LUCARIONITE
+	goto_if_eq VAR_RESULT, FALSE, ContestHall_EventScript_OneTimeWinPrizeBagFull
+	setflag FLAG_RECEIVED_LUCARIONITE
+	return
+
+ContestHall_EventScript_OneTimeWinPrizeBagFull::
+	lockall
+	call Common_EventScript_BagIsFull
+	msgbox ContestHall_Text_OneTimeWinPrizeBagFull, MSGBOX_DEFAULT
+	releaseall
+	return
+
+ContestHall_Text_OneTimeWinPrize:
+	.string "{JPN}司会『優勝者には 特別賞品も\nありますよ!$"
+
+ContestHall_Text_OneTimeWinPrizeBagFull:
+	.string "{JPN}バッグが いっぱいで 特別賞品を\n受け取れなかった…\p次に 優勝したときに\nもう一度 もらおう!$"
 
 ContestHall_EventScript_ClearSkipPrize::
 	clearflag FLAG_TEMP_2

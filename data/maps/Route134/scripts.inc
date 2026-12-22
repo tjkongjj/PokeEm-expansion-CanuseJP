@@ -1,9 +1,14 @@
 Route134_MapScripts::
 	map_script MAP_SCRIPT_ON_RESUME, Route134_OnResume
+	map_script MAP_SCRIPT_ON_TRANSITION, Route134_OnTransition
 	.byte 0
 
 Route134_OnResume:
 	setdivewarp MAP_UNDERWATER_ROUTE134, 8, 6
+	end
+
+Route134_OnTransition:
+	call StoneSeller_EventScript_UpdateLocation
 	end
 
 Route134_EventScript_Jack::

@@ -9,6 +9,7 @@ Route109_SeashoreHouse_OnTransition:
 Route109_SeashoreHouse_EventScript_Owner::
 	lock
 	faceplayer
+	goto_if_set FLAG_DEFEATED_SEASHORE_HOUSE, Route109_SeashoreHouse_EventScript_CheckWateriumZ
 	goto_if_set FLAG_RECEIVED_6_SODA_POP, Route109_SeashoreHouse_EventScript_AlreadyReceivedSodaPop
 	goto_if_set FLAG_DEFEATED_SEASHORE_HOUSE, Route109_SeashoreHouse_EventScript_DefeatedTrainers
 	goto_if_set FLAG_TEMP_2, Route109_SeashoreHouse_EventScript_AlreadyGaveIntroduction
@@ -165,3 +166,29 @@ Route109_SeashoreHouse_Text_SimonPostBattle:
 	.string "水の 上を 進む 技を 使えたら\l"
 	.string "浮き輪も いらなくなるのに$"
 
+
+Route109_SeashoreHouse_EventScript_CheckWateriumZ::
+	goto_if_unset FLAG_RECEIVED_WATERIUM_Z, Route109_SeashoreHouse_EventScript_GiveWateriumZ
+	goto_if_unset FLAG_RECEIVED_HAWLUCHANITE, Route109_SeashoreHouse_EventScript_GiveHawluchanite
+	goto_if_set FLAG_RECEIVED_6_SODA_POP, Route109_SeashoreHouse_EventScript_AlreadyReceivedSodaPop
+	goto Route109_SeashoreHouse_EventScript_DefeatedTrainers
+
+Route109_SeashoreHouse_EventScript_GiveWateriumZ::
+	msgbox Route109_SeashoreHouse_Text_GiveWateriumZ, MSGBOX_DEFAULT
+	giveitem ITEM_WATERIUM_Z
+	goto_if_eq VAR_RESULT, FALSE, Route109_SeashoreHouse_EventScript_BagFull
+	setflag FLAG_RECEIVED_WATERIUM_Z
+	goto Route109_SeashoreHouse_EventScript_CheckWateriumZ
+
+Route109_SeashoreHouse_EventScript_GiveHawluchanite::
+	msgbox Route109_SeashoreHouse_Text_GiveHawluchanite, MSGBOX_DEFAULT
+	giveitem ITEM_HAWLUCHANITE
+	goto_if_eq VAR_RESULT, FALSE, Route109_SeashoreHouse_EventScript_BagFull
+	setflag FLAG_RECEIVED_HAWLUCHANITE
+	goto Route109_SeashoreHouse_EventScript_CheckWateriumZ
+
+Route109_SeashoreHouse_Text_GiveWateriumZ:
+	.string "{JPN}全員に 勝った 君には\nミズZも あげちゃうよー$"
+
+Route109_SeashoreHouse_Text_GiveHawluchanite:
+	.string "{JPN}ついでに ルチャブルナイトも\n持っていきなよー$"

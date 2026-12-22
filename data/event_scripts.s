@@ -876,6 +876,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/scripts/pokedex_rating.inc"
 	.include "data/scripts/pokemon_league.inc"
 	.include "data/scripts/prof_birch.inc"
+	.include "data/scripts/stone_seller.inc"
 
 @ Below could be split as ferry.inc aside from the Rusturf tunnel script
 Common_EventScript_FerryDepart::

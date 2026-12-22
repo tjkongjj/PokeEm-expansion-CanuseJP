@@ -4,6 +4,12 @@ MtPyre_1F_MapScripts::
 MtPyre_1F_EventScript_CleanseTagWoman::
 	lock
 	faceplayer
+	goto_if_set FLAG_RECEIVED_MIMIKIUM_Z, MtPyre_1F_EventScript_CleanseTagNormal
+	setvar VAR_0x8004, SPECIES_MIMIKYU
+	specialvar VAR_RESULT, DoesPlayerPartyContainSpecies
+	goto_if_eq VAR_RESULT, TRUE, MtPyre_1F_EventScript_GiveMimikiumZ
+
+MtPyre_1F_EventScript_CleanseTagNormal::
 	goto_if_set FLAG_RECEIVED_CLEANSE_TAG, MtPyre_1F_EventScript_ReceivedCleanseTag
 	msgbox MtPyre_1F_Text_TakeThisForYourOwnGood, MSGBOX_DEFAULT
 	giveitem ITEM_CLEANSE_TAG
@@ -44,3 +50,14 @@ MtPyre_1F_Text_ComeToPayRespects:
 MtPyre_1F_Text_RestingPlaceOfZigzagoon:
 	.string "ここには 僕が 大切に していた\nジグザグマが 安らかに 眠ってる……"
 	.string "$"
+
+MtPyre_1F_EventScript_GiveMimikiumZ::
+	msgbox MtPyre_1F_Text_GiveMimikiumZ, MSGBOX_DEFAULT
+	giveitem ITEM_MIMIKIUM_Z
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_MIMIKIUM_Z
+	release
+	end
+
+MtPyre_1F_Text_GiveMimikiumZ:
+	.string "{JPN}おや ミミッキュを\n連れて おるのか\pキミに これを 授けよう\nミミッキュZ じゃ$"

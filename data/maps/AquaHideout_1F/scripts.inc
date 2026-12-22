@@ -1,10 +1,40 @@
 AquaHideout_1F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, AquaHideout_1F_OnTransition
 	.byte 0
+
+AquaHideout_1F_OnTransition:
+	checktrainerflag TRAINER_SHELLY_WEATHER_INSTITUTE
+	goto_if FALSE, AquaHideout_1F_OnTransitionEnd
+	goto_if_set FLAG_RECEIVED_SHARPEDONITE, AquaHideout_1F_OnTransitionMaybeHideGrunt
+	clearflag FLAG_HIDE_AQUA_HIDEOUT_1F_GRUNT_1_BLOCKING_ENTRANCE
+	end
+
+AquaHideout_1F_OnTransitionMaybeHideGrunt:
+	goto_if_set FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT, AquaHideout_1F_OnTransitionHideGrunt
+	end
+
+AquaHideout_1F_OnTransitionHideGrunt:
+	setflag FLAG_HIDE_AQUA_HIDEOUT_1F_GRUNT_1_BLOCKING_ENTRANCE
+	end
+
+AquaHideout_1F_OnTransitionEnd:
+	end
 
 @ The below two entrance guards give hints about what to do to progress the story
 AquaHideout_1F_EventScript_HideoutEntranceGrunt1::
 	lock
 	faceplayer
+	goto_if_set FLAG_RECEIVED_SHARPEDONITE, AquaHideout_1F_EventScript_HideoutEntranceGrunt1Normal
+	checktrainerflag TRAINER_SHELLY_WEATHER_INSTITUTE
+	goto_if FALSE, AquaHideout_1F_EventScript_HideoutEntranceGrunt1Normal
+	msgbox AquaHideout_1F_Text_GiveSharpedonite, MSGBOX_DEFAULT
+	giveitem ITEM_SHARPEDONITE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_SHARPEDONITE
+	release
+	end
+
+AquaHideout_1F_EventScript_HideoutEntranceGrunt1Normal::
 	goto_if_set FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT, AquaHideout_1F_EventScript_SlateportHint1
 	goto_if_set FLAG_RECEIVED_RED_OR_BLUE_ORB, AquaHideout_1F_EventScript_MagmaHideoutHint1
 	msgbox AquaHideout_1F_Text_OurBossIsSnatchingSomething, MSGBOX_DEFAULT
@@ -76,3 +106,6 @@ AquaHideout_1F_Text_Grunt1Defeat:
 
 AquaHideout_1F_Text_Grunt1PostBattle:
 	.string "勝負には 負けたが\nおれは 役目を 果たしたのだ……$"
+
+AquaHideout_1F_Text_GiveSharpedonite:
+	.string "{JPN}イズミさまに 勝つとは……\nこいつは 参ったぜ\pサメハダナイトを やるから\n見逃して くれよ$"

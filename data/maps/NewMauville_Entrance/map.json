@@ -42,5 +42,14 @@
       "script": "NewMauville_Entrance_EventScript_Door"
     }
   ],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 2,
+      "y": 5,
+      "elevation": 3,
+      "item": "ITEM_AMPHAROSITE",
+      "flag": "FLAG_HIDDEN_ITEM_MEGA_AMPHAROSITE"
+    }
+  ]
 }

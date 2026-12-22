@@ -10,7 +10,20 @@ MauvilleCity_OnTransition:
 	clearflag FLAG_MAUVILLE_GYM_BARRIERS_STATE
 	setvar VAR_MAUVILLE_GYM_STATE, 0
 	call_if_set FLAG_GOT_TM_THUNDERBOLT_FROM_WATTSON, MauvilleCity_EventScript_MoveWattsonBackToGym
+	call_if_set FLAG_GOT_TM_THUNDERBOLT_FROM_WATTSON, MauvilleCity_EventScript_CheckWattsonZRescue
 	end
+
+MauvilleCity_EventScript_CheckWattsonZRescue::
+	goto_if_unset FLAG_RECEIVED_ELECTRIUM_Z, MauvilleCity_EventScript_WattsonStayInCity
+	goto_if_set FLAG_RECEIVED_ALORAICHIUM_Z, MauvilleCity_EventScript_WattsonZRescueReturn
+	setvar VAR_0x8004, SPECIES_RAICHU_ALOLA
+	special DoesPlayerPartyContainSpecies
+	goto_if_eq VAR_RESULT, FALSE, MauvilleCity_EventScript_WattsonZRescueReturn
+MauvilleCity_EventScript_WattsonStayInCity::
+	clearflag FLAG_HIDE_MAUVILLE_CITY_WATTSON
+	setflag FLAG_HIDE_MAUVILLE_GYM_WATTSON
+MauvilleCity_EventScript_WattsonZRescueReturn::
+	return
 
 MauvilleCity_EventScript_MoveWattsonBackToGym::
 	clearflag FLAG_HIDE_MAUVILLE_GYM_WATTSON
@@ -414,6 +427,12 @@ MauvilleCity_Movement_ScottExitEast:
 MauvilleCity_EventScript_Wattson::
 	lock
 	faceplayer
+	goto_if_unset FLAG_BADGE03_GET, MauvilleCity_EventScript_WattsonOriginal
+	goto_if_unset FLAG_RECEIVED_ELECTRIUM_Z, MauvilleCity_EventScript_GiveElectriumZ
+	goto_if_unset FLAG_RECEIVED_ALORAICHIUM_Z, MauvilleCity_EventScript_CheckAloraichiumZ
+	goto MauvilleCity_EventScript_WattsonOriginal
+
+MauvilleCity_EventScript_WattsonOriginal::
 	goto_if_set FLAG_GOT_TM_THUNDERBOLT_FROM_WATTSON, MauvilleCity_EventScript_ReceivedThunderbolt
 	goto_if_eq VAR_NEW_MAUVILLE_STATE, 2, MauvilleCity_EventScript_CompletedNewMauville
 	goto_if_set FLAG_GOT_BASEMENT_KEY_FROM_WATTSON, MauvilleCity_EventScript_BegunNewMauville
@@ -669,3 +688,29 @@ MauvilleCity_Text_ExplainTV:
 MauvilleCity_Text_BeenCheckingOutTV:
 	.string "やあ!\nテレビは ちゃんと チェック してる?"
 	.string "$"
+
+MauvilleCity_EventScript_GiveElectriumZ::
+	msgbox MauvilleCity_Text_GiveElectriumZ, MSGBOX_DEFAULT
+	giveitem ITEM_ELECTRIUM_Z
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_ELECTRIUM_Z
+	goto_if_unset FLAG_RECEIVED_ALORAICHIUM_Z, MauvilleCity_EventScript_CheckAloraichiumZ
+	release
+	end
+
+MauvilleCity_EventScript_CheckAloraichiumZ::
+	setvar VAR_0x8004, SPECIES_RAICHU_ALOLA
+	special DoesPlayerPartyContainSpecies
+	goto_if_eq VAR_RESULT, FALSE, MauvilleCity_EventScript_WattsonOriginal
+	msgbox MauvilleCity_Text_GiveAloraichiumZ, MSGBOX_DEFAULT
+	giveitem ITEM_ALORAICHIUM_Z
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_ALORAICHIUM_Z
+	release
+	end
+
+MauvilleCity_Text_GiveElectriumZ:
+	.string "{JPN}テッセン『ジム戦の お礼に\nデンキZを あげよう!\pビリビリっと 使って\nおくれよ!$"
+
+MauvilleCity_Text_GiveAloraichiumZ:
+	.string "{JPN}テッセン『おお アローラの\nライチュウじゃ ないか!\pならば キミに\nアロライZを 授けよう$"

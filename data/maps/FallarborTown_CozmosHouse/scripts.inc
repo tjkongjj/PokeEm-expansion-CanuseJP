@@ -4,6 +4,17 @@ FallarborTown_CozmosHouse_MapScripts::
 FallarborTown_CozmosHouse_EventScript_ProfCozmo::
 	lock
 	faceplayer
+	goto_if_unset FLAG_SYS_GAME_CLEAR, FallarborTown_CozmosHouse_EventScript_ProfCozmoNormal
+	goto_if_unset FLAG_RECEIVED_TM_RETURN, FallarborTown_CozmosHouse_EventScript_ProfCozmoNormal
+	goto_if_set FLAG_RECEIVED_GALLADITE, FallarborTown_CozmosHouse_EventScript_ProfCozmoNormal
+	msgbox FallarborTown_CozmosHouse_Text_GiveGalladite, MSGBOX_DEFAULT
+	giveitem ITEM_GALLADITE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_GALLADITE
+	release
+	end
+
+FallarborTown_CozmosHouse_EventScript_ProfCozmoNormal::
 	goto_if_set FLAG_RECEIVED_TM_RETURN, FallarborTown_CozmosHouse_EventScript_GaveMeteorite
 	checkitem ITEM_METEORITE
 	goto_if_eq VAR_RESULT, TRUE, FallarborTown_CozmosHouse_EventScript_PlayerHasMeteorite
@@ -91,3 +102,6 @@ FallarborTown_CozmosHouse_Text_FeelSorryForCozmo:
 FallarborTown_CozmosHouse_Text_CozmoIsSoHappy:
 	.string "ソライシ博士 ったら\nあんなに 喜んで かわいい!$"
 
+
+FallarborTown_CozmosHouse_Text_GiveGalladite:
+	.string "{JPN}ソライシ『殿堂入り おめでとう!\n隕石の 研究も 進んだよ\pお礼に エルレイドナイトを\n受け取って ください!$"

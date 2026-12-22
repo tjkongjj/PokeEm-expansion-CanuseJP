@@ -96,6 +96,7 @@ Route117_EventScript_RematchIsaac::
 
 Route117_EventScript_Lydia::
 	trainerbattle_single TRAINER_LYDIA_1, Route117_Text_LydiaIntro, Route117_Text_LydiaDefeat, Route117_EventScript_RegisterLydia
+	goto_if_unset FLAG_RECEIVED_GRASSIUM_Z, Route117_EventScript_LydiaGiveGrassiumZTalk
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, Route117_EventScript_RematchLydia
 	msgbox Route117_Text_LydiaPostBattle, MSGBOX_DEFAULT
@@ -107,8 +108,26 @@ Route117_EventScript_RegisterLydia::
 	waitmovement 0
 	msgbox Route117_Text_LydiaRegister, MSGBOX_DEFAULT
 	register_matchcall TRAINER_LYDIA_1
+	goto_if_unset FLAG_RECEIVED_GRASSIUM_Z, Route117_EventScript_LydiaGiveGrassiumZ
 	release
 	end
+
+Route117_EventScript_LydiaGiveGrassiumZTalk::
+	lock
+	faceplayer
+	goto Route117_EventScript_LydiaGiveGrassiumZ
+
+Route117_EventScript_LydiaGiveGrassiumZ::
+	msgbox Route117_Text_LydiaGiveGrassiumZ, MSGBOX_DEFAULT
+	giveitem ITEM_GRASSIUM_Z
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_GRASSIUM_Z
+	release
+	end
+
+Route117_Text_LydiaGiveGrassiumZ:
+	.string "{JPN}イクエ『育てた ポケモンへの\n愛情 感じたわ\pお礼に クサZを\n受け取って ちょうだい$"
+
 
 Route117_EventScript_RematchLydia::
 	trainerbattle_rematch TRAINER_LYDIA_1, Route117_Text_LydiaRematchIntro, Route117_Text_LydiaRematchDefeat

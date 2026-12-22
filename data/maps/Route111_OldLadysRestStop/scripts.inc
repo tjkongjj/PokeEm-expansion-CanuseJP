@@ -9,6 +9,18 @@ Route111_OldLadysRestStop_OnTransition:
 Route111_OldLadysRestStop_EventScript_OldLady::
 	lock
 	faceplayer
+	goto_if_set FLAG_RECEIVED_LYCANIUM_Z, Route111_OldLadysRestStop_EventScript_RestNormal
+	setvar VAR_0x8004, SPECIES_LYCANROC_MIDDAY
+	specialvar VAR_RESULT, DoesPlayerPartyContainSpecies
+	goto_if_eq VAR_RESULT, TRUE, Route111_OldLadysRestStop_EventScript_GiveLycaniumZ
+	setvar VAR_0x8004, SPECIES_LYCANROC_MIDNIGHT
+	specialvar VAR_RESULT, DoesPlayerPartyContainSpecies
+	goto_if_eq VAR_RESULT, TRUE, Route111_OldLadysRestStop_EventScript_GiveLycaniumZ
+	setvar VAR_0x8004, SPECIES_LYCANROC_DUSK
+	specialvar VAR_RESULT, DoesPlayerPartyContainSpecies
+	goto_if_eq VAR_RESULT, TRUE, Route111_OldLadysRestStop_EventScript_GiveLycaniumZ
+
+Route111_OldLadysRestStop_EventScript_RestNormal::
 	msgbox Route111_OldLadysRestStop_Text_RestUpHere, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, Route111_OldLadysRestStop_EventScript_Rest
 	goto_if_eq VAR_RESULT, NO, Route111_OldLadysRestStop_EventScript_DeclineRest
@@ -46,3 +58,14 @@ Route111_OldLadysRestStop_Text_StillTiredTakeAnotherRest:
 
 Route111_OldLadysRestStop_Text_DontNeedToBeShy:
 	.string "そうかね……\n本当に 大丈夫 かえ?\l遠慮 しなくたって いいんだよ$"
+
+Route111_OldLadysRestStop_EventScript_GiveLycaniumZ::
+	msgbox Route111_OldLadysRestStop_Text_GiveLycaniumZ, MSGBOX_DEFAULT
+	giveitem ITEM_LYCANIUM_Z
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_LYCANIUM_Z
+	release
+	end
+
+Route111_OldLadysRestStop_Text_GiveLycaniumZ:
+	.string "{JPN}あらあら ルガルガンかね\n元気そうで なによりだよ\pキミに これを 授けよう\nルガルガンZ だよ$"

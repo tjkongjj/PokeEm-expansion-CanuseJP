@@ -55,6 +55,8 @@ struct RaidDenDef
 // (see GrantKubfuScrollReward): Rapid Strike's den gives the Scroll
 // of Waters, Single Strike's den the Scroll of Darkness.
 #define RAID_DEN_ROUTE104   2
+#define RAID_DEN_ROUTE117   6
+#define RAID_DEN_ROUTE113   8
 #define RAID_DEN_JAGGED_PASS 12
 static const struct RaidDenDef sRaidDens[NUM_RAID_DENS] = {
     { 0, 20, 7, FLAG_DAILY_RAID_DEN_00, { SPECIES_EEVEE, SPECIES_EEVEE, SPECIES_EEVEE, SPECIES_SNORLAX, SPECIES_VENUSAUR, SPECIES_VENUSAUR } }, // 0: Route101
@@ -63,9 +65,9 @@ static const struct RaidDenDef sRaidDens[NUM_RAID_DENS] = {
     { 3, 13, 14, FLAG_DAILY_RAID_DEN_03, { SPECIES_BUTTERFREE, SPECIES_BUTTERFREE, SPECIES_BUTTERFREE, SPECIES_BUTTERFREE, SPECIES_RILLABOOM, SPECIES_RILLABOOM } }, // 3: PetalburgWoods
     { 3, 9, 3, FLAG_DAILY_RAID_DEN_04, { SPECIES_COPPERAJAH, SPECIES_COPPERAJAH, SPECIES_COPPERAJAH, SPECIES_MELTAN, SPECIES_COPPERAJAH, SPECIES_MELMETAL } }, // 4: GraniteCave_1F
     { 0, 29, 37, FLAG_DAILY_RAID_DEN_05, { SPECIES_GARBODOR, SPECIES_TOXTRICITY, SPECIES_TOXTRICITY, SPECIES_TOXTRICITY, SPECIES_TOXTRICITY, SPECIES_TOXTRICITY } }, // 5: Route110
-    { 0, 36, 27, FLAG_DAILY_RAID_DEN_06, { SPECIES_FLAPPLE, SPECIES_APPLETUN, SPECIES_ALCREMIE, SPECIES_HATTERENE, SPECIES_HATTERENE, SPECIES_HATTERENE } }, // 6: Route117
+    { 0, 36, 27, FLAG_DAILY_RAID_DEN_06, { SPECIES_FLAPPLE, SPECIES_APPLETUN, SPECIES_ALCREMIE, SPECIES_HATTERENE, SPECIES_HATTERENE, SPECIES_FLOETTE_ETERNAL } }, // 6: Route117
     { 0, 31, 15, FLAG_DAILY_RAID_DEN_07, { SPECIES_CENTISKORCH, SPECIES_CENTISKORCH, SPECIES_CENTISKORCH, SPECIES_CENTISKORCH, SPECIES_CINDERACE, SPECIES_CINDERACE } }, // 7: Route112
-    { 0, 32, 17, FLAG_DAILY_RAID_DEN_08, { SPECIES_PIKACHU, SPECIES_CORVIKNIGHT, SPECIES_CORVIKNIGHT, SPECIES_CORVIKNIGHT, SPECIES_CORVIKNIGHT, SPECIES_CORVIKNIGHT } }, // 8: Route113
+    { 0, 32, 17, FLAG_DAILY_RAID_DEN_08, { SPECIES_PIKACHU, SPECIES_CORVIKNIGHT, SPECIES_CORVIKNIGHT, SPECIES_CORVIKNIGHT, SPECIES_CORVIKNIGHT, SPECIES_PIKACHU_PARTNER } }, // 8: Route113
     { 0, 33, 28, FLAG_DAILY_RAID_DEN_09, { SPECIES_GENGAR, SPECIES_GENGAR, SPECIES_GENGAR, SPECIES_LAPRAS, SPECIES_BLASTOISE, SPECIES_BLASTOISE } }, // 9: Route114
     { 0, 34, 24, FLAG_DAILY_RAID_DEN_10, { SPECIES_DREDNAW, SPECIES_DREDNAW, SPECIES_DREDNAW, SPECIES_DREDNAW, SPECIES_DREDNAW, SPECIES_DREDNAW } }, // 10: Route115
     { 3, 2, 11, FLAG_DAILY_RAID_DEN_11, { SPECIES_ORBEETLE, SPECIES_ORBEETLE, SPECIES_ORBEETLE, SPECIES_DURALUDON, SPECIES_DURALUDON, SPECIES_DURALUDON } }, // 11: MeteorFalls_1F_1R
@@ -413,10 +415,10 @@ void SetRaidCaptureSkipReason(enum RaidCaptureSkipReason reason)
         sCaptureSkipReason = reason;
 }
 
-static void RollRaidReward(u16 item, u8 count, u8 rate)
+static bool8 RollRaidReward(u16 item, u8 count, u8 rate)
 {
     if (item == ITEM_NONE || sRewardCount >= MAX_RAID_REWARDS)
-        return;
+        return FALSE;
     // Bag full (e.g. 999 of everything) must not silently eat the
     // reward: fall back to PC item storage. AddBagItem is
     // all-or-nothing, so a failed add never partially consumes.
@@ -426,7 +428,9 @@ static void RollRaidReward(u16 item, u8 count, u8 rate)
         sRewards[sRewardCount].item = item;
         sRewards[sRewardCount].count = count;
         sRewardCount++;
+        return TRUE;
     }
+    return FALSE;
 }
 
 // One-time scroll reward on catching the star 4 Kubfu: the scrolls
@@ -456,6 +460,38 @@ static void GrantKubfuScrollReward(void)
     RollRaidReward(item, 1, 100);
 }
 
+// One-time first-capture rewards for the star 6 bosses swapped in at
+// Route 113 (partner Pikachu -> Pikashunium Z) and Route 117 (Eternal
+// Flower Floette -> Floettite). Unlike the Kubfu scrolls these items
+// can be held by a Pokemon, so ownership cannot gate the grant; a
+// dedicated flag does, and it is set only after a successful grant so
+// a full bag and PC retry on the next capture. Granted before the
+// star table rolls, like the scrolls, so it is never crowded out.
+static void GrantFirstCaptureReward(void)
+{
+    u16 item;
+    u16 flag;
+
+    if (!sResultCaught)
+        return;
+    if (sRaidDenId == RAID_DEN_ROUTE113 && sRaidSpecies == SPECIES_PIKACHU_PARTNER)
+    {
+        item = ITEM_PIKASHUNIUM_Z;
+        flag = FLAG_RAID_FIRST_PIKASHUNIUM_Z;
+    }
+    else if (sRaidDenId == RAID_DEN_ROUTE117 && sRaidSpecies == SPECIES_FLOETTE_ETERNAL)
+    {
+        item = ITEM_FLOETTITE;
+        flag = FLAG_RAID_FIRST_FLOETTITE;
+    }
+    else
+        return;
+    if (FlagGet(flag))
+        return;
+    if (RollRaidReward(item, 1, 100))
+        FlagSet(flag);
+}
+
 void PrepareRaidResult(void)
 {
     u8 i;
@@ -471,6 +507,7 @@ void PrepareRaidResult(void)
         const struct RaidRewardTableDef *table = &sRewardTablesByStar[sRaidStar - 1];
 
         GrantKubfuScrollReward();
+        GrantFirstCaptureReward();
         for (i = 0; i < table->count; i++)
             RollRaidReward(table->rewards[i].item, table->rewards[i].count, table->rewards[i].rate);
 

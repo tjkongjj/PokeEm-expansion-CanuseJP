@@ -4,6 +4,12 @@ VerdanturfTown_FriendshipRatersHouse_MapScripts::
 VerdanturfTown_FriendshipRatersHouse_EventScript_FriendshipRater::
 	lock
 	faceplayer
+	goto_if_set FLAG_RECEIVED_EEVIUM_Z, VerdanturfTown_FriendshipRatersHouse_EventScript_FriendshipNormal
+	setvar VAR_0x8004, SPECIES_EEVEE
+	specialvar VAR_RESULT, DoesPlayerPartyContainSpecies
+	goto_if_eq VAR_RESULT, TRUE, VerdanturfTown_FriendshipRatersHouse_EventScript_GiveEeviumZ
+
+VerdanturfTown_FriendshipRatersHouse_EventScript_FriendshipNormal::
 	msgbox VerdanturfTown_FriendshipRatersHouse_Text_SeeHowMuchPokemonLikesYou, MSGBOX_DEFAULT
 	specialvar VAR_RESULT, GetLeadMonFriendshipScore
 	switch VAR_RESULT
@@ -89,3 +95,14 @@ VerdanturfTown_FriendshipRatersHouse_Text_DetestsYou:
 VerdanturfTown_FriendshipRatersHouse_Text_Pikachu:
 	.string "ピカチュウ『ピカピカッ!$"
 
+
+VerdanturfTown_FriendshipRatersHouse_EventScript_GiveEeviumZ::
+	msgbox VerdanturfTown_FriendshipRatersHouse_Text_GiveEeviumZ, MSGBOX_DEFAULT
+	giveitem ITEM_EEVIUM_Z
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_EEVIUM_Z
+	release
+	end
+
+VerdanturfTown_FriendshipRatersHouse_Text_GiveEeviumZ:
+	.string "{JPN}あら! イーブイを\n連れて いるのね\pキミに これを 授けよう\nイーブイZ よ$"

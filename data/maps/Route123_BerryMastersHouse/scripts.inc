@@ -9,6 +9,12 @@ Route123_BerryMastersHouse_OnTransition:
 Route123_BerryMastersHouse_EventScript_BerryMaster::
 	lock
 	faceplayer
+	goto_if_set FLAG_RECEIVED_SNORLIUM_Z, Route123_BerryMastersHouse_EventScript_BerryNormal
+	setvar VAR_0x8004, SPECIES_SNORLAX
+	specialvar VAR_RESULT, DoesPlayerPartyContainSpecies
+	goto_if_eq VAR_RESULT, TRUE, Route123_BerryMastersHouse_EventScript_GiveSnorliumZ
+
+Route123_BerryMastersHouse_EventScript_BerryNormal::
 	dotimebasedevents
 	goto_if_set FLAG_DAILY_BERRY_MASTER_RECEIVED_BERRY, Route123_BerryMastersHouse_EventScript_ReceivedBerryToday
 	msgbox Route123_BerryMastersHouse_Text_YoureDeservingOfBerry, MSGBOX_DEFAULT
@@ -53,3 +59,14 @@ Route123_BerryMastersHouse_EventScript_ReceivedWifeBerryToday::
 	release
 	end
 
+
+Route123_BerryMastersHouse_EventScript_GiveSnorliumZ::
+	msgbox Route123_BerryMastersHouse_Text_GiveSnorliumZ, MSGBOX_DEFAULT
+	giveitem ITEM_SNORLIUM_Z
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_SNORLIUM_Z
+	release
+	end
+
+Route123_BerryMastersHouse_Text_GiveSnorliumZ:
+	.string "{JPN}おお カビゴンか\nよく 育てて おるな\pキミに これを 授けよう\nカビゴンZ じゃ$"

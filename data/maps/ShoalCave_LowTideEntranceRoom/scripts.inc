@@ -20,6 +20,13 @@ ShoalCave_LowTideEntranceRoom_EventScript_ShellBellExpert::
 	faceplayer
 	dotimebasedevents
 	call_if_set FLAG_SYS_SHOAL_ITEM, ShoalCave_LowTideEntranceRoom_EventScript_ResetShoalItems
+	goto_if_set FLAG_RECEIVED_SLOWBRONITE, ShoalCave_LowTideEntranceRoom_EventScript_ShellBellNormal
+	checkitem ITEM_SHOAL_SALT, 4
+	goto_if_eq VAR_RESULT, FALSE, ShoalCave_LowTideEntranceRoom_EventScript_ShellBellNormal
+	checkitem ITEM_SHOAL_SHELL, 4
+	goto_if_eq VAR_RESULT, TRUE, ShoalCave_LowTideEntranceRoom_EventScript_OfferSlowbronite
+
+ShoalCave_LowTideEntranceRoom_EventScript_ShellBellNormal::
 	checkitem ITEM_SHOAL_SALT, 4
 	goto_if_eq VAR_RESULT, FALSE, ShoalCave_LowTideEntranceRoom_EventScript_NotEnoughShoalSaltOrShells
 	checkitem ITEM_SHOAL_SHELL, 4
@@ -89,3 +96,21 @@ ShoalCave_LowTideEntranceRoom_EventScript_ResetShoalItems::
 	clearflag FLAG_RECEIVED_SHOAL_SHELL_4
 	clearflag FLAG_SYS_SHOAL_ITEM
 	return
+
+ShoalCave_LowTideEntranceRoom_EventScript_OfferSlowbronite::
+	msgbox ShoalCave_LowTideEntranceRoom_Text_OfferSlowbronite, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, ShoalCave_LowTideEntranceRoom_EventScript_ShellBellNormal
+	giveitem ITEM_SLOWBRONITE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	removeitem ITEM_SHOAL_SALT, 4
+	removeitem ITEM_SHOAL_SHELL, 4
+	setflag FLAG_RECEIVED_SLOWBRONITE
+	msgbox ShoalCave_LowTideEntranceRoom_Text_GaveSlowbronite, MSGBOX_DEFAULT
+	release
+	end
+
+ShoalCave_LowTideEntranceRoom_Text_OfferSlowbronite:
+	.string "{JPN}あさせのしおと あさせのかいが\n4つずつ あるのう\pヤドランナイトと\n交換 するかね?$"
+
+ShoalCave_LowTideEntranceRoom_Text_GaveSlowbronite:
+	.string "{JPN}ほっほ 大事に するんじゃぞ$"

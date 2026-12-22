@@ -589,7 +589,24 @@ LilycoveCity_ContestLobby_EventScript_Artist::
 	end
 
 LilycoveCity_ContestLobby_EventScript_FatMan::
-	msgbox LilycoveCity_ContestLobby_Text_ToughContestIsExtreme, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_RECEIVED_ALTARIANITE, LilycoveCity_ContestLobby_EventScript_FatManNormal
+	setvar VAR_0x8004, SPECIES_ALTARIA
+	specialvar VAR_RESULT, DoesPlayerPartyContainSpecies
+	goto_if_eq VAR_RESULT, TRUE, LilycoveCity_ContestLobby_EventScript_GiveAltarianite
+
+LilycoveCity_ContestLobby_EventScript_FatManNormal::
+	msgbox LilycoveCity_ContestLobby_Text_ToughContestIsExtreme, MSGBOX_DEFAULT
+	release
+	end
+
+LilycoveCity_ContestLobby_EventScript_GiveAltarianite::
+	msgbox LilycoveCity_ContestLobby_Text_GiveAltarianite, MSGBOX_DEFAULT
+	giveitem ITEM_ALTARIANITE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_ALTARIANITE
+	release
 	end
 
 LilycoveCity_ContestLobby_EventScript_Fisherman::
@@ -1142,3 +1159,6 @@ LilycoveCity_ContestLobby_Text_LavishedCareOnMon:
 
 LilycoveCity_ContestLobby_Text_MadePokeblocksWithFamily:
 	.string "{JPN}家族 みんなで ポロックを 作ったよ！\nみんなの 好きな あじを 入れたんだ。\pぼくの 好きな あじも 一緒。\nだって みんな 好きなんだもん！$"
+
+LilycoveCity_ContestLobby_Text_GiveAltarianite:
+	.string "{JPN}おお! チルタリスだ!\nコレクターとして 見逃せない\pお礼に これを あげよう\nチルタリスナイトだ$"

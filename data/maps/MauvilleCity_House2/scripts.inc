@@ -4,7 +4,7 @@ MauvilleCity_House2_MapScripts::
 MauvilleCity_House2_EventScript_Woman::
 	lock
 	faceplayer
-	goto_if_set FLAG_RECEIVED_COIN_CASE, MauvilleCity_House2_EventScript_ReceivedCoinCase
+	goto_if_set FLAG_RECEIVED_COIN_CASE, MauvilleCity_House2_EventScript_CheckLopunnite
 	msgbox MauvilleCity_House2_Text_BuyHarborMailAtSlateport, MSGBOX_DEFAULT
 	checkitem ITEM_HARBOR_MAIL
 	goto_if_eq VAR_RESULT, TRUE, MauvilleCity_House2_EventScript_AskToTradeForHarborMail
@@ -62,3 +62,15 @@ MauvilleCity_House2_Text_ThatsDisappointing:
 	.string "そう…… 残念 ね\pコインケースが あれば ゲームコーナーで\nルーレットや スロットを 楽しめるのに……"
 	.string ""
 	.string "$"
+
+MauvilleCity_House2_EventScript_CheckLopunnite::
+	goto_if_set FLAG_RECEIVED_LOPUNNITE, MauvilleCity_House2_EventScript_ReceivedCoinCase
+	msgbox MauvilleCity_House2_Text_GiveLopunnite, MSGBOX_DEFAULT
+	giveitem ITEM_LOPUNNITE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_LOPUNNITE
+	release
+	end
+
+MauvilleCity_House2_Text_GiveLopunnite:
+	.string "{JPN}そうそう お礼に これも どうぞ\nミミロップナイトよ$"

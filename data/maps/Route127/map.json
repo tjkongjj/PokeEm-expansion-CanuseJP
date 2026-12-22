@@ -217,6 +217,14 @@
       "y": 24,
       "elevation": 0,
       "secret_base_id": "SECRET_BASE_YELLOW_CAVE1_3"
+    },
+    {
+      "type": "hidden_item",
+      "x": 10,
+      "y": 23,
+      "elevation": 3,
+      "item": "ITEM_HERACRONITE",
+      "flag": "FLAG_HIDDEN_ITEM_MEGA_HERACRONITE"
     }
   ]
 }
