@@ -57,7 +57,7 @@ enum ScrollMulti
 };
 
 #define MAX_SCROLL_MULTI_ON_SCREEN 6
-#define MAX_SCROLL_MULTI_LENGTH 16
+#define MAX_SCROLL_MULTI_LENGTH 32
 
 // Dept Store Floor Numbers
 enum DeptStoreFloorNumber

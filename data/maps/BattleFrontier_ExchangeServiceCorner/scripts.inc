@@ -210,16 +210,38 @@ BattleFrontier_ExchangeServiceCorner_EventScript_ChooseRecovery::
 	special ShowScrollableMultichoice
 	special CloseFrontierExchangeCornerItemIconWindow
 	switch VAR_RESULT
-	case 0, BattleFrontier_ExchangeServiceCorner_EventScript_SuperPotion
-	case 1, BattleFrontier_ExchangeServiceCorner_EventScript_HyperPotion
-	case 2, BattleFrontier_ExchangeServiceCorner_EventScript_MaxPotion
-	case 3, BattleFrontier_ExchangeServiceCorner_EventScript_FullRestore
-	case 4, BattleFrontier_ExchangeServiceCorner_EventScript_FullHeal
-	case 5, BattleFrontier_ExchangeServiceCorner_EventScript_Revive
-	case 6, BattleFrontier_ExchangeServiceCorner_EventScript_MaxRevive
-	case 7, BattleFrontier_ExchangeServiceCorner_EventScript_Ether
-	case 8, BattleFrontier_ExchangeServiceCorner_EventScript_MaxElixir
-	case 9, BattleFrontier_ExchangeServiceCorner_EventScript_ClerkGoodbye
+	case 0, BattleFrontier_ExchangeServiceCorner_EventScript_ChoiceBand
+	case 1, BattleFrontier_ExchangeServiceCorner_EventScript_ChoiceSpecs
+	case 2, BattleFrontier_ExchangeServiceCorner_EventScript_ChoiceScarf
+	case 3, BattleFrontier_ExchangeServiceCorner_EventScript_LifeOrb
+	case 4, BattleFrontier_ExchangeServiceCorner_EventScript_FocusSash
+	case 5, BattleFrontier_ExchangeServiceCorner_EventScript_AssaultVest
+	case 6, BattleFrontier_ExchangeServiceCorner_EventScript_RockyHelmet
+	case 7, BattleFrontier_ExchangeServiceCorner_EventScript_WeaknessPolicy
+	case 8, BattleFrontier_ExchangeServiceCorner_EventScript_FlameOrb
+	case 9, BattleFrontier_ExchangeServiceCorner_EventScript_ToxicOrb
+	case 10, BattleFrontier_ExchangeServiceCorner_EventScript_WiseGlasses
+	case 11, BattleFrontier_ExchangeServiceCorner_EventScript_ExpertBelt
+	case 12, BattleFrontier_ExchangeServiceCorner_EventScript_MuscleBand
+	case 13, BattleFrontier_ExchangeServiceCorner_EventScript_ScopeLens
+	case 14, BattleFrontier_ExchangeServiceCorner_EventScript_ThroatSpray
+	case 15, BattleFrontier_ExchangeServiceCorner_EventScript_Eviolite
+	case 16, BattleFrontier_ExchangeServiceCorner_EventScript_HeavyDutyBoots
+	case 17, BattleFrontier_ExchangeServiceCorner_EventScript_ClearAmulet
+	case 18, BattleFrontier_ExchangeServiceCorner_EventScript_CovertCloak
+	case 19, BattleFrontier_ExchangeServiceCorner_EventScript_LoadedDice
+	case 20, BattleFrontier_ExchangeServiceCorner_EventScript_PunchingGlove
+	case 21, BattleFrontier_ExchangeServiceCorner_EventScript_AbilityShield
+	case 22, BattleFrontier_ExchangeServiceCorner_EventScript_NormalGem
+	case 23, BattleFrontier_ExchangeServiceCorner_EventScript_FireGem
+	case 24, BattleFrontier_ExchangeServiceCorner_EventScript_WaterGem
+	case 25, BattleFrontier_ExchangeServiceCorner_EventScript_ElectricGem
+	case 26, BattleFrontier_ExchangeServiceCorner_EventScript_GrassGem
+	case 27, BattleFrontier_ExchangeServiceCorner_EventScript_IceGem
+	case 28, BattleFrontier_ExchangeServiceCorner_EventScript_FightingGem
+	case 29, BattleFrontier_ExchangeServiceCorner_EventScript_PoisonGem
+	case 30, BattleFrontier_ExchangeServiceCorner_EventScript_GroundGem
+	case 31, BattleFrontier_ExchangeServiceCorner_EventScript_ClerkGoodbye
 	case MULTI_B_PRESSED, BattleFrontier_ExchangeServiceCorner_EventScript_ClerkGoodbye
 	end
 
@@ -230,42 +252,129 @@ BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery::
 	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
 	end
 
-BattleFrontier_ExchangeServiceCorner_EventScript_SuperPotion::
-	setitemandprice ITEM_SUPER_POTION, 1
+BattleFrontier_ExchangeServiceCorner_EventScript_ChoiceBand::
+	setitemandprice ITEM_CHOICE_BAND, 48
 	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
 
-BattleFrontier_ExchangeServiceCorner_EventScript_HyperPotion::
-	setitemandprice ITEM_HYPER_POTION, 2
+BattleFrontier_ExchangeServiceCorner_EventScript_ChoiceSpecs::
+	setitemandprice ITEM_CHOICE_SPECS, 48
 	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
 
-BattleFrontier_ExchangeServiceCorner_EventScript_MaxPotion::
-	setitemandprice ITEM_MAX_POTION, 3
+BattleFrontier_ExchangeServiceCorner_EventScript_ChoiceScarf::
+	setitemandprice ITEM_CHOICE_SCARF, 48
 	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
 
-BattleFrontier_ExchangeServiceCorner_EventScript_FullRestore::
-	setitemandprice ITEM_FULL_RESTORE, 4
+BattleFrontier_ExchangeServiceCorner_EventScript_LifeOrb::
+	setitemandprice ITEM_LIFE_ORB, 48
 	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
 
-BattleFrontier_ExchangeServiceCorner_EventScript_FullHeal::
-	setitemandprice ITEM_FULL_HEAL, 1
+BattleFrontier_ExchangeServiceCorner_EventScript_FocusSash::
+	setitemandprice ITEM_FOCUS_SASH, 32
 	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
 
-BattleFrontier_ExchangeServiceCorner_EventScript_Revive::
-	setitemandprice ITEM_REVIVE, 3
+BattleFrontier_ExchangeServiceCorner_EventScript_AssaultVest::
+	setitemandprice ITEM_ASSAULT_VEST, 48
 	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
 
-BattleFrontier_ExchangeServiceCorner_EventScript_MaxRevive::
-	setitemandprice ITEM_MAX_REVIVE, 6
+BattleFrontier_ExchangeServiceCorner_EventScript_RockyHelmet::
+	setitemandprice ITEM_ROCKY_HELMET, 32
 	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
 
-BattleFrontier_ExchangeServiceCorner_EventScript_Ether::
-	setitemandprice ITEM_ETHER, 1
+BattleFrontier_ExchangeServiceCorner_EventScript_WeaknessPolicy::
+	setitemandprice ITEM_WEAKNESS_POLICY, 32
 	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
 
-BattleFrontier_ExchangeServiceCorner_EventScript_MaxElixir::
-	setitemandprice ITEM_MAX_ELIXIR, 4
+BattleFrontier_ExchangeServiceCorner_EventScript_FlameOrb::
+	setitemandprice ITEM_FLAME_ORB, 16
 	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
 
+BattleFrontier_ExchangeServiceCorner_EventScript_ToxicOrb::
+	setitemandprice ITEM_TOXIC_ORB, 16
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
+
+BattleFrontier_ExchangeServiceCorner_EventScript_WiseGlasses::
+	setitemandprice ITEM_WISE_GLASSES, 32
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
+
+BattleFrontier_ExchangeServiceCorner_EventScript_ExpertBelt::
+	setitemandprice ITEM_EXPERT_BELT, 32
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
+
+BattleFrontier_ExchangeServiceCorner_EventScript_MuscleBand::
+	setitemandprice ITEM_MUSCLE_BAND, 32
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
+
+BattleFrontier_ExchangeServiceCorner_EventScript_ScopeLens::
+	setitemandprice ITEM_SCOPE_LENS, 32
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
+
+BattleFrontier_ExchangeServiceCorner_EventScript_ThroatSpray::
+	setitemandprice ITEM_THROAT_SPRAY, 32
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
+
+BattleFrontier_ExchangeServiceCorner_EventScript_Eviolite::
+	setitemandprice ITEM_EVIOLITE, 48
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
+
+BattleFrontier_ExchangeServiceCorner_EventScript_HeavyDutyBoots::
+	setitemandprice ITEM_HEAVY_DUTY_BOOTS, 48
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
+
+BattleFrontier_ExchangeServiceCorner_EventScript_ClearAmulet::
+	setitemandprice ITEM_CLEAR_AMULET, 48
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
+
+BattleFrontier_ExchangeServiceCorner_EventScript_CovertCloak::
+	setitemandprice ITEM_COVERT_CLOAK, 32
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
+
+BattleFrontier_ExchangeServiceCorner_EventScript_LoadedDice::
+	setitemandprice ITEM_LOADED_DICE, 32
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
+
+BattleFrontier_ExchangeServiceCorner_EventScript_PunchingGlove::
+	setitemandprice ITEM_PUNCHING_GLOVE, 32
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
+
+BattleFrontier_ExchangeServiceCorner_EventScript_AbilityShield::
+	setitemandprice ITEM_ABILITY_SHIELD, 32
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
+
+BattleFrontier_ExchangeServiceCorner_EventScript_NormalGem::
+	setitemandprice ITEM_NORMAL_GEM, 16
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
+
+BattleFrontier_ExchangeServiceCorner_EventScript_FireGem::
+	setitemandprice ITEM_FIRE_GEM, 16
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
+
+BattleFrontier_ExchangeServiceCorner_EventScript_WaterGem::
+	setitemandprice ITEM_WATER_GEM, 16
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
+
+BattleFrontier_ExchangeServiceCorner_EventScript_ElectricGem::
+	setitemandprice ITEM_ELECTRIC_GEM, 16
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
+
+BattleFrontier_ExchangeServiceCorner_EventScript_GrassGem::
+	setitemandprice ITEM_GRASS_GEM, 16
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
+
+BattleFrontier_ExchangeServiceCorner_EventScript_IceGem::
+	setitemandprice ITEM_ICE_GEM, 16
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
+
+BattleFrontier_ExchangeServiceCorner_EventScript_FightingGem::
+	setitemandprice ITEM_FIGHTING_GEM, 16
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
+
+BattleFrontier_ExchangeServiceCorner_EventScript_PoisonGem::
+	setitemandprice ITEM_POISON_GEM, 16
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
+
+BattleFrontier_ExchangeServiceCorner_EventScript_GroundGem::
+	setitemandprice ITEM_GROUND_GEM, 16
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseRecovery
 
 BattleFrontier_ExchangeServiceCorner_EventScript_BattleItemClerk::
 	lock
@@ -281,15 +390,37 @@ BattleFrontier_ExchangeServiceCorner_EventScript_ChooseBattleItem::
 	special ShowScrollableMultichoice
 	special CloseFrontierExchangeCornerItemIconWindow
 	switch VAR_RESULT
-	case 0, BattleFrontier_ExchangeServiceCorner_EventScript_XAttack
-	case 1, BattleFrontier_ExchangeServiceCorner_EventScript_XDefense
-	case 2, BattleFrontier_ExchangeServiceCorner_EventScript_XSpAtk
-	case 3, BattleFrontier_ExchangeServiceCorner_EventScript_XSpDef
-	case 4, BattleFrontier_ExchangeServiceCorner_EventScript_XSpeed
-	case 5, BattleFrontier_ExchangeServiceCorner_EventScript_XAccuracy
-	case 6, BattleFrontier_ExchangeServiceCorner_EventScript_DireHit
-	case 7, BattleFrontier_ExchangeServiceCorner_EventScript_GuardSpec
-	case 8, BattleFrontier_ExchangeServiceCorner_EventScript_ClerkGoodbye
+	case 0, BattleFrontier_ExchangeServiceCorner_EventScript_ZoomLens
+	case 1, BattleFrontier_ExchangeServiceCorner_EventScript_FloatStone
+	case 2, BattleFrontier_ExchangeServiceCorner_EventScript_AirBalloon
+	case 3, BattleFrontier_ExchangeServiceCorner_EventScript_RedCard
+	case 4, BattleFrontier_ExchangeServiceCorner_EventScript_RingTarget
+	case 5, BattleFrontier_ExchangeServiceCorner_EventScript_BindingBand
+	case 6, BattleFrontier_ExchangeServiceCorner_EventScript_EjectButton
+	case 7, BattleFrontier_ExchangeServiceCorner_EventScript_EjectPack
+	case 8, BattleFrontier_ExchangeServiceCorner_EventScript_SafetyGoggles
+	case 9, BattleFrontier_ExchangeServiceCorner_EventScript_AdrenalineOrb
+	case 10, BattleFrontier_ExchangeServiceCorner_EventScript_TerrainExtender
+	case 11, BattleFrontier_ExchangeServiceCorner_EventScript_ProtectivePads
+	case 12, BattleFrontier_ExchangeServiceCorner_EventScript_BlunderPolicy
+	case 13, BattleFrontier_ExchangeServiceCorner_EventScript_RoomService
+	case 14, BattleFrontier_ExchangeServiceCorner_EventScript_UtilityUmbrella
+	case 15, BattleFrontier_ExchangeServiceCorner_EventScript_MirrorHerb
+	case 16, BattleFrontier_ExchangeServiceCorner_EventScript_BerserkGene
+	case 17, BattleFrontier_ExchangeServiceCorner_EventScript_FairyFeather
+	case 18, BattleFrontier_ExchangeServiceCorner_EventScript_LuckyPunch
+	case 19, BattleFrontier_ExchangeServiceCorner_EventScript_WhiteHerb
+	case 20, BattleFrontier_ExchangeServiceCorner_EventScript_ShellBell
+	case 21, BattleFrontier_ExchangeServiceCorner_EventScript_FlyingGem
+	case 22, BattleFrontier_ExchangeServiceCorner_EventScript_PsychicGem
+	case 23, BattleFrontier_ExchangeServiceCorner_EventScript_BugGem
+	case 24, BattleFrontier_ExchangeServiceCorner_EventScript_RockGem
+	case 25, BattleFrontier_ExchangeServiceCorner_EventScript_GhostGem
+	case 26, BattleFrontier_ExchangeServiceCorner_EventScript_DragonGem
+	case 27, BattleFrontier_ExchangeServiceCorner_EventScript_DarkGem
+	case 28, BattleFrontier_ExchangeServiceCorner_EventScript_SteelGem
+	case 29, BattleFrontier_ExchangeServiceCorner_EventScript_FairyGem
+	case 30, BattleFrontier_ExchangeServiceCorner_EventScript_ClerkGoodbye
 	case MULTI_B_PRESSED, BattleFrontier_ExchangeServiceCorner_EventScript_ClerkGoodbye
 	end
 
@@ -300,36 +431,124 @@ BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem::
 	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
 	end
 
-BattleFrontier_ExchangeServiceCorner_EventScript_XAttack::
-	setitemandprice ITEM_X_ATTACK, 1
+BattleFrontier_ExchangeServiceCorner_EventScript_ZoomLens::
+	setitemandprice ITEM_ZOOM_LENS, 32
 	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
 
-BattleFrontier_ExchangeServiceCorner_EventScript_XDefense::
-	setitemandprice ITEM_X_DEFENSE, 1
+BattleFrontier_ExchangeServiceCorner_EventScript_FloatStone::
+	setitemandprice ITEM_FLOAT_STONE, 32
 	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
 
-BattleFrontier_ExchangeServiceCorner_EventScript_XSpAtk::
-	setitemandprice ITEM_X_SP_ATK, 1
+BattleFrontier_ExchangeServiceCorner_EventScript_AirBalloon::
+	setitemandprice ITEM_AIR_BALLOON, 32
 	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
 
-BattleFrontier_ExchangeServiceCorner_EventScript_XSpDef::
-	setitemandprice ITEM_X_SP_DEF, 1
+BattleFrontier_ExchangeServiceCorner_EventScript_RedCard::
+	setitemandprice ITEM_RED_CARD, 16
 	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
 
-BattleFrontier_ExchangeServiceCorner_EventScript_XSpeed::
-	setitemandprice ITEM_X_SPEED, 1
+BattleFrontier_ExchangeServiceCorner_EventScript_RingTarget::
+	setitemandprice ITEM_RING_TARGET, 32
 	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
 
-BattleFrontier_ExchangeServiceCorner_EventScript_XAccuracy::
-	setitemandprice ITEM_X_ACCURACY, 1
+BattleFrontier_ExchangeServiceCorner_EventScript_BindingBand::
+	setitemandprice ITEM_BINDING_BAND, 32
 	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
 
-BattleFrontier_ExchangeServiceCorner_EventScript_DireHit::
-	setitemandprice ITEM_DIRE_HIT, 1
+BattleFrontier_ExchangeServiceCorner_EventScript_EjectButton::
+	setitemandprice ITEM_EJECT_BUTTON, 32
 	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
 
-BattleFrontier_ExchangeServiceCorner_EventScript_GuardSpec::
-	setitemandprice ITEM_GUARD_SPEC, 1
+BattleFrontier_ExchangeServiceCorner_EventScript_EjectPack::
+	setitemandprice ITEM_EJECT_PACK, 32
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_SafetyGoggles::
+	setitemandprice ITEM_SAFETY_GOGGLES, 32
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_AdrenalineOrb::
+	setitemandprice ITEM_ADRENALINE_ORB, 16
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_TerrainExtender::
+	setitemandprice ITEM_TERRAIN_EXTENDER, 32
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_ProtectivePads::
+	setitemandprice ITEM_PROTECTIVE_PADS, 32
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_BlunderPolicy::
+	setitemandprice ITEM_BLUNDER_POLICY, 32
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_RoomService::
+	setitemandprice ITEM_ROOM_SERVICE, 32
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_UtilityUmbrella::
+	setitemandprice ITEM_UTILITY_UMBRELLA, 32
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_MirrorHerb::
+	setitemandprice ITEM_MIRROR_HERB, 48
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_BerserkGene::
+	setitemandprice ITEM_BERSERK_GENE, 16
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_FairyFeather::
+	setitemandprice ITEM_FAIRY_FEATHER, 16
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_LuckyPunch::
+	setitemandprice ITEM_LUCKY_PUNCH, 32
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_WhiteHerb::
+	setitemandprice ITEM_WHITE_HERB, 16
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_ShellBell::
+	setitemandprice ITEM_SHELL_BELL, 32
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_FlyingGem::
+	setitemandprice ITEM_FLYING_GEM, 16
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_PsychicGem::
+	setitemandprice ITEM_PSYCHIC_GEM, 16
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_BugGem::
+	setitemandprice ITEM_BUG_GEM, 16
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_RockGem::
+	setitemandprice ITEM_ROCK_GEM, 16
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_GhostGem::
+	setitemandprice ITEM_GHOST_GEM, 16
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_DragonGem::
+	setitemandprice ITEM_DRAGON_GEM, 16
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_DarkGem::
+	setitemandprice ITEM_DARK_GEM, 16
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_SteelGem::
+	setitemandprice ITEM_STEEL_GEM, 16
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
+
+BattleFrontier_ExchangeServiceCorner_EventScript_FairyGem::
+	setitemandprice ITEM_FAIRY_GEM, 16
 	goto BattleFrontier_ExchangeServiceCorner_EventScript_PurchaseBattleItem
 
 BattleFrontier_ExchangeServiceCorner_EventScript_PokefanF::
@@ -401,54 +620,6 @@ BattleFrontier_ExchangeServiceCorner_Text_TotodileDollDesc::
 
 BattleFrontier_ExchangeServiceCorner_Text_LargeDollDesc::
 	.string "{JPN}大きな ぬいぐるみ\nマットや 机の 上に おくもの$"
-
-BattleFrontier_ExchangeServiceCorner_Text_SuperPotionDesc::
-	.string "{JPN}体力を すこし 回復する$"
-
-BattleFrontier_ExchangeServiceCorner_Text_HyperPotionDesc::
-	.string "{JPN}体力を たくさん 回復する$"
-
-BattleFrontier_ExchangeServiceCorner_Text_MaxPotionDesc::
-	.string "{JPN}体力を すべて 回復する$"
-
-BattleFrontier_ExchangeServiceCorner_Text_FullRestoreDesc::
-	.string "{JPN}体力と じょうたいいじょうを\nすべて 回復する$"
-
-BattleFrontier_ExchangeServiceCorner_Text_FullHealDesc::
-	.string "{JPN}じょうたいいじょうを\nすべて なおす$"
-
-BattleFrontier_ExchangeServiceCorner_Text_ReviveDesc::
-	.string "{JPN}ひんしの ポケモンを\n体力 半分で 回復する$"
-
-BattleFrontier_ExchangeServiceCorner_Text_MaxReviveDesc::
-	.string "{JPN}ひんしの ポケモンを\n体力 すべて 回復する$"
-
-BattleFrontier_ExchangeServiceCorner_Text_EtherDesc::
-	.string "{JPN}技 1つの PPを 10 回復する$"
-
-BattleFrontier_ExchangeServiceCorner_Text_MaxElixirDesc::
-	.string "{JPN}すべての 技の PPを\nすべて 回復する$"
-
-BattleFrontier_ExchangeServiceCorner_Text_XAttackDesc::
-	.string "{JPN}せんとうちゅうに 使うと\n攻撃が 上がる$"
-
-BattleFrontier_ExchangeServiceCorner_Text_XDefenseDesc::
-	.string "{JPN}せんとうちゅうに 使うと\n防御が 上がる$"
-
-BattleFrontier_ExchangeServiceCorner_Text_XSpAtkDesc::
-	.string "{JPN}せんとうちゅうに 使うと\nとくこうが 上がる$"
-
-BattleFrontier_ExchangeServiceCorner_Text_XSpDefDesc::
-	.string "{JPN}せんとうちゅうに 使うと\nとくぼうが 上がる$"
-
-BattleFrontier_ExchangeServiceCorner_Text_XSpeedDesc::
-	.string "{JPN}せんとうちゅうに 使うと\n素早さが 上がる$"
-
-BattleFrontier_ExchangeServiceCorner_Text_XAccuracyDesc::
-	.string "{JPN}せんとうちゅうに 使うと\nめいちゅうりつが 上がる$"
-
-BattleFrontier_ExchangeServiceCorner_Text_DireHitDesc::
-	.string "{JPN}せんとうちゅうに 使うと\nきゅうしょに あたりやすくなる$"
 
 BattleFrontier_ExchangeServiceCorner_Text_GuardSpecDesc::
 	.string "{JPN}せんとうちゅうに 使うと 5ターン\n能力を さげられなくなる$"

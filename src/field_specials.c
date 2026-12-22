@@ -2408,7 +2408,7 @@ void ShowScrollableMultichoice(void)
         break;
     case SCROLL_MULTI_BF_EXCHANGE_CORNER_RECOVERY_VENDOR:
         task->tMaxItemsOnScreen = MAX_SCROLL_MULTI_ON_SCREEN;
-        task->tNumItems = 10;
+        task->tNumItems = 32;
         task->tLeft = 14;
         task->tTop = 1;
         task->tWidth = 15;
@@ -2418,7 +2418,7 @@ void ShowScrollableMultichoice(void)
         break;
     case SCROLL_MULTI_BF_EXCHANGE_CORNER_BATTLE_ITEM_VENDOR:
         task->tMaxItemsOnScreen = MAX_SCROLL_MULTI_ON_SCREEN;
-        task->tNumItems = 9;
+        task->tNumItems = 31;
         task->tLeft = 14;
         task->tTop = 1;
         task->tWidth = 15;
@@ -2563,27 +2563,71 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
     },
     [SCROLL_MULTI_BF_EXCHANGE_CORNER_RECOVERY_VENDOR] =
     {
-        COMPOUND_STRING("{JPN}いいキズぐすり    1BP"),
-        COMPOUND_STRING("{JPN}すごいキズぐすり   2BP"),
-        COMPOUND_STRING("{JPN}まんたんのくすり   3BP"),
-        COMPOUND_STRING("{JPN}かいふくのくすり   4BP"),
-        COMPOUND_STRING("{JPN}なんでもなおし    1BP"),
-        COMPOUND_STRING("{JPN}げんきのかけら    3BP"),
-        COMPOUND_STRING("{JPN}げんきのかたまり   6BP"),
-        COMPOUND_STRING("{JPN}ピーピーエイド    1BP"),
-        COMPOUND_STRING("{JPN}ピーピーマックス   4BP"),
+        COMPOUND_STRING("{JPN}こだわりハチマキ 48BP"),
+        COMPOUND_STRING("{JPN}こだわりメガネ 48BP"),
+        COMPOUND_STRING("{JPN}こだわりスカーフ 48BP"),
+        COMPOUND_STRING("{JPN}いのちのたま 48BP"),
+        COMPOUND_STRING("{JPN}きあいのタスキ 32BP"),
+        COMPOUND_STRING("{JPN}とつげきチョッキ 48BP"),
+        COMPOUND_STRING("{JPN}ゴツゴツメット 32BP"),
+        COMPOUND_STRING("{JPN}じゃくてんほけん 32BP"),
+        COMPOUND_STRING("{JPN}かえんだま 16BP"),
+        COMPOUND_STRING("{JPN}どくどくだま 16BP"),
+        COMPOUND_STRING("{JPN}ものしりメガネ 32BP"),
+        COMPOUND_STRING("{JPN}たつじんのおび 32BP"),
+        COMPOUND_STRING("{JPN}ちからのハチマキ 32BP"),
+        COMPOUND_STRING("{JPN}ピントレンズ 32BP"),
+        COMPOUND_STRING("{JPN}のどスプレー 32BP"),
+        COMPOUND_STRING("{JPN}しんかのきせき 48BP"),
+        COMPOUND_STRING("{JPN}あつぞこブーツ 48BP"),
+        COMPOUND_STRING("{JPN}クリアチャーム 48BP"),
+        COMPOUND_STRING("{JPN}おんみつマント 32BP"),
+        COMPOUND_STRING("{JPN}いかさまダイス 32BP"),
+        COMPOUND_STRING("{JPN}パンチグローブ 32BP"),
+        COMPOUND_STRING("{JPN}とくせいガード 32BP"),
+        COMPOUND_STRING("{JPN}ノーマルジュエル 16BP"),
+        COMPOUND_STRING("{JPN}ほのおのジュエル 16BP"),
+        COMPOUND_STRING("{JPN}みずのジュエル 16BP"),
+        COMPOUND_STRING("{JPN}でんきのジュエル 16BP"),
+        COMPOUND_STRING("{JPN}くさのジュエル 16BP"),
+        COMPOUND_STRING("{JPN}こおりのジュエル 16BP"),
+        COMPOUND_STRING("{JPN}かくとうジュエル 16BP"),
+        COMPOUND_STRING("{JPN}どくのジュエル 16BP"),
+        COMPOUND_STRING("{JPN}じめんのジュエル 16BP"),
         gText_Exit
     },
     [SCROLL_MULTI_BF_EXCHANGE_CORNER_BATTLE_ITEM_VENDOR] =
     {
-        COMPOUND_STRING("{JPN}プラスパワー     1BP"),
-        COMPOUND_STRING("{JPN}ディフェンダー    1BP"),
-        COMPOUND_STRING("{JPN}スペシャルアップ   1BP"),
-        COMPOUND_STRING("{JPN}スペシャルガード   1BP"),
-        COMPOUND_STRING("{JPN}スピーダー      1BP"),
-        COMPOUND_STRING("{JPN}ヨクアタール     1BP"),
-        COMPOUND_STRING("{JPN}クリティカッター   1BP"),
-        COMPOUND_STRING("{JPN}エフェクトガード   1BP"),
+        COMPOUND_STRING("{JPN}フォーカスレンズ 32BP"),
+        COMPOUND_STRING("{JPN}かるいし 32BP"),
+        COMPOUND_STRING("{JPN}ふうせん 32BP"),
+        COMPOUND_STRING("{JPN}レッドカード 16BP"),
+        COMPOUND_STRING("{JPN}ねらいのまと 32BP"),
+        COMPOUND_STRING("{JPN}しめつけバンド 32BP"),
+        COMPOUND_STRING("{JPN}だっしゅつボタン 32BP"),
+        COMPOUND_STRING("{JPN}だっしゅつパック 32BP"),
+        COMPOUND_STRING("{JPN}ぼうじんゴーグル 32BP"),
+        COMPOUND_STRING("{JPN}ビビリだま 16BP"),
+        COMPOUND_STRING("{JPN}グランドコート 32BP"),
+        COMPOUND_STRING("{JPN}ぼうごパット 32BP"),
+        COMPOUND_STRING("{JPN}からぶりほけん 32BP"),
+        COMPOUND_STRING("{JPN}ルームサービス 32BP"),
+        COMPOUND_STRING("{JPN}ばんのうがさ 32BP"),
+        COMPOUND_STRING("{JPN}ものまねハーブ 48BP"),
+        COMPOUND_STRING("{JPN}はかいのいでんし 16BP"),
+        COMPOUND_STRING("{JPN}ようせいのハネ 16BP"),
+        COMPOUND_STRING("{JPN}ラッキーパンチ 32BP"),
+        COMPOUND_STRING("{JPN}しろいハーブ 16BP"),
+        COMPOUND_STRING("{JPN}かいがらのすず 32BP"),
+        COMPOUND_STRING("{JPN}ひこうのジュエル 16BP"),
+        COMPOUND_STRING("{JPN}エスパージュエル 16BP"),
+        COMPOUND_STRING("{JPN}むしのジュエル 16BP"),
+        COMPOUND_STRING("{JPN}いわのジュエル 16BP"),
+        COMPOUND_STRING("{JPN}ゴーストジュエル 16BP"),
+        COMPOUND_STRING("{JPN}ドラゴンジュエル 16BP"),
+        COMPOUND_STRING("{JPN}あくのジュエル 16BP"),
+        COMPOUND_STRING("{JPN}はがねのジュエル 16BP"),
+        COMPOUND_STRING("{JPN}ようせいジュエル 16BP"),
         gText_Exit
     },
     [SCROLL_MULTI_BERRY_POWDER_VENDOR] =
@@ -3137,11 +3181,11 @@ static void FillFrontierExchangeCornerWindowAndItemIcon(enum ScrollMulti menu, u
             }
             break;
         case SCROLL_MULTI_BF_EXCHANGE_CORNER_RECOVERY_VENDOR:
-            AddTextPrinterParameterized2(0, FONT_NORMAL, sFrontierExchangeCorner_RecoveryDescriptions[selection], 0, NULL, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_WHITE, TEXT_COLOR_LIGHT_GRAY);
+            AddTextPrinterParameterized2(0, FONT_NORMAL, selection < ARRAY_COUNT(sFrontierExchangeCorner_Recovery) - 1 ? GetItemDescription(sFrontierExchangeCorner_Recovery[selection]) : gText_Exit, 0, NULL, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_WHITE, TEXT_COLOR_LIGHT_GRAY);
             ShowFrontierExchangeCornerItemIcon(sFrontierExchangeCorner_Recovery[selection]);
             break;
         case SCROLL_MULTI_BF_EXCHANGE_CORNER_BATTLE_ITEM_VENDOR:
-            AddTextPrinterParameterized2(0, FONT_NORMAL, sFrontierExchangeCorner_BattleItemsDescriptions[selection], 0, NULL, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_WHITE, TEXT_COLOR_LIGHT_GRAY);
+            AddTextPrinterParameterized2(0, FONT_NORMAL, selection < ARRAY_COUNT(sFrontierExchangeCorner_BattleItems) - 1 ? GetItemDescription(sFrontierExchangeCorner_BattleItems[selection]) : gText_Exit, 0, NULL, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_WHITE, TEXT_COLOR_LIGHT_GRAY);
             ShowFrontierExchangeCornerItemIcon(sFrontierExchangeCorner_BattleItems[selection]);
             break;
         default:
