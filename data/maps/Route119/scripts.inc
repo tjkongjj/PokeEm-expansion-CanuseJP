@@ -432,7 +432,21 @@ Route119_EventScript_Dayton::
 Route119_EventScript_Rachel::
 	trainerbattle_single TRAINER_RACHEL, Route119_Text_RachelIntro, Route119_Text_RachelDefeat
 	msgbox Route119_Text_RachelPostBattle, MSGBOX_AUTOCLOSE
+	lock
+	faceplayer
+	msgbox Route119_Text_RachelShop, MSGBOX_DEFAULT
+	pokemart Route119_Pokemart_Rachel
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
 	end
+
+	.align 2
+Route119_Pokemart_Rachel:
+	.2byte ITEM_PRISM_SCALE
+	pokemartlistend
+
+Route119_Text_RachelShop:
+	.string "{JPN}きれいなウロコを\n売ってるよ 買っていく?$"
 
 Route119_EventScript_BridgeAquaGrunt1::
 	lock

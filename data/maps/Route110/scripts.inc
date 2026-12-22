@@ -164,12 +164,40 @@ Route110_EventScript_PlayerRidingAcroBike::
 Route110_EventScript_Edward::
 	trainerbattle_single TRAINER_EDWARD, Route110_Text_EdwardIntro, Route110_Text_EdwardDefeated
 	msgbox Route110_Text_EdwardPostBattle, MSGBOX_AUTOCLOSE
+	lock
+	faceplayer
+	msgbox Route110_Text_EdwardShop, MSGBOX_DEFAULT
+	pokemart Route110_Pokemart_Edward
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
 	end
+
+	.align 2
+Route110_Pokemart_Edward:
+	.2byte ITEM_UPGRADE
+	pokemartlistend
+
+Route110_Text_EdwardShop:
+	.string "{JPN}ポリゴン用の アップグレードを\n売ってるよ 買っていく?$"
 
 Route110_EventScript_Jaclyn::
 	trainerbattle_single TRAINER_JACLYN, Route110_Text_JaclynIntro, Route110_Text_JaclynDefeated
 	msgbox Route110_Text_JaclynPostBattle, MSGBOX_AUTOCLOSE
+	lock
+	faceplayer
+	msgbox Route110_Text_JaclynShop, MSGBOX_DEFAULT
+	pokemart Route110_Pokemart_Jaclyn
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
 	end
+
+	.align 2
+Route110_Pokemart_Jaclyn:
+	.2byte ITEM_DUBIOUS_DISC
+	pokemartlistend
+
+Route110_Text_JaclynShop:
+	.string "{JPN}あやしいパッチを\n売ってるよ 買っていく?$"
 
 Route110_EventScript_Edwin::
 	trainerbattle_single TRAINER_EDWIN_1, Route110_Text_EdwinIntro, Route110_Text_EdwinDefeated, Route110_EventScript_EdwinRegisterMatchCallAfterBattle

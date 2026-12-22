@@ -179,7 +179,23 @@ Route117_EventScript_RematchMaria::
 Route117_EventScript_Derek::
 	trainerbattle_single TRAINER_DEREK, Route117_Text_DerekIntro, Route117_Text_DerekDefeat
 	msgbox Route117_Text_DerekPostBattle, MSGBOX_AUTOCLOSE
+	lock
+	faceplayer
+	msgbox Route117_Text_DerekShop, MSGBOX_DEFAULT
+	pokemart Route117_Pokemart_Derek
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
 	end
+
+	.align 2
+Route117_Pokemart_Derek:
+	.2byte ITEM_SWEET_APPLE
+	.2byte ITEM_TART_APPLE
+	.2byte ITEM_SYRUPY_APPLE
+	pokemartlistend
+
+Route117_Text_DerekShop:
+	.string "{JPN}カジッチュが 好きな りんごを\n3種類 売ってるよ 買っていく?$"
 
 Route117_EventScript_Anna::
 	trainerbattle_double TRAINER_ANNA_AND_MEG_1, Route117_Text_AnnaIntro, Route117_Text_AnnaDefeat, Route117_Text_AnnaNotEnoughMons, Route117_EventScript_RegisterAnna

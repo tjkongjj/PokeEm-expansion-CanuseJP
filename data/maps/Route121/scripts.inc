@@ -130,12 +130,40 @@ Route121_EventScript_RematchJessica::
 Route121_EventScript_Cale::
 	trainerbattle_single TRAINER_CALE, Route121_Text_CaleIntro, Route121_Text_CaleDefeat
 	msgbox Route121_Text_CalePostBattle, MSGBOX_AUTOCLOSE
+	lock
+	faceplayer
+	msgbox Route121_Text_CaleShop, MSGBOX_DEFAULT
+	pokemart Route121_Pokemart_Cale
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
 	end
+
+	.align 2
+Route121_Pokemart_Cale:
+	.2byte ITEM_BLACK_AUGURITE
+	pokemartlistend
+
+Route121_Text_CaleShop:
+	.string "{JPN}ストライクが 進化する 石を\n売ってるよ 買っていく?$"
 
 Route121_EventScript_Myles::
 	trainerbattle_single TRAINER_MYLES, Route121_Text_MylesIntro, Route121_Text_MylesDefeat
 	msgbox Route121_Text_MylesPostBattle, MSGBOX_AUTOCLOSE
+	lock
+	faceplayer
+	msgbox Route121_Text_MylesShop, MSGBOX_DEFAULT
+	pokemart Route121_Pokemart_Myles
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
 	end
+
+	.align 2
+Route121_Pokemart_Myles:
+	.2byte ITEM_PEAT_BLOCK
+	pokemartlistend
+
+Route121_Text_MylesShop:
+	.string "{JPN}泥炭の かたまりを\n売ってるよ 買っていく?$"
 
 Route121_EventScript_Pat::
 	trainerbattle_single TRAINER_PAT, Route121_Text_PatIntro, Route121_Text_PatDefeat

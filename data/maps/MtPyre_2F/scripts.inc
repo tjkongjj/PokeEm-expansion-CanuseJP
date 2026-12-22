@@ -35,7 +35,21 @@ MtPyre_2F_EventScript_Dez::
 MtPyre_2F_EventScript_Leah::
 	trainerbattle_single TRAINER_LEAH, MtPyre_2F_Text_LeahIntro, MtPyre_2F_Text_LeahDefeat
 	msgbox MtPyre_2F_Text_LeahPostBattle, MSGBOX_AUTOCLOSE
+	lock
+	faceplayer
+	msgbox MtPyre_2F_Text_LeahShop, MSGBOX_DEFAULT
+	pokemart MtPyre_2F_Pokemart_Leah
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
 	end
+
+	.align 2
+MtPyre_2F_Pokemart_Leah:
+	.2byte ITEM_REAPER_CLOTH
+	pokemartlistend
+
+MtPyre_2F_Text_LeahShop:
+	.string "{JPN}れいかいのぬのを\n売ってるよ 買っていく?$"
 
 MtPyre_2F_EventScript_Zander::
 	trainerbattle_single TRAINER_ZANDER, MtPyre_2F_Text_ZanderIntro, MtPyre_2F_Text_ZanderDefeat

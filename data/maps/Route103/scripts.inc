@@ -202,7 +202,21 @@ Route103_EventScript_RouteSign::
 Route103_EventScript_Daisy::
 	trainerbattle_single TRAINER_DAISY, Route103_Text_DaisyIntro, Route103_Text_DaisyDefeated
 	msgbox Route103_Text_DaisyPostBattle, MSGBOX_AUTOCLOSE
+	lock
+	faceplayer
+	msgbox Route103_Text_DaisyShop, MSGBOX_DEFAULT
+	pokemart Route103_Pokemart_Daisy
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
 	end
+
+	.align 2
+Route103_Pokemart_Daisy:
+	.2byte ITEM_SACHET
+	pokemartlistend
+
+Route103_Text_DaisyShop:
+	.string "{JPN}いい 香りの においぶくろを\n売ってるよ 買っていく?$"
 
 Route103_EventScript_Amy::
 	trainerbattle_double TRAINER_AMY_AND_LIV_1, Route103_Text_AmyIntro, Route103_Text_AmyDefeated, Route103_Text_AmyNotEnoughPokemon, Route102_EventScript_AmyRegisterMatchCallAfterBattle

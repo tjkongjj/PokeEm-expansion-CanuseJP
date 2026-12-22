@@ -63,7 +63,22 @@ Route112_EventScript_Hiker::
 Route112_EventScript_Brice::
 	trainerbattle_single TRAINER_BRICE, Route112_Text_BriceIntro, Route112_Text_BriceDefeat
 	msgbox Route112_Text_BricePostBattle, MSGBOX_AUTOCLOSE
+	lock
+	faceplayer
+	msgbox Route112_Text_BriceShop, MSGBOX_DEFAULT
+	pokemart Route112_Pokemart_Brice
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
 	end
+
+	.align 2
+Route112_Pokemart_Brice:
+	.2byte ITEM_AUSPICIOUS_ARMOR
+	.2byte ITEM_MALICIOUS_ARMOR
+	pokemartlistend
+
+Route112_Text_BriceShop:
+	.string "{JPN}山で 見つけた ヨロイを\n売ってるよ 買っていく?$"
 
 Route112_EventScript_Trent::
 	trainerbattle_single TRAINER_TRENT_1, Route112_Text_TrentIntro, Route112_Text_TrentDefeat, Route112_EventScript_RegisterTrent

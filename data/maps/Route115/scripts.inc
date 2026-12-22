@@ -104,7 +104,22 @@ Route115_EventScript_RematchCyndy::
 Route115_EventScript_Hector::
 	trainerbattle_single TRAINER_HECTOR, Route115_Text_HectorIntro, Route115_Text_HectorDefeat
 	msgbox Route115_Text_HectorPostBattle, MSGBOX_AUTOCLOSE
+	lock
+	faceplayer
+	msgbox Route115_Text_HectorShop, MSGBOX_DEFAULT
+	pokemart Route115_Pokemart_Hector
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
 	end
+
+	.align 2
+Route115_Pokemart_Hector:
+	.2byte ITEM_GALARICA_CUFF
+	.2byte ITEM_GALARICA_WREATH
+	pokemartlistend
+
+Route115_Text_HectorShop:
+	.string "{JPN}ガラナツで 作った 品を\n売ってるよ 買っていく?$"
 
 Route115_EventScript_Kyra::
 	trainerbattle_single TRAINER_KYRA, Route115_Text_KyraIntro, Route115_Text_KyraDefeat

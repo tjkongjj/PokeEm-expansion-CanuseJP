@@ -423,7 +423,21 @@ Route111_EventScript_Drew::
 Route111_EventScript_Heidi::
 	trainerbattle_single TRAINER_HEIDI, Route111_Text_HeidiIntro, Route111_Text_HeidiDefeat
 	msgbox Route111_Text_HeidiPostBattle, MSGBOX_AUTOCLOSE
+	lock
+	faceplayer
+	msgbox Route111_Text_HeidiShop, MSGBOX_DEFAULT
+	pokemart Route111_Pokemart_Heidi
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
 	end
+
+	.align 2
+Route111_Pokemart_Heidi:
+	.2byte ITEM_WHIPPED_DREAM
+	pokemartlistend
+
+Route111_Text_HeidiShop:
+	.string "{JPN}甘い ホイップポップを\n売ってるよ 買っていく?$"
 
 Route111_EventScript_Beau::
 	trainerbattle_single TRAINER_BEAU, Route111_Text_BeauIntro, Route111_Text_BeauDefeat
@@ -542,7 +556,21 @@ Route111_EventScript_Bryan::
 	trainerbattle_single TRAINER_BRYAN, Route111_Text_BryanIntro, Route111_Text_BryanDefeat, Route111_EventScript_BryanGiveGroundiumZ
 	goto_if_unset FLAG_RECEIVED_GROUNDIUM_Z, Route111_EventScript_BryanGiveGroundiumZTalk
 	msgbox Route111_Text_BryanPostBattle, MSGBOX_AUTOCLOSE
+	lock
+	faceplayer
+	msgbox Route111_Text_BryanShop, MSGBOX_DEFAULT
+	pokemart Route111_Pokemart_Bryan
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
 	end
+
+	.align 2
+Route111_Pokemart_Bryan:
+	.2byte ITEM_PROTECTOR
+	pokemartlistend
+
+Route111_Text_BryanShop:
+	.string "{JPN}遺跡で 見つけた プロテクターを\n売ってるよ 買っていく?$"
 
 Route111_EventScript_BryanGiveGroundiumZTalk::
 	lock

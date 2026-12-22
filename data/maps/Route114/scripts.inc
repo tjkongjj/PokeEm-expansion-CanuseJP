@@ -82,7 +82,21 @@ Route114_EventScript_LanettesHouseSign::
 Route114_EventScript_Lenny::
 	trainerbattle_single TRAINER_LENNY, Route114_Text_LennyIntro, Route114_Text_LennyDefeat
 	msgbox Route114_Text_LennyPostBattle, MSGBOX_AUTOCLOSE
+	lock
+	faceplayer
+	msgbox Route114_Text_LennyShop, MSGBOX_DEFAULT
+	pokemart Route114_Pokemart_Lenny
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
 	end
+
+	.align 2
+Route114_Pokemart_Lenny:
+	.2byte ITEM_METAL_ALLOY
+	pokemartlistend
+
+Route114_Text_LennyShop:
+	.string "{JPN}珍しい ふくごうきんぞくを\n売ってるよ 買っていく?$"
 
 Route114_EventScript_Lucas::
 	trainerbattle_single TRAINER_LUCAS_1, Route114_Text_LucasIntro, Route114_Text_LucasDefeat
