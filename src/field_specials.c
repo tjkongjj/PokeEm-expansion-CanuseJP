@@ -2426,6 +2426,16 @@ void ShowScrollableMultichoice(void)
         task->tKeepOpenAfterSelect = FALSE;
         task->tTaskId = taskId;
         break;
+    case SCROLL_MULTI_BF_EXCHANGE_CORNER_POWER_ITEM_VENDOR:
+        task->tMaxItemsOnScreen = MAX_SCROLL_MULTI_ON_SCREEN;
+        task->tNumItems = 7;
+        task->tLeft = 14;
+        task->tTop = 1;
+        task->tWidth = 15;
+        task->tHeight = 12;
+        task->tKeepOpenAfterSelect = FALSE;
+        task->tTaskId = taskId;
+        break;
     case SCROLL_MULTI_BERRY_POWDER_VENDOR:
         task->tMaxItemsOnScreen = MAX_SCROLL_MULTI_ON_SCREEN;
         task->tNumItems = 12;
@@ -2628,6 +2638,16 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
         COMPOUND_STRING("{JPN}あくのジュエル 16BP"),
         COMPOUND_STRING("{JPN}はがねのジュエル 16BP"),
         COMPOUND_STRING("{JPN}ようせいジュエル 16BP"),
+        gText_Exit
+    },
+    [SCROLL_MULTI_BF_EXCHANGE_CORNER_POWER_ITEM_VENDOR] =
+    {
+        COMPOUND_STRING("{JPN}パワーウエイト 16BP"),
+        COMPOUND_STRING("{JPN}パワーリスト 16BP"),
+        COMPOUND_STRING("{JPN}パワーベルト 16BP"),
+        COMPOUND_STRING("{JPN}パワーレンズ 16BP"),
+        COMPOUND_STRING("{JPN}パワーバンド 16BP"),
+        COMPOUND_STRING("{JPN}パワーアンクル 16BP"),
         gText_Exit
     },
     [SCROLL_MULTI_BERRY_POWDER_VENDOR] =
@@ -3149,7 +3169,7 @@ static void FillFrontierExchangeCornerWindowAndItemIcon(enum ScrollMulti menu, u
 {
     #include "data/battle_frontier/battle_frontier_exchange_corner.h"
 
-    if (menu >= SCROLL_MULTI_BF_EXCHANGE_CORNER_DECOR_VENDOR_1 && menu <= SCROLL_MULTI_BF_EXCHANGE_CORNER_BATTLE_ITEM_VENDOR)
+    if (menu >= SCROLL_MULTI_BF_EXCHANGE_CORNER_DECOR_VENDOR_1 && menu <= SCROLL_MULTI_BF_EXCHANGE_CORNER_POWER_ITEM_VENDOR)
     {
         FillWindowPixelRect(0, PIXEL_FILL(1), 0, 0, 216, 32);
         switch (menu)
@@ -3188,6 +3208,10 @@ static void FillFrontierExchangeCornerWindowAndItemIcon(enum ScrollMulti menu, u
             AddTextPrinterParameterized2(0, FONT_NORMAL, selection < ARRAY_COUNT(sFrontierExchangeCorner_BattleItems) - 1 ? GetItemDescription(sFrontierExchangeCorner_BattleItems[selection]) : gText_Exit, 0, NULL, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_WHITE, TEXT_COLOR_LIGHT_GRAY);
             ShowFrontierExchangeCornerItemIcon(sFrontierExchangeCorner_BattleItems[selection]);
             break;
+        case SCROLL_MULTI_BF_EXCHANGE_CORNER_POWER_ITEM_VENDOR:
+            AddTextPrinterParameterized2(0, FONT_NORMAL, selection < ARRAY_COUNT(sFrontierExchangeCorner_PowerItems) - 1 ? GetItemDescription(sFrontierExchangeCorner_PowerItems[selection]) : gText_Exit, 0, NULL, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_WHITE, TEXT_COLOR_LIGHT_GRAY);
+            ShowFrontierExchangeCornerItemIcon(sFrontierExchangeCorner_PowerItems[selection]);
+            break;
         default:
             break;
         }
@@ -3218,6 +3242,7 @@ static void HideFrontierExchangeCornerItemIcon(enum ScrollMulti menu, u16 unused
         case SCROLL_MULTI_BF_EXCHANGE_CORNER_DECOR_VENDOR_2:
         case SCROLL_MULTI_BF_EXCHANGE_CORNER_RECOVERY_VENDOR:
         case SCROLL_MULTI_BF_EXCHANGE_CORNER_BATTLE_ITEM_VENDOR:
+        case SCROLL_MULTI_BF_EXCHANGE_CORNER_POWER_ITEM_VENDOR:
             // This makes sure deleting the icon will not clear palettes in use by object events
             FieldEffectFreeGraphicsResources(&gSprites[sScrollableMultichoice_ItemSpriteId]);
             break;

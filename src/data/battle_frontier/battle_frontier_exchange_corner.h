@@ -94,6 +94,17 @@ static const enum Item sFrontierExchangeCorner_BattleItems[] =
     ITEM_LIST_END,
 };
 
+static const enum Item sFrontierExchangeCorner_PowerItems[] =
+{
+    ITEM_POWER_WEIGHT,
+    ITEM_POWER_BRACER,
+    ITEM_POWER_BELT,
+    ITEM_POWER_LENS,
+    ITEM_POWER_BAND,
+    ITEM_POWER_ANKLET,
+    ITEM_LIST_END,
+};
+
 static const u8 *const sFrontierExchangeCorner_Decor1Descriptions[] =
 {
     BattleFrontier_ExchangeServiceCorner_Text_KissPosterDesc,
