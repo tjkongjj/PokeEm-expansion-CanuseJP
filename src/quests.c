@@ -629,8 +629,9 @@ static const struct QuestReward sQuestRewards[QUEST_COUNT] =
 // While sRewardMessageQuestId matches the selected quest, the flavor
 // text area shows the result of the last claim attempt (the obtained
 // reward, or a bag-full notice) instead of the usual state text.
-static s16 sRewardMessageQuestId = -1;
-static bool8 sRewardMessageBagFull = FALSE;
+static s16 sRewardMessageQuestId;
+static bool8 sRewardMessageActive;
+static bool8 sRewardMessageBagFull;
 
 static u32 QuestMenu_GetQuestProgress(u8 quest)
 {
@@ -1798,8 +1799,8 @@ static void MoveCursorFunc(s32 questId, bool8 onInit,
 	PlayCursorSound(onInit);
 
 	// The claim result message only stays up while its quest is selected
-	if (questId != sRewardMessageQuestId)
-		sRewardMessageQuestId = -1;
+	if (!sRewardMessageActive || questId != sRewardMessageQuestId)
+		sRewardMessageActive = FALSE;
 
 	if (sStateDataPtr->moveModeOrigPos == 0xFF)
 	{
@@ -1886,7 +1887,7 @@ void GenerateQuestFlavorText(s32 questId)
 		{
 			StringCopy(gStringVar1, sSideQuests[questId].donedesc);
 		}
-		if (sRewardMessageQuestId == questId)
+		if (sRewardMessageActive && sRewardMessageQuestId == questId)
 		{
 			// A claim was just attempted on this quest; show its
 			// result instead of the state text set above.
@@ -2538,6 +2539,7 @@ static void ClaimQuestRewardAndCleanUp(u8 taskId, s16 *data, u8 questId)
 	{
 		PlaySE(SE_FAILURE);
 		sRewardMessageQuestId = questId;
+		sRewardMessageActive = TRUE;
 		sRewardMessageBagFull = TRUE;
 		GenerateAndPrintQuestDetails(questId);
 		return;
@@ -2562,6 +2564,7 @@ static void ClaimQuestRewardAndCleanUp(u8 taskId, s16 *data, u8 questId)
 
 	PlaySE(SE_SUCCESS);
 	sRewardMessageQuestId = questId;
+	sRewardMessageActive = TRUE;
 	sRewardMessageBagFull = FALSE;
 	SaveScrollAndRow(data);
 	sStateDataPtr->restoreCursor = TRUE;
