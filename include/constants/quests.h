@@ -23,7 +23,7 @@
 // Pokedex milestones, Hall of Fame entries). They are all visible and
 // active from the start of the game and are advanced automatically by
 // the checks in sQuestChecks (src/quests.c) when the quest menu opens.
-// Rewards are not implemented yet.
+// Rewards (sQuestRewards in src/quests.c) are claimed in the quest menu.
 #define QUEST_BADGE_1                   0
 #define QUEST_BADGE_2                   1
 #define QUEST_BADGE_3                   2

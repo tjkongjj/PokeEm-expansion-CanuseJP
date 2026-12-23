@@ -24,6 +24,7 @@
 #include "item_use.h"
 #include "main.h"
 #include "malloc.h"
+#include "money.h"
 #include "menu.h"
 #include "menu_helpers.h"
 #include "palette.h"
@@ -42,6 +43,7 @@
 #include "script.h"
 #include "event_data.h"
 #include "constants/items.h"
+#include "constants/battle_frontier.h"
 #include "constants/field_weather.h"
 #include "constants/songs.h"
 #include "constants/rgb.h"
@@ -160,6 +162,7 @@ static void GenerateQuestLocation(s32 questId);
 static void PrintQuestLocation(s32 questId);
 static void GenerateQuestFlavorText(s32 questId);
 static void UpdateQuestFlavorText(s32 questId);
+static void BuildRewardClaimText(u8 questId);
 static void PrintQuestFlavorText(s32 questId);
 
 static bool8 IsQuestUnlocked(s32 questId);
@@ -197,6 +200,7 @@ static void EnterSubquestModeAndCleanUp(u8 taskId, s16 *data, s32 input);
 static void ChangeModeAndCleanUp(u8 taskId);
 static void ToggleAlphaModeAndCleanUp(u8 taskId);
 static void ToggleFavoriteAndCleanUp(u8 taskId, u8 selectedQuestId);
+static void ClaimQuestRewardAndCleanUp(u8 taskId, s16 *data, u8 questId);
 static bool8 CheckSelectedIsCancel(u8 selectedQuestId);
 static void ReturnFromSubquestAndCleanUp(u8 taskId);
 
@@ -243,11 +247,26 @@ static const u8 sText_ShowLocation[] =
       _("{JPN}場所: {STR_VAR_2}");
 static const u8 sText_StartForMore[] =
       _("{JPN}STARTで 詳しく");
-// Shown for achieved (REWARD) quests. Rewards are not implemented
-// yet, so this is a plain achievement message for now; the in-menu
-// claim prompt replaces it when claiming is implemented.
+// Shown for achieved (REWARD) quests; pressing A claims the reward.
+// The reward itself is only named in the message shown after claiming.
 static const u8 sText_ReturnRecieveReward[] =
-      _("{JPN}達成した!");
+      _("{JPN}達成した!\n"
+        "{JPN}Aボタンで ほうびを もらう");
+// Claim message: {STR_VAR_2} is the composed reward text (item names,
+// BP and/or money) built by BuildRewardClaimText.
+static const u8 sText_RewardClaim[] =
+      _("{JPN}{STR_VAR_2}を\n"
+        "{JPN}もらった!");
+static const u8 sText_RewardBagFull[] =
+      _("{JPN}バッグが いっぱいで\n"
+        "{JPN}もらえなかった!");
+static const u8 sText_RewardTimes[] = _("×");
+static const u8 sText_RewardAnd[] = _("{JPN}と ");
+// Connector used between two reward components: the line break keeps
+// the claim message inside the flavor window's width.
+static const u8 sText_RewardAndNewline[] = _("{JPN}と\n");
+static const u8 sText_RewardYen[] = _("{JPN}円");
+static const u8 sText_RewardBP[] = _("{JPN}BP");
 static const u8 sText_SubQuestButton[] = _(" {A_BUTTON}");
 static const u8 sText_Type[] = _("{R_BUTTON}絞り込み");
 static const u8 sText_Caught[] = _("{JPN}捕まえた");
@@ -262,11 +281,11 @@ static const u8 sText_AZ[] = _(" 50音順");
 ///////////////////////////////////////////////////////////////////////////////
 //////////////////////BEGIN ACHIEVEMENT DATA////////////////////////////////
 
-// Achievement-style quest content (provisional data, no rewards yet).
-// All entries are visible and active from the start of the game; the
-// checks in sQuestChecks below advance them to the achieved (REWARD)
-// state when the quest menu is opened. Edit quest texts here, and the
-// ids in include/constants/quests.h.
+// Achievement-style quest content. All entries are visible and active
+// from the start of the game; the checks in sQuestChecks below advance
+// them to the achieved (REWARD) state when the quest menu is opened,
+// and the rewards in sQuestRewards are claimed there with the A button.
+// Edit quest texts here, and the ids in include/constants/quests.h.
 
 static const u8 sText_AchievementDoneDesc[] = _("{JPN}達成した!");
 
@@ -554,6 +573,64 @@ static const struct QuestCheck sQuestChecks[QUEST_COUNT] =
 	[QUEST_HOF_5] = {QUEST_CHECK_GAME_STAT, GAME_STAT_ENTERED_HOF, 5},
 	[QUEST_HOF_20] = {QUEST_CHECK_GAME_STAT, GAME_STAT_ENTERED_HOF, 20},
 };
+
+// Rewards for the achievement quests, claimed in the quest menu once a
+// quest reaches the REWARD state. item2 is ITEM_NONE when the reward
+// has a single item (or none); money and bp are 0 when absent.
+struct QuestReward
+{
+	u16 item1;
+	u8 count1;
+	u16 item2;
+	u8 count2;
+	u32 money;
+	u16 bp;
+};
+
+static const struct QuestReward sQuestRewards[QUEST_COUNT] =
+{
+	[QUEST_BADGE_1] = {ITEM_POKE_BALL, 10, ITEM_NONE, 0, 0},
+	[QUEST_BADGE_2] = {ITEM_GREAT_BALL, 10, ITEM_NONE, 0, 0},
+	[QUEST_BADGE_3] = {ITEM_ULTRA_BALL, 5, ITEM_NONE, 0, 0},
+	[QUEST_BADGE_4] = {ITEM_REVIVE, 3, ITEM_NONE, 0, 0},
+	[QUEST_BADGE_5] = {ITEM_NONE, 0, ITEM_NONE, 0, 5000},
+	[QUEST_BADGE_6] = {ITEM_HYPER_POTION, 5, ITEM_NONE, 0, 0},
+	[QUEST_BADGE_7] = {ITEM_PP_UP, 1, ITEM_NONE, 0, 0},
+	[QUEST_BADGE_8] = {ITEM_RARE_CANDY, 2, ITEM_NONE, 0, 0},
+	[QUEST_SYMBOL_TOWER_SILVER] = {ITEM_NONE, 0, ITEM_NONE, 0, 0, 64},
+	[QUEST_SYMBOL_TOWER_GOLD] = {ITEM_RARE_CANDY, 3, ITEM_NONE, 0, 0, 128},
+	[QUEST_SYMBOL_DOME_SILVER] = {ITEM_NONE, 0, ITEM_NONE, 0, 0, 64},
+	[QUEST_SYMBOL_DOME_GOLD] = {ITEM_RARE_CANDY, 3, ITEM_NONE, 0, 0, 128},
+	[QUEST_SYMBOL_PALACE_SILVER] = {ITEM_NONE, 0, ITEM_NONE, 0, 0, 64},
+	[QUEST_SYMBOL_PALACE_GOLD] = {ITEM_RARE_CANDY, 3, ITEM_NONE, 0, 0, 128},
+	[QUEST_SYMBOL_ARENA_SILVER] = {ITEM_NONE, 0, ITEM_NONE, 0, 0, 64},
+	[QUEST_SYMBOL_ARENA_GOLD] = {ITEM_RARE_CANDY, 3, ITEM_NONE, 0, 0, 128},
+	[QUEST_SYMBOL_FACTORY_SILVER] = {ITEM_NONE, 0, ITEM_NONE, 0, 0, 64},
+	[QUEST_SYMBOL_FACTORY_GOLD] = {ITEM_RARE_CANDY, 3, ITEM_NONE, 0, 0, 128},
+	[QUEST_SYMBOL_PIKE_SILVER] = {ITEM_NONE, 0, ITEM_NONE, 0, 0, 64},
+	[QUEST_SYMBOL_PIKE_GOLD] = {ITEM_RARE_CANDY, 3, ITEM_NONE, 0, 0, 128},
+	[QUEST_SYMBOL_PYRAMID_SILVER] = {ITEM_NONE, 0, ITEM_NONE, 0, 0, 64},
+	[QUEST_SYMBOL_PYRAMID_GOLD] = {ITEM_RARE_CANDY, 3, ITEM_NONE, 0, 0, 128},
+	[QUEST_SYMBOL_ALL_SILVER] = {ITEM_RARE_CANDY, 5, ITEM_NONE, 0, 0, 200},
+	[QUEST_SYMBOL_ALL_GOLD] = {ITEM_LUCKY_EGG, 1, ITEM_RARE_CANDY, 10, 0, 400},
+	[QUEST_DEX_30] = {ITEM_POKE_BALL, 20, ITEM_CATCHING_CHARM, 1, 0},
+	[QUEST_DEX_50] = {ITEM_GREAT_BALL, 20, ITEM_NONE, 0, 0},
+	[QUEST_DEX_100] = {ITEM_ULTRA_BALL, 20, ITEM_EXP_CHARM, 1, 0},
+	[QUEST_DEX_200] = {ITEM_MASTER_BALL, 1, ITEM_NONE, 0, 30000},
+	[QUEST_DEX_300] = {ITEM_BEAST_BALL, 20, ITEM_OVAL_CHARM, 1, 0},
+	[QUEST_DEX_500] = {ITEM_PREMIER_BALL, 20, ITEM_NONE, 0, 0},
+	[QUEST_DEX_750] = {ITEM_LUXURY_BALL, 20, ITEM_SHINY_CHARM, 1, 0},
+	[QUEST_DEX_1025] = {ITEM_MASTER_BALL, 10, ITEM_NONE, 0, 90000},
+	[QUEST_HOF_1] = {ITEM_NONE, 0, ITEM_NONE, 0, 10000},
+	[QUEST_HOF_5] = {ITEM_RARE_CANDY, 5, ITEM_NONE, 0, 0},
+	[QUEST_HOF_20] = {ITEM_NUGGET, 3, ITEM_PP_MAX, 1, 0},
+};
+
+// While sRewardMessageQuestId matches the selected quest, the flavor
+// text area shows the result of the last claim attempt (the obtained
+// reward, or a bag-full notice) instead of the usual state text.
+static s16 sRewardMessageQuestId = -1;
+static bool8 sRewardMessageBagFull = FALSE;
 
 static u32 QuestMenu_GetQuestProgress(u8 quest)
 {
@@ -1720,6 +1797,10 @@ static void MoveCursorFunc(s32 questId, bool8 onInit,
 {
 	PlayCursorSound(onInit);
 
+	// The claim result message only stays up while its quest is selected
+	if (questId != sRewardMessageQuestId)
+		sRewardMessageQuestId = -1;
+
 	if (sStateDataPtr->moveModeOrigPos == 0xFF)
 	{
 		QuestMenu_DestroySprite(sStateDataPtr->spriteIconSlot ^ 1);
@@ -1805,6 +1886,15 @@ void GenerateQuestFlavorText(s32 questId)
 		{
 			StringCopy(gStringVar1, sSideQuests[questId].donedesc);
 		}
+		if (sRewardMessageQuestId == questId)
+		{
+			// A claim was just attempted on this quest; show its
+			// result instead of the state text set above.
+			if (sRewardMessageBagFull)
+				StringCopy(gStringVar1, sText_RewardBagFull);
+			else
+				BuildRewardClaimText(questId);
+		}
 	}
 	else
 	{
@@ -1833,6 +1923,69 @@ void UpdateQuestFlavorText(s32 questId)
 		                           QuestMenu_GetQuestProgress(questId),
 		                           STR_CONV_MODE_LEFT_ALIGN, 6);
 	}
+}
+// Composes the reward description into gStringVar2 (e.g. item name and
+// count, a second item, and/or money) and sets gStringVar1 to the claim
+// message template that displays it.
+static void BuildRewardClaimText(u8 questId)
+{
+	const struct QuestReward *reward = &sQuestRewards[questId];
+	u8 *dst = gStringVar2;
+	bool8 wroteSomething = FALSE;
+	// With two or more components (items and/or money), the connector
+	// breaks the line so the composed message fits the flavor window.
+	const u8 *connector = sText_RewardAnd;
+	u8 numComponents = (reward->item1 != ITEM_NONE)
+	                 + (reward->item2 != ITEM_NONE)
+	                 + (reward->money != 0)
+	                 + (reward->bp != 0);
+	if (numComponents >= 2)
+		connector = sText_RewardAndNewline;
+
+	if (reward->item1 != ITEM_NONE)
+	{
+		dst = CopyItemName(reward->item1, dst);
+		if (reward->count1 > 1)
+		{
+			dst = StringAppend(dst, sText_RewardTimes);
+			dst = ConvertIntToDecimalStringN(dst, reward->count1,
+			                                 STR_CONV_MODE_LEFT_ALIGN, 2);
+		}
+		wroteSomething = TRUE;
+	}
+	if (reward->item2 != ITEM_NONE)
+	{
+		if (wroteSomething)
+			dst = StringAppend(dst, connector);
+		dst = CopyItemName(reward->item2, dst);
+		if (reward->count2 > 1)
+		{
+			dst = StringAppend(dst, sText_RewardTimes);
+			dst = ConvertIntToDecimalStringN(dst, reward->count2,
+			                                 STR_CONV_MODE_LEFT_ALIGN, 2);
+		}
+		wroteSomething = TRUE;
+	}
+	if (reward->money != 0)
+	{
+		if (wroteSomething)
+			dst = StringAppend(dst, connector);
+		dst = ConvertIntToDecimalStringN(dst, reward->money,
+		                                 STR_CONV_MODE_LEFT_ALIGN, 6);
+		dst = StringAppend(dst, sText_RewardYen);
+		wroteSomething = TRUE;
+	}
+	if (reward->bp != 0)
+	{
+		if (wroteSomething)
+			dst = StringAppend(dst, connector);
+		dst = ConvertIntToDecimalStringN(dst, reward->bp,
+		                                 STR_CONV_MODE_LEFT_ALIGN, 3);
+		dst = StringAppend(dst, sText_RewardBP);
+	}
+	*dst = EOS;
+
+	StringCopy(gStringVar1, sText_RewardClaim);
 }
 void PrintQuestFlavorText(s32 questId)
 {
@@ -2251,10 +2404,15 @@ static void Task_Main(u8 taskId)
 			default:
 				if (!IsSubquestMode())
 				{
-					// Achievements have no subquests; the A button
-					// is reserved for claiming rewards later.
+					// Achievements have no subquests; pressing A on
+					// an achieved quest claims its reward.
 					if (sSideQuests[input].numSubquests == 0)
-						PlaySE(SE_FAILURE);
+					{
+						if (IsQuestRewardState(input))
+							ClaimQuestRewardAndCleanUp(taskId, data, input);
+						else
+							PlaySE(SE_FAILURE);
+					}
 					else
 						EnterSubquestModeAndCleanUp(taskId, data, input);
 				}
@@ -2366,6 +2524,48 @@ void ToggleFavoriteAndCleanUp(u8 taskId, u8 selectedQuestId)
 		sStateDataPtr->restoreCursor = FALSE;
 		Task_QuestMenuCleanUp(taskId);
 	}
+}
+static void ClaimQuestRewardAndCleanUp(u8 taskId, s16 *data, u8 questId)
+{
+	const struct QuestReward *reward = &sQuestRewards[questId];
+
+	// The whole reward must fit in the bag before any of it is given,
+	// so a full bag leaves the quest in the REWARD state to claim later
+	if ((reward->item1 != ITEM_NONE
+	     && !CheckBagHasSpace(reward->item1, reward->count1))
+	 || (reward->item2 != ITEM_NONE
+	     && !CheckBagHasSpace(reward->item2, reward->count2)))
+	{
+		PlaySE(SE_FAILURE);
+		sRewardMessageQuestId = questId;
+		sRewardMessageBagFull = TRUE;
+		GenerateAndPrintQuestDetails(questId);
+		return;
+	}
+
+	if (reward->item1 != ITEM_NONE)
+		AddBagItem(reward->item1, reward->count1);
+	if (reward->item2 != ITEM_NONE)
+		AddBagItem(reward->item2, reward->count2);
+	if (reward->money != 0)
+		AddMoney(&gSaveBlock1Ptr->money, reward->money);
+	if (reward->bp != 0)
+	{
+		u32 battlePoints = gSaveBlock2Ptr->frontier.battlePoints + reward->bp;
+		if (battlePoints > MAX_BATTLE_FRONTIER_POINTS)
+			battlePoints = MAX_BATTLE_FRONTIER_POINTS;
+		gSaveBlock2Ptr->frontier.battlePoints = battlePoints;
+	}
+
+	QuestMenu_GetSetQuestState(questId, FLAG_SET_COMPLETED);
+	QuestMenu_GetSetQuestState(questId, FLAG_REMOVE_REWARD);
+
+	PlaySE(SE_SUCCESS);
+	sRewardMessageQuestId = questId;
+	sRewardMessageBagFull = FALSE;
+	SaveScrollAndRow(data);
+	sStateDataPtr->restoreCursor = TRUE;
+	Task_QuestMenuCleanUp(taskId);
 }
 bool8 CheckSelectedIsCancel(u8 selectedQuestId)
 {
