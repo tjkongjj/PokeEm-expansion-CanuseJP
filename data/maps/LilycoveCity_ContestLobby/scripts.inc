@@ -580,10 +580,6 @@ LilycoveCity_ContestLobby_EventScript_BlackBelt::
 	msgbox LilycoveCity_ContestLobby_Text_MasterRankHereICome, MSGBOX_NPC
 	end
 
-LilycoveCity_ContestLobby_EventScript_Girl::
-	msgbox LilycoveCity_ContestLobby_Text_WholeVarietyOfPokemonHere, MSGBOX_NPC
-	end
-
 LilycoveCity_ContestLobby_EventScript_Artist::
 	msgbox LilycoveCity_ContestLobby_Text_ContestFeastForEyes, MSGBOX_NPC
 	end
@@ -599,6 +595,13 @@ LilycoveCity_ContestLobby_EventScript_FatMan::
 LilycoveCity_ContestLobby_EventScript_FatManNormal::
 	msgbox LilycoveCity_ContestLobby_Text_ToughContestIsExtreme, MSGBOX_DEFAULT
 	release
+	end
+
+@ Frontier (Master) venue only: the Altarianite collector hands out
+@ the stone at the Lilycove (Hyper) venue, so the Frontier fat man
+@ keeps just his usual contest lines and never gives the stone here.
+LilycoveCity_ContestLobby_EventScript_FatManFrontier::
+	msgbox LilycoveCity_ContestLobby_Text_ToughContestIsExtreme, MSGBOX_NPC
 	end
 
 LilycoveCity_ContestLobby_EventScript_GiveAltarianite::
@@ -1144,9 +1147,6 @@ LilycoveCity_ContestLobby_Text_FineThatsTheWayItIs:
 
 LilycoveCity_ContestLobby_Text_MasterRankHereICome:
 	.string "{JPN}いよいよ マスターランクだ……！\nおれの ポケモンちゃんの かわいさを\lみんなに 見てもらうんだ！\pわくわくも ドキドキも\nみんなに つたわると いいな！$"
-
-LilycoveCity_ContestLobby_Text_WholeVarietyOfPokemonHere:
-	.string "{JPN}コンテストを 見て びじゅつかんへ。\nそれから リゾートで ひとやすみ。\p毎日の おさんぽコースなの！$"
 
 LilycoveCity_ContestLobby_Text_ContestFeastForEyes:
 	.string "{JPN}ここの ポケモンは みんな\nかいてみたくなる ひょうじょうを するよ。\p同じ ステージでも\n同じ えには ならないんだ！$"

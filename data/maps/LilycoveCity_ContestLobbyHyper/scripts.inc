@@ -41,9 +41,19 @@ LilycoveCity_ContestLobbyHyper_EventScript_LinkContestReceptionist::
 	goto LilycoveCity_ContestLobby_EventScript_LinkContestReceptionist
 	end
 
+@ The wandering girl is Lilycove-only: her lines mention the museum
+@ and the department store, so she has her own script/text here
+@ instead of the shared Frontier lobby one.
+LilycoveCity_ContestLobbyHyper_EventScript_Girl::
+	msgbox LilycoveCity_ContestLobbyHyper_Text_GirlWalkCourse, MSGBOX_NPC
+	end
+
 LilycoveCity_ContestLobbyHyper_EventScript_BlackBelt::
 	msgbox LilycoveCity_ContestLobbyHyper_Text_HyperRankHereICome, MSGBOX_NPC
 	end
+
+LilycoveCity_ContestLobbyHyper_Text_GirlWalkCourse:
+	.string "{JPN}コンテストを 見て びじゅつかんへ。\nそれから デパートで おかいもの。\p毎日の おさんぽコースなの！$"
 
 LilycoveCity_ContestLobbyHyper_Text_HyperRankHereICome:
 	.string "{JPN}いよいよ ハイパーランクだ……！\nおれの ポケモンちゃんの かわいさを\lみんなに 見てもらうんだ！\pわくわくも ドキドキも\nみんなに つたわると いいな！$"

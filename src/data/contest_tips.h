@@ -146,8 +146,8 @@ static const u8 sInfoText_ContestRewards1[] = _(
     "再優勝でも BPを もらえます。\n"
     "通信では BPは もらえません。");
 static const u8 sInfoText_ContestRewards2[] = _(
-    "{JPN}ロビーの 受付の 左下に\n"
-    "BPで 交換できる 店員が います。\n"
+    "{JPN}マスター会場の ロビー 受付の\n"
+    "左下に BP交換の 店員が います。\n"
     "にじいろポロックと バンダナ5種類が\n"
     "どれも 1つ 10BPです。\n"
     "ポロックは 5項目が それぞれ+50。\n"
