@@ -638,7 +638,7 @@
     {
       "type": "sign",
       "x": 40,
-      "y": 56,
+      "y": 57,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "BattleFrontier_OutsideWest_EventScript_ContestSign"
