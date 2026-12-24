@@ -813,3 +813,11 @@ gSpecials::
 	def_special Special_FurfrouTrimCheckMon
 	def_special Special_FurfrouTrimIsSame
 	def_special Special_FurfrouTrimApply
+	def_special Special_CosplayCheckMon
+	def_special Special_CosplayIsSame
+	def_special Special_CosplayApply
+	def_special Special_PartnerCanClaimSlateport
+	def_special Special_PartnerCanClaimLilycove
+	def_special Special_PartnerClaimedAnySlateport
+	def_special Special_PartnerClaimedAnyLilycove
+	def_special Special_CosplayCanClaim

@@ -30,6 +30,10 @@ BattleFrontier_OutsideWest_EventScript_BattlePikeSign::
 	msgbox BattleFrontier_OutsideWest_Text_BattlePikeSign, MSGBOX_SIGN
 	end
 
+BattleFrontier_OutsideWest_EventScript_ContestSign::
+	msgbox BattleFrontier_OutsideWest_Text_ContestSign, MSGBOX_SIGN
+	end
+
 @ Unused. Of note, Battle Tower is in the East section in the final release
 BattleFrontier_OutsideWest_EventScript_UnusedNPC1::
 	msgbox BattleFrontier_OutsideWest_Text_ThisIsBattleTower, MSGBOX_NPC
@@ -204,6 +208,10 @@ BattleFrontier_OutsideWest_Text_BattleFactorySign:
 
 BattleFrontier_OutsideWest_Text_BattlePikeSign:
 	.string "ここは バトルチューブ!\n選べ! 3つの 道!$"
+
+BattleFrontier_OutsideWest_Text_ContestSign:
+	.string "ここは ポケモン コンテストかいじょう!\n"
+	.string "目指せ! マスターランク!$"
 
 BattleFrontier_OutsideWest_Text_ThisIsBattleTower:
 	.string "ここは バトルタワー さ!\pトレーナーは 鍛えあげた ポケモンで\nひたすら 勝ちぬいて いくのさ!$"

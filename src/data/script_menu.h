@@ -1267,6 +1267,24 @@ static const struct MenuAction sMultichoiceList_FurfrouTrim[] =
     {gText_Exit},
 };
 
+static const struct MenuAction sMultichoiceList_CosplayCostume[] =
+{
+    {COMPOUND_STRING("{JPN}ふくを ぬぐ")},
+    {COMPOUND_STRING("{JPN}ハードロック")},
+    {COMPOUND_STRING("{JPN}マダム")},
+    {COMPOUND_STRING("{JPN}アイドル")},
+    {COMPOUND_STRING("{JPN}ドクター")},
+    {COMPOUND_STRING("{JPN}マスクド")},
+    {gText_Exit},
+};
+
+static const struct MenuAction sMultichoiceList_PartnerChoice[] =
+{
+    {COMPOUND_STRING("{JPN}ピカチュウ")},
+    {COMPOUND_STRING("{JPN}イーブイ")},
+    {gText_Exit},
+};
+
 struct MultichoiceListStruct
 {
     const struct MenuAction *list;
@@ -1448,6 +1466,8 @@ static const struct MultichoiceListStruct sMultichoiceLists[] =
     [MULTI_FRONTIER_RULE_SETTINGS]                    = MULTICHOICE(sMultichoiceList_FrontierRuleSettings),
     [MULTI_MINIGAME_MENU]                             = MULTICHOICE(sMultichoiceList_MinigameMenu),
     [MULTI_FURFROU_TRIM]                              = MULTICHOICE(sMultichoiceList_FurfrouTrim),
+    [MULTI_COSPLAY_COSTUME]                           = MULTICHOICE(sMultichoiceList_CosplayCostume),
+    [MULTI_PARTNER_CHOICE]                            = MULTICHOICE(sMultichoiceList_PartnerChoice),
 };
 
 const u8 *const gStdStrings[] =

@@ -318,3 +318,128 @@ SlateportCity_PokemonFanClub_Text_Zigzagoon:
 SlateportCity_PokemonFanClub_Text_Azumarill:
 	.string "マリルリ『マリ マリ!?$"
 
+
+@ Partner Pokemon giver: the player picks one of the two partner Pokemon here;
+@ the other one waits at the Lilycove fan club. The first claim is free, and
+@ each Hall of Fame entry earns one more claim here (claim counts are kept in
+@ game stats, checked by Special_PartnerCanClaimSlateport).
+SlateportCity_PokemonFanClub_EventScript_PartnerGiver::
+	lock
+	faceplayer
+	specialvar VAR_RESULT, Special_PartnerCanClaimSlateport
+	goto_if_eq VAR_RESULT, FALSE, SlateportCity_PokemonFanClub_EventScript_PartnerGiverAfter
+	specialvar VAR_RESULT, Special_PartnerClaimedAnySlateport
+	goto_if_eq VAR_RESULT, TRUE, SlateportCity_PokemonFanClub_EventScript_PartnerIntroRepeat
+	msgbox SlateportCity_PokemonFanClub_Text_PartnerIntro, MSGBOX_DEFAULT
+	goto SlateportCity_PokemonFanClub_EventScript_PartnerChoose
+	end
+
+SlateportCity_PokemonFanClub_EventScript_PartnerIntroRepeat::
+	msgbox SlateportCity_PokemonFanClub_Text_PartnerIntroRepeat, MSGBOX_DEFAULT
+	goto SlateportCity_PokemonFanClub_EventScript_PartnerChoose
+	end
+
+SlateportCity_PokemonFanClub_EventScript_PartnerChoose::
+	multichoice 0, 0, MULTI_PARTNER_CHOICE, FALSE
+	switch VAR_RESULT
+	case 0, SlateportCity_PokemonFanClub_EventScript_GivePartnerPikachu
+	case 1, SlateportCity_PokemonFanClub_EventScript_GivePartnerEevee
+	goto SlateportCity_PokemonFanClub_EventScript_PartnerDeclined
+	end
+
+SlateportCity_PokemonFanClub_EventScript_PartnerDeclined::
+	msgbox SlateportCity_PokemonFanClub_Text_PartnerDeclined, MSGBOX_DEFAULT
+	release
+	end
+
+SlateportCity_PokemonFanClub_EventScript_GivePartnerPikachu::
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_PIKACHU_STARTER
+	givemon SPECIES_PIKACHU_STARTER, 20
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, SlateportCity_PokemonFanClub_EventScript_PartnerPikachuParty
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, SlateportCity_PokemonFanClub_EventScript_PartnerPikachuPC
+	goto Common_EventScript_NoMoreRoomForPokemon
+	end
+
+SlateportCity_PokemonFanClub_EventScript_GivePartnerEevee::
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_EEVEE_STARTER
+	givemon SPECIES_EEVEE_STARTER, 20
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, SlateportCity_PokemonFanClub_EventScript_PartnerEeveeParty
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, SlateportCity_PokemonFanClub_EventScript_PartnerEeveePC
+	goto Common_EventScript_NoMoreRoomForPokemon
+	end
+
+SlateportCity_PokemonFanClub_EventScript_PartnerPikachuParty::
+	setflag FLAG_CHOSE_PARTNER_PIKACHU
+	goto SlateportCity_PokemonFanClub_EventScript_PartnerReceivedParty
+	end
+
+SlateportCity_PokemonFanClub_EventScript_PartnerEeveeParty::
+	clearflag FLAG_CHOSE_PARTNER_PIKACHU
+	goto SlateportCity_PokemonFanClub_EventScript_PartnerReceivedParty
+	end
+
+SlateportCity_PokemonFanClub_EventScript_PartnerPikachuPC::
+	setflag FLAG_CHOSE_PARTNER_PIKACHU
+	goto SlateportCity_PokemonFanClub_EventScript_PartnerReceivedPC
+	end
+
+SlateportCity_PokemonFanClub_EventScript_PartnerEeveePC::
+	clearflag FLAG_CHOSE_PARTNER_PIKACHU
+	goto SlateportCity_PokemonFanClub_EventScript_PartnerReceivedPC
+	end
+
+SlateportCity_PokemonFanClub_EventScript_PartnerReceivedParty::
+	incrementgamestat GAME_STAT_PARTNER_CLAIMS_SLATEPORT
+	call SlateportCity_PokemonFanClub_EventScript_PartnerFanfare
+	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SlateportCity_PokemonFanClub_EventScript_PartnerFinish
+	call Common_EventScript_GetGiftMonPartySlot
+	call Common_EventScript_NameReceivedPartyMon
+	goto SlateportCity_PokemonFanClub_EventScript_PartnerFinish
+	end
+
+SlateportCity_PokemonFanClub_EventScript_PartnerReceivedPC::
+	incrementgamestat GAME_STAT_PARTNER_CLAIMS_SLATEPORT
+	call SlateportCity_PokemonFanClub_EventScript_PartnerFanfare
+	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SlateportCity_PokemonFanClub_EventScript_PartnerTransferred
+	call Common_EventScript_NameReceivedBoxMon
+	goto SlateportCity_PokemonFanClub_EventScript_PartnerTransferred
+	end
+
+SlateportCity_PokemonFanClub_EventScript_PartnerTransferred::
+	call Common_EventScript_TransferredToPC
+	goto SlateportCity_PokemonFanClub_EventScript_PartnerFinish
+	end
+
+SlateportCity_PokemonFanClub_EventScript_PartnerFanfare::
+	bufferspeciesname STR_VAR_1, VAR_TEMP_TRANSFERRED_SPECIES
+	playfanfare MUS_LEVEL_UP
+	message gText_PlayerObtainedTheMon
+	waitmessage
+	waitfanfare
+	return
+
+SlateportCity_PokemonFanClub_EventScript_PartnerFinish::
+	msgbox SlateportCity_PokemonFanClub_Text_PartnerOtherWaits, MSGBOX_DEFAULT
+	release
+	end
+
+SlateportCity_PokemonFanClub_EventScript_PartnerGiverAfter::
+	msgbox SlateportCity_PokemonFanClub_Text_PartnerAfter, MSGBOX_NPC
+	end
+
+SlateportCity_PokemonFanClub_Text_PartnerIntro:
+	.string "{JPN}だいすきクラブの あつまりで\n特別な パートナーを 探してる子が いるの\pピカチュウと イーブイ\nどちらか 1匹だけ 連れて いけるわ\pどちらの子と\nパートナーに なる？$"
+
+SlateportCity_PokemonFanClub_Text_PartnerIntroRepeat:
+	.string "{JPN}殿堂入りの お祝いに\nまた パートナーを 探してる子が 来たわ\pピカチュウと イーブイ\nどちらか 1匹だけ 連れて いけるわ\pどちらの子と\nパートナーに なる？$"
+
+SlateportCity_PokemonFanClub_Text_PartnerDeclined:
+	.string "{JPN}あら そう\n気が 変わったら また 来てね$"
+
+SlateportCity_PokemonFanClub_Text_PartnerOtherWaits:
+	.string "{JPN}もう 1匹は ミナモシティの\nだいすきクラブで 待ってるわ\pきっと また\n会いに 行って あげてね$"
+
+SlateportCity_PokemonFanClub_Text_PartnerAfter:
+	.string "{JPN}パートナーとは\n仲良く してる？\p殿堂入り するたびに また\nパートナーを 探しに 来るわ$"

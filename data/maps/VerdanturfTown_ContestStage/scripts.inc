@@ -22,6 +22,13 @@ VerdanturfTown_ContestStage_OnWarp:
 
 VerdanturfTown_ContestStage_EventScript_Contest::
 	call ContestHall_EventScript_DoContest
+	@ Record the participation (and a win) for the Cosplay Pikachu claims that
+	@ the lobby stylist hands out: first entry = one claim, each win = one more.
+	incrementgamestat GAME_STAT_COSPLAY_PARTICIPATED
+	special GetContestWinnerId
+	goto_if_ne VAR_0x8005, 3, VerdanturfTown_ContestStage_EventScript_NoCosplayWinRecord
+	incrementgamestat GAME_STAT_COSPLAY_BEGINNER_WINS
+VerdanturfTown_ContestStage_EventScript_NoCosplayWinRecord::
 	special ClearLinkContestFlags
 	clearflag FLAG_CONTEST_BEGINNER_ACTIVE
 	clearflag FLAG_CONTEST_SMALL_STAGE_ACTIVE

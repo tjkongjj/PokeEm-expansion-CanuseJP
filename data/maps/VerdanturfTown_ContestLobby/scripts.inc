@@ -12,6 +12,7 @@ VerdanturfTown_ContestLobby_EventScript_Receptionist::
 	special ClearLinkContestFlags
 	clearflag FLAG_CONTEST_SUPER_RANK_ACTIVE
 	clearflag FLAG_CONTEST_HYPER_RANK_ACTIVE
+	clearflag FLAG_CONTEST_MASTER_ACTIVE
 	setflag FLAG_CONTEST_BEGINNER_ACTIVE
 	setflag FLAG_CONTEST_SMALL_STAGE_ACTIVE
 	call LilycoveCity_ContestLobby_EventScript_SpeakToContestReceptionist

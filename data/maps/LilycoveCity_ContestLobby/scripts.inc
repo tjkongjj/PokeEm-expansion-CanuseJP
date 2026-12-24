@@ -420,6 +420,7 @@ LilycoveCity_ContestLobby_EventScript_ContestReceptionist::
 	clearflag FLAG_CONTEST_SMALL_STAGE_ACTIVE
 	clearflag FLAG_CONTEST_SUPER_RANK_ACTIVE
 	clearflag FLAG_CONTEST_HYPER_RANK_ACTIVE
+	setflag FLAG_CONTEST_MASTER_ACTIVE
 	specialvar VAR_RESULT, IsContestDebugActive  @ Always FALSE
 	goto_if_eq VAR_RESULT, TRUE, LilycoveCity_ContestLobby_EventScript_SetDebug
 	call LilycoveCity_ContestLobby_EventScript_SpeakToContestReceptionist
@@ -740,9 +741,11 @@ LilycoveCity_ContestLobby_EventScript_FaceOriginalDirection::
 	end
 
 @ Frontier link reception: the hyper-rank flag belongs to the
-@ Lilycove venue, so clear it before the shared script.
+@ Lilycove venue, so clear it before the shared script. The
+@ master-rank flag marks this venue as the return destination.
 LilycoveCity_ContestLobby_EventScript_LinkContestReceptionistFrontier::
 	clearflag FLAG_CONTEST_HYPER_RANK_ACTIVE
+	setflag FLAG_CONTEST_MASTER_ACTIVE
 	goto LilycoveCity_ContestLobby_EventScript_LinkContestReceptionist
 	end
 

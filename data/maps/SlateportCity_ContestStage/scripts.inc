@@ -27,6 +27,7 @@ SlateportCity_ContestStage_EventScript_Contest::
 	clearflag FLAG_CONTEST_SMALL_STAGE_ACTIVE
 	clearflag FLAG_CONTEST_SUPER_RANK_ACTIVE
 	clearflag FLAG_CONTEST_HYPER_RANK_ACTIVE
+	clearflag FLAG_CONTEST_MASTER_ACTIVE
 	warp MAP_SLATEPORT_CITY_CONTEST_LOBBY, 5, 4
 	waitstate
 	end

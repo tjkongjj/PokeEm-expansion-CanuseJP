@@ -670,3 +670,109 @@ LilycoveCity_PokemonTrainerFanClub_Text_HaventRealizedPotential:
 
 LilycoveCity_PokemonTrainerFanClub_Text_YourePowerfulButNotTrueStrength:
 	.string "確かに おぬしは\nとてつもなく 強いかも しれない\pじゃが!\nわしには わかる\pその 強さは まだ\n真の 強さとは 言わないのじゃ!\l真の 強さとは!\p……\p実は わしも\nよく わからんのじゃ$"
+
+@ Partner Pokemon giver: hands over whichever partner the latest Slateport
+@ claim left behind. One claim per Slateport claim (so one more after every
+@ Hall of Fame entry), checked by Special_PartnerCanClaimLilycove.
+LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerGiver::
+	lock
+	faceplayer
+	specialvar VAR_RESULT, Special_PartnerCanClaimLilycove
+	goto_if_eq VAR_RESULT, TRUE, LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerOfferBranch
+	specialvar VAR_RESULT, Special_PartnerClaimedAnySlateport
+	goto_if_eq VAR_RESULT, FALSE, LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerNotYet
+	goto LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerGiverAfter
+	end
+
+LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerOfferBranch::
+	goto_if_set FLAG_CHOSE_PARTNER_PIKACHU, LilycoveCity_PokemonTrainerFanClub_EventScript_GivePartnerEevee
+	goto LilycoveCity_PokemonTrainerFanClub_EventScript_GivePartnerPikachu
+	end
+
+LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerNotYet::
+	msgbox LilycoveCity_PokemonTrainerFanClub_Text_PartnerNotYet, MSGBOX_DEFAULT
+	release
+	end
+
+LilycoveCity_PokemonTrainerFanClub_EventScript_GivePartnerPikachu::
+	bufferspeciesname STR_VAR_1, SPECIES_PIKACHU_STARTER
+	msgbox LilycoveCity_PokemonTrainerFanClub_Text_PartnerOffer, MSGBOX_YESNO
+	goto_if_ne VAR_RESULT, YES, LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerDeclined
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_PIKACHU_STARTER
+	givemon SPECIES_PIKACHU_STARTER, 30
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerReceivedParty
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerReceivedPC
+	goto Common_EventScript_NoMoreRoomForPokemon
+	end
+
+LilycoveCity_PokemonTrainerFanClub_EventScript_GivePartnerEevee::
+	bufferspeciesname STR_VAR_1, SPECIES_EEVEE_STARTER
+	msgbox LilycoveCity_PokemonTrainerFanClub_Text_PartnerOffer, MSGBOX_YESNO
+	goto_if_ne VAR_RESULT, YES, LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerDeclined
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_EEVEE_STARTER
+	givemon SPECIES_EEVEE_STARTER, 30
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerReceivedParty
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerReceivedPC
+	goto Common_EventScript_NoMoreRoomForPokemon
+	end
+
+LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerDeclined::
+	msgbox LilycoveCity_PokemonTrainerFanClub_Text_PartnerDeclined, MSGBOX_DEFAULT
+	release
+	end
+
+LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerReceivedParty::
+	incrementgamestat GAME_STAT_PARTNER_CLAIMS_LILYCOVE
+	call LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerFanfare
+	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerFinish
+	call Common_EventScript_GetGiftMonPartySlot
+	call Common_EventScript_NameReceivedPartyMon
+	goto LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerFinish
+	end
+
+LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerReceivedPC::
+	incrementgamestat GAME_STAT_PARTNER_CLAIMS_LILYCOVE
+	call LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerFanfare
+	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerTransferred
+	call Common_EventScript_NameReceivedBoxMon
+	goto LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerTransferred
+	end
+
+LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerTransferred::
+	call Common_EventScript_TransferredToPC
+	goto LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerFinish
+	end
+
+LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerFanfare::
+	bufferspeciesname STR_VAR_1, VAR_TEMP_TRANSFERRED_SPECIES
+	playfanfare MUS_LEVEL_UP
+	message gText_PlayerObtainedTheMon
+	waitmessage
+	waitfanfare
+	return
+
+LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerFinish::
+	msgbox LilycoveCity_PokemonTrainerFanClub_Text_PartnerFinish, MSGBOX_DEFAULT
+	release
+	end
+
+LilycoveCity_PokemonTrainerFanClub_EventScript_PartnerGiverAfter::
+	msgbox LilycoveCity_PokemonTrainerFanClub_Text_PartnerAfter, MSGBOX_NPC
+	end
+
+LilycoveCity_PokemonTrainerFanClub_Text_PartnerNotYet:
+	.string "{JPN}ここでは 特別な パートナーを\n探してる子が 待ってるの\pでも その前に カイナシティの\nだいすきクラブに 行ってみて$"
+
+LilycoveCity_PokemonTrainerFanClub_Text_PartnerOffer:
+	.string "{JPN}カイナで パートナーに\nならなかった {STR_VAR_1}が ここに いるわ\pこの子も 連れて 行って\nあげる？$"
+
+LilycoveCity_PokemonTrainerFanClub_Text_PartnerDeclined:
+	.string "{JPN}あら そう\nこの子は ここで 待ってるわ$"
+
+LilycoveCity_PokemonTrainerFanClub_Text_PartnerFinish:
+	.string "{JPN}パートナーが また\n1匹 増えたのね\pみんな 大事に\nして あげてね$"
+
+LilycoveCity_PokemonTrainerFanClub_Text_PartnerAfter:
+	.string "{JPN}ピカチュウと イーブイ\nみんな 元気 そうね\p殿堂入り するたびに\nカイナと ここに 来てね$"

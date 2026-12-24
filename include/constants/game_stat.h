@@ -54,8 +54,13 @@
 #define GAME_STAT_NUM_UNION_ROOM_BATTLES      50
 #define GAME_STAT_PLAYED_BERRY_CRUSH          51
 #define GAME_STAT_DEXNAV_SCANNED              52
+#define GAME_STAT_PARTNER_CLAIMS_SLATEPORT    53 // Partner Pokemon received at the Slateport fan club
+#define GAME_STAT_PARTNER_CLAIMS_LILYCOVE     54 // Partner Pokemon received at the Lilycove fan club
+#define GAME_STAT_COSPLAY_PARTICIPATED        55 // Verdanturf contests entered (first entry grants a Cosplay Pikachu claim)
+#define GAME_STAT_COSPLAY_BEGINNER_WINS       56 // Verdanturf (Beginner) contest wins (each grants a Cosplay Pikachu claim)
+#define GAME_STAT_COSPLAY_CLAIMS              57 // Cosplay Pikachu received from the contest stylist
 
-#define NUM_USED_GAME_STATS                   53
+#define NUM_USED_GAME_STATS                   58
 #define NUM_GAME_STATS                        64
 
 #endif // GUARD_CONSTANTS_GAME_STAT_H

@@ -5751,6 +5751,107 @@ void Special_FurfrouTrimApply(void)
     CalculateMonStats(mon);
 }
 
+// Cosplay Pikachu costume change. Menu order in MULTI_COSPLAY_COSTUME:
+// back to no costume, then the five costumes.
+static const enum Species sCosplayPikachuSpecies[] = {
+    SPECIES_PIKACHU_COSPLAY,
+    SPECIES_PIKACHU_ROCK_STAR,
+    SPECIES_PIKACHU_BELLE,
+    SPECIES_PIKACHU_POP_STAR,
+    SPECIES_PIKACHU_PHD,
+    SPECIES_PIKACHU_LIBRE,
+};
+
+// Special move tied to each costume in sCosplayPikachuSpecies (MOVE_NONE for no costume).
+static const enum Move sCosplayPikachuMoves[] = {
+    MOVE_NONE,
+    MOVE_METEOR_MASH,     // Rock Star
+    MOVE_ICICLE_CRASH,    // Belle
+    MOVE_DRAINING_KISS,   // Pop Star
+    MOVE_ELECTRIC_TERRAIN, // PhD
+    MOVE_FLYING_PRESS,    // Libre
+};
+
+// gSpecialVar_0x8004: party slot. Returns TRUE if that mon is a Cosplay Pikachu (any costume).
+bool8 Special_CosplayCheckMon(void)
+{
+    enum Species species = GetMonData(&gParties[B_TRAINER_PLAYER][gSpecialVar_0x8004], MON_DATA_SPECIES_OR_EGG, NULL);
+    u32 i;
+    for (i = 0; i < NELEMS(sCosplayPikachuSpecies); i++)
+    {
+        if (species == sCosplayPikachuSpecies[i])
+            return TRUE;
+    }
+    return FALSE;
+}
+
+// gSpecialVar_0x8004: party slot, gSpecialVar_0x8005: costume menu index.
+// Returns TRUE if the mon already wears the chosen costume.
+bool8 Special_CosplayIsSame(void)
+{
+    enum Species species = GetMonData(&gParties[B_TRAINER_PLAYER][gSpecialVar_0x8004], MON_DATA_SPECIES, NULL);
+    return species == sCosplayPikachuSpecies[gSpecialVar_0x8005];
+}
+
+// Partner Pokemon / Cosplay Pikachu claim eligibility. Claim counts live in
+// game stats (zero on older saves, so no repair is needed); the season ticket
+// is the Hall of Fame count for partners, and Verdanturf participation/wins
+// for Cosplay Pikachu. One claim per Hall of Fame entry per fan club, and the
+// Lilycove club can only hand out the partner the latest Slateport claim left
+// behind, so its claims can never pass the Slateport claims.
+bool8 Special_PartnerCanClaimSlateport(void)
+{
+    return GetGameStat(GAME_STAT_PARTNER_CLAIMS_SLATEPORT) <= GetGameStat(GAME_STAT_ENTERED_HOF);
+}
+
+bool8 Special_PartnerCanClaimLilycove(void)
+{
+    return GetGameStat(GAME_STAT_PARTNER_CLAIMS_LILYCOVE) < GetGameStat(GAME_STAT_PARTNER_CLAIMS_SLATEPORT);
+}
+
+bool8 Special_PartnerClaimedAnySlateport(void)
+{
+    return GetGameStat(GAME_STAT_PARTNER_CLAIMS_SLATEPORT) > 0;
+}
+
+bool8 Special_PartnerClaimedAnyLilycove(void)
+{
+    return GetGameStat(GAME_STAT_PARTNER_CLAIMS_LILYCOVE) > 0;
+}
+
+bool8 Special_CosplayCanClaim(void)
+{
+    u32 rights = GetGameStat(GAME_STAT_COSPLAY_BEGINNER_WINS);
+    if (GetGameStat(GAME_STAT_COSPLAY_PARTICIPATED) > 0)
+        rights += 1;
+    return GetGameStat(GAME_STAT_COSPLAY_CLAIMS) < rights;
+}
+
+// gSpecialVar_0x8004: party slot, gSpecialVar_0x8005: costume menu index.
+// Swaps the costume and, Rotom-style, replaces the old costume move with the new
+// costume's move. Returns FALSE only when the new move could not be taught
+// because the mon's move slots are full of non-costume moves (the costume
+// itself is still changed, and any old costume move is still removed).
+bool8 Special_CosplayApply(void)
+{
+    struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][gSpecialVar_0x8004];
+    enum Species targetSpecies = sCosplayPikachuSpecies[gSpecialVar_0x8005];
+    enum Move newMove = sCosplayPikachuMoves[gSpecialVar_0x8005];
+    u32 i;
+
+    for (i = 0; i < NELEMS(sCosplayPikachuMoves); i++)
+    {
+        if (sCosplayPikachuMoves[i] != MOVE_NONE)
+            DeleteMove(mon, sCosplayPikachuMoves[i]);
+    }
+    SetMonData(mon, MON_DATA_SPECIES, &targetSpecies);
+    TrySetDayLimitToFormChange(mon);
+    CalculateMonStats(mon);
+    if (newMove == MOVE_NONE)
+        return TRUE;
+    return GiveMoveToMon(mon, newMove) != MON_HAS_MAX_MOVES;
+}
+
 static const u8 sSlotMachineIndices[] = {
     0,
     0,
