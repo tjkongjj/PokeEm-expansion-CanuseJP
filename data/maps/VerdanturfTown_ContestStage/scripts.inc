@@ -29,6 +29,13 @@ VerdanturfTown_ContestStage_EventScript_Contest::
 	goto_if_ne VAR_0x8005, 3, VerdanturfTown_ContestStage_EventScript_NoCosplayWinRecord
 	incrementgamestat GAME_STAT_COSPLAY_BEGINNER_WINS
 VerdanturfTown_ContestStage_EventScript_NoCosplayWinRecord::
+	@ If the first Cosplay Pikachu claim just became available, arm the
+	@ one-time lobby event where the stylist walks up to the player.
+	specialvar VAR_RESULT, Special_CosplayFirstClaimPending
+	goto_if_ne VAR_RESULT, TRUE, VerdanturfTown_ContestStage_EventScript_NoCosplayIntro
+	setflag FLAG_COSPLAY_INTRO_PENDING
+	setvar VAR_COSPLAY_INTRO_STATE, 1
+VerdanturfTown_ContestStage_EventScript_NoCosplayIntro::
 	special ClearLinkContestFlags
 	clearflag FLAG_CONTEST_BEGINNER_ACTIVE
 	clearflag FLAG_CONTEST_SMALL_STAGE_ACTIVE

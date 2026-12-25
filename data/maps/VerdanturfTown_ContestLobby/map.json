@@ -68,6 +68,7 @@
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_VERDANTURF_CONTEST_STYLIST",
       "graphics_id": "OBJ_EVENT_GFX_BEAUTY",
       "x": 10,
       "y": 4,
@@ -118,6 +119,16 @@
       "dest_warp_id": "1"
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 5,
+      "y": 5,
+      "elevation": 0,
+      "var": "VAR_COSPLAY_INTRO_STATE",
+      "var_value": "1",
+      "script": "Cosplay_EventScript_IntroApproach"
+    }
+  ],
   "bg_events": []
 }

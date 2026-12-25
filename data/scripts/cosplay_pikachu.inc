@@ -95,6 +95,88 @@ Cosplay_EventScript_MoveNotLearned::
 	release
 	end
 
+@ One-time intro event: right after the player's first Verdanturf contest,
+@ the stylist walks up and offers the first Cosplay Pikachu herself, so the
+@ player does not have to know they should talk to her. Triggered by the
+@ coord event at (5, 5) in the Verdanturf lobby while VAR_COSPLAY_INTRO_STATE
+@ is 1 (armed by the stage script when the first claim becomes available).
+@ Declining (or having no room) keeps the claim itself; only the approach is
+@ one-time, and the normal talk-to-the-stylist claim above stays available.
+Cosplay_EventScript_IntroApproach::
+	lockall
+	setvar VAR_COSPLAY_INTRO_STATE, 0
+	clearflag FLAG_COSPLAY_INTRO_PENDING
+	applymovement LOCALID_PLAYER, Cosplay_Movement_PlayerStepBackForStylist
+	applymovement LOCALID_VERDANTURF_CONTEST_STYLIST, Cosplay_Movement_StylistApproach
+	waitmovement 0
+	msgbox Cosplay_Text_IntroGreeting, MSGBOX_YESNO
+	goto_if_ne VAR_RESULT, YES, Cosplay_EventScript_IntroDeclined
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_PIKACHU_COSPLAY
+	givemon SPECIES_PIKACHU_COSPLAY, 15, gender = MON_FEMALE
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, Cosplay_EventScript_IntroReceivedParty
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, Cosplay_EventScript_IntroReceivedPC
+	msgbox Cosplay_Text_ClaimNoRoom, MSGBOX_DEFAULT
+	goto Cosplay_EventScript_IntroReturn
+	end
+
+Cosplay_EventScript_IntroReceivedParty::
+	incrementgamestat GAME_STAT_COSPLAY_CLAIMS
+	call Cosplay_EventScript_ClaimFanfare
+	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Cosplay_EventScript_IntroReceivedDone
+	call Common_EventScript_GetGiftMonPartySlot
+	call Common_EventScript_NameReceivedPartyMon
+	goto Cosplay_EventScript_IntroReceivedDone
+	end
+
+Cosplay_EventScript_IntroReceivedPC::
+	incrementgamestat GAME_STAT_COSPLAY_CLAIMS
+	call Cosplay_EventScript_ClaimFanfare
+	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Cosplay_EventScript_IntroTransferred
+	call Common_EventScript_NameReceivedBoxMon
+Cosplay_EventScript_IntroTransferred::
+	call Common_EventScript_TransferredToPC
+	goto Cosplay_EventScript_IntroReceivedDone
+	end
+
+Cosplay_EventScript_IntroReceivedDone::
+	msgbox Cosplay_Text_IntroClosing, MSGBOX_DEFAULT
+	goto Cosplay_EventScript_IntroReturn
+	end
+
+Cosplay_EventScript_IntroDeclined::
+	msgbox Cosplay_Text_IntroDeclined, MSGBOX_DEFAULT
+	goto Cosplay_EventScript_IntroReturn
+	end
+
+Cosplay_EventScript_IntroReturn::
+	closemessage
+	applymovement LOCALID_VERDANTURF_CONTEST_STYLIST, Cosplay_Movement_StylistReturn
+	waitmovement 0
+	releaseall
+	end
+
+Cosplay_Movement_PlayerStepBackForStylist:
+	walk_up
+	walk_in_place_faster_right
+	step_end
+
+Cosplay_Movement_StylistApproach:
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	step_end
+
+Cosplay_Movement_StylistReturn:
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_in_place_faster_down
+	step_end
+
 Cosplay_Text_ClaimOffer:
 	.string "{JPN}あら コンテストの 記念の\nお着替えピカチュウが 届いてるわ\p受け取って いく？$"
 
@@ -124,3 +206,12 @@ Cosplay_Text_SameCostume:
 
 Cosplay_Text_MoveNotLearned:
 	.string "{JPN}衣装は 着せ替えたけど\n技が いっぱいで 覚えられなかったわ$"
+
+Cosplay_Text_IntroGreeting:
+	.string "{JPN}あら コンテスト\nお疲れさま!\p初めての 出場 記念に\nお着替えピカチュウを 預かってるの\p受け取って いく？$"
+
+Cosplay_Text_IntroDeclined:
+	.string "{JPN}そう なら 気が 向いたら\n声を かけてね\pわたしは 向こうに いるから\nいつでも 渡せるわ$"
+
+Cosplay_Text_IntroClosing:
+	.string "{JPN}その子の 衣装チェンジも\nわたしに おまかせね$"

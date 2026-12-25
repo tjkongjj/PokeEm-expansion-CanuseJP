@@ -5827,6 +5827,15 @@ bool8 Special_CosplayCanClaim(void)
     return GetGameStat(GAME_STAT_COSPLAY_CLAIMS) < rights;
 }
 
+// TRUE while the very first Cosplay Pikachu claim (earned by entering a
+// Verdanturf contest) has not been taken yet. The stage script uses this to
+// arm the one-time event where the lobby stylist walks up to the player.
+bool8 Special_CosplayFirstClaimPending(void)
+{
+    return GetGameStat(GAME_STAT_COSPLAY_PARTICIPATED) > 0
+        && GetGameStat(GAME_STAT_COSPLAY_CLAIMS) == 0;
+}
+
 // gSpecialVar_0x8004: party slot, gSpecialVar_0x8005: costume menu index.
 // Swaps the costume and, Rotom-style, replaces the old costume move with the new
 // costume's move. Returns FALSE only when the new move could not be taught

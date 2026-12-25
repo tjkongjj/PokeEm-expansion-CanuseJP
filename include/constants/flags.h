@@ -822,6 +822,7 @@
 #define FLAG_CONTEST_HYPER_RANK_ACTIVE                FLAG_UNUSED_0x287 // Lilycove hyper-rank contest in progress
 #define FLAG_CONTEST_MASTER_ACTIVE                    FLAG_UNUSED_0x1DE // Battle Frontier master-rank contest in progress
 #define FLAG_CHOSE_PARTNER_PIKACHU                    FLAG_UNUSED_0x1E0 // The latest Slateport partner choice was Pikachu (not Eevee)
+#define FLAG_COSPLAY_INTRO_PENDING                    FLAG_UNUSED_0x1DF // Cosplay stylist first-claim approach pending (Verdanturf lobby)
 #define FLAG_HIDE_SLATEPORT_NIGHT_STONE_SELLER        FLAG_UNUSED_0x288 // Slateport night-market stone seller (shown at night only)
 #define FLAG_RECEIVED_MEGA_RING                       FLAG_UNUSED_0x289 // Mega Evolution tutorial (Route 118 / Southern Island)
 #define FLAG_RECEIVED_STONE_CASE                      FLAG_UNUSED_0x28A

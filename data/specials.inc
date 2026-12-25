@@ -821,3 +821,4 @@ gSpecials::
 	def_special Special_PartnerClaimedAnySlateport
 	def_special Special_PartnerClaimedAnyLilycove
 	def_special Special_CosplayCanClaim
+	def_special Special_CosplayFirstClaimPending
