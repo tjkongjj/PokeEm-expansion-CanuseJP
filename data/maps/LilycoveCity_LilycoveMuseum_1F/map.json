@@ -152,15 +152,15 @@
       "x": 9,
       "y": 13,
       "elevation": 0,
-      "dest_map": "MAP_BATTLE_FRONTIER_OUTSIDE_SOUTH",
-      "dest_warp_id": "WARP_ID_FRONTIER_SOUTH_MUSEUM_LEFT"
+      "dest_map": "MAP_LILYCOVE_CITY",
+      "dest_warp_id": "3"
     },
     {
       "x": 10,
       "y": 13,
       "elevation": 0,
-      "dest_map": "MAP_BATTLE_FRONTIER_OUTSIDE_SOUTH",
-      "dest_warp_id": "WARP_ID_FRONTIER_SOUTH_MUSEUM_RIGHT"
+      "dest_map": "MAP_LILYCOVE_CITY",
+      "dest_warp_id": "13"
     },
     {
       "x": 16,

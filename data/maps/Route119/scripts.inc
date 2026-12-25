@@ -430,13 +430,20 @@ Route119_EventScript_Dayton::
 	end
 
 Route119_EventScript_Rachel::
-	trainerbattle_single TRAINER_RACHEL, Route119_Text_RachelIntro, Route119_Text_RachelDefeat
+	trainerbattle_single TRAINER_RACHEL, Route119_Text_RachelIntro, Route119_Text_RachelDefeat, Route119_EventScript_RachelShopGuide
 	msgbox Route119_Text_RachelPostBattle, MSGBOX_AUTOCLOSE
 	lock
 	faceplayer
 	msgbox Route119_Text_RachelShop, MSGBOX_DEFAULT
 	pokemart Route119_Pokemart_Rachel
 	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
+	end
+
+@ Runs right after the first victory only: announce the shop, no mart yet.
+@ The mart itself opens from the fall-through above when talked to again.
+Route119_EventScript_RachelShopGuide::
+	msgbox Route119_Text_RachelShopGuide, MSGBOX_DEFAULT
 	release
 	end
 
@@ -447,6 +454,9 @@ Route119_Pokemart_Rachel:
 
 Route119_Text_RachelShop:
 	.string "{JPN}きれいなウロコを\n売ってるよ 買っていく?$"
+
+Route119_Text_RachelShopGuide:
+	.string "{JPN}きれいなウロコも 売ってるよ\n買いたいときは 声を かけてね$"
 
 Route119_EventScript_BridgeAquaGrunt1::
 	lock

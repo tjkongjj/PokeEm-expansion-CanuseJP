@@ -225,6 +225,8 @@ SlateportTeishokuya_EventScript_Cancel::
 SlateportTeishokuya_Text_Greeting:
 	.string "{JPN}あら いらっしゃい\n"
 	.string "おばあちゃんの 食堂だよ\p"
+	.string "ごはんは ダイキノコ 3つと\n"
+	.string "ダイミツ 1つで 食べられるよ\p"
 	.string "ゆっくり していきな$"
 
 SlateportTeishokuya_Text_NotOpenYet:

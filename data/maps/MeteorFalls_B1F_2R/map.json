@@ -54,12 +54,12 @@
   "coord_events": [],
   "bg_events": [
     {
-      "type": "sign",
+      "type": "hidden_item",
       "x": 3,
       "y": 3,
       "elevation": 3,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "MeteorFalls_B1F_2R_EventScript_Salamencite"
+      "item": "ITEM_SALAMENCITE",
+      "flag": "FLAG_HIDDEN_ITEM_MEGA_SALAMENCITE"
     }
   ]
 }

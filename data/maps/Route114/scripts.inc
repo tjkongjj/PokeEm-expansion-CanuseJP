@@ -80,13 +80,20 @@ Route114_EventScript_LanettesHouseSign::
 	end
 
 Route114_EventScript_Lenny::
-	trainerbattle_single TRAINER_LENNY, Route114_Text_LennyIntro, Route114_Text_LennyDefeat
+	trainerbattle_single TRAINER_LENNY, Route114_Text_LennyIntro, Route114_Text_LennyDefeat, Route114_EventScript_LennyShopGuide
 	msgbox Route114_Text_LennyPostBattle, MSGBOX_AUTOCLOSE
 	lock
 	faceplayer
 	msgbox Route114_Text_LennyShop, MSGBOX_DEFAULT
 	pokemart Route114_Pokemart_Lenny
 	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
+	end
+
+@ Runs right after the first victory only: announce the shop, no mart yet.
+@ The mart itself opens from the fall-through above when talked to again.
+Route114_EventScript_LennyShopGuide::
+	msgbox Route114_Text_LennyShopGuide, MSGBOX_DEFAULT
 	release
 	end
 
@@ -97,6 +104,9 @@ Route114_Pokemart_Lenny:
 
 Route114_Text_LennyShop:
 	.string "{JPN}珍しい ふくごうきんぞくを\n売ってるよ 買っていく?$"
+
+Route114_Text_LennyShopGuide:
+	.string "{JPN}ふくごうきんぞくも 売ってるよ\n買いたいときは 声を かけてくれ$"
 
 Route114_EventScript_Lucas::
 	trainerbattle_single TRAINER_LUCAS_1, Route114_Text_LucasIntro, Route114_Text_LucasDefeat

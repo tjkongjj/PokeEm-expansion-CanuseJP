@@ -13,6 +13,10 @@ LilycoveCity_DepartmentStore_2F_EventScript_Sailor::
 	msgbox LilycoveCity_DepartmentStore_2F_Text_StockUpOnItems, MSGBOX_NPC
 	end
 
+LilycoveCity_DepartmentStore_2F_EventScript_LittleGirl::
+	msgbox LilycoveCity_DepartmentStore_2F_Text_DecorateMilcery, MSGBOX_NPC
+	end
+
 LilycoveCity_DepartmentStore_2F_EventScript_ClerkLeft::
 	lock
 	faceplayer
@@ -78,4 +82,10 @@ LilycoveCity_DepartmentStore_2F_Text_GoodGiftForHusband:
 
 LilycoveCity_DepartmentStore_2F_Text_StockUpOnItems:
 	.string "これから 遠い ところへ\n旅に 行くからな\lここで どっさり 道具を 買っておくのさ$"
+
+LilycoveCity_DepartmentStore_2F_Text_DecorateMilcery:
+	.string "{JPN}ここの アメざいくで わたしの\n"
+	.string "マホミルを デコレーション するの!\p"
+	.string "どんな すがたに なるか\n"
+	.string "とっても たのしみ なんだあ$"
 

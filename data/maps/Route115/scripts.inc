@@ -102,13 +102,20 @@ Route115_EventScript_RematchCyndy::
 	end
 
 Route115_EventScript_Hector::
-	trainerbattle_single TRAINER_HECTOR, Route115_Text_HectorIntro, Route115_Text_HectorDefeat
+	trainerbattle_single TRAINER_HECTOR, Route115_Text_HectorIntro, Route115_Text_HectorDefeat, Route115_EventScript_HectorShopGuide
 	msgbox Route115_Text_HectorPostBattle, MSGBOX_AUTOCLOSE
 	lock
 	faceplayer
 	msgbox Route115_Text_HectorShop, MSGBOX_DEFAULT
 	pokemart Route115_Pokemart_Hector
 	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
+	end
+
+@ Runs right after the first victory only: announce the shop, no mart yet.
+@ The mart itself opens from the fall-through above when talked to again.
+Route115_EventScript_HectorShopGuide::
+	msgbox Route115_Text_HectorShopGuide, MSGBOX_DEFAULT
 	release
 	end
 
@@ -120,6 +127,9 @@ Route115_Pokemart_Hector:
 
 Route115_Text_HectorShop:
 	.string "{JPN}ガラナツで 作った 品を\n売ってるよ 買っていく?$"
+
+Route115_Text_HectorShopGuide:
+	.string "{JPN}ガラナツの 品も 売ってるよ\n買いたいときは 声を かけてね$"
 
 Route115_EventScript_Kyra::
 	trainerbattle_single TRAINER_KYRA, Route115_Text_KyraIntro, Route115_Text_KyraDefeat

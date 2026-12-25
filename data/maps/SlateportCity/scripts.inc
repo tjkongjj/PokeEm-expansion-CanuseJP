@@ -1136,8 +1136,9 @@ SlateportCity_Text_SinkOldBoats:
 	.string "$"
 
 SlateportCity_Text_BuyTooMuch:
-	.string "ここに 来ると 嬉しくて\nつい たくさん 買い物 しちゃう!"
-	.string "$"
+	.string "ここに 来ると 嬉しくて\nつい たくさん 買い物 しちゃう!\p"
+	.string "{JPN}夜に なると 不思議な 石を\n"
+	.string "{JPN}売ってる おばあさんが 来るのよ!$"
 
 SlateportCity_Text_GetNameRaterToHelpYou:
 	.string "ポケモンの ニックネームを 変えたいなら\n手持ちメニューで 変えられるんだね!"

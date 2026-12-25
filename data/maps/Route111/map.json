@@ -1146,12 +1146,12 @@
       "flag": "FLAG_HIDDEN_ITEM_MEGA_FALINKSITE"
     },
     {
-      "type": "sign",
+      "type": "hidden_item",
       "x": 33,
       "y": 37,
       "elevation": 3,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "Route111_EventScript_Garchompite"
+      "item": "ITEM_GARCHOMPITE",
+      "flag": "FLAG_HIDDEN_ITEM_MEGA_GARCHOMPITE"
     }
   ],
   "region": "REGION_HOENN"

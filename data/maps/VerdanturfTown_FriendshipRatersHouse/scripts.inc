@@ -25,36 +25,38 @@ VerdanturfTown_FriendshipRatersHouse_EventScript_FriendshipNormal::
 
 VerdanturfTown_FriendshipRatersHouse_EventScript_DetestsYou::
 	msgbox VerdanturfTown_FriendshipRatersHouse_Text_DetestsYou, MSGBOX_DEFAULT
-	release
-	end
+	goto VerdanturfTown_FriendshipRatersHouse_EventScript_FriendshipHint
 
 VerdanturfTown_FriendshipRatersHouse_EventScript_VeryWary::
 	msgbox VerdanturfTown_FriendshipRatersHouse_Text_VeryWary, MSGBOX_DEFAULT
-	release
-	end
+	goto VerdanturfTown_FriendshipRatersHouse_EventScript_FriendshipHint
 
 VerdanturfTown_FriendshipRatersHouse_EventScript_NotUsedToYou::
 	msgbox VerdanturfTown_FriendshipRatersHouse_Text_NotUsedToYou, MSGBOX_DEFAULT
-	release
-	end
+	goto VerdanturfTown_FriendshipRatersHouse_EventScript_FriendshipHint
 
 VerdanturfTown_FriendshipRatersHouse_EventScript_GettingUsedToYou::
 	msgbox VerdanturfTown_FriendshipRatersHouse_Text_GettingUsedToYou, MSGBOX_DEFAULT
-	release
-	end
+	goto VerdanturfTown_FriendshipRatersHouse_EventScript_FriendshipHint
 
 VerdanturfTown_FriendshipRatersHouse_EventScript_LikesYouQuiteALot::
 	msgbox VerdanturfTown_FriendshipRatersHouse_Text_LikesYouQuiteALot, MSGBOX_DEFAULT
-	release
-	end
+	goto VerdanturfTown_FriendshipRatersHouse_EventScript_FriendshipHint
 
 VerdanturfTown_FriendshipRatersHouse_EventScript_VeryHappy::
 	msgbox VerdanturfTown_FriendshipRatersHouse_Text_VeryHappy, MSGBOX_DEFAULT
-	release
-	end
+	goto VerdanturfTown_FriendshipRatersHouse_EventScript_FriendshipHint
 
 VerdanturfTown_FriendshipRatersHouse_EventScript_AdoresYou::
 	msgbox VerdanturfTown_FriendshipRatersHouse_Text_AdoresYou, MSGBOX_DEFAULT
+	goto VerdanturfTown_FriendshipRatersHouse_EventScript_FriendshipHint
+
+@ Reached after the friendship rating: append the Eevium Z hint when
+@ the player has not shown her an Eevee yet.
+VerdanturfTown_FriendshipRatersHouse_EventScript_FriendshipHint::
+	goto_if_set FLAG_RECEIVED_EEVIUM_Z, VerdanturfTown_FriendshipRatersHouse_EventScript_FriendshipHintEnd
+	msgbox VerdanturfTown_FriendshipRatersHouse_Text_EeveeHint, MSGBOX_DEFAULT
+VerdanturfTown_FriendshipRatersHouse_EventScript_FriendshipHintEnd::
 	release
 	end
 
@@ -106,3 +108,6 @@ VerdanturfTown_FriendshipRatersHouse_EventScript_GiveEeviumZ::
 
 VerdanturfTown_FriendshipRatersHouse_Text_GiveEeviumZ:
 	.string "{JPN}あら! イーブイを\n連れて いるのね\pキミに これを 授けよう\nイーブイZ よ$"
+
+VerdanturfTown_FriendshipRatersHouse_Text_EeveeHint:
+	.string "{JPN}イーブイを 連れて きたら\n特別な 持ち物を あげるわ$"

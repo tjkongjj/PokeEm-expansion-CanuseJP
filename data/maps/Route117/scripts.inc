@@ -177,13 +177,20 @@ Route117_EventScript_RematchMaria::
 	end
 
 Route117_EventScript_Derek::
-	trainerbattle_single TRAINER_DEREK, Route117_Text_DerekIntro, Route117_Text_DerekDefeat
+	trainerbattle_single TRAINER_DEREK, Route117_Text_DerekIntro, Route117_Text_DerekDefeat, Route117_EventScript_DerekShopGuide
 	msgbox Route117_Text_DerekPostBattle, MSGBOX_AUTOCLOSE
 	lock
 	faceplayer
 	msgbox Route117_Text_DerekShop, MSGBOX_DEFAULT
 	pokemart Route117_Pokemart_Derek
 	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
+	end
+
+@ Runs right after the first victory only: announce the shop, no mart yet.
+@ The mart itself opens from the fall-through above when talked to again.
+Route117_EventScript_DerekShopGuide::
+	msgbox Route117_Text_DerekShopGuide, MSGBOX_DEFAULT
 	release
 	end
 
@@ -196,6 +203,9 @@ Route117_Pokemart_Derek:
 
 Route117_Text_DerekShop:
 	.string "{JPN}カジッチュが 好きな りんごを\n3種類 売ってるよ 買っていく?$"
+
+Route117_Text_DerekShopGuide:
+	.string "{JPN}りんごも 3種類 売ってるぜ\n買いたいときは 声を かけてくれ$"
 
 Route117_EventScript_Anna::
 	trainerbattle_double TRAINER_ANNA_AND_MEG_1, Route117_Text_AnnaIntro, Route117_Text_AnnaDefeat, Route117_Text_AnnaNotEnoughMons, Route117_EventScript_RegisterAnna

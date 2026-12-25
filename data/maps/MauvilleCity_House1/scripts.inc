@@ -33,7 +33,8 @@ MauvilleCity_House1_Text_ImRockSmashDudeTakeThis:
 	.string "$"
 
 MauvilleCity_House1_Text_ExplainRockSmash:
-	.string "それは ひでんマシン「いわくだき」!\p君の 行く手を 塞ぐ\n邪魔な 大岩が あっても\pその 秘伝を 使うことで\n砕いて しまえるのだ!\p頑張って 岩を 砕きたまえ!\nほっほう!"
+	.string "それは ひでんマシン「いわくだき」!\p君の 行く手を 塞ぐ\n邪魔な 大岩が あっても\pその 秘伝を 使うことで\n砕いて しまえるのだ!\p頑張って 岩を 砕きたまえ!\nほっほう!\p"
+	.string "{JPN}そうそう 岩を 砕くと カセキが\n出てくる ことも あるらしいよ!"
 	.string ""
 	.string ""
 	.string ""

@@ -437,6 +437,15 @@ StoneSeller_EventScript_NotEnoughMoney::
 
 StoneSeller_EventScript_Quit::
 	hidemoneybox
+	call StoneSeller_EventScript_ComputeSoldOut
+	goto_if_ne VAR_TEMP_3, TRUE, StoneSeller_EventScript_Farewell
+	goto_if_ne VAR_TEMP_4, TRUE, StoneSeller_EventScript_Farewell
+	@ Both stones were bought on the spot: give the next-stop hint and
+	@ move on right away, like a fresh talk in the sold-out state would.
+	goto StoneSeller_EventScript_Advance
+	end
+
+StoneSeller_EventScript_Farewell::
 	msgbox StoneSeller_Text_Farewell, MSGBOX_DEFAULT
 	release
 	end
@@ -466,10 +475,10 @@ StoneSeller_Text_Farewell:
 	.string "{JPN}ありがとう。\nまた 会おう。$"
 
 StoneSeller_Text_AdvanceFromRoute114:
-	.string "{JPN}おかげで 石は 全部\n売り切れたよ。\p次は からくり屋敷に\n用が あるんだ。\pじゃあ また どこかで\n会おう。$"
+	.string "{JPN}おかげで 石は 全部\n売り切れたよ。\p次は からくり屋敷の 近くに\n用が あるんだ。\pじゃあ また どこかで\n会おう。$"
 
 StoneSeller_Text_AdvanceFromRoute110:
-	.string "{JPN}おかげで 石は 全部\n売り切れたよ。\p次は おくりびやまの 方へ\n探し物を 探しに 行くんだ。\pじゃあ また どこかで\n会おう。$"
+	.string "{JPN}おかげで 石は 全部\n売り切れたよ。\p次は おくりびやまの 近くへ\n探し物を 探しに 行くんだ。\pじゃあ また どこかで\n会おう。$"
 
 StoneSeller_Text_AdvanceFromRoute123:
 	.string "{JPN}おかげで 石は 全部\n売り切れたよ。\pキナギタウンの 近くに\n忘れ物が あるんだ。\pじゃあ また どこかで\n会おう。$"

@@ -25,11 +25,18 @@ Route123_BerryMastersHouse_EventScript_BerryNormal::
 	giverandomberry BERRY_ID_POMEG, BERRY_ID_NOMEL
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	msgbox Route123_BerryMastersHouse_Text_VisitPrettyPetalFlowerShop, MSGBOX_DEFAULT
-	release
-	end
+	goto Route123_BerryMastersHouse_EventScript_BerryHint
 
 Route123_BerryMastersHouse_EventScript_ReceivedBerryToday::
 	msgbox Route123_BerryMastersHouse_Text_DoneForToday, MSGBOX_DEFAULT
+	goto Route123_BerryMastersHouse_EventScript_BerryHint
+
+@ Reached after the Berry Master's normal conversation: append the
+@ Snorlium Z hint when the player has not shown him a Snorlax yet.
+Route123_BerryMastersHouse_EventScript_BerryHint::
+	goto_if_set FLAG_RECEIVED_SNORLIUM_Z, Route123_BerryMastersHouse_EventScript_BerryHintEnd
+	msgbox Route123_BerryMastersHouse_Text_SnorlaxHint, MSGBOX_DEFAULT
+Route123_BerryMastersHouse_EventScript_BerryHintEnd::
 	release
 	end
 
@@ -70,3 +77,6 @@ Route123_BerryMastersHouse_EventScript_GiveSnorliumZ::
 
 Route123_BerryMastersHouse_Text_GiveSnorliumZ:
 	.string "{JPN}おお カビゴンか\nよく 育てて おるな\pキミに これを 授けよう\nカビゴンZ じゃ$"
+
+Route123_BerryMastersHouse_Text_SnorlaxHint:
+	.string "{JPN}カビゴンを 連れて きたら\n特別な 持ち物を あげよう$"

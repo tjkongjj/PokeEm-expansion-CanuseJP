@@ -200,13 +200,20 @@ Route103_EventScript_RouteSign::
 	end
 
 Route103_EventScript_Daisy::
-	trainerbattle_single TRAINER_DAISY, Route103_Text_DaisyIntro, Route103_Text_DaisyDefeated
+	trainerbattle_single TRAINER_DAISY, Route103_Text_DaisyIntro, Route103_Text_DaisyDefeated, Route103_EventScript_DaisyShopGuide
 	msgbox Route103_Text_DaisyPostBattle, MSGBOX_AUTOCLOSE
 	lock
 	faceplayer
 	msgbox Route103_Text_DaisyShop, MSGBOX_DEFAULT
 	pokemart Route103_Pokemart_Daisy
 	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
+	end
+
+@ Runs right after the first victory only: announce the shop, no mart yet.
+@ The mart itself opens from the fall-through above when talked to again.
+Route103_EventScript_DaisyShopGuide::
+	msgbox Route103_Text_DaisyShopGuide, MSGBOX_DEFAULT
 	release
 	end
 
@@ -217,6 +224,9 @@ Route103_Pokemart_Daisy:
 
 Route103_Text_DaisyShop:
 	.string "{JPN}いい 香りの においぶくろを\n売ってるよ 買っていく?$"
+
+Route103_Text_DaisyShopGuide:
+	.string "{JPN}においぶくろも 売ってるよ\n買いたいときは 声を かけてね$"
 
 Route103_EventScript_Amy::
 	trainerbattle_double TRAINER_AMY_AND_LIV_1, Route103_Text_AmyIntro, Route103_Text_AmyDefeated, Route103_Text_AmyNotEnoughPokemon, Route102_EventScript_AmyRegisterMatchCallAfterBattle

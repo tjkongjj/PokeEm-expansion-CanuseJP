@@ -61,13 +61,20 @@ Route112_EventScript_Hiker::
 	end
 
 Route112_EventScript_Brice::
-	trainerbattle_single TRAINER_BRICE, Route112_Text_BriceIntro, Route112_Text_BriceDefeat
+	trainerbattle_single TRAINER_BRICE, Route112_Text_BriceIntro, Route112_Text_BriceDefeat, Route112_EventScript_BriceShopGuide
 	msgbox Route112_Text_BricePostBattle, MSGBOX_AUTOCLOSE
 	lock
 	faceplayer
 	msgbox Route112_Text_BriceShop, MSGBOX_DEFAULT
 	pokemart Route112_Pokemart_Brice
 	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
+	end
+
+@ Runs right after the first victory only: announce the shop, no mart yet.
+@ The mart itself opens from the fall-through above when talked to again.
+Route112_EventScript_BriceShopGuide::
+	msgbox Route112_Text_BriceShopGuide, MSGBOX_DEFAULT
 	release
 	end
 
@@ -79,6 +86,9 @@ Route112_Pokemart_Brice:
 
 Route112_Text_BriceShop:
 	.string "{JPN}山で 見つけた ヨロイを\n売ってるよ 買っていく?$"
+
+Route112_Text_BriceShopGuide:
+	.string "{JPN}ヨロイも 売ってやるぞ\n買いたいときは 声を かけてくれ$"
 
 Route112_EventScript_Trent::
 	trainerbattle_single TRAINER_TRENT_1, Route112_Text_TrentIntro, Route112_Text_TrentDefeat, Route112_EventScript_RegisterTrent

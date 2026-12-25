@@ -9,17 +9,22 @@ static const u8 sInfoText_TitleContestDynamax[] = _("{JPN}ダイマックス");
 static const u8 sInfoText_TitleContestRewards[] = _("{JPN}報酬と ショップ");
 
 static const u8 sInfoText_ContestBasics1[] = _(
-    "{JPN}ハブから コンテスト会場へ。\n"
+    "{JPN}会場は ランクごとに 1つずつ。\n"
     "1匹を 選び 4人で きそいます。\n"
     "かっこよさ・うつくしさ・かわいさ・\n"
     "かしこさ・たくましさの 5部門。\n"
     "タマゴと ひんしの ポケモンは\n"
     "参加できません。");
 static const u8 sInfoText_ContestBasics2[] = _(
-    "{JPN}ノーマル / スーパー / ハイパー /\n"
-    "マスターの 4ランクが あります。\n"
-    "その 部門で 優勝すると\n"
-    "次の ランクに 進めます。\n"
+    "{JPN}ランクは 5つ。 その 部門で\n"
+    "優勝すると 次の ランクに 進めます。\n"
+    "ビギナーは シダケタウン。\n"
+    "ノーマルは ハジツゲタウン。\n"
+    "スーパーは カイナシティ。\n"
+    "ハイパーは ミナモシティ。");
+static const u8 sInfoText_ContestBasics4[] = _(
+    "{JPN}マスターは バトルフロンティアの\n"
+    "西の 会場です。\n"
     "アピールは 5回。 はじめの 審査と\n"
     "アピールの 合計で 順位が 決まる。");
 static const u8 sInfoText_ContestBasics3[] = _(
@@ -159,7 +164,7 @@ static const u8 sInfoText_ContestRewards3[] = _(
     "BPが たりない ときは 交換できません。\n"
     "その ときに BPは 減りません。");
 
-static const u8 *const sInfoViewerPages_ContestBasics[] = {sInfoText_ContestBasics1, sInfoText_ContestBasics2, sInfoText_ContestBasics3};
+static const u8 *const sInfoViewerPages_ContestBasics[] = {sInfoText_ContestBasics1, sInfoText_ContestBasics2, sInfoText_ContestBasics4, sInfoText_ContestBasics3};
 static const u8 *const sInfoViewerPages_ContestPreparation[] = {sInfoText_ContestPreparation1, sInfoText_ContestPreparation2, sInfoText_ContestPreparation3};
 static const u8 *const sInfoViewerPages_ContestSelection[] = {sInfoText_ContestSelection1, sInfoText_ContestSelection2};
 static const u8 *const sInfoViewerPages_ContestMega[] = {sInfoText_ContestMega1, sInfoText_ContestMega2};

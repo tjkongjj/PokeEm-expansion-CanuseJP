@@ -254,3 +254,19 @@ bool8 FlagGet(u16 id)
 
     return TRUE;
 }
+
+// Some hidden items are gated behind game progress. While the gate is
+// closed the item must be completely invisible: the Itemfinder does not
+// react to it and interacting with its tile does nothing.
+bool8 IsHiddenItemAvailable(u16 flagId)
+{
+    switch (flagId)
+    {
+    case FLAG_HIDDEN_ITEM_MEGA_SALAMENCITE:
+    case FLAG_HIDDEN_ITEM_MEGA_GARCHOMPITE:
+        // Mega Stones that only appear after entering the Hall of Fame.
+        return FlagGet(FLAG_SYS_GAME_CLEAR);
+    default:
+        return TRUE;
+    }
+}

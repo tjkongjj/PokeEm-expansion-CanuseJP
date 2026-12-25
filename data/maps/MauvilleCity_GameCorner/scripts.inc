@@ -461,11 +461,18 @@ MauvilleCity_GameCorner_EventScript_CheckScraftinite::
 
 MauvilleCity_GameCorner_EventScript_NotEnoughCoinsScraftinite::
 	msgbox MauvilleCity_GameCorner_Text_NotEnoughCoinsScraftinite, MSGBOX_DEFAULT
-	release
-	end
+	goto MauvilleCity_GameCorner_EventScript_PikachuHint
 
 MauvilleCity_GameCorner_EventScript_GentlemanNormal::
 	msgbox MauvilleCity_GameCorner_Text_RouletteOnlyLuck, MSGBOX_DEFAULT
+	goto MauvilleCity_GameCorner_EventScript_PikachuHint
+
+@ Reached after the gentleman's normal conversation when the player did
+@ not show him a Pikachu: append the Pikanium Z hint (skipped once given).
+MauvilleCity_GameCorner_EventScript_PikachuHint::
+	goto_if_set FLAG_RECEIVED_PIKANIUM_Z, MauvilleCity_GameCorner_EventScript_PikachuHintEnd
+	msgbox MauvilleCity_GameCorner_Text_PikachuHint, MSGBOX_DEFAULT
+MauvilleCity_GameCorner_EventScript_PikachuHintEnd::
 	release
 	end
 
@@ -823,6 +830,9 @@ MauvilleCity_GameCorner_Text_CantPlayWithNoCoinCase:
 
 MauvilleCity_GameCorner_Text_GivePikaniumZ:
 	.string "{JPN}おお! その ピカチュウ\nいい 顔を しているね\pキミに これを 授けよう\nピカチュウZ だよ$"
+
+MauvilleCity_GameCorner_Text_PikachuHint:
+	.string "{JPN}ピカチュウを 見せて くれたら\n特別な 持ち物を あげるよ$"
 
 MauvilleCity_GameCorner_Text_OfferScraftinite:
 	.string "{JPN}景品には ないけどね\nズルズキナイトを 持っているんだ\pコイン 3000枚と\n交換 しないかい?$"

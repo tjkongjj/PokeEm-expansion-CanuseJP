@@ -427,6 +427,7 @@ MauvilleCity_Movement_ScottExitEast:
 MauvilleCity_EventScript_Wattson::
 	lock
 	faceplayer
+	setvar VAR_TEMP_9, 0
 	goto_if_unset FLAG_BADGE03_GET, MauvilleCity_EventScript_WattsonOriginal
 	goto_if_unset FLAG_RECEIVED_ELECTRIUM_Z, MauvilleCity_EventScript_GiveElectriumZ
 	goto_if_unset FLAG_RECEIVED_ALORAICHIUM_Z, MauvilleCity_EventScript_CheckAloraichiumZ
@@ -441,13 +442,11 @@ MauvilleCity_EventScript_WattsonOriginal::
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	setflag FLAG_GOT_BASEMENT_KEY_FROM_WATTSON
 	msgbox MauvilleCity_Text_WattsonWontBeChallenge, MSGBOX_DEFAULT
-	release
-	end
+	goto MauvilleCity_EventScript_WattsonOriginalEnd
 
 MauvilleCity_EventScript_BegunNewMauville::
 	msgbox MauvilleCity_Text_WattsonWontBeChallenge, MSGBOX_DEFAULT
-	release
-	end
+	goto MauvilleCity_EventScript_WattsonOriginalEnd
 
 MauvilleCity_EventScript_CompletedNewMauville::
 	msgbox MauvilleCity_Text_WattsonThanksTakeTM, MSGBOX_DEFAULT
@@ -455,11 +454,23 @@ MauvilleCity_EventScript_CompletedNewMauville::
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	setflag FLAG_GOT_TM_THUNDERBOLT_FROM_WATTSON
 	msgbox MauvilleCity_Text_WattsonYoungTakeCharge, MSGBOX_DEFAULT
-	release
-	end
+	goto MauvilleCity_EventScript_WattsonOriginalEnd
 
 MauvilleCity_EventScript_ReceivedThunderbolt::
 	msgbox MauvilleCity_Text_WattsonYoungTakeCharge, MSGBOX_DEFAULT
+	goto MauvilleCity_EventScript_WattsonOriginalEnd
+
+@ Entered from CheckAloraichiumZ when the player has no Alolan Raichu:
+@ run the normal Wattson conversation, then append the Aloraichium Z hint.
+MauvilleCity_EventScript_WattsonOriginalHint::
+	setvar VAR_TEMP_9, 1
+	goto MauvilleCity_EventScript_WattsonOriginal
+
+MauvilleCity_EventScript_WattsonOriginalEnd::
+	goto_if_ne VAR_TEMP_9, 1, MauvilleCity_EventScript_WattsonRelease
+	setvar VAR_TEMP_9, 0
+	msgbox MauvilleCity_Text_WattsonAlolaHint, MSGBOX_DEFAULT
+MauvilleCity_EventScript_WattsonRelease::
 	release
 	end
 
@@ -701,7 +712,7 @@ MauvilleCity_EventScript_GiveElectriumZ::
 MauvilleCity_EventScript_CheckAloraichiumZ::
 	setvar VAR_0x8004, SPECIES_RAICHU_ALOLA
 	special DoesPlayerPartyContainSpecies
-	goto_if_eq VAR_RESULT, FALSE, MauvilleCity_EventScript_WattsonOriginal
+	goto_if_eq VAR_RESULT, FALSE, MauvilleCity_EventScript_WattsonOriginalHint
 	msgbox MauvilleCity_Text_GiveAloraichiumZ, MSGBOX_DEFAULT
 	giveitem ITEM_ALORAICHIUM_Z
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
@@ -714,3 +725,6 @@ MauvilleCity_Text_GiveElectriumZ:
 
 MauvilleCity_Text_GiveAloraichiumZ:
 	.string "{JPN}テッセン『おお アローラの\nライチュウじゃ ないか!\pならば キミに\nアロライZを 授けよう$"
+
+MauvilleCity_Text_WattsonAlolaHint:
+	.string "{JPN}テッセン『おお そうじゃ!\nアローラの ライチュウを\p見せて くれたら 特別な\n持ち物を 授けようぞ!$"

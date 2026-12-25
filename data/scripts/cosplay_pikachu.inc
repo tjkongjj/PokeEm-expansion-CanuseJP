@@ -1,11 +1,30 @@
 Cosplay_EventScript_Stylist::
 	lock
 	faceplayer
-	@ Cosplay Pikachu claims are handed out here: entering a Verdanturf
-	@ contest earns one claim, and each Verdanturf (Beginner) win earns one
-	@ more (counts kept in game stats, checked by Special_CosplayCanClaim).
+	@ Verdanturf stylist only: Cosplay Pikachu claims are handed out here.
+	@ Entering a Verdanturf contest earns one claim, and each Verdanturf
+	@ (Beginner) win earns one more (counts kept in game stats, checked by
+	@ Special_CosplayCanClaim). The stylists in the other lobbies only do
+	@ costume changes (see Cosplay_EventScript_StylistOtherVenue below).
 	specialvar VAR_RESULT, Special_CosplayCanClaim
 	goto_if_eq VAR_RESULT, TRUE, Cosplay_EventScript_ClaimOffer
+	goto Cosplay_EventScript_AskCostume
+	end
+
+@ Stylist in every lobby except Verdanturf: costume changes only. Claims
+@ are handed out by the Verdanturf stylist, so when the player has an
+@ unclaimed Cosplay Pikachu waiting, point them to Verdanturf first and
+@ then fall through to the usual costume prompt.
+Cosplay_EventScript_StylistOtherVenue::
+	lock
+	faceplayer
+	specialvar VAR_RESULT, Special_CosplayCanClaim
+	goto_if_eq VAR_RESULT, TRUE, Cosplay_EventScript_ClaimGuidance
+	goto Cosplay_EventScript_AskCostume
+	end
+
+Cosplay_EventScript_ClaimGuidance::
+	msgbox Cosplay_Text_ClaimAtVerdanturf, MSGBOX_DEFAULT
 	goto Cosplay_EventScript_AskCostume
 	end
 
@@ -180,6 +199,9 @@ Cosplay_Movement_StylistReturn:
 Cosplay_Text_ClaimOffer:
 	.string "{JPN}あら コンテストの 記念の\nお着替えピカチュウが 届いてるわ\p受け取って いく？$"
 
+Cosplay_Text_ClaimAtVerdanturf:
+	.string "{JPN}あら お着替えピカチュウが\n届いてるみたいね\p受け取りは シダケの 会場よ\nシダケの スタイリストに 声を かけてね$"
+
 Cosplay_Text_ClaimNoRoom:
 	.string "{JPN}あら 手持ちも ボックスも\nいっぱいで 渡せなかったわ\p空きを 作って また\n声を かけてね$"
 
@@ -214,4 +236,4 @@ Cosplay_Text_IntroDeclined:
 	.string "{JPN}そう なら 気が 向いたら\n声を かけてね\pわたしは 向こうに いるから\nいつでも 渡せるわ$"
 
 Cosplay_Text_IntroClosing:
-	.string "{JPN}その子の 衣装チェンジも\nわたしに おまかせね$"
+	.string "{JPN}その子の 衣装チェンジも\nわたしに おまかせね\pビギナーランクで 優勝するたび\n新しい子を 預かるから\p受け取りは いつでも\nわたしに 声を かけてね$"

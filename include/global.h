@@ -691,7 +691,9 @@ struct SaveBlock2
     u16 questDataInitMarker; // set once the two arrays above hold valid data (see src/quests.c)
     u8 stoneCaseFlags[12];   // Mega Stone ownership bits (see src/stone_case.c)
     u8 crystalCaseFlags[5];  // Z-Crystal ownership bits (see src/stone_case.c)
-}; // sizeof=0xF48
+    u8 stoneCaseFoundFlags[12];   // Mega Stones ever obtained; never cleared (see src/stone_case.c)
+    u8 crystalCaseFoundFlags[5];  // Z-Crystals ever obtained; never cleared (see src/stone_case.c)
+}; // sizeof was 0xF48 before the found flags; +17 bytes stays within SECTOR_DATA_SIZE (assert in src/save.c)
 
 extern struct SaveBlock2 *gSaveBlock2Ptr;
 

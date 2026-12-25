@@ -42,6 +42,9 @@ FarawayIsland_Entrance_EventScript_SailorNormal::
 
 FarawayIsland_Entrance_EventScript_AsYouLike::
 	msgbox EventTicket_Text_AsYouLike, MSGBOX_DEFAULT
+	goto_if_set FLAG_RECEIVED_MEWNIUM_Z, FarawayIsland_Entrance_EventScript_AsYouLikeEnd
+	msgbox FarawayIsland_Entrance_Text_MewHint, MSGBOX_DEFAULT
+FarawayIsland_Entrance_EventScript_AsYouLikeEnd::
 	release
 	end
 
@@ -60,3 +63,6 @@ FarawayIsland_Entrance_EventScript_GiveMewniumZ::
 
 FarawayIsland_Entrance_Text_GiveMewniumZ:
 	.string "{JPN}まさか ミュウを\n連れて いるのか!?\pキミに これを 授けよう\nミュウZ だ$"
+
+FarawayIsland_Entrance_Text_MewHint:
+	.string "{JPN}ミュウを 見せて くれたら\n特別な 持ち物を あげるぜ$"

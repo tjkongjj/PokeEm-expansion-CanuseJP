@@ -128,13 +128,20 @@ Route121_EventScript_RematchJessica::
 	end
 
 Route121_EventScript_Cale::
-	trainerbattle_single TRAINER_CALE, Route121_Text_CaleIntro, Route121_Text_CaleDefeat
+	trainerbattle_single TRAINER_CALE, Route121_Text_CaleIntro, Route121_Text_CaleDefeat, Route121_EventScript_CaleShopGuide
 	msgbox Route121_Text_CalePostBattle, MSGBOX_AUTOCLOSE
 	lock
 	faceplayer
 	msgbox Route121_Text_CaleShop, MSGBOX_DEFAULT
 	pokemart Route121_Pokemart_Cale
 	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
+	end
+
+@ Runs right after the first victory only: announce the shop, no mart yet.
+@ The mart itself opens from the fall-through above when talked to again.
+Route121_EventScript_CaleShopGuide::
+	msgbox Route121_Text_CaleShopGuide, MSGBOX_DEFAULT
 	release
 	end
 
@@ -146,14 +153,24 @@ Route121_Pokemart_Cale:
 Route121_Text_CaleShop:
 	.string "{JPN}ストライクが 進化する 石を\n売ってるよ 買っていく?$"
 
+Route121_Text_CaleShopGuide:
+	.string "{JPN}くろのきせきも 売ってるよ\n買いたいときは 声を かけてね$"
+
 Route121_EventScript_Myles::
-	trainerbattle_single TRAINER_MYLES, Route121_Text_MylesIntro, Route121_Text_MylesDefeat
+	trainerbattle_single TRAINER_MYLES, Route121_Text_MylesIntro, Route121_Text_MylesDefeat, Route121_EventScript_MylesShopGuide
 	msgbox Route121_Text_MylesPostBattle, MSGBOX_AUTOCLOSE
 	lock
 	faceplayer
 	msgbox Route121_Text_MylesShop, MSGBOX_DEFAULT
 	pokemart Route121_Pokemart_Myles
 	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
+	end
+
+@ Runs right after the first victory only: announce the shop, no mart yet.
+@ The mart itself opens from the fall-through above when talked to again.
+Route121_EventScript_MylesShopGuide::
+	msgbox Route121_Text_MylesShopGuide, MSGBOX_DEFAULT
 	release
 	end
 
@@ -164,6 +181,9 @@ Route121_Pokemart_Myles:
 
 Route121_Text_MylesShop:
 	.string "{JPN}泥炭の かたまりを\n売ってるよ 買っていく?$"
+
+Route121_Text_MylesShopGuide:
+	.string "{JPN}ピートブロックも 売ってるよ\n買いたいときは 声を かけてね$"
 
 Route121_EventScript_Pat::
 	trainerbattle_single TRAINER_PAT, Route121_Text_PatIntro, Route121_Text_PatDefeat

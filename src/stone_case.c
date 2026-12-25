@@ -13,6 +13,7 @@
 #include "palette.h"
 #include "party_menu.h"
 #include "pokemon.h"
+#include "pokemon_storage_system.h"
 #include "scanline_effect.h"
 #include "sound.h"
 #include "string_util.h"
@@ -50,6 +51,20 @@ static u8 *StoneCase_GetFlags(u8 caseKind)
         return gSaveBlock2Ptr->stoneCaseFlags;
     return gSaveBlock2Ptr->crystalCaseFlags;
 }
+
+// "Found" bits: set the first time a kind is obtained and never cleared, so
+// the found count on the case screen does not drop when a stone is taken
+// out of the case and given to a Pokemon.
+static u8 *StoneCase_GetFoundFlags(u8 caseKind)
+{
+    if (caseKind == STONE_CASE_MEGA)
+        return gSaveBlock2Ptr->stoneCaseFoundFlags;
+    return gSaveBlock2Ptr->crystalCaseFoundFlags;
+}
+
+static void StoneCase_SetFound(enum Item item);
+static bool32 StoneCase_HasFoundItem(u8 caseKind, s32 index);
+static u16 StoneCase_GetFoundCount(u8 caseKind);
 
 static s32 StoneCase_FindIndex(u8 caseKind, enum Item item)
 {
@@ -111,9 +126,77 @@ void StoneCase_SetOwned(enum Item item, bool32 owned)
         return;
     flags = StoneCase_GetFlags(caseKind);
     if (owned)
+    {
         flags[index / 8] |= (1 << (index % 8));
+        StoneCase_SetFound(item);
+    }
     else
         flags[index / 8] &= ~(1 << (index % 8));
+}
+
+static void StoneCase_SetFound(enum Item item)
+{
+    u8 caseKind;
+    s32 index;
+
+    if (!StoneCase_IsCaseItem(item, &caseKind))
+        return;
+    index = StoneCase_FindIndex(caseKind, item);
+    if (index < 0)
+        return;
+    StoneCase_GetFoundFlags(caseKind)[index / 8] |= (1 << (index % 8));
+}
+
+static bool32 StoneCase_HasFoundItem(u8 caseKind, s32 index)
+{
+    return (StoneCase_GetFoundFlags(caseKind)[index / 8] >> (index % 8)) & 1;
+}
+
+static u16 StoneCase_GetFoundCount(u8 caseKind)
+{
+    u16 count, i, found = 0;
+
+    StoneCase_GetTable(caseKind, &count);
+    for (i = 0; i < count; i++)
+    {
+        if (StoneCase_HasFoundItem(caseKind, i))
+            found++;
+    }
+    return found;
+}
+
+// Self-heal for saves from before the found bits existed: mark every kind
+// that currently exists anywhere (in its case, the bag, PC item storage, or
+// held by a party / boxed Pokemon) as found.
+static void StoneCase_RefreshFoundFlags(void)
+{
+    u8 caseKind, slot, box, pos;
+    u16 count, i;
+    const enum Item *table;
+
+    for (slot = 0; slot < PARTY_SIZE; slot++)
+        StoneCase_SetFound((enum Item)GetMonData(&gParties[B_TRAINER_PLAYER][slot], MON_DATA_HELD_ITEM));
+    for (box = 0; box < TOTAL_BOXES_COUNT; box++)
+    {
+        for (pos = 0; pos < IN_BOX_COUNT; pos++)
+        {
+            struct BoxPokemon *boxMon = &gPokemonStoragePtr->boxes[box][pos];
+
+            if (GetBoxMonData(boxMon, MON_DATA_SPECIES) != SPECIES_NONE)
+                StoneCase_SetFound((enum Item)GetBoxMonData(boxMon, MON_DATA_HELD_ITEM));
+        }
+    }
+    for (caseKind = 0; caseKind < 2; caseKind++)
+    {
+        table = StoneCase_GetTable(caseKind, &count);
+        for (i = 0; i < count; i++)
+        {
+            if (StoneCase_OwnsItem(table[i])
+                || CheckBagHasItem(table[i], 1)
+                || CheckPCHasItem(table[i], 1))
+                StoneCase_SetFound(table[i]);
+        }
+    }
 }
 
 // Called from AddBagItem: if the matching case is owned and this kind is not
@@ -137,6 +220,8 @@ bool32 StoneCase_TryDeposit(enum Item item)
 void StoneCase_CollectFromInventories(void)
 {
     u8 caseKind;
+
+    StoneCase_RefreshFoundFlags();
 
     for (caseKind = 0; caseKind < 2; caseKind++)
     {
@@ -463,10 +548,21 @@ static void StoneCase_VBlankCB(void)
     TransferPlttBuffer();
 }
 
+static const u8 sText_FoundCount[] = _("{JPN}{STR_VAR_1}/{STR_VAR_2}");
+
 static void StoneCase_PrintHeader(void)
 {
+    u16 total;
+    s32 countX;
+
     FillWindowPixelBuffer(WIN_HEADER, PIXEL_FILL(0));
     AddTextPrinterParameterized4(WIN_HEADER, FONT_NORMAL, 12, 2, 0, 0, sHeaderColors, TEXT_SKIP_DRAW, GetItemName(StoneCase_GetCaseItem(sState->caseKind)));
+    StoneCase_GetTable(sState->caseKind, &total);
+    ConvertIntToDecimalStringN(gStringVar1, StoneCase_GetFoundCount(sState->caseKind), STR_CONV_MODE_LEFT_ALIGN, 3);
+    ConvertIntToDecimalStringN(gStringVar2, total, STR_CONV_MODE_LEFT_ALIGN, 3);
+    StringExpandPlaceholders(gStringVar4, sText_FoundCount);
+    countX = 228 - GetStringWidth(FONT_NORMAL, gStringVar4, 0);
+    AddTextPrinterParameterized4(WIN_HEADER, FONT_NORMAL, countX, 2, 0, 0, sHeaderColors, TEXT_SKIP_DRAW, gStringVar4);
     PutWindowTilemap(WIN_HEADER);
     CopyWindowToVram(WIN_HEADER, COPYWIN_FULL);
 }

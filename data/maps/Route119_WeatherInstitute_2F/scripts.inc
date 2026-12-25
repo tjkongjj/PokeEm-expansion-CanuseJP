@@ -6,7 +6,18 @@ Route119_WeatherInstitute_2F_OnTransition:
 	call_if_eq VAR_WEATHER_INSTITUTE_STATE, 0, Route119_WeatherInstitute_2F_EventScript_SetScientistPosAquaHere
 	call_if_eq VAR_WEATHER_INSTITUTE_STATE, 1, Route119_WeatherInstitute_2F_EventScript_SetScientistPosAquaGone
 	call_if_set FLAG_SYS_GAME_CLEAR, Route119_WeatherInstitute_2F_EventScript_SetScientistPosGameClear
+	call_if_unset FLAG_SYS_GAME_CLEAR, Route119_WeatherInstitute_2F_EventScript_HideCastformGiver
+	call_if_set FLAG_SYS_GAME_CLEAR, Route119_WeatherInstitute_2F_EventScript_ShowCastformGiver
 	end
+
+@ The additional Castform giver only appears after the Hall of Fame.
+Route119_WeatherInstitute_2F_EventScript_HideCastformGiver::
+	removeobject LOCALID_WEATHER_INSTITUTE_2F_CASTFORM_GIVER
+	return
+
+Route119_WeatherInstitute_2F_EventScript_ShowCastformGiver::
+	addobject LOCALID_WEATHER_INSTITUTE_2F_CASTFORM_GIVER
+	return
 
 Route119_WeatherInstitute_2F_EventScript_SetScientistPosAquaHere::
 	setobjectxyperm LOCALID_WEATHER_INSTITUTE_2F_SCIENTIST, 1, 6
@@ -137,8 +148,16 @@ Route119_WeatherInstitute_2F_Text_GiveFlyiniumZ:
 	.string "{JPN}研究所を 守ってくれた\nお礼に ヒコウZも どうぞ$"
 
 
+@ Post-Hall-of-Fame Castform giver: repeatedly offers another Castform.
+@ Declining the offer simply ends the conversation.
+Route119_WeatherInstitute_2F_EventScript_CastformGiver::
+	lock
+	faceplayer
+	goto Route119_WeatherInstitute_2F_EventScript_OfferCastformAgain
+	end
+
 Route119_WeatherInstitute_2F_EventScript_ScientistMentionWeather::
-	goto_if_set FLAG_SYS_GAME_CLEAR, Route119_WeatherInstitute_2F_EventScript_OfferCastformAgain
+	goto_if_set FLAG_SYS_GAME_CLEAR, Route119_WeatherInstitute_2F_EventScript_TryStartAbnormalWeather
 	msgbox Route119_WeatherInstitute_2F_Text_ChangingWeatherRidiculous, MSGBOX_DEFAULT
 	release
 	end
@@ -146,7 +165,7 @@ Route119_WeatherInstitute_2F_EventScript_ScientistMentionWeather::
 Route119_WeatherInstitute_2F_EventScript_OfferCastformAgain::
 	msgbox Route119_WeatherInstitute_2F_Text_OfferCastformAgain, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, Route119_WeatherInstitute_2F_EventScript_ReceiveCastformAgain
-	goto Route119_WeatherInstitute_2F_EventScript_TryStartAbnormalWeather
+	release
 	end
 
 Route119_WeatherInstitute_2F_EventScript_ReceiveCastformAgain::

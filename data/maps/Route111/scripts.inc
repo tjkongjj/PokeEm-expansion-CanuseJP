@@ -421,13 +421,20 @@ Route111_EventScript_Drew::
 	end
 
 Route111_EventScript_Heidi::
-	trainerbattle_single TRAINER_HEIDI, Route111_Text_HeidiIntro, Route111_Text_HeidiDefeat
+	trainerbattle_single TRAINER_HEIDI, Route111_Text_HeidiIntro, Route111_Text_HeidiDefeat, Route111_EventScript_HeidiShopGuide
 	msgbox Route111_Text_HeidiPostBattle, MSGBOX_AUTOCLOSE
 	lock
 	faceplayer
 	msgbox Route111_Text_HeidiShop, MSGBOX_DEFAULT
 	pokemart Route111_Pokemart_Heidi
 	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
+	end
+
+@ Runs right after the first victory only: announce the shop, no mart yet.
+@ The mart itself opens from the fall-through above when talked to again.
+Route111_EventScript_HeidiShopGuide::
+	msgbox Route111_Text_HeidiShopGuide, MSGBOX_DEFAULT
 	release
 	end
 
@@ -438,6 +445,9 @@ Route111_Pokemart_Heidi:
 
 Route111_Text_HeidiShop:
 	.string "{JPN}甘い ホイップポップを\n売ってるよ 買っていく?$"
+
+Route111_Text_HeidiShopGuide:
+	.string "{JPN}ホイップポップも 売ってるよ\n買いたいときは 声を かけてね$"
 
 Route111_EventScript_Beau::
 	trainerbattle_single TRAINER_BEAU, Route111_Text_BeauIntro, Route111_Text_BeauDefeat
@@ -572,6 +582,9 @@ Route111_Pokemart_Bryan:
 Route111_Text_BryanShop:
 	.string "{JPN}遺跡で 見つけた プロテクターを\n売ってるよ 買っていく?$"
 
+Route111_Text_BryanShopGuide:
+	.string "{JPN}プロテクターも 売ってるよ\n買いたいときは 声を かけてくれ$"
+
 Route111_EventScript_BryanGiveGroundiumZTalk::
 	lock
 	faceplayer
@@ -582,6 +595,7 @@ Route111_EventScript_BryanGiveGroundiumZ::
 	giveitem ITEM_GROUNDIUM_Z
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	setflag FLAG_RECEIVED_GROUNDIUM_Z
+	msgbox Route111_Text_BryanShopGuide, MSGBOX_DEFAULT
 	release
 	end
 
@@ -716,19 +730,7 @@ Route111_EventScript_RaidDen::
 	setvar VAR_0x8004, 13
 	goto Common_EventScript_RaidDen
 
-@ Mega Stone hidden placement (2026-12-22): post-Hall-of-Fame gate, so this
-@ is a sign-type bg_event + script instead of a hidden_item.
-Route111_EventScript_Garchompite::
-	goto_if_set FLAG_HIDDEN_ITEM_MEGA_GARCHOMPITE, Route111_EventScript_GarchompiteEnd
-	goto_if_unset FLAG_SYS_GAME_CLEAR, Route111_EventScript_GarchompiteEnd
-	lock
-	msgbox Route111_Text_Garchompite, MSGBOX_DEFAULT
-	giveitem ITEM_GARCHOMPITE
-	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	setflag FLAG_HIDDEN_ITEM_MEGA_GARCHOMPITE
-	release
-Route111_EventScript_GarchompiteEnd::
-	end
-
-Route111_Text_Garchompite:
-	.string "{JPN}砂の 中に 何か\n光るものが ある!$"
+@ Mega Stone hidden placement (2026-12-22): a hidden_item bg_event so the
+@ Itemfinder reacts to it. The post-Hall-of-Fame gate is handled in code
+@ (IsHiddenItemAvailable): before game clear it neither reacts to the
+@ Itemfinder nor can be picked up.

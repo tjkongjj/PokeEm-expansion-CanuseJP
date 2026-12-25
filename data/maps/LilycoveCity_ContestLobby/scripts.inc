@@ -592,17 +592,29 @@ LilycoveCity_ContestLobby_EventScript_FatMan::
 	setvar VAR_0x8004, SPECIES_ALTARIA
 	specialvar VAR_RESULT, DoesPlayerPartyContainSpecies
 	goto_if_eq VAR_RESULT, TRUE, LilycoveCity_ContestLobby_EventScript_GiveAltarianite
+	goto LilycoveCity_ContestLobby_EventScript_FatManHint
 
 LilycoveCity_ContestLobby_EventScript_FatManNormal::
 	msgbox LilycoveCity_ContestLobby_Text_ToughContestIsExtreme, MSGBOX_DEFAULT
 	release
 	end
 
+@ Hyper venue only: after his usual lines, the collector hints that
+@ showing him an Altaria earns a special item.
+LilycoveCity_ContestLobby_EventScript_FatManHint::
+	msgbox LilycoveCity_ContestLobby_Text_ToughContestIsExtreme, MSGBOX_DEFAULT
+	msgbox LilycoveCity_ContestLobby_Text_AltariaHint, MSGBOX_DEFAULT
+	release
+	end
+
 @ Frontier (Master) venue only: the Altarianite collector hands out
 @ the stone at the Lilycove (Hyper) venue, so the Frontier fat man
 @ keeps just his usual contest lines and never gives the stone here.
+@ He points the player to his collector partner at the Lilycove venue
+@ so he is not mistaken for the one who hands it out.
 LilycoveCity_ContestLobby_EventScript_FatManFrontier::
 	msgbox LilycoveCity_ContestLobby_Text_ToughContestIsExtreme, MSGBOX_NPC
+	msgbox LilycoveCity_ContestLobby_Text_CollectorPartner, MSGBOX_NPC
 	end
 
 LilycoveCity_ContestLobby_EventScript_GiveAltarianite::
@@ -1165,3 +1177,9 @@ LilycoveCity_ContestLobby_Text_MadePokeblocksWithFamily:
 
 LilycoveCity_ContestLobby_Text_GiveAltarianite:
 	.string "{JPN}おお! チルタリスだ!\nコレクターとして 見逃せない\pお礼に これを あげよう\nチルタリスナイトだ$"
+
+LilycoveCity_ContestLobby_Text_AltariaHint:
+	.string "{JPN}チルタリスを 連れて きたら\n特別な 持ち物を あげるぜ!$"
+
+LilycoveCity_ContestLobby_Text_CollectorPartner:
+	.string "{JPN}チルタリスを 集めてる 相方は\nミナモの コンテスト会場に いるぜ!$"

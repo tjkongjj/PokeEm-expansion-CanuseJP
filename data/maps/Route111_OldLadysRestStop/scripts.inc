@@ -37,6 +37,9 @@ Route111_OldLadysRestStop_EventScript_Rest::
 
 Route111_OldLadysRestStop_EventScript_DeclineRest::
 	msgbox Route111_OldLadysRestStop_Text_DontNeedToBeShy, MSGBOX_DEFAULT
+	goto_if_set FLAG_RECEIVED_LYCANIUM_Z, Route111_OldLadysRestStop_EventScript_DeclineRestEnd
+	msgbox Route111_OldLadysRestStop_Text_LycanrocHint, MSGBOX_DEFAULT
+Route111_OldLadysRestStop_EventScript_DeclineRestEnd::
 	release
 	end
 
@@ -69,3 +72,6 @@ Route111_OldLadysRestStop_EventScript_GiveLycaniumZ::
 
 Route111_OldLadysRestStop_Text_GiveLycaniumZ:
 	.string "{JPN}あらあら ルガルガンかね\n元気そうで なによりだよ\pキミに これを 授けよう\nルガルガンZ だよ$"
+
+Route111_OldLadysRestStop_Text_LycanrocHint:
+	.string "{JPN}そうだ ルガルガンを\n連れて きたら\p特別な 持ち物を\nあげるからね$"

@@ -15,11 +15,18 @@ MtPyre_1F_EventScript_CleanseTagNormal::
 	giveitem ITEM_CLEANSE_TAG
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	setflag FLAG_RECEIVED_CLEANSE_TAG
-	release
-	end
+	goto MtPyre_1F_EventScript_CleanseTagHint
 
 MtPyre_1F_EventScript_ReceivedCleanseTag::
 	msgbox MtPyre_1F_Text_ExplainCleanseTag, MSGBOX_DEFAULT
+	goto MtPyre_1F_EventScript_CleanseTagHint
+
+@ Reached after the woman's normal conversation: append the Mimikium Z
+@ hint when the player has not shown her a Mimikyu yet.
+MtPyre_1F_EventScript_CleanseTagHint::
+	goto_if_set FLAG_RECEIVED_MIMIKIUM_Z, MtPyre_1F_EventScript_CleanseTagEnd
+	msgbox MtPyre_1F_Text_MimikyuHint, MSGBOX_DEFAULT
+MtPyre_1F_EventScript_CleanseTagEnd::
 	release
 	end
 
@@ -61,3 +68,6 @@ MtPyre_1F_EventScript_GiveMimikiumZ::
 
 MtPyre_1F_Text_GiveMimikiumZ:
 	.string "{JPN}おや ミミッキュを\n連れて おるのか\pキミに これを 授けよう\nミミッキュZ じゃ$"
+
+MtPyre_1F_Text_MimikyuHint:
+	.string "{JPN}ミミッキュを 連れて おったら\n特別な ものを 授けようぞ$"

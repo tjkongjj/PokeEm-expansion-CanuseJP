@@ -162,13 +162,20 @@ Route110_EventScript_PlayerRidingAcroBike::
 	end
 
 Route110_EventScript_Edward::
-	trainerbattle_single TRAINER_EDWARD, Route110_Text_EdwardIntro, Route110_Text_EdwardDefeated
+	trainerbattle_single TRAINER_EDWARD, Route110_Text_EdwardIntro, Route110_Text_EdwardDefeated, Route110_EventScript_EdwardShopGuide
 	msgbox Route110_Text_EdwardPostBattle, MSGBOX_AUTOCLOSE
 	lock
 	faceplayer
 	msgbox Route110_Text_EdwardShop, MSGBOX_DEFAULT
 	pokemart Route110_Pokemart_Edward
 	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
+	end
+
+@ Runs right after the first victory only: announce the shop, no mart yet.
+@ The mart itself opens from the fall-through above when talked to again.
+Route110_EventScript_EdwardShopGuide::
+	msgbox Route110_Text_EdwardShopGuide, MSGBOX_DEFAULT
 	release
 	end
 
@@ -180,14 +187,24 @@ Route110_Pokemart_Edward:
 Route110_Text_EdwardShop:
 	.string "{JPN}ポリゴン用の アップグレードを\n売ってるよ 買っていく?$"
 
+Route110_Text_EdwardShopGuide:
+	.string "{JPN}アップグレードも 売ってるよ\n買いたいときは 声を かけてくれ$"
+
 Route110_EventScript_Jaclyn::
-	trainerbattle_single TRAINER_JACLYN, Route110_Text_JaclynIntro, Route110_Text_JaclynDefeated
+	trainerbattle_single TRAINER_JACLYN, Route110_Text_JaclynIntro, Route110_Text_JaclynDefeated, Route110_EventScript_JaclynShopGuide
 	msgbox Route110_Text_JaclynPostBattle, MSGBOX_AUTOCLOSE
 	lock
 	faceplayer
 	msgbox Route110_Text_JaclynShop, MSGBOX_DEFAULT
 	pokemart Route110_Pokemart_Jaclyn
 	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
+	end
+
+@ Runs right after the first victory only: announce the shop, no mart yet.
+@ The mart itself opens from the fall-through above when talked to again.
+Route110_EventScript_JaclynShopGuide::
+	msgbox Route110_Text_JaclynShopGuide, MSGBOX_DEFAULT
 	release
 	end
 
@@ -198,6 +215,9 @@ Route110_Pokemart_Jaclyn:
 
 Route110_Text_JaclynShop:
 	.string "{JPN}あやしいパッチを\n売ってるよ 買っていく?$"
+
+Route110_Text_JaclynShopGuide:
+	.string "{JPN}あやしいパッチも 売ってるわ\n買いたいときは 声を かけてね$"
 
 Route110_EventScript_Edwin::
 	trainerbattle_single TRAINER_EDWIN_1, Route110_Text_EdwinIntro, Route110_Text_EdwinDefeated, Route110_EventScript_EdwinRegisterMatchCallAfterBattle

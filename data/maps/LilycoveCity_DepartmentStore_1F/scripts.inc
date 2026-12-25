@@ -8,9 +8,18 @@ LilycoveCity_DepartmentStore_1F_EventScript_Greeter::
 	setvar VAR_0x8004, SPECIES_ROTOM
 	specialvar VAR_RESULT, DoesPlayerPartyContainSpecies
 	goto_if_eq VAR_RESULT, TRUE, LilycoveCity_DepartmentStore_1F_EventScript_GiveRotomCatalog
+	goto LilycoveCity_DepartmentStore_1F_EventScript_GreeterHint
 
 LilycoveCity_DepartmentStore_1F_EventScript_GreeterNormal::
 	msgbox LilycoveCity_DepartmentStore_1F_Text_WelcomeToDeptStore, MSGBOX_DEFAULT
+	release
+	end
+
+@ Until the catalog is handed over, the clerk adds a hint after her
+@ greeting: showing her a Rotom earns a special gift.
+LilycoveCity_DepartmentStore_1F_EventScript_GreeterHint::
+	msgbox LilycoveCity_DepartmentStore_1F_Text_WelcomeToDeptStore, MSGBOX_DEFAULT
+	msgbox LilycoveCity_DepartmentStore_1F_Text_RotomHint, MSGBOX_DEFAULT
 	release
 	end
 
@@ -181,6 +190,9 @@ LilycoveCity_DepartmentStore_1F_Text_WirelessCommIsFun:
 LilycoveCity_DepartmentStore_1F_Text_SpreadWordAboutWirelessComm:
 	.string "{JPN}無線 通信の 楽しさを\nたくさんの 人に 伝えたいなー$"
 
+
+LilycoveCity_DepartmentStore_1F_Text_RotomHint:
+	.string "{JPN}ロトムを お連れの お客様には\n特別な プレゼントが ございます$"
 
 LilycoveCity_DepartmentStore_1F_Text_GiveRotomCatalog:
 	.string "{JPN}あら ロトムを お連れですね\nロトムカタログを どうぞ\p家電に 入る 姿を\n選べますよ$"

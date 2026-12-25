@@ -653,6 +653,14 @@ LilycoveCity_Harbor_EventScript_CheckPrimarina::
 
 LilycoveCity_Harbor_EventScript_AlolaSailorNormal::
 	msgbox LilycoveCity_Harbor_Text_AlolaSailorNormal, MSGBOX_DEFAULT
+	goto_if_unset FLAG_RECEIVED_DECIDIUM_Z, LilycoveCity_Harbor_EventScript_AlolaSailorHint
+	goto_if_unset FLAG_RECEIVED_INCINIUM_Z, LilycoveCity_Harbor_EventScript_AlolaSailorHint
+	goto_if_unset FLAG_RECEIVED_PRIMARIUM_Z, LilycoveCity_Harbor_EventScript_AlolaSailorHint
+	release
+	end
+
+LilycoveCity_Harbor_EventScript_AlolaSailorHint::
+	msgbox LilycoveCity_Harbor_Text_AlolaSailorHint, MSGBOX_DEFAULT
 	release
 	end
 
@@ -667,3 +675,6 @@ LilycoveCity_Harbor_Text_GivePrimariumZ:
 
 LilycoveCity_Harbor_Text_AlolaSailorNormal:
 	.string "{JPN}おれは アローラ帰りの 船員さ\n向こうの ポケモンを 見せて くれよ$"
+
+LilycoveCity_Harbor_Text_AlolaSailorHint:
+	.string "{JPN}ジュナイパー ガオガエン\nアシレーヌを 見せて くれたら\p特別な 持ち物を あげるぜ$"

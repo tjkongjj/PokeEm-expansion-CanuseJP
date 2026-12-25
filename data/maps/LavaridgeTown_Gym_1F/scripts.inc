@@ -295,7 +295,11 @@ LavaridgeTown_Gym_1F_Text_ExplainOverheat:
 LavaridgeTown_Gym_1F_Text_ExplainDynamaxBand:
 	.string "あたしが 使っていた ダイマックスは\n"
 	.string "この ダイマックスバンドが あれば\l"
-	.string "あなたにも 使えるよ!$"
+	.string "あなたにも 使えるよ!\p"
+	.string "{JPN}それと バンドの 力で これからは\n"
+	.string "{JPN}各地に レイドの 巣が 現れるよ!\p"
+	.string "{JPN}特殊な 空間に つながる 巣だから\n"
+	.string "{JPN}見かけたら 挑戦 してみてね!$"
 
 LavaridgeTown_Gym_1F_Text_RegisteredFlannery:
 	.string "ジムリーダー アスナを\nポケナビに 登録 した!$"

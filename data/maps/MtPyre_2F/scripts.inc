@@ -33,13 +33,20 @@ MtPyre_2F_EventScript_Dez::
 	end
 
 MtPyre_2F_EventScript_Leah::
-	trainerbattle_single TRAINER_LEAH, MtPyre_2F_Text_LeahIntro, MtPyre_2F_Text_LeahDefeat
+	trainerbattle_single TRAINER_LEAH, MtPyre_2F_Text_LeahIntro, MtPyre_2F_Text_LeahDefeat, MtPyre_2F_EventScript_LeahShopGuide
 	msgbox MtPyre_2F_Text_LeahPostBattle, MSGBOX_AUTOCLOSE
 	lock
 	faceplayer
 	msgbox MtPyre_2F_Text_LeahShop, MSGBOX_DEFAULT
 	pokemart MtPyre_2F_Pokemart_Leah
 	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
+	end
+
+@ Runs right after the first victory only: announce the shop, no mart yet.
+@ The mart itself opens from the fall-through above when talked to again.
+MtPyre_2F_EventScript_LeahShopGuide::
+	msgbox MtPyre_2F_Text_LeahShopGuide, MSGBOX_DEFAULT
 	release
 	end
 
@@ -50,6 +57,9 @@ MtPyre_2F_Pokemart_Leah:
 
 MtPyre_2F_Text_LeahShop:
 	.string "{JPN}れいかいのぬのを\n売ってるよ 買っていく?$"
+
+MtPyre_2F_Text_LeahShopGuide:
+	.string "{JPN}れいかいのぬのも 売ってるよ\n買いたいときは 声を かけてね$"
 
 MtPyre_2F_EventScript_Zander::
 	trainerbattle_single TRAINER_ZANDER, MtPyre_2F_Text_ZanderIntro, MtPyre_2F_Text_ZanderDefeat
