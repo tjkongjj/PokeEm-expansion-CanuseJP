@@ -1298,7 +1298,7 @@ SlateportCity_Text_HarborSign:
 	.string "$"
 
 SlateportCity_Text_NameRatersHouseSign:
-	.string "「せいめい はんだんし の いえ」\nそこに おおきく ばつが かかれている\p「しょくどう」 はじめました"
+	.string "「姓名判断士 の 家」\nそこに 大きく バツが 書かれている\p「食堂」 はじめました"
 	.string "$"
 
 SlateportCity_Text_ExplainBerries:
